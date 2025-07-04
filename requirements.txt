@@ -1,0 +1,11 @@
+pandas
+transformers
+torch
+accelerate
+scikit-learn
+jupyter
+ipywidgets
+matplotlib
+numpy
+charset-normalizer
+tqdm
