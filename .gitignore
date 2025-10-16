@@ -173,4 +173,9 @@ cython_debug/
 # PyPI configuration file
 .pypirc
 
-tmp
+# my excludes
+.DS_Store
+hp_search/
+# Ignore all files in data folder except data/raw/
+data/*
+!data/raw/
