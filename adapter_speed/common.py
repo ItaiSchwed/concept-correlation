@@ -97,3 +97,15 @@ def bench_variant(model, adapter, ids, mask, new_tokens: int = 16, reps: int = 5
     tn = timed(run(new_tokens), reps=reps)   # prefill + n tokens
     decode_ms = (tn - t1) / (new_tokens - 1) * 1000
     return {"prefill_ms": t1 * 1000, "decode_ms_per_tok": decode_ms, "total_ms": tn * 1000}
+
+
+def force_greedy(model):
+    """Make model.generate() truly greedy.
+
+    Models such as SmolLM3 ship a generation_config.json with do_sample=True, temperature, top_p, and
+    recent transformers lets those override a user GenerationConfig whose values merely equal the global
+    defaults. So passing do_sample=False silently still SAMPLES. Setting greedy on the model itself fixes it.
+    """
+    cfg = model.generation_config
+    cfg.do_sample, cfg.temperature, cfg.top_p = False, None, None
+    return model

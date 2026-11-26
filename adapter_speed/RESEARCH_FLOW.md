@@ -147,23 +147,49 @@ an edit fitted on pooled per-token states, where one funniness number explains a
 | 10 | 0.74 | 0.65 | not run |
 | 5 | 0.73 | 0.73 | not run |
 
-It barely changes anything. The model still recovers at layer 15 and earlier even when the linear humor
-signal is gone from every sentence token, so "it re-reads the unedited tokens" is not the explanation. One
-caution: generation on this machine is not deterministic (two runs of the raw model disagree on the first
-word for about 13% of sentences), so each MCC here is only good to about 0.05, and differences smaller than
-that, such as 0.12 vs 0.05 at layer 30, shouldn't be read as real.
+On its face, editing every position barely changed anything. But that test turned out not to be clean, and
+checking why uncovered two problems that affect everything in this section.
+
+## Act 6: the checks that undercut Act 5
+
+To find out why the effect fades with depth, we ran two diagnostics that use probes but no generation.
+
+**Was the all-positions edit complete?** We applied it to saved states and fitted a fresh linear probe per kind
+of position. The last token was erased (AUC about 0.5), but the five template tokens after the sentence were
+untouched (AUC still 0.998), and the sentence tokens were only partly erased (0.69 to 0.79). The pooled edit
+is dominated by the many sentence tokens and misses the template tokens, which sit right next to the answering
+position. So "editing every position" did not erase the places the last token is most likely to re-read.
+
+**Where does humor come back?** With the edit at layer 30, 20, 15 or 10, a linear probe on the last token reads
+humor again at AUC 0.99+ one layer later. At layer 30 that happens even though the model's answer stays erased,
+so readable humor is not the same as humor the model uses.
+
+Those checks also exposed two problems:
+
+- **The erasure is fragile.** The signal being removed is huge, so being off by about 2% leaves a readable
+  remainder. States from left-padded batches (used inside the model) differ from right-padded ones (used to fit the
+  erasers) by 1.5% of their norm in bf16, and the edit leaves a probe AUC of 0.6 to 0.8 at the edited layer. In float32
+  the difference is 0.0004%.
+- **Our "greedy" decoding was sampling.** SmolLM3's own generation config (temperature 0.6, top-p 0.95)
+  silently overrides ours. Running the raw model twice agreed on the first word only 82% to 86% of the time. With
+  greedy forced on the model it is 100%. So the "noise" we saw was sampling.
+
+The large effects (answer MCC 0.76 down to about 0.05 at the top layers, and no effect at layer 15 and below) are
+far bigger than that noise and should survive. But why the effect fades with depth is an open question again, and
+the numbers need a clean rerun: greedy decoding, a float32 model, and separate erasers for the last token, the
+template tokens and the sentence tokens.
 
 ## Where we are
 
 - At the last layers, we can make the model's answer independent of the humor with a closed-form edit and
   no training.
-- It stops working at earlier layers, and re-reading the unedited tokens is not why: erasing at every prompt
-  position barely changes the picture. Either later layers recompute humor from what is left (a small neural
-  net can still find it everywhere), or some humor is specific to individual tokens and our pooled edit
-  misses it.
+- It stops working at earlier layers, and we don't know why. Our all-positions test was incomplete (it missed the
+  template tokens), so "the model re-reads the unedited tokens" is neither confirmed nor ruled out. The other
+  candidate is that later layers recompute humor from what is left.
 - The data is easy. A bag-of-words classifier already gets MCC 0.83, so this is closer to "joke vs news"
   than to humor in general.
-- Erased replies are a bit wordier, and every number is a single run on a noisy setup (see above).
+- Erased replies are a bit wordier. Every model-level number so far used sampled decoding in a bf16 model, so
+  they need a clean rerun (greedy, float32) before we trust anything finer than the big effects.
 - We haven't tested the other half of the autoencoder's promise: forcing the model to say "Humorous" or
   "Not" by setting the humor number instead of removing it.
 
@@ -173,6 +199,6 @@ that, such as 0.12 vs 0.05 at layer 30, shouldn't be read as real.
 - The 40-trial search and the fresh-probe check of it: `search_smollm3_ae.py`, `eval_ae_isolation.py`
 - The closed-form edit: `leace_baseline.py`
 - The layer-by-layer test in the model, with controls: `erase_sweep.py`; the all-positions version:
-  `erase_all_positions.py`
+  `erase_all_positions.py`; the two diagnostics of Act 6: `erase_recovery.py`
 - Running an edit inside the model: `fast_adapter.py`
 - Full list of findings and next steps: `FINDINGS.md`

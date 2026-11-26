@@ -30,6 +30,7 @@ from transformers import AutoModelForCausalLM, AutoTokenizer, AutoConfig
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
+from common import force_greedy
 from data_preperation import TextFeatureExtractor
 
 MODELS = {
@@ -155,6 +156,7 @@ def load_model(model_info, dtype):
         )
     model.to(torch.device("mps"))
     model.eval()
+    force_greedy(model)
     return tokenizer, model
 
 

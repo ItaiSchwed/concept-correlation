@@ -23,6 +23,7 @@ from transformers import AutoModelForCausalLM, AutoTokenizer, GenerationConfig
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parent))
 sys.path.insert(0, str(HERE))
+from common import force_greedy  # noqa: E402
 from eval_ae_isolation import fit_probe, score  # noqa: E402
 from fast_adapter import FusedAdapter  # noqa: E402
 from leace_baseline import LinearEraser, evaluate  # noqa: E402
@@ -46,7 +47,7 @@ def load_model(padding_side):
         tok.pad_token = tok.eos_token
     model = AutoModelForCausalLM.from_pretrained(
         str(MODEL_PATH), local_files_only=True, dtype=DTYPE, attn_implementation="eager").to(DEVICE).eval()
-    return model, tok
+    return force_greedy(model), tok
 
 
 # ---------------------------------------------------------------- extract
