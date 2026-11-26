@@ -1,207 +1,155 @@
-# How the concept-erasure experiment unfolded
+# The humor-erasure experiment: the story so far
 
-The story of the humor-erasure work on SmolLM3-3B, in the order it happened: the original idea, what
-the layer-level and model-level tests looked like, why a 40-trial hyperparameter search turned out to
-be fooling us, how a closed-form linear eraser changed the picture, and what the full-model sweep
-says. Numbers are test-split numbers unless stated. `FINDINGS.md` has the itemized findings and the
-action list; this file is the narrative.
+We wanted to find where a language model keeps its "this sentence is a joke" knowledge, and remove
+it. This is how that went, in order, including the part where our best result turned out to be an
+illusion. `FINDINGS.md` has the itemized list of findings and next steps.
 
-## The idea
+## The goal and the setup
 
-The starting point was a notebook result on Qwen3-1.7B: a *linear* autoencoder over a single layer's
-last-token hidden state, trained so that one latent coordinate (the annotation slot) carries a binary
-concept and the remaining 2,047 coordinates (`z_main`) do not. If it works, you get a concept switch:
-encode, pin the annotation coordinate to a value, decode. Pin it to 0 and the concept should be gone;
-pin it to a high or low percentile of its training range and you should force the concept on or off.
+The model is SmolLM3-3B. We show it a sentence and ask for one word: "Humorous" or "Not". We have
+10,000 labeled sentences (about a third are jokes, the rest are mostly news and Wikipedia lines),
+split 7,000 train, 2,000 validation, 1,000 test.
 
-We ported it to SmolLM3-3B (36 layers, d=2048), picked from six candidate models because it was the
-strongest zero-shot humor classifier we could run locally (first-word MCC around 0.81). The concept is
-a binary humor label: 10,000 sentences, 31.9% jokes, split 7,000/2,000/1,000 for train, validation, test.
+The thing we edit is the hidden state at layer 35, the last layer, at the last token of the prompt.
+That is the exact spot where the model's answer comes out: after it, there is only a normalization
+and the output head. So if humor is "in the model's decision", this vector is where to look.
 
-## The object being manipulated
+Saving that vector for every sentence gives a table: one row of 2,048 numbers per sentence, plus the
+label. This lets us work in two modes:
 
-Each sentence is wrapped in a chat prompt asking for one word, "Humorous" or "Not". We take the
-residual stream at the output of the last decoder block (layer 35, before the final norm) at the last
-prompt token, which is the position that emits the answer. That gives `X ∈ R^{n×2048}` and `y ∈ {0,1}^n`.
+- **Layer-level:** study the saved table on its own. The model is not running.
+- **Model-level:** put an edit back into the running model and see what it actually answers.
 
-Two facts about this position matter for everything later:
+## Act 1: the original idea, tested on the saved table
 
-- The answer is read from it through the final RMSNorm and the LM head. The first generated token
-  ("Hum…" versus "Not") is decided by `r · RMSNorm(x)`, which is linear in `x` up to a per-vector scalar.
-- Humor is the dominant axis of variation here. The first principal component of `X` carries 47% to 63%
-  of the variance at layers 35, 30 and 25 and separates the classes with AUC 0.97 to 0.98 on its own.
+The starting point was a result on a different model (Qwen): a small autoencoder that squeezes the
+vector into a code and rebuilds it. It is trained so that one slot of the code holds "how funny", and
+the other 2,047 slots do not. Then you can set that one slot to zero, decode, and get the same vector
+with the humor taken out.
 
-## Chapter 1: layer-level work (the model is not running)
+Two helper classifiers shape the training. One reads only the humor slot and is rewarded for finding
+humor there. The other (the adversary) reads only the remaining slots, and the autoencoder is rewarded
+for fooling it.
 
-Everything at this level happens on the cached `(X, y)` table.
+To check it, we trained a probe on the original vectors and ran it on the edited ones. A probe on the
+untouched vectors scores MCC about 0.98, so the humor is clearly there and easy to read. With the
+settings copied from the Qwen run, the edited vectors still scored 0.49. Humor survived the edit.
 
-**The reference probe.** A logistic probe on raw `X` gets MCC about 0.98. The model's own generated
-answers score MCC 0.76, so the state encodes the concept much more cleanly than the model verbalizes it.
+## Act 2: plugging it into the real model
 
-**The autoencoder.** Linear encoder and decoder, 2048 to 2048, last latent coordinate is the annotation.
-The loss is `MSE(x̂, x) − λ1·BCE(adv(z_main), y) + λ2·BCE(z_ann, y)`: reconstruction, minus the adversary's
-loss (the encoder tries to fool it), plus a puller term that treats the annotation coordinate as a logit
-for the label. The adversary is a linear head on `z_main`, updated once per batch on detached codes. Its
-hyperparameters were first copied from the Qwen run.
+We hooked the edit into layer 35 so the model sees the modified vector while answering the 1,000 test
+sentences. We read the first word of each reply. Along with MCC we track the share of valid replies,
+because a model can look like it "forgot humor" when we have simply broken it into babble.
 
-**The interventions.** After training, three edits of the annotation coordinate: set to 0 (neutral), set
-to the train 99th percentile (positive), set to the train 1st percentile (negative). Because the encoder
-and decoder are linear and one coordinate is pinned, each edit collapses to a single affine map
-`x' = A x + b` (that is what `fold_ae` computes and what the fast adapter runs).
+Result: no change in the answers (F1 0.832 against 0.827 for the unedited model). Applying the edit at
+every generated token instead made things worse: only 60% of replies were valid. So the edit wasn't
+removing the humor, and layer-level and model-level agreed on that.
 
-**How we scored it.** The trainer trains a probe once on original states for 8 epochs and applies it,
-frozen, to the reconstructed, neutral, positive and negative states. The adversary's MCC on `z_main` is
-the second signal. A good run has a high reconstruction score, near-zero adversary MCC and near-zero neutral MCC.
+## Act 3: tuning it, and the trap
 
-The reproduced Qwen recipe on SmolLM3 gave: reconstruction MSE 0.022, puller MCC 0.93, adversary MCC 0.76,
-neutral MCC 0.49. So the concept was clearly in the annotation slot, but it was also still in `z_main` and
-survived the neutral edit.
+The Qwen settings were a guess for a new model, so we ran an Optuna search with 40 trials. It scored
+each setting by how well the adversary and the probe were fooled. The winner looked like a breakthrough:
+the adversary's score dropped from 0.76 to 0.20, and the probe's score on edited vectors went to exactly
+zero.
 
-## Chapter 2: model-level work (the model is running)
+Exactly zero, with an F1 of exactly zero too, meant the probe had simply started answering "not funny" for
+everything. A probe trained on original vectors can collapse like that when its inputs shift, even if
+nothing was removed. So we ran a stricter check: train a **fresh probe on the edited training vectors**,
+which gets a fair chance to find whatever humor is left.
 
-Here the affine map goes inside the model. A forward hook on layer 35 replaces the last prompt token's
-vector with `A x + b` while the model processes each of the 1,000 test prompts. The model then generates
-greedily for up to 12 tokens, and we parse the first word. The hook can fire only during the prompt
-pass (prefill-only) or at every generated token (all-steps).
-
-Because a broken model can look like a model that forgot the concept, the harness reports the valid-reply
-rate and counts invalid replies as "Not". It also has a control that injects Gaussian noise matched to the
-edit's size.
-
-First result: the AE hook in prefill-only mode changed nothing (F1 0.832 against raw 0.827, paired
-bootstrap CI for the difference −0.026 to +0.037). All-steps mode was destructive: 59.7% valid replies,
-every reply hitting the 12-token cap, because decode-time states are out of the distribution the AE
-was trained on. That matches the layer-level picture: the neutral state still carried the concept.
-
-## Chapter 3: the hyperparameter search that looked great
-
-The Qwen settings were a poor guess for a different model, so we ran Optuna: 40 trials of
-multivariate TPE over `lr`, `adversarial_lr`, `λ1`, `λ2` and the adversary step ratio. Selection was
-validation-only. The objective was roughly `−(0.65·|neutral MCC| + 0.35·|adversary MCC|)` with
-guardrails on reconstruction, puller strength and MSE, applied both across trials and for picking each
-trial's best epoch. The top three configurations were repeated over three seeds and the winner
-(trial 26) was retrained once and tested.
-
-On its own scoreboard it won decisively: adversary MCC fell from 0.76 to 0.20, and the neutral MCC from
-the trainer's probe went to exactly 0.0, with F1 also exactly 0.0.
-
-## Chapter 4: why we stopped believing it
-
-An F1 of exactly 0 together with an MCC of exactly 0 is a constant predictor. A probe trained on original
-states, applied to states the AE has shifted, can collapse to "always Not" without anything having been
-removed. A separately trained post-hoc probe on the same winner gave neutral MCC 0.62, worse than the
-baseline's 0.49, so the two neutral measurements already disagreed.
-
-We rebuilt the check so the probe cannot be fooled by distribution shift: refit a fresh logistic probe
-on the transformed *train* states and score it on the transformed test states, five seeds per arm.
-
-| Quantity (test, mean of 5 seeds) | Qwen settings | Optuna winner |
+| Fresh probe on the edited vectors (MCC, mean of 5 runs) | Original settings | Search winner |
 |---|---|---|
-| Fresh linear probe on neutral states, MCC | 0.978 | 0.979 |
-| Fresh linear probe on `z_main`, MCC | 0.979 | 0.978 |
-| MSE of the neutral state from the original | 0.041 | 0.081 |
+| Humor still readable | 0.978 | 0.979 |
 
-The search had optimized two metrics that a weak adversary and a frozen probe can both be fooled on. A
-fresh probe reads the concept just as well as from the raw states (0.976). Reading the trainer explains
-how this happens: the adversary is linear and gets one update per batch, so it lags a moving target; the
-encoder maximizes its cross-entropy, which is cheapest to do by flipping the signal rather than erasing it
-(the frozen probe's AUC on neutral states came out below 0.5); the best epoch is picked by the very
-adversary being fooled; and the search drove `λ1` to the bottom of its range. We also found that the two
-"ratio" hyperparameters repeat an identical gradient on the same batch, so they do nothing (ratios 1, 3
-and 5 gave runs within noise of each other).
+Nothing had been removed. The search had optimized scores that a weak adversary and a probe frozen on
+the originals can be fooled on, not the thing we cared about. While reading the training code we also
+found that two of the search's settings did nothing at all. The winner also reconstructed vectors about
+twice as badly as the original recipe.
 
-## Chapter 5: the closed-form detour
+## Act 4: the linear solution that worked
 
-The AE is linear, so a neutral edit is an affine map. That reframes the whole thing: instead of asking
-whether training can find a good affine eraser, ask what the best one is. For a binary label and the goal
-"no linear readout correlates with the label", the answer is known in closed form (the LEACE result).
+The autoencoder is linear, so its "set the humor slot to zero" edit is, at the end, just one matrix
+multiply plus an offset. That suggested a different question. Instead of asking whether training can find
+a good edit of that form, is there a way to just compute the best one?
 
-With `μ, Σ` the mean and covariance of the train states and `c = Cov(x, y)` (which is proportional to the
-difference of class means):
+For removing linear information about a binary label there is: a closed-form method called LEACE. The
+recipe is short.
 
-- Whiten with `Σ^{-1/2}`, and let `u = Σ^{-1/2} c / ‖Σ^{-1/2} c‖`. This is the whitened direction along
-  which the label and the state co-vary.
-- Project that direction out in the whitened space and map back:
-  `x' = x − Σ^{1/2} u uᵀ Σ^{-1/2} (x − μ)`.
+1. **Make one funniness number per sentence.** Fit a linear regression that predicts the label from the
+   2,048 numbers. Its output is one number per sentence. On our data it separates jokes from non-jokes
+   almost perfectly (AUC 0.999). It plays the same role as the autoencoder's humor slot, but it is
+   computed directly.
+2. **Measure how much each of the 2,048 numbers moves with it.** That is a fixed list of 2,048 slopes.
+3. **Subtract it.** From each vector, take away the part explained by the funniness number.
 
-An equivalent way to see it, which is the easiest to hold in your head: let `a = wᵀ(x − μ)` with
-`w ∝ Σ^{-1} c`. This is the OLS prediction of the label from the state, scaled to unit variance. Then
-`x' = x − Cov(x, a)·(a − ā) / Var(a)`. In words: regress the best linear predictor of the label out of the
-state. Afterwards `Cov(x', y) = 0` exactly on the fit data, so no linear readout is correlated with the label.
-We verified numerically on our layer-35 data that the two forms agree to about 1e-6 of the state scale.
+Nothing left in the edited vector correlates with the funniness number, and since that number is the best
+linear predictor of the label, no linear reader can recover the label from it. Everything is fitted on
+train vectors only, and test vectors go through the same fixed edit.
 
-Folded into the form we already use, `A = I − s wᵀ` with `s = Σ^{1/2}u` and `b = s·(wᵀμ)`. So `A − I` has rank
-one, and the adapter that ran the autoencoder runs this eraser unchanged. Practically, 2,048 dimensions from
-7,000 samples makes `Σ` noisy, so we add a ridge of 0.01 times the mean variance. A sweep from 1e-6 to 1
-made no difference to the fresh-probe result.
+A toy example makes it concrete. Four sentences, two numbers each:
 
-A fairness note: orthogonally projecting out the class-mean difference also zeroes the cross-covariance, and
-a fresh linear probe is at chance after either. What LEACE buys is a smaller change: at layer 35 the relative
-damage is 0.369 against 0.452 for the orthogonal projection, and 0.496 against 0.613 at layer 25.
+| Sentence | Vector | Label |
+|---|---|---|
+| A | (4, 3) | joke |
+| B | (6, 5) | joke |
+| C | (2, 3) | not |
+| D | (4, 5) | not |
 
-Layer-level result for the closed-form eraser, with fresh probes on the erased states:
+The humor is hidden in the difference x1 − x2, which is +1 for both jokes and −1 for both non-jokes.
+The funniness number comes out as +0.5 for A and B and −0.5 for C and D, and the slopes are (2, 0).
+Subtracting gives A = (3, 3), B = (5, 5), C = (3, 3), D = (5, 5). A joke and a non-joke are now the
+same point.
 
-| Probe on the erased states | Test result |
-|---|---|
-| Linear (logistic) | MCC 0.000, AUC 0.47 to 0.51 |
-| Small MLP (128 hidden units) | MCC 0.97 to 0.98, AUC 0.995 or better |
-| MSE of the erased state from the original | 0.023 to 0.025 |
+On our real data this erases linear information completely: a fresh linear probe on the edited test
+vectors is at chance (AUC about 0.5), and the edit changes the vectors by about 13% of their length.
+It also damages the vectors less than any autoencoder we trained, with no training at all. So the
+autoencoder's architecture was never the problem. Our training recipe was.
 
-Two takeaways. The architecture was never the limit: an affine map reaches chance for linear readers with
-less damage than any AE we trained, so the training recipe was what failed. And only linear information is
-gone; an MLP still reads the concept at every layer we tried.
+Two limits to keep in mind. It only removes what a linear reader can find: a small neural net can still
+read humor from the edited vectors at every layer we tried. And it matters because of where we edit.
+At layer 35 only a rescale and a matrix multiply follow, which are linear, so an eraser of linear
+information should be enough to affect the answer.
 
-## Chapter 6: the model-level sweep
+## Act 5: testing it in the real model, layer by layer
 
-Linear erasure should matter exactly where the readout is linear, which is the last layer. So we ran the
-closed-form eraser inside the model at layers 35, 33, 30, 25, 20, 15, 10 and 5, each time fit on that
-layer's train states, applied at the last prompt token only (prefill-only), in fp32 so bf16 rounding does
-not blur the erasure. Each layer got three conditions: the real eraser, a shuffled-label eraser, and a
-damage-matched control.
+We ran the same edit inside the model at layers 35, 33, 30, 25, 20, 15, 10 and 5 (each fitted on that
+layer's own training vectors). For each layer we also ran a control that removes just as much of the
+vector's variance, but from directions unrelated to humor. That is how we tell "the humor is gone"
+from "we broke the model".
 
-The shuffled-label control turned out to be too weak: it removes 0.1% of the state variance against 31%
-to 50% for the real eraser. The damage-matched control fixes that by removing the largest principal
-components that do not predict humor until the same variance is gone. It matched within 1% at layers 35 and
-20 (26 and 13 components) and only reached 30% to 32% of the 43% to 49% target at layers 33, 30 and 25, where we
-stopped at 400 components.
+| Edit at layer | Valid replies | MCC, humor erased | MCC, same-size unrelated edit |
+|---|---|---|---|
+| no edit | 99.6% | 0.76 | not applicable |
+| 35 | 100% | **0.06** | 0.81 |
+| 30 | 99.5% | **0.12** | 0.74 |
+| 25 | 99.7% | **0.14** | 0.77 |
+| 20 | 99% | 0.38 | 0.80 |
+| 15, 10, 5 | 99.6% | 0.73 | not run |
 
-| Erase at layer | Valid replies | Says "Humorous" | MCC, humor erased | MCC, damage-matched control |
-|---|---|---|---|---|
-| none (raw model) | 99.6% | 33% | 0.757 | not applicable |
-| 35 | 100.0% | 28% | 0.06 | 0.81 |
-| 33 | 99.6% | 28% | 0.05 | 0.74 |
-| 30 | 99.5% | 28% | 0.12 | 0.74 |
-| 25 | 99.7% | 30% | 0.14 | 0.77 |
-| 20 | 99.0% | 33% | 0.38 | 0.80 |
-| 15, 10, 5 | 99.6% | 33% to 34% | 0.73 to 0.74 | not run |
+From layer 35 down to 25 the model's answers stop following the humor of the sentence, replies stay
+valid, and it still says "Humorous" about 28% to 30% of the time. The same-size unrelated edit does not
+do this, so it is the humor, not the damage. Applying the edit at every generated token also works at
+layer 35, unlike the autoencoder. At layer 20 the effect is partial, and at layer 15 and below the model
+answers as well as before.
 
-At layers 35 to 25 the model's answer decouples from the label while staying valid and keeping a plausible
-class mix, and removing the same amount of unrelated variance does not do it. Erasing at every decode step
-at layer 35 also works (99.6% valid, MCC 0.02), unlike the AE, which produced garbled output.
+## Where we are
 
-## What the story leaves open
+- At the last layers, we can make the model's answer independent of the humor with a closed-form edit and
+  no training.
+- It stops working at earlier layers, and we don't know why. Either the model rebuilds the signal by
+  looking back at the sentence tokens we didn't edit, or it uses the nonlinear information that a small
+  neural net can still find.
+- The data is easy. A bag-of-words classifier already gets MCC 0.83, so this is closer to "joke vs news"
+  than to humor in general.
+- Erased replies are a bit wordier, and every number is a single run.
+- We haven't tested the other half of the autoencoder's promise: forcing the model to say "Humorous" or
+  "Not" by setting the humor number instead of removing it.
 
-- **Why the effect fades with depth.** At layer 15 and below, a fresh linear probe is at chance after erasing,
-  yet the model answers as before. Either the model rebuilds the signal by attending to the untouched
-  sentence tokens (we edit only the last position), or the nonlinear remainder that the MLP probe finds is
-  being used. The sweep cannot tell these apart; erasing at all prompt positions would.
-- **Soft spots in the result.** Erased replies are wordier (77.5% exactly one word at layer 35, against 84.6% for
-  raw), some contradict themselves after the first word, and every number is a single greedy run with an MCC
-  standard error of about 0.03 on 1,000 sentences.
-- **What the concept is.** The negatives are mostly news and encyclopedia sentences, and a TF-IDF classifier
-  already gets AUC 0.98 and MCC 0.83. Humor is separable even at layer 5 (AUC 0.999). The results are about
-  joke versus news until we test with harder negatives.
-- **What the AE was for.** The autoencoder's real selling point was the switch, forcing the concept on or off,
-  not just erasing it. Whether the closed-form direction supports that (setting the annotation to the class
-  means and checking that the answer follows) is untested.
-- **Weak overlap with the output head.** The removed direction has cosine only 0.10 with the head's
-  "Humorous minus Not" direction (about 0.02 is chance in 2,048 dimensions), so this is not simply logit editing.
+## Where the code is
 
-## Where things are
-
-- Photographs of the state, the original AE and its layer-level evaluation: `train_smollm3.py`
+- Saving the vectors, the autoencoder and its layer-level tests: `train_smollm3.py`
 - The 40-trial search and the fresh-probe check of it: `search_smollm3_ae.py`, `eval_ae_isolation.py`
-- The closed-form eraser: `leace_baseline.py`
-- The layer sweep, controls and model-level harness: `erase_sweep.py`
-- Running an affine map inside the model: `fast_adapter.py`
-- Itemized findings and next steps: `FINDINGS.md`
+- The closed-form edit: `leace_baseline.py`
+- The layer-by-layer test in the model, with controls: `erase_sweep.py`
+- Running an edit inside the model: `fast_adapter.py`
+- Full list of findings and next steps: `FINDINGS.md`
