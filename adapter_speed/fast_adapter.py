@@ -115,7 +115,18 @@ class FusedAdapter(Adapter):
     def __init__(self, res, mode: str = "neutral", fp32: bool = False,
                  padding_side: str = "right", compile_dynamic: Optional[bool] = None):
         """compile_dynamic: None = eager (recommended); True/False = torch.compile(dynamic=...)."""
-        A, b, self.rms_scaled = fold_ae(res, mode)
+        A, b, rms_scaled = fold_ae(res, mode)
+        self._setup(A, b, rms_scaled, fp32, padding_side, compile_dynamic)
+
+    @classmethod
+    def from_affine(cls, A, b, fp32: bool = True, padding_side: str = "left"):
+        """Any x' = A x + b (e.g. a closed-form eraser), not just a folded autoencoder."""
+        self = cls.__new__(cls)
+        self._setup(torch.as_tensor(A), torch.as_tensor(b), False, fp32, padding_side, None)
+        return self
+
+    def _setup(self, A, b, rms_scaled, fp32, padding_side, compile_dynamic):
+        self.rms_scaled = rms_scaled
         self.gemm_dtype = torch.float32 if fp32 else DTYPE
         self.A = A.to(DEVICE, self.gemm_dtype)
         self.b = b.to(DEVICE, self.gemm_dtype)

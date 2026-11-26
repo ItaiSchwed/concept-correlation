@@ -44,8 +44,18 @@ class LinearEraser:
         u = self.inv_sqrt @ cross
         self.unit = u / np.linalg.norm(u)
 
+    def read_vector(self):
+        """How the removed number is read off a raw state: annotation(x) = read_vector . (x - mu)."""
+        return self.inv_sqrt @ self.unit
+
     def annotation(self, x):
-        return (self.inv_sqrt @ (x - self.mu).T).T @ self.unit
+        return (x.astype(np.float64) - self.mu) @ self.read_vector()
+
+    def affine(self):
+        """Erasure as one map x' = A x + b, so the fast adapter can run it inside the model."""
+        removed_dir, read = self.sqrt @ self.unit, self.read_vector()
+        A = np.eye(len(read)) - np.outer(removed_dir, read)
+        return A.astype(np.float32), (removed_dir * (read @ self.mu)).astype(np.float32)
 
     def erase(self, x):
         removed = np.outer(self.annotation(x), self.sqrt @ self.unit)

@@ -104,6 +104,15 @@ The adversary is easy to fool, two of the search settings do nothing, and the se
 scores that can be fooled. The full reasoning, the evidence and the ordered action items are in
 `FINDINGS.md`.
 
+## What a no-training eraser showed
+
+A closed-form calculation can find the single direction that carries humor for a straight-line
+classifier and subtract it, with no training. Placed inside the model at its last layers, it makes
+the model's one-word answer stop following the humor of the sentence (the score drops from 0.76 to
+about 0.05), while the replies stay valid and the model still says "Humorous" about as often as before.
+At earlier layers the model recovers, and the data is easy (jokes against news sentences), so this is
+a first result, not a finished one. Details, controls and next steps are in `FINDINGS.md`.
+
 ## Where things are
 
 - Code to extract, train and evaluate: `adapter_speed/train_smollm3.py`
@@ -112,4 +121,6 @@ scores that can be fooled. The full reasoning, the evidence and the ordered acti
 - The honest fresh-probe comparison: `adapter_speed/eval_ae_isolation.py`; its output is
   `adapter_speed/results/ae_isolation_comparison.json`
 - Findings and action items: `adapter_speed/FINDINGS.md`
+- The no-training eraser and the layer sweep: `adapter_speed/leace_baseline.py` and
+  `adapter_speed/erase_sweep.py`; results in `adapter_speed/results/erase_sweep_*.json`
 - Earlier results and the model-selection story: `adapter_speed/SMOLLM3_AE_RESULTS.md`
