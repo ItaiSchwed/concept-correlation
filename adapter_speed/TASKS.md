@@ -1,77 +1,90 @@
 # Task list: switching a semantic concept on and off
 
 **End goal.** A way to switch any semantic concept on and off inside an LLM, with a claim that holds beyond one
-dataset. We do not need the trained autoencoder specifically; the closed-form linear eraser is the working tool.
-Humor on SmolLM3 is the first concept and the test bed.
+dataset. The closed-form linear eraser is the working tool; the trained autoencoder is not required. Humor on
+SmolLM3 is the first concept and the test bed.
 
-Conventions: every model run uses float32 and true greedy decoding on MPS (Findings 10 and 11). Every task ends
-with a short entry in `FINDINGS.md`. "Done when" is the acceptance test.
+Conventions: every model run uses float32, true greedy decoding and MPS (Findings 10 and 11). Every step ends with
+a short entry in `FINDINGS.md` and a commit. Order is fixed: finish step N before starting step N+1, except where a
+task says it can overlap.
 
-## Phase 0: finish what is running
+---
 
-| # | Task | Output | Done when |
-|---|---|---|---|
-| 0.1 | Finish the gate (fresh probe at every position, inside the model) for layers 30 to 5 | `results/erase_clean_gate.json` | Table of AUC per position per layer; layers that fail (worst AUC more than 0.07 from 0.5) are listed |
-| 0.2 | If sentence tokens fail the gate, tighten their eraser (separate maps by token position, or repeat the fit on the leftover) and rerun the sweep at layers 15, 10 and 5 | updated erasers and sweep rows | The gate passes, or we document why it cannot |
-| 0.3 | Clean greedy numbers for the two autoencoders (original recipe, Optuna winner), prefill and all-steps, including validity of replies | `results/erase_clean_model.json` rows `*_ae_*` | Answers "is the Optuna search better now?" in one table with the eraser as the bar |
-| 0.4 | Rerun the six-model selection with true greedy decoding | `results/humor_*.json`, `humor_summary.json` | Ranking table compared with the old (sampled) one; any change in order is flagged |
-| 0.5 | Bootstrap confidence intervals and a paired test against the raw model for every row of the clean table | table with intervals | Every difference we claim has an interval and a p-value |
-
-## Phase 1: the switch (your point 1)
+## Step 1: finish the gate and the AE numbers
 
 | # | Task | Output | Done when |
 |---|---|---|---|
-| 1.1 | Add a readout that does not need generation: the model's score for "Humorous" against "Not" at the first answer token | function plus raw-model check | Agrees with the generated first word on at least 99% of sentences |
-| 1.2 | Set-value test. Set the one funniness number to the funny average (on) or the not-funny average (off) instead of zeroing it. Not-funny sentences turned on; funny sentences turned off. Layers 35, 30, 25, 20; last token, then all positions at 20 and 15 | `results/switch_*.json` | Share of answers that flip, with a matched control that sets a random direction to the same size |
-| 1.3 | Dose-response. Sweep the setting from fully off through the raw value to fully on, in steps | one curve per layer | A smooth, monotonic curve of P(Humorous) against the setting, or a clear statement that it is not |
+| 1.1 | Wait for the gate to finish layers 10 and 5 | `results/erase_clean_gate.json` | File exists with all 7 layers |
+| 1.2 | Read the gate table: list every layer and position whose fresh-probe AUC is more than 0.07 from 0.5 | table in `FINDINGS.md` | Failing positions named per layer |
+| 1.3 | Test the held-out-leak explanation at layer 20: fresh-probe AUC on sentences the eraser was fit on, against held-out sentences | two numbers | Confirms or rejects "exact on fit data, leaks on new data" |
+| 1.4 | If confirmed, refit with the 9,000 train+eval sentences and a ridge chosen on the eval split (test split untouched), then regate layers 20, 15, 10 | new erasers, new gate rows | Worst position within 0.07 of chance, or a documented reason it cannot be |
+| 1.5 | If the erasers changed, rerun the all-positions rows of the model sweep at layers 20, 15, 10, 5 | updated sweep rows | New and old MCC side by side |
+| 1.6 | Inspect 10 replies from each AE all-steps run | short note | We can say why valid replies drop to 64% and 0% |
+| 1.7 | Bootstrap confidence intervals and a paired test against raw for every row of the clean table | table with intervals | Every difference we quote has an interval |
+| 1.8 | Write the clean results and the AE table into `FINDINGS.md` and `RESEARCH_FLOW.md`; answer "is the Optuna search better?" | docs, commit | Optuna question answered in one table |
 
-## Phase 2: depth, linearity and generation (your points 4 and 5)
-
-| # | Task | Output | Done when |
-|---|---|---|---|
-| 2.1 | Wall of erasers. Apply one eraser at every layer from L to 35, all positions, for L = 10 and 5 | rows in the sweep table | Tells us whether the recovery at layers 10 and 5 disappears with more linear edits |
-| 2.2 | Nonlinear leftovers. After the all-positions edit at layers 10 and 5, fit a small neural-net probe on the edited states | AUC table | Linear fails but the neural net reads humor: we need a stronger eraser. Both at chance: linear is enough |
-| 2.3 | Which positions matter. At layers 20 and 15, edit only the template tokens, only the sentence tokens, or only the last k template tokens | table | The smallest set of positions that keeps the answer erased |
-| 2.4 | Generation suite (see "Generation tasks" below), edits at every decode step | `results/generation_*.json` | For each task: concept score, fluency and content preservation under off, on and no edit |
-| 2.5 | Decision note: is a linear, multi-layer eraser enough for the end goal, or do we need nonlinear? | section in `FINDINGS.md` | Decision justified by 2.1 to 2.4 |
-
-### Generation tasks (task 2.4)
-The classification prompt only tests one word. Free text needs prompts that ask for something else. Each task
-has 200 prompts, each run with: no edit; off, prompt only; off, every decode step; on, every decode step.
-
-| Task | Prompt asks the model to | What it tests |
-|---|---|---|
-| Continue | continue a given passage for about 100 tokens (humorous and plain passages) | does the continuation keep or lose the concept |
-| Rewrite | paraphrase the sentence in its own words | does the concept survive a transformation |
-| Explain | explain why the sentence is or is not funny | direct use of the concept; off should break it |
-| Create | write a short paragraph about a neutral topic, no humor mentioned | switching the concept **on** from nothing |
-| Control tasks | summarize or answer a factual question | collateral damage: edits must not hurt these |
-
-Measured with a blind judge model (not our own probe, to avoid circularity): concept score 1 to 5, fluency 1 to 5,
-and content preserved yes/no. Report the mean per condition and the share of replies that break (empty, repeated,
-garbled).
-
-## Phase 3: better data (your points 2 and 4)
+## Step 2: switch test (set the number to funny or not funny)
 
 | # | Task | Output | Done when |
 |---|---|---|---|
-| 3.1 | Confound audit of the current dataset: how well do length, punctuation and word counts alone predict the label? Plus a qualitative review of 400 examples by a sub-agent on `gpt-6-luna` | `results/data_audit.md` | A list of artifacts that could stand in for humor |
-| 3.2 | Create the data sub-agent pinned to `gpt-6-luna`, with a written spec (concept definition, constraints, output format). Dry run on 20 examples | agent file and 20 reviewed outputs | You and I agree the outputs follow the spec |
-| 3.3 | Generate minimal pairs (same topic and length, concept present or absent) and hard negatives (serious, same topic; non-jokes that look like jokes) | `data/humor_pairs.jsonl`, `data/humor_hard_negatives.jsonl` | At least 1,000 of each, deduplicated, labels agreed by a second model on at least 90%, and a length/word-count baseline no better than chance |
-| 3.4 | Human spot check | 100 sampled items reviewed by you | Your agreement with the labels is reported; failures fed back into the spec |
-| 3.5 | Refit and re-evaluate. Fit on old data and test on new, and the reverse; erase humor and measure damage to other concepts (sentiment, topic); rerun the sweep at the key layers | transfer table, specificity table | The claim holds out of distribution, or we document where it fails |
+| 2.1 | Build the generation-free readout: the model's score for "Humorous" minus "Not" at the first answer token | function in `erase_clean.py` or a new module | Agrees with the generated first word on at least 99% of test sentences for the raw model |
+| 2.2 | Compute the funny and not-funny average of the funniness number at each layer and position kind, from training states | saved table | Values for every layer in the sweep |
+| 2.3 | Implement set-value adapters: replace the funniness number with a target (funny average, not-funny average, or a point in between) for the last token, and for all positions | adapter classes | Setting to the sentence's own class average leaves the answer unchanged (sanity check) |
+| 2.4 | Implement the control: a random direction set to the same amount of change | control adapters | Same size of edit measured |
+| 2.5 | Run the flip test at the last token, layers 35, 30, 25, 20: not-funny turned on, funny turned off | `results/switch_*.json` | Share flipped, MCC against the intended label, valid replies; control alongside |
+| 2.6 | Repeat at all positions for layers 20 and 15, where last-token edits stop working | rows in the same file | Same columns as 2.5 |
+| 2.7 | Dose-response: sweep the target from fully off through the raw value to fully on, using the readout from 2.1 | one curve per layer | P(Humorous) against setting, per layer |
+| 2.8 | Interpret: does the answer follow the number? Is on harder than off? Write the finding | `FINDINGS.md` entry, commit | Plain statement with numbers |
 
-## Phase 4: concept-flow map (your point 3)
+## Step 3: concept-flow map plots
 
 | # | Task | Output | Done when |
 |---|---|---|---|
-| 4.1 | Read map. For 10 example sentences, the concept score at every layer and token | heatmaps (layers by tokens) | Figure with the sentence tokens on one axis and layers on the other |
-| 4.2 | Use map. Erase one layer and token cell at a time and record how much the answer score moves | heatmaps | Same layout as 4.1, for the same sentences |
-| 4.3 | Combine both maps and write up where the concept is present and where it matters | figure and short note | One figure a reader can understand without our notation |
+| 3.1 | Choose 10 example sentences: 5 funny and 5 not, mixed lengths, at least one hard case, and agree them with you | list in the repo | You have seen the sentences |
+| 3.2 | Fit one humor direction per layer, for every layer, using all sentence-dependent tokens | direction per layer (small file) | 36 directions saved, with the funny-minus-not gap and spread per layer |
+| 3.3 | Read map: the concept score at every layer and every token, for the 10 sentences | arrays | One layers-by-tokens array per sentence |
+| 3.4 | Average read map over 200 funny and 200 not-funny test sentences, by position kind (sentence tokens, template tokens) | arrays | Funny minus not-funny per layer and position kind |
+| 3.5 | Plot read maps as heatmaps, tokens on one axis, layers on the other | PNGs in `results/figures/` | Figure per sentence plus the average |
+| 3.6 | Use map, cell level: remove the direction at one layer and one token and record the change in the readout from 2.1 | arrays | One array per sentence |
+| 3.7 | Use map, row and column level: remove the direction at one layer for all tokens, and at one token for all layers | arrays | Row and column effects per sentence |
+| 3.8 | Plot use maps next to read maps | PNGs | Side-by-side figure, same layout |
+| 3.9 | Write up: where the concept is present, where it matters, where they differ | `FINDINGS.md` entry with figures, commit | A reader can follow it without our notation |
 
-## Phase 5: generalize (later, not yet scheduled)
-Pick a second, harder concept and run the recipe from Phase 3 end to end, then Phases 1 and 2 on it.
+## Step 4: multi-layer erasure and longer generation
 
-## Order
-0.1 to 0.5 (running or fast), then 1, then 2, then 3, then 4. Phase 3 can start in parallel with Phase 2 once
-the sub-agent is tested, because it is mostly writing data rather than using the GPU.
+| # | Task | Output | Done when |
+|---|---|---|---|
+| 4.1 | Implement a wall adapter that applies the all-positions eraser at several layers at once | adapter class | Reproduces the single-layer results when given one layer |
+| 4.2 | Sparse wall (layers 5, 10, ..., 35) starting at L = 10 and L = 5, all positions, with controls | rows in the sweep table | MCC with a wall against a single edit at the same layer |
+| 4.3 | If the sparse wall helps, a dense wall (every layer from L); this needs erasers at more layers | extra erasers, rows | Whether more edits close the recovery |
+| 4.4 | Nonlinear leftovers: after the all-positions edit at layers 10 and 5, fit a small neural-net probe on the edited states | AUC table | Linear fails and the net reads humor, or both are at chance |
+| 4.5 | Which positions matter at layers 20 and 15: only template tokens, only sentence tokens, only the last k template tokens | table | Smallest set of positions that keeps the answer erased |
+| 4.6 | Decision note: is a linear, multi-layer eraser enough for the end goal? | `FINDINGS.md` entry | Decision justified by 4.2 to 4.5 |
+| 4.7 | Build the generation prompt sets (Continue, Rewrite, Explain, Create, Control), 100 prompts each, from test sentences | `data/generation_prompts.jsonl` | Reviewed by eye with you |
+| 4.8 | Implement edits at every decode step (the new token's state gets the eraser) and check that the first token still matches the prompt-only result | adapter plus test | Matches on at least 99% |
+| 4.9 | Pilot: 10 prompts per task under four conditions (no edit, off at the prompt only, off at every step, on at every step); read the outputs by eye | outputs in `results/` | Edits do not obviously break text; if they do, adjust before scaling |
+| 4.10 | Set up the blind judge on `gpt-6-luna`: rubric for concept score, fluency and content preserved; calibrate on 30 items you label | judge script | Agreement with your labels is reported |
+| 4.11 | Full run: 5 tasks, 100 prompts, four conditions, at two chosen layers | `results/generation_*.json` | All generations judged |
+| 4.12 | Analysis, figure, finding: concept score, fluency and breakage per condition | `FINDINGS.md` entry, commit | Answers whether control extends to all generated text |
+
+## Step 5: better data, then a second concept
+
+| # | Task | Output | Done when |
+|---|---|---|---|
+| 5.1 | Confound audit: how well do length, punctuation and word counts alone predict the humor label? | numbers | Baseline accuracy against the real classifier |
+| 5.2 | Create the data sub-agent pinned to `gpt-6-luna` and test it on 5 examples | agent file | Output matches the format |
+| 5.3 | The sub-agent reads 400 existing examples and lists the artifacts that could stand in for humor | `results/data_audit.md` | List reviewed with you |
+| 5.4 | Write the recipe: concept definition card, constraints (same topic, similar length), JSON format, list of domains | `data/RECIPE.md` | Another person could run it |
+| 5.5 | Pilot: 100 minimal pairs and 100 hard negatives; you review 30; revise the recipe | pilot files | You are happy with the quality |
+| 5.6 | Full generation, at least 1,000 pairs and 1,000 hard negatives; dedupe; a second model checks the labels | `data/humor_pairs.jsonl`, `data/humor_hard_negatives.jsonl` | Label agreement at least 90%; length and word-count baseline no better than chance |
+| 5.7 | Human spot check: 100 sampled items labeled by you | agreement number | Failures fed back into the recipe |
+| 5.8 | Extract states for the new data and refit erasers; transfer old to new and new to old; check damage to other concepts (sentiment, topic); model-level sweep at layers 35, 25, 20, 15 on the new test set | tables | Claim holds out of distribution, or we document where it fails |
+| 5.9 | Choose the second concept with you (decision point, nothing is run until you pick) | concept card | You approve |
+| 5.10 | Run 5.2 to 5.8 on the second concept, then steps 2 and 4.2 on it | tables | Same tables as for humor |
+| 5.11 | Final write-up: does the "any concept" claim hold? | `FINDINGS.md` entry, commit | Plain statement with numbers |
+
+---
+
+## Parked (not in your list; not dropped)
+Rerun of the six-model selection with true greedy decoding. It matters for the model-choice claim, not for the
+concept-control goal. Say the word to schedule it.
