@@ -120,6 +120,7 @@ a first result, not a finished one. Details, controls and next steps are in `FIN
   `adapter_speed/artifacts/smollm3_3b_layer35_last_token/optuna/`
 - The honest fresh-probe comparison: `adapter_speed/eval_ae_isolation.py`; its output is
   `adapter_speed/results/ae_isolation_comparison.json`
+- The whole experiment explained slowly, with a worked example: `adapter_speed/EXPLAINER.md`
 - Findings and action items: `adapter_speed/FINDINGS.md`
 - The no-training eraser and the layer sweep: `adapter_speed/leace_baseline.py` and
   `adapter_speed/erase_sweep.py`; results in `adapter_speed/results/erase_sweep_*.json`
