@@ -1,0 +1,214 @@
+{
+  "qwen_hp_baseline": {
+    "per_seed": [
+      {
+        "mse_recon": 0.027749232947826385,
+        "mse_neutral": 0.04138908535242081,
+        "frozen_on_neutral_auc": 0.3312834365465944,
+        "frozen_on_neutral_mcc": -0.1514466125691325,
+        "fresh_on_neutral_auc": 0.9993629993629994,
+        "fresh_on_neutral_mcc": 0.9762911146411585,
+        "fresh_on_zmain_auc": 0.9995785258943154,
+        "fresh_on_zmain_mcc": 0.9737594631463877,
+        "raw_probe_auc": 0.9995976838082101,
+        "raw_probe_mcc": 0.9762911146411585
+      },
+      {
+        "mse_recon": 0.02618829905986786,
+        "mse_neutral": 0.04091419279575348,
+        "frozen_on_neutral_auc": 0.5979711769185454,
+        "frozen_on_neutral_mcc": 0.14276101127321975,
+        "fresh_on_neutral_auc": 0.9986972618551566,
+        "fresh_on_neutral_mcc": 0.9738544455195224,
+        "fresh_on_zmain_auc": 0.998658946027367,
+        "fresh_on_zmain_mcc": 0.983310806580879,
+        "raw_probe_auc": 0.9995976838082101,
+        "raw_probe_mcc": 0.9762911146411585
+      },
+      {
+        "mse_recon": 0.027488689869642258,
+        "mse_neutral": 0.04160856455564499,
+        "frozen_on_neutral_auc": 0.4057741952478795,
+        "frozen_on_neutral_mcc": -0.03509473557747769,
+        "fresh_on_neutral_auc": 0.9994061046692626,
+        "fresh_on_neutral_mcc": 0.983310806580879,
+        "fresh_on_zmain_auc": 0.9996216312005786,
+        "fresh_on_zmain_mcc": 0.9786210918515906,
+        "raw_probe_auc": 0.9995976838082101,
+        "raw_probe_mcc": 0.9762911146411585
+      },
+      {
+        "mse_recon": 0.0253995843231678,
+        "mse_neutral": 0.04001365229487419,
+        "frozen_on_neutral_auc": 0.3605854658486237,
+        "frozen_on_neutral_mcc": -0.1352153931148913,
+        "fresh_on_neutral_auc": 0.9994971047602627,
+        "fresh_on_neutral_mcc": 0.983310806580879,
+        "fresh_on_zmain_auc": 0.9995833153727891,
+        "fresh_on_zmain_mcc": 0.98089047372338,
+        "raw_probe_auc": 0.9995976838082101,
+        "raw_probe_mcc": 0.9762911146411585
+      },
+      {
+        "mse_recon": 0.024567024782299995,
+        "mse_neutral": 0.040441710501909256,
+        "frozen_on_neutral_auc": 0.23090075721654668,
+        "frozen_on_neutral_mcc": -0.10983055570823734,
+        "fresh_on_neutral_auc": 0.9991235254393149,
+        "fresh_on_neutral_mcc": 0.9738544455195224,
+        "fresh_on_zmain_auc": 0.9996072627651575,
+        "fresh_on_zmain_mcc": 0.9786210918515906,
+        "raw_probe_auc": 0.9995976838082101,
+        "raw_probe_mcc": 0.9762911146411585
+      }
+    ],
+    "mean_sd": {
+      "mse_recon": [
+        0.02627856619656086,
+        0.0012113951708571662
+      ],
+      "mse_neutral": [
+        0.04087344110012055,
+        0.0005888266790063583
+      ],
+      "frozen_on_neutral_auc": [
+        0.38530300635563797,
+        0.12084365570067446
+      ],
+      "frozen_on_neutral_mcc": [
+        -0.05776525713930382,
+        0.10789833372598091
+      ],
+      "fresh_on_neutral_auc": [
+        0.9992173992173992,
+        0.0002878886946313844
+      ],
+      "fresh_on_neutral_mcc": [
+        0.9781243237683922,
+        0.004327206585153014
+      ],
+      "fresh_on_zmain_auc": [
+        0.9994099362520416,
+        0.0003758248551026097
+      ],
+      "fresh_on_zmain_mcc": [
+        0.9790405854307656,
+        0.003159084603948372
+      ],
+      "raw_probe_auc": [
+        0.99959768380821,
+        1.1102230246251565e-16
+      ],
+      "raw_probe_mcc": [
+        0.9762911146411584,
+        1.1102230246251565e-16
+      ]
+    }
+  },
+  "optuna_trial26": {
+    "per_seed": [
+      {
+        "mse_recon": 0.07729458808898926,
+        "mse_neutral": 0.08983838558197021,
+        "frozen_on_neutral_auc": 0.21462610936295146,
+        "frozen_on_neutral_mcc": -0.038768765472219045,
+        "fresh_on_neutral_auc": 0.9994204731046836,
+        "fresh_on_neutral_mcc": 0.983310806580879,
+        "fresh_on_zmain_auc": 0.9994827363248416,
+        "fresh_on_zmain_mcc": 0.9760171887321744,
+        "raw_probe_auc": 0.9995976838082101,
+        "raw_probe_mcc": 0.9762911146411585
+      },
+      {
+        "mse_recon": 0.0764918103814125,
+        "mse_neutral": 0.08984523266553879,
+        "frozen_on_neutral_auc": 0.059585901691164844,
+        "frozen_on_neutral_mcc": -0.5811609948402717,
+        "fresh_on_neutral_auc": 0.9982901561848931,
+        "fresh_on_neutral_mcc": 0.9786210918515906,
+        "fresh_on_zmain_auc": 0.9993629993629993,
+        "fresh_on_zmain_mcc": 0.9736862415465637,
+        "raw_probe_auc": 0.9995976838082101,
+        "raw_probe_mcc": 0.9762911146411585
+      },
+      {
+        "mse_recon": 0.024492647498846054,
+        "mse_neutral": 0.03859006613492966,
+        "frozen_on_neutral_auc": 0.8556642767169083,
+        "frozen_on_neutral_mcc": 0.4797645354949629,
+        "fresh_on_neutral_auc": 0.9993438414491046,
+        "fresh_on_neutral_mcc": 0.9786210918515906,
+        "fresh_on_zmain_auc": 0.9996072627651574,
+        "fresh_on_zmain_mcc": 0.98089047372338,
+        "raw_probe_auc": 0.9995976838082101,
+        "raw_probe_mcc": 0.9762911146411585
+      },
+      {
+        "mse_recon": 0.06821119785308838,
+        "mse_neutral": 0.08256532996892929,
+        "frozen_on_neutral_auc": 0.03999214525530314,
+        "frozen_on_neutral_mcc": -0.42141343187433994,
+        "fresh_on_neutral_auc": 0.9992097360518413,
+        "fresh_on_neutral_mcc": 0.9786210918515906,
+        "fresh_on_zmain_auc": 0.9994587889324731,
+        "fresh_on_zmain_mcc": 0.976052607631555,
+        "raw_probe_auc": 0.9995976838082101,
+        "raw_probe_mcc": 0.9762911146411585
+      },
+      {
+        "mse_recon": 0.08855006843805313,
+        "mse_neutral": 0.10432486236095428,
+        "frozen_on_neutral_auc": 0.10277262908841857,
+        "frozen_on_neutral_mcc": -0.5727199899733117,
+        "fresh_on_neutral_auc": 0.9994587889324731,
+        "fresh_on_neutral_mcc": 0.9738544455195224,
+        "fresh_on_zmain_auc": 0.9995785258943154,
+        "fresh_on_zmain_mcc": 0.9809609614061281,
+        "raw_probe_auc": 0.9995976838082101,
+        "raw_probe_mcc": 0.9762911146411585
+      }
+    ],
+    "mean_sd": {
+      "mse_recon": [
+        0.06700806245207787,
+        0.02222080173983126
+      ],
+      "mse_neutral": [
+        0.08103277534246445,
+        0.02236717139915754
+      ],
+      "frozen_on_neutral_auc": [
+        0.25452821242294926,
+        0.30659899912617244
+      ],
+      "frozen_on_neutral_mcc": [
+        -0.22685972933303594,
+        0.40439978044814
+      ],
+      "fresh_on_neutral_auc": [
+        0.9991445991445991,
+        0.0004356224853328476
+      ],
+      "fresh_on_neutral_mcc": [
+        0.9786057055310348,
+        0.0029904233079222297
+      ],
+      "fresh_on_zmain_auc": [
+        0.9994980626559574,
+        8.765661579461704e-05
+      ],
+      "fresh_on_zmain_mcc": [
+        0.9775214946079602,
+        0.0029089408140476865
+      ],
+      "raw_probe_auc": [
+        0.99959768380821,
+        1.1102230246251565e-16
+      ],
+      "raw_probe_mcc": [
+        0.9762911146411584,
+        1.1102230246251565e-16
+      ]
+    }
+  }
+}
