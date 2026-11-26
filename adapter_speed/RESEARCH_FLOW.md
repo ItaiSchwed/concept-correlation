@@ -98,33 +98,11 @@ By the search's own scoring, the winner looks like a breakthrough. By the fresh 
 nothing: a classifier trained on the erased data reads humor as well as it reads the raw photographs
 (0.976). The search winner also rebuilds the photographs worse and varies more between runs.
 
-## Why we think the search was fooled
+## What we think went wrong, and what we plan to do
 
-These are working explanations, not yet proven.
-
-- **The adversary is easy to beat.** It is a single straight-line classifier that gets one small
-  update per batch. The encoder only has to beat that classifier as it is right now. It can do so by
-  re-encoding humor in a different direction, which a freshly trained classifier simply finds again.
-- **The encoder is rewarded for making the adversary wrong, not for making it unsure.** The cheapest way
-  to be wrong is to flip the signal, which hides nothing. A hint of this: the frozen probe's
-  ranking of funny versus not funny came out *reversed* (AUC well below 0.5) on erased photographs.
-- **The search measured the things that can be fooled.** The adversary and the frozen probe were the
-  scores, so the search found settings that fool them.
-- **Two settings were doing nothing.** The two "ratio" settings (`training_ratio` and
-  `adversarial_training_ratio`) repeat the same update on the same batch. The gradient is identical
-  each time, so changing them only changes rounding noise. We confirmed that runs with ratios 1, 3 and 5
-  differ only within normal run-to-run noise. The search spent effort exploring dials that do nothing.
-
-## Open question
-
-Does the training recipe or the scoring need to change, or both? Ideas, cheapest first:
-
-1. Work out what is achievable. Our autoencoder is just straight-line maps, so a closed-form linear
-   erasure of the humor direction gives a reference for the best a linear method can do, with no training at all.
-2. Score the search with the fresh probe, which is the metric we actually care about.
-3. Make the adversary harder to fool: retrain it fully every so often, and reward the encoder for making it
-   unsure (a coin flip) instead of wrong.
-4. Remove the two do-nothing settings from the search.
+The adversary is easy to fool, two of the search settings do nothing, and the search optimized
+scores that can be fooled. The full reasoning, the evidence and the ordered action items are in
+`FINDINGS.md`.
 
 ## Where things are
 
@@ -133,4 +111,5 @@ Does the training recipe or the scoring need to change, or both? Ideas, cheapest
   `adapter_speed/artifacts/smollm3_3b_layer35_last_token/optuna/`
 - The honest fresh-probe comparison: `adapter_speed/eval_ae_isolation.py`; its output is
   `adapter_speed/results/ae_isolation_comparison.json`
+- Findings and action items: `adapter_speed/FINDINGS.md`
 - Earlier results and the model-selection story: `adapter_speed/SMOLLM3_AE_RESULTS.md`
