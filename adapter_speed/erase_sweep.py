@@ -127,34 +127,50 @@ class SubspaceEraser:
         return A.astype(np.float32), (self.V @ (self.V.T @ self.mu)).astype(np.float32)
 
 
+def choose_unrelated_components(vals, vecs, score_of, target, max_components=400, never_overshoot=False):
+    """Walk principal components from largest to smallest, skipping humor-related ones, until the
+    removed variance share reaches `target`. score_of(i) -> (humor-relatedness score, is_related).
+    never_overshoot: also skip components that would push the total past the target (for tiny targets)."""
+    total, chosen, skipped, share = vals.sum(), [], [], 0.0
+    for i in range(max_components):
+        if share >= target * (0.98 if never_overshoot else 1.0):
+            break
+        if never_overshoot and share + vals[i] / total > target:
+            continue
+        score, related = score_of(i)
+        if related:
+            skipped.append({"pc": i, "score": score, "variance_share": float(vals[i] / total)})
+        else:
+            chosen.append(i)
+            share += float(vals[i] / total)
+    return chosen, skipped, share
+
+
 def matched_damage_control(x_train, y_train, real, max_components=400, max_humor_auc_gap=0.1):
     """Remove the largest principal components that do NOT predict humor (train labels only), until
     the removed variance matches what the real eraser removes. Same damage, unrelated direction(s)."""
     mu = x_train.mean(0)
     vals, vecs = np.linalg.eigh(np.cov((x_train - mu).T))
     vals, vecs = vals[::-1], vecs[:, ::-1]
-    total = vals.sum()
-    target = float(np.mean(np.sum((real.erase(x_train) - x_train) ** 2, axis=1)) / total)
-    chosen, skipped, share = [], [], 0.0
-    for i in range(max_components):
-        if share >= target:
-            break
+    target = float(np.mean(np.sum((real.erase(x_train) - x_train) ** 2, axis=1)) / vals.sum())
+
+    def score_of(i):
         auc = float(roc_auc_score(y_train, (x_train - mu) @ vecs[:, i]))
-        if abs(auc - 0.5) < max_humor_auc_gap:
-            chosen.append(i)
-            share += float(vals[i] / total)
-        else:
-            skipped.append({"pc": i, "humor_auc_train": auc, "variance_share": float(vals[i] / total)})
+        return auc, abs(auc - 0.5) >= max_humor_auc_gap
+    chosen, skipped, share = choose_unrelated_components(vals, vecs, score_of, target, max_components)
     info = {"target_variance_share": target, "achieved_variance_share": share,
             "n_components_removed": len(chosen), "skipped_humor_related_pcs": skipped}
     return SubspaceEraser(vecs[:, chosen], mu), info
 
-def run_condition(model, tok, sentences, eraser=None, layer=LAST_LAYER, only_prefill=True,
+
+def affine_adapter(eraser):
+    return FusedAdapter.from_affine(*eraser.affine())
+
+
+def run_condition(model, tok, sentences, adapter=None, layer=LAST_LAYER, only_prefill=True,
                   batch_size=2, max_new_tokens=12):
-    adapter = None
-    if eraser is not None:
-        A, b = eraser.affine()
-        adapter = FusedAdapter.from_affine(A, b).install(model, only_prefill=only_prefill, layer=layer)
+    if adapter is not None:
+        adapter.install(model, only_prefill=only_prefill, layer=layer)
     responses, lengths = [], []
     t0 = time.perf_counter()
     try:
@@ -208,31 +224,42 @@ def head_alignment(model, tok, eraser):
     return {"cos_read_vs_head": cos(read, readout), "cos_removed_vs_head": cos(removed, readout)}
 
 
+class ConditionRunner:
+    """Runs the model under one condition at a time and keeps a resumable results file."""
+
+    def __init__(self, sentences, labels, suffix=""):  # suffix: smoke runs must not pollute results
+        self.sentences, self.labels = sentences, labels
+        self.model_out = MODEL_OUT.with_name(MODEL_OUT.stem + suffix + ".json")
+        self.responses_out = RESPONSES_OUT.with_name(RESPONSES_OUT.stem + suffix + ".json")
+        self.results = json.loads(self.model_out.read_text()) if self.model_out.exists() else {}
+        self.responses = json.loads(self.responses_out.read_text()) if self.responses_out.exists() else {}
+        self.model, self.tok = load_model("left")
+
+    def save(self):
+        self.model_out.write_text(json.dumps(self.results, indent=2))
+        self.responses_out.write_text(json.dumps(self.responses))
+
+    def record(self, key, adapter=None, layer=LAST_LAYER, only_prefill=True):
+        if key in self.results:
+            return
+        resp, lens, secs = run_condition(self.model, self.tok, self.sentences, adapter, layer, only_prefill)
+        raw_preds = (np.array([parse_label(r) for r in self.responses["raw"]])
+                     if "raw" in self.responses else None)
+        summary, _ = summarize(resp, lens, secs, self.labels, raw_preds)
+        self.results[key], self.responses[key] = summary, resp
+        self.save()
+        print(key, json.dumps(summary), flush=True)
+
+
 def model_stage(layers, max_samples=None):
     x_all, y = load_cache()
     rows = load_data_rows()["test"]
     sentences, labels = rows["sentence"].tolist(), rows["gold"].to_numpy().astype(int)
     if max_samples:
         sentences, labels = sentences[:max_samples], labels[:max_samples]
-    suffix = "_smoke" if max_samples else ""  # smoke runs must not pollute the resumable results
-    model_out = MODEL_OUT.with_name(MODEL_OUT.stem + suffix + ".json")
-    responses_out = RESPONSES_OUT.with_name(RESPONSES_OUT.stem + suffix + ".json")
-    results = json.loads(model_out.read_text()) if model_out.exists() else {}
-    responses_all = json.loads(responses_out.read_text()) if responses_out.exists() else {}
-    model, tok = load_model("left")
+    runner = ConditionRunner(sentences, labels, "_smoke" if max_samples else "")
+    results, model, tok, record = runner.results, runner.model, runner.tok, runner.record
     rng = np.random.default_rng(0)
-
-    def record(key, eraser=None, layer=LAST_LAYER, only_prefill=True):
-        if key in results:
-            return
-        resp, lens, secs = run_condition(model, tok, sentences, eraser, layer, only_prefill)
-        raw_preds = (np.array([parse_label(r) for r in responses_all["raw"]])
-                     if "raw" in responses_all else None)
-        summary, _ = summarize(resp, lens, secs, labels, raw_preds)
-        results[key], responses_all[key] = summary, resp
-        model_out.write_text(json.dumps(results, indent=2))
-        responses_out.write_text(json.dumps(responses_all))
-        print(key, json.dumps(summary), flush=True)
 
     record("raw")
     for layer in layers:
@@ -241,36 +268,37 @@ def model_stage(layers, max_samples=None):
         control = LinearEraser(x["train"], rng.permutation(y["train"]), RIDGE)
         if layer == LAST_LAYER:
             results[f"L{layer}_head_alignment"] = head_alignment(model, tok, real)
-        record(f"L{layer}_erase_humor", real, layer)
-        record(f"L{layer}_control_shuffled_labels", control, layer)
+        record(f"L{layer}_erase_humor", affine_adapter(real), layer)
+        record(f"L{layer}_control_shuffled_labels", affine_adapter(control), layer)
         if layer in MATCHED_LAYERS:
             matched, info = matched_damage_control(x["train"], y["train"], real)
             results[f"L{layer}_matched_control_info"] = info
-            record(f"L{layer}_control_matched_damage_pc", matched, layer)
+            record(f"L{layer}_control_matched_damage_pc", affine_adapter(matched), layer)
         if layer == LAST_LAYER:
-            record(f"L{layer}_erase_humor_all_steps", real, layer, only_prefill=False)
-    model_out.write_text(json.dumps(results, indent=2))
+            record(f"L{layer}_erase_humor_all_steps", affine_adapter(real), layer, only_prefill=False)
+    runner.save()
 
 
 def report():
-    probes = {r["layer"]: r for r in json.loads(PROBES_OUT.read_text())}
+    """Markdown table: the last-token edit and the all-positions edit side by side."""
     model = json.loads(MODEL_OUT.read_text())
     raw = model["raw"]
-    print(f"raw model: valid={raw['valid_rate']:.3f} humorous={raw['says_humorous']:.3f} "
-          f"MCC={raw['invalid_as_not_mcc']:.3f} tokens={raw['mean_new_tokens']:.2f}")
-    head = ("layer relDmg linAUC mlpAUC | " + "valid hum%  MCC  flip  tok | " * 3)
-    print(head + "(blocks: erase humor | shuffled-label control | damage-matched control)")
-    for layer in sorted(probes, reverse=True):
-        cells = []
-        for cond in ("erase_humor", "control_shuffled_labels", "control_matched_damage_pc"):
-            m = model.get(f"L{layer}_{cond}")
-            cells.append("  (not run) | " if m is None else
-                         f"{m['valid_rate']:5.3f} {m['says_humorous']:4.2f} {m['invalid_as_not_mcc']:5.2f} "
-                         f"{m['flip_rate_vs_raw']:4.2f} {m['mean_new_tokens']:4.1f} | ")
-        p = probes[layer]
-        print(f"{layer:5d} {p.get('relative_mse', float('nan')):6.3f} {p['fresh_linear_auc']:6.3f} "
-              f"{p['fresh_mlp_auc']:6.3f} | " + "".join(cells))
-    for key in sorted(k for k in model if k.endswith("all_steps") or k.endswith("alignment") or k.endswith("control_info")):
+
+    def cell(key):
+        m = model.get(key)
+        return ("not run", "not run") if m is None else (f"{m['valid_rate']:.1%}", f"{m['invalid_as_not_mcc']:.2f}")
+
+    print("| Edit at layer | Valid, last token | MCC humor erased, last token | MCC same-size unrelated edit, last token "
+          "| Valid, all positions | MCC humor erased, all positions | MCC same-size unrelated edit, all positions |")
+    print("|---|---|---|---|---|---|---|")
+    print(f"| no edit | {raw['valid_rate']:.1%} | {raw['invalid_as_not_mcc']:.2f} | n/a | same | same | n/a |")
+    for layer in sorted(LAYERS, reverse=True):
+        valid_last, mcc_last = cell(f"L{layer}_erase_humor")
+        _, ctrl_last = cell(f"L{layer}_control_matched_damage_pc")
+        valid_all, mcc_all = cell(f"L{layer}_erase_humor_all_positions")
+        _, ctrl_all = cell(f"L{layer}_control_matched_damage_all_positions")
+        print(f"| {layer} | {valid_last} | {mcc_last} | {ctrl_last} | {valid_all} | {mcc_all} | {ctrl_all} |")
+    for key in sorted(k for k in model if k.endswith(("all_steps", "alignment", "control_info", "fit_info"))):
         print(key, json.dumps(model[key]))
 
 

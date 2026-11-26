@@ -147,3 +147,34 @@ class FusedAdapter(Adapter):
     def apply(self, hs):
         y = self._core_fn(self.idx.gather(hs))
         return self.idx.scatter_(hs, y.to(hs.dtype))
+
+
+class AllPositionsAdapter(Adapter):
+    """Prefill-only hook with two affine maps: the last prompt token gets `last`, and every other
+    sentence-dependent prompt token gets `other`. Positions before `prefix_len` (the shared
+    system prompt) are left alone: by causality they are identical for every sentence, so they
+    cannot carry the sentence's humor. Needs left padding (what generate() uses).
+
+    last, other: (A, b) pairs.  mask: [B, T] attention mask of the padded prompt batch.
+    """
+
+    def __init__(self, last, other, prefix_len: int, fp32: bool = True):
+        self.dtype = torch.float32 if fp32 else DTYPE
+        self.A_last, self.b_last = (torch.as_tensor(t).to(DEVICE, self.dtype) for t in last)
+        self.A_other, self.b_other = (torch.as_tensor(t).to(DEVICE, self.dtype) for t in other)
+        self.prefix_len = prefix_len
+        self.edit_other = None
+
+    def prepare(self, mask):
+        real_index = mask.cumsum(1) - 1  # index among the real (non-pad) tokens of each row
+        edit = mask.bool() & (real_index >= self.prefix_len)
+        edit[:, -1] = False  # the last token is handled by `last`
+        self.edit_other = edit
+
+    @torch.no_grad()
+    def apply(self, hs):
+        last = F.linear(hs[:, -1].to(self.dtype), self.A_last, self.b_last).to(hs.dtype)
+        other = F.linear(hs[self.edit_other].to(self.dtype), self.A_other, self.b_other).to(hs.dtype)
+        hs[self.edit_other] = other
+        hs[:, -1] = last
+        return hs

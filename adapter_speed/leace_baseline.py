@@ -32,15 +32,24 @@ class LinearEraser:
 
     def __init__(self, x, y, ridge):
         x = x.astype(np.float64)
-        self.mu = x.mean(0)
-        xc = x - self.mu
-        cov = xc.T @ xc / len(x)
-        cov += ridge * np.trace(cov) / cov.shape[0] * np.eye(cov.shape[0])
+        mu = x.mean(0)
+        xc = x - mu
+        self._fit(mu, xc.T @ xc / len(x), xc.T @ (y - y.mean()) / len(x), ridge)
+
+    @classmethod
+    def from_moments(cls, mu, cov, cross, ridge):
+        """Fit from the mean, the covariance and Cov(x, y), e.g. accumulated over many tokens."""
+        self = cls.__new__(cls)
+        self._fit(mu, cov, cross, ridge)
+        return self
+
+    def _fit(self, mu, cov, cross, ridge):
+        self.mu = mu
+        cov = cov + ridge * np.trace(cov) / cov.shape[0] * np.eye(cov.shape[0])
         vals, vecs = np.linalg.eigh(cov)
         vals = np.clip(vals, 1e-12, None)
         self.sqrt = (vecs * np.sqrt(vals)) @ vecs.T
         self.inv_sqrt = (vecs / np.sqrt(vals)) @ vecs.T
-        cross = xc.T @ (y - y.mean()) / len(x)
         u = self.inv_sqrt @ cross
         self.unit = u / np.linalg.norm(u)
 

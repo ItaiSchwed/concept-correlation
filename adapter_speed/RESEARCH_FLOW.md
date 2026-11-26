@@ -132,16 +132,38 @@ do this, so it is the humor, not the damage. Applying the edit at every generate
 layer 35, unlike the autoencoder. At layer 20 the effect is partial, and at layer 15 and below the model
 answers as well as before.
 
+**Could the signal be leaking back in through the other tokens?** So far we edited only the last prompt
+token, and later layers can attend to the untouched sentence tokens. To check, we repeated the whole sweep
+editing every prompt position that depends on the sentence (the last token keeps its own edit; the others get
+an edit fitted on pooled per-token states, where one funniness number explains about 69% of the label variance).
+
+| Edit at layer | MCC, last token only | MCC, all positions | MCC, same-size unrelated edit, all positions |
+|---|---|---|---|
+| 35 | 0.06 | 0.04 | not run (nothing can change at the last layer) |
+| 30 | 0.12 | 0.05 | 0.77 |
+| 25 | 0.14 | 0.11 | 0.76 |
+| 20 | 0.38 | 0.37 | 0.80 |
+| 15 | 0.73 | 0.66 | not run |
+| 10 | 0.74 | 0.65 | not run |
+| 5 | 0.73 | 0.73 | not run |
+
+It barely changes anything. The model still recovers at layer 15 and earlier even when the linear humor
+signal is gone from every sentence token, so "it re-reads the unedited tokens" is not the explanation. One
+caution: generation on this machine is not deterministic (two runs of the raw model disagree on the first
+word for about 13% of sentences), so each MCC here is only good to about 0.05, and differences smaller than
+that, such as 0.12 vs 0.05 at layer 30, shouldn't be read as real.
+
 ## Where we are
 
 - At the last layers, we can make the model's answer independent of the humor with a closed-form edit and
   no training.
-- It stops working at earlier layers, and we don't know why. Either the model rebuilds the signal by
-  looking back at the sentence tokens we didn't edit, or it uses the nonlinear information that a small
-  neural net can still find.
+- It stops working at earlier layers, and re-reading the unedited tokens is not why: erasing at every prompt
+  position barely changes the picture. Either later layers recompute humor from what is left (a small neural
+  net can still find it everywhere), or some humor is specific to individual tokens and our pooled edit
+  misses it.
 - The data is easy. A bag-of-words classifier already gets MCC 0.83, so this is closer to "joke vs news"
   than to humor in general.
-- Erased replies are a bit wordier, and every number is a single run.
+- Erased replies are a bit wordier, and every number is a single run on a noisy setup (see above).
 - We haven't tested the other half of the autoencoder's promise: forcing the model to say "Humorous" or
   "Not" by setting the humor number instead of removing it.
 
@@ -150,6 +172,7 @@ answers as well as before.
 - Saving the vectors, the autoencoder and its layer-level tests: `train_smollm3.py`
 - The 40-trial search and the fresh-probe check of it: `search_smollm3_ae.py`, `eval_ae_isolation.py`
 - The closed-form edit: `leace_baseline.py`
-- The layer-by-layer test in the model, with controls: `erase_sweep.py`
+- The layer-by-layer test in the model, with controls: `erase_sweep.py`; the all-positions version:
+  `erase_all_positions.py`
 - Running an edit inside the model: `fast_adapter.py`
 - Full list of findings and next steps: `FINDINGS.md`

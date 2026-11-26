@@ -157,7 +157,11 @@ Two soft spots:
   against 84.6% for the raw model. The rest add text, such as "Not. This sentence is not humorous..."
   or "Humorous. Wait, no, that's not right". We read only the first word, so a reply that contradicts
   itself later still counts as valid.
-- **One run each.** Greedy answers, one shuffle, one fit. With 1,000 sentences an MCC has a spread of
+- **One run each, and generation is noisy.** Greedy answers, one shuffle, one fit. On this machine even the
+  raw model gives a different first word on about 13% of sentences between two runs, and erased
+  conditions on about 25%, so treat any single MCC as accurate to roughly 0.05 (see Finding 9). Differences
+  of 0.07 or less, such as those among layers 35 to 25, are not real evidence. With 1,000 sentences an MCC
+  also has a sampling spread of
   about 0.03, so 0.06 against 0.76 is clear, but the gaps among layers 35 to 25 (0.05 to 0.14) are not.
 
 ## Finding 8: humor is the biggest single direction in the model's state, and this dataset makes it easy
@@ -174,22 +178,62 @@ Two soft spots:
 **Action:** add harder not-funny sentences (short, witty or odd but not jokes, and jokes that read like
 plain statements) before drawing any conclusion about humor in general. See item 8.
 
-## Finding 9: why it stops working at earlier layers is not yet known
+## Finding 9: erasing at every prompt position barely helps, so re-reading the sentence is not why it stops working (action item 6, done)
 
 A fresh straight-line probe is at chance after erasing at every layer, yet the model recovers at layers
-15 and below. Two things differ from the top layers, and the sweep cannot tell them apart:
+15 and below. One suspect was that the model re-reads the sentence: we had edited only the last prompt
+token, and later layers could look back at the untouched sentence tokens. So we also erased at every
+prompt position that can depend on the sentence (about 29 tokens per sentence, everything after the shared
+system prompt). The last token keeps exactly the eraser it had before, and every other position gets an
+eraser fit on pooled per-token states (200,288 token vectors from the train sentences, the sentence's
+label used for every token). On those tokens one funniness number explains about 69% of the label
+variance, at every layer, so there was plenty of linear humor to remove.
 
-- **The model re-reads the sentence.** We edit only the last word of the prompt. At earlier layers many
-  layers still follow, and they can look back at the unedited sentence words and rebuild the signal.
-- **A small neural network still finds humor.** Its fresh probe scores AUC 0.996 or better at every
-  layer, so nonlinear leftovers exist everywhere. At layer 35 that does not matter, because only a
-  straight-line step follows, but deeper layers could use them.
+Same test sentences, same prefill-only hook. MCC counts an invalid reply as "Not". The raw model scores 0.76.
+
+| Edit at layer | Valid, last token | MCC humor erased, last token | MCC same-size unrelated edit, last token | Valid, all positions | MCC humor erased, all positions | MCC same-size unrelated edit, all positions |
+|---|---|---|---|---|---|---|
+| no edit | 99.6% | 0.76 | not applicable | same | same | not applicable |
+| 35 | 100.0% | 0.06 | 0.81 | 99.6% | 0.04 | not run |
+| 33 | 99.6% | 0.05 | 0.74 | 99.4% | 0.03 | not run |
+| 30 | 99.5% | 0.12 | 0.74 | 99.5% | 0.05 | 0.77 |
+| 25 | 99.7% | 0.14 | 0.77 | 99.6% | 0.11 | 0.76 |
+| 20 | 99.0% | 0.38 | 0.80 | 99.5% | 0.37 | 0.80 |
+| 15 | 99.6% | 0.73 | not run | 99.4% | 0.66 | not run |
+| 10 | 99.6% | 0.74 | not run | 99.6% | 0.65 | not run |
+| 5 | 99.6% | 0.73 | not run | 99.9% | 0.73 | not run |
+
+What this shows:
+
+- **Editing every position changes little.** At layers 20 and 5 the numbers are the same; at layers 30,
+  15 and 10 the all-positions MCC is 0.07 to 0.09 lower, which is only about twice the noise (see below), so we
+  would not call it a real effect. The model still recovers fully at layer 15 and below even when the
+  pooled straight-line humor signal is gone from every sentence token. So the earlier suspicion, that
+  the model rebuilds the signal by looking back at untouched tokens, is not supported.
+- **The remaining explanations are the model recomputing humor from what is left, or humor that is
+  specific to a token and not captured by the pooled eraser.** The small neural network finds humor at
+  every layer (AUC 0.996 or better), so there is plenty left to recompute from. We have not tested
+  either explanation.
+- **The matched control stays healthy** at layers 30, 25 and 20 (MCC 0.76 to 0.80, 99.5% valid), and
+  the damage is matched within 1% of the real eraser (the real one removes only about 1% of the
+  tokens' variance, 1 to 2 components for the control).
+- **Sanity check at layer 35:** the other tokens feed nothing there, so all-positions should equal
+  last-token-only. It does within noise (first word agrees on 76.0% of 200 sentences, against 75.5% when the
+  same last-token-only condition is run twice).
+
+**Run-to-run noise is larger than we assumed.** Generation on this machine is not deterministic: running the
+raw model twice gives the same first word on only 86.5% of 200 sentences, and running the same erased
+condition twice gives 75.5%. Erased answers sit near a coin flip, so small numerical differences flip many of
+them. Treat every single-run MCC here as accurate to roughly 0.05, and flip rates against raw as having a
+floor of about 13%.
 
 One more detail: the direction the eraser removes matches the output head's own "Humorous versus Not"
 direction only weakly (cosine 0.10; for two random directions in 2,048 numbers it would be about 0.02).
 It is not a copy of the head. A small cosine can still matter because the amount removed is large.
 
-**Action:** see items 6 and 7 below.
+**Action:** to separate the two remaining explanations, check whether a probe fit per token position
+still finds humor after the pooled erasure, and try erasing nonlinear information (several rounds of the
+same erasure, until a small neural network is at chance) at layers 20, 15 and 10.
 
 ## Action items, in order
 
@@ -203,7 +247,8 @@ It is not a copy of the head. A small cosine can still matter because the amount
 | 3 | Make the adversary harder to fool; reward "unsure" over "wrong" | medium | not started |
 | 4 | Remove the two do-nothing settings from the search | trivial | not started |
 | 5 | If a straight-line erasure is not enough: test a smaller code, several annotation numbers, or an earlier layer | larger | not started |
-| 6 | At layers 20, 15 and 10, erase humor at every word of the prompt (not just the last), fitting the eraser on states from all words, to tell "the model re-reads the sentence" from "nonlinear leftovers" | medium | proposed |
+| 6 | At layers 20, 15 and 10, erase humor at every prompt position, not just the last | medium | **done**, Finding 9: little change, so re-reading is not the explanation |
+| 6b | Probe each token position separately after the pooled erasure; erase nonlinear information too (repeat the erasure until a small neural network is at chance) at layers 20, 15 and 10 | medium | proposed |
 | 7 | Test the other direction: set the annotation number to the "funny" or the "not funny" average instead of erasing it, and see whether the model's answer follows. This shows the direction really controls the answer, which is what the autoencoder was meant to do | small | proposed |
 | 8 | Add hard not-funny sentences and jokes that read like plain statements, and rerun the sweep | medium | proposed |
 | 9 | Compare any trained autoencoder with this closed-form eraser at the model level, not just with probes. The bar to beat at layer 35 is MCC about 0.06 with 100% valid replies, while the model still says "Humorous" about 28% of the time | small | proposed |
