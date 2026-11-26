@@ -40,13 +40,13 @@ MODEL_OUT = HERE / "results" / "erase_sweep_model.json"
 RESPONSES_OUT = HERE / "results" / "erase_sweep_responses.json"
 
 
-def load_model(padding_side):
+def load_model(padding_side, dtype=DTYPE):
     tok = AutoTokenizer.from_pretrained(str(MODEL_PATH), local_files_only=True)
     tok.padding_side = padding_side
     if tok.pad_token_id is None:
         tok.pad_token = tok.eos_token
     model = AutoModelForCausalLM.from_pretrained(
-        str(MODEL_PATH), local_files_only=True, dtype=DTYPE, attn_implementation="eager").to(DEVICE).eval()
+        str(MODEL_PATH), local_files_only=True, dtype=dtype, attn_implementation="eager").to(DEVICE).eval()
     return force_greedy(model), tok
 
 
@@ -228,13 +228,14 @@ def head_alignment(model, tok, eraser):
 class ConditionRunner:
     """Runs the model under one condition at a time and keeps a resumable results file."""
 
-    def __init__(self, sentences, labels, suffix=""):  # suffix: smoke runs must not pollute results
+    def __init__(self, sentences, labels, suffix="", model_out=MODEL_OUT, responses_out=RESPONSES_OUT,
+                 dtype=DTYPE):  # suffix: smoke runs must not pollute results
         self.sentences, self.labels = sentences, labels
-        self.model_out = MODEL_OUT.with_name(MODEL_OUT.stem + suffix + ".json")
-        self.responses_out = RESPONSES_OUT.with_name(RESPONSES_OUT.stem + suffix + ".json")
+        self.model_out = model_out.with_name(model_out.stem + suffix + ".json")
+        self.responses_out = responses_out.with_name(responses_out.stem + suffix + ".json")
         self.results = json.loads(self.model_out.read_text()) if self.model_out.exists() else {}
         self.responses = json.loads(self.responses_out.read_text()) if self.responses_out.exists() else {}
-        self.model, self.tok = load_model("left")
+        self.model, self.tok = load_model("left", dtype)
 
     def save(self):
         self.model_out.write_text(json.dumps(self.results, indent=2))

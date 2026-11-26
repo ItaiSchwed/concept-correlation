@@ -138,7 +138,7 @@ def all_positions_stage(layers, max_samples=None):
         last_real = LinearEraser(x_all[layer]["train"], y["train"], RIDGE)
         other_real, other_control, info = token_erasers(saved["stats"][layer])
         runner.results[f"L{layer}_all_positions_fit_info"] = info
-        make = lambda last, other: AllPositionsAdapter(last.affine(), other.affine(), saved["prefix_len"])
+        make = lambda last, other: AllPositionsAdapter([last.affine()], other.affine(), saved["prefix_len"])
         runner.record(f"L{layer}_erase_humor_all_positions", make(last_real, other_real), layer)
         if layer in CONTROL_LAYERS:
             last_control, _ = matched_damage_control(x_all[layer]["train"], y["train"], last_real)

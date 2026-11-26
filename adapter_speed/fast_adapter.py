@@ -150,31 +150,34 @@ class FusedAdapter(Adapter):
 
 
 class AllPositionsAdapter(Adapter):
-    """Prefill-only hook with two affine maps: the last prompt token gets `last`, and every other
-    sentence-dependent prompt token gets `other`. Positions before `prefix_len` (the shared
-    system prompt) are left alone: by causality they are identical for every sentence, so they
-    cannot carry the sentence's humor. Needs left padding (what generate() uses).
+    """Prefill-only hook with one affine map per kind of position.
 
-    last, other: (A, b) pairs.  mask: [B, T] attention mask of the padded prompt batch.
+    tail_maps: [(A, b), ...] for the last prompt token, the one before it, and so on (offsets 1, 2, ...).
+    body_map : (A, b) for every other sentence-dependent token (real index >= prefix_len). Positions before
+               `prefix_len` (the shared system prompt) are left alone: by causality they are identical for
+               every sentence, so they cannot carry its humor.
+    Needs left padding (what generate() uses), so offsets from the end are fixed columns.
     """
 
-    def __init__(self, last, other, prefix_len: int, fp32: bool = True):
+    def __init__(self, tail_maps, body_map, prefix_len: int, fp32: bool = True):
         self.dtype = torch.float32 if fp32 else DTYPE
-        self.A_last, self.b_last = (torch.as_tensor(t).to(DEVICE, self.dtype) for t in last)
-        self.A_other, self.b_other = (torch.as_tensor(t).to(DEVICE, self.dtype) for t in other)
+        to_dev = lambda m: tuple(torch.as_tensor(t).to(DEVICE, self.dtype) for t in m)
+        self.tail = [to_dev(m) for m in tail_maps]
+        self.body = to_dev(body_map)
         self.prefix_len = prefix_len
-        self.edit_other = None
+        self.edit_body = None
 
     def prepare(self, mask):
         real_index = mask.cumsum(1) - 1  # index among the real (non-pad) tokens of each row
         edit = mask.bool() & (real_index >= self.prefix_len)
-        edit[:, -1] = False  # the last token is handled by `last`
-        self.edit_other = edit
+        edit[:, -len(self.tail):] = False  # these columns are handled by the tail maps
+        self.edit_body = edit
 
     @torch.no_grad()
     def apply(self, hs):
-        last = F.linear(hs[:, -1].to(self.dtype), self.A_last, self.b_last).to(hs.dtype)
-        other = F.linear(hs[self.edit_other].to(self.dtype), self.A_other, self.b_other).to(hs.dtype)
-        hs[self.edit_other] = other
-        hs[:, -1] = last
+        lin = lambda x, m: F.linear(x.to(self.dtype), m[0], m[1]).to(hs.dtype)
+        tails = [lin(hs[:, -k], m) for k, m in enumerate(self.tail, 1)]  # compute everything before writing
+        hs[self.edit_body] = lin(hs[self.edit_body], self.body)
+        for k, t in enumerate(tails, 1):
+            hs[:, -k] = t
         return hs

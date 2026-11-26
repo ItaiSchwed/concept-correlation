@@ -142,7 +142,7 @@ def recovery_stage(edit_layers, n_train, n_test, out_path):
         adapter = None
         if cond is not None:  # installed first, so the capture hooks below see the edited output
             last, other = erasers_for(cond, x_cache, y, saved)
-            adapter = AllPositionsAdapter(last.affine(), other.affine(), saved["prefix_len"]).install(
+            adapter = AllPositionsAdapter([last.affine()], other.affine(), saved["prefix_len"]).install(
                 model, only_prefill=True, layer=cond)
         captured = {}
         handles = add_capture_hooks(model, grid, captured)
