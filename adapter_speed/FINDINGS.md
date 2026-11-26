@@ -77,11 +77,47 @@ weakening the contest, not by winning it.
 **Action:** after fixing the score (Finding 1), rerun the search with a wider and better-shaped
 range, including more weight on the adversary.
 
+## Finding 6: a closed-form eraser beats every trained autoencoder (action item 1, done)
+
+With no training at all, we can compute the one direction in the 2,048 numbers that carries humor
+for a straight-line classifier, and subtract it (this is called LEACE; code in `leace_baseline.py`,
+raw numbers in `results/leace_baseline.json`). Test split, fresh probes trained on the erased data.
+The "rebuild error" here is the distance between the erased and the original photograph, which is
+the fair comparison with the autoencoders' erased photographs:
+
+| Method | Straight-line fresh probe, MCC | Small neural-net fresh probe, MCC | Rebuild error of erased photograph |
+|---|---|---|---|
+| Nothing erased (original photograph) | 0.976 | not measured | 0 |
+| Autoencoder, original settings (5 runs) | 0.978 | not measured | 0.041 |
+| Autoencoder, search winner (5 runs) | 0.979 | not measured | 0.081 |
+| **Closed-form eraser** (any of 6 smoothing strengths) | **0.000** (AUC 0.47 to 0.51) | **0.97 to 0.98** | **0.023 to 0.025** |
+
+Two things follow:
+
+- **The autoencoder's shape is not the problem.** A straight-line map can erase everything a
+  straight-line classifier can read, and with *less* damage than any autoencoder we trained. The
+  number removed alone is a near-perfect humor detector (AUC 1.0). Our training recipe, not the
+  architecture, is what failed.
+- **A small neural network still finds humor in the erased photographs** (MCC about 0.98). That is
+  expected: a straight-line eraser only promises to beat straight-line classifiers. So "erased"
+  currently means "erased for straight-line readers". Whether that is enough depends on how the model
+  itself reads this layer. We are inserting at its last layer, so the model reads the answer
+  through (nearly) a straight-line step, but we have not tested it.
+
+The tests printed numerical-overflow warnings from the numerical library, as the earlier run did.
+The results look sane (the probe on raw photographs scores 0.976 and the removed number alone
+scores AUC 1.0), but we have not chased down the warnings.
+
+**Action:** use the closed-form eraser as the target to beat and as a ready-made adapter for the
+full-model test (see below).
+
 ## Action items, in order
 
 | # | Action | Cost | Status |
 |---|---|---|---|
-| 1 | Run a closed-form linear erasure of humor (needs no training) to learn how much is achievable with straight-line maps | minutes | see `LEACE_RESULTS.md` |
+| 1 | Run a closed-form linear erasure of humor (needs no training) to learn how much is achievable with straight-line maps | minutes | **done**, Finding 6 |
+| 1b | Put the closed-form eraser into the full model (it is a single straight-line map, so the existing fast adapter can run it) and compare the model's answers with the raw model on the 1,000 test sentences | about 2 minutes of model time | proposed |
+| 1c | Measure how much humor a small neural network can still read from erased photographs, for every method | minutes | proposed |
 | 2 | Make the search score a fresh probe's result on validation data (distance from guessing), with a limit on rebuild error | small | not started |
 | 3 | Make the adversary harder to fool; reward "unsure" over "wrong" | medium | not started |
 | 4 | Remove the two do-nothing settings from the search | trivial | not started |
@@ -89,6 +125,8 @@ range, including more weight on the adversary.
 
 ## Open question
 
-Step 1 decides how to read everything else. If a closed-form straight-line erasure leaves a fresh
-probe near guessing while rebuilding well, the autoencoder's shape is fine and our training game is
-the problem (steps 2 to 4). If it cannot, the shape itself is the limit (step 5).
+Step 1 came out on the good side: a closed-form straight-line erasure leaves a fresh straight-line
+probe at guessing while rebuilding better than any autoencoder, so the shape is fine and the
+training game is the problem. What remains undecided is the goal. Do we need to beat only
+straight-line readers, or neural-network readers too? Steps 1b and 1c are the cheapest way to find
+out, and they decide whether steps 2 to 4 are still worth doing.
