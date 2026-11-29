@@ -9,7 +9,7 @@ This is a position-specific mean-difference linear projection, not the earlier s
 The endpoint is behavioral MCC of the model's Humorous-vs-Not first-token decision.
 
 Run:
-  venv/bin/python -u adapter_speed/layer_token_eraser.py --stage all
+  venv/bin/python -u adapter_speed/layer_token_eraser.py --stage all --keying end_aligned
 """
 import argparse
 import json
@@ -24,15 +24,20 @@ from sklearn.metrics import matthews_corrcoef
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parent))
 sys.path.insert(0, str(HERE))
-from erase_clean import FP32  # noqa: E402
+from erase_clean import FP32, prompt_edges  # noqa: E402
 from erase_sweep import load_model  # noqa: E402
 from train_smollm3 import format_prompt, load_data_rows, seed_all  # noqa: E402
 
 LAYERS = [35, 30, 25, 20, 15, 10, 5]
 MIN_CLASS_EXAMPLES = 20
 BATCH = 16
-ARTIFACT = HERE / "artifacts" / "per_token_layer_maps.pt"
-OUT = HERE / "results" / "per_token_layer_mcc.json"
+KEYINGS = ("left", "end_aligned")
+
+
+def artifact_paths(keying):
+    suffix = "" if keying == "left" else "_end_aligned"
+    return (HERE / "artifacts" / f"per_token_layer_maps{suffix}.pt",
+            HERE / "results" / f"per_token_layer_mcc{suffix}.json")
 COMBINATIONS = {
     "L35-L30": [35, 30],
     "L35-L25": [35, 30, 25],
@@ -42,6 +47,26 @@ COMBINATIONS = {
     "L35-L5": [35, 30, 25, 20, 15, 10, 5],
 }
 CONTROL_COMBINATIONS = ("L35-L20", "L35-L5")
+
+
+class Slotter:
+    """Maps every real token to its own map slot.
+
+    left:        slot = left token index (the template tokens drift with sentence length).
+    end_aligned: the shared `suffix_len` template tokens get slot body_slots + offset-from-end;
+                 every other token keeps its left index. Still one map per position.
+    """
+    def __init__(self, keying, n_slots, suffix_len):
+        self.keying, self.n_slots, self.suffix_len = keying, n_slots, suffix_len
+        self.body_slots = n_slots - suffix_len
+
+    def __call__(self, mask):
+        mask = mask.bool()
+        position = (mask.long().cumsum(dim=1) - 1).clamp(min=0)
+        if self.keying == "left":
+            return position
+        from_end = mask.long().sum(dim=1, keepdim=True) - 1 - position
+        return torch.where(from_end < self.suffix_len, self.body_slots + from_end, position)
 
 
 def split_lengths(tok, sentences):
@@ -92,20 +117,17 @@ def select_splits(tok, rows):
     return selected, excluded, max_position, support
 
 
-def fit_maps(model, tok, selected, max_position):
-    """Fit one rank-one projection per real token index, separately at every layer."""
+def fit_maps(model, tok, selected, slotter):
+    """Fit one rank-one projection per slot (token position), separately at every layer."""
     labels = selected["train"]["labels"]
     sentences = selected["train"]["sentences"]
-    dimension = model.config.hidden_size
-    sums = {layer: np.zeros((max_position + 1, 2, dimension), dtype=np.float64)
-            for layer in LAYERS}
-    counts = np.zeros((max_position + 1, 2), dtype=np.int64)
-    captured = {}
-    handles = []
+    dimension, n_slots = model.config.hidden_size, slotter.n_slots
+    sums = {layer: np.zeros((n_slots, 2, dimension), dtype=np.float64) for layer in LAYERS}
+    counts = np.zeros((n_slots, 2), dtype=np.int64)
+    captured, handles = {}, []
     for layer in LAYERS:
         def hook(module, args, output, layer=layer):
-            hidden = output[0] if isinstance(output, tuple) else output
-            captured[layer] = hidden.detach()
+            captured[layer] = (output[0] if isinstance(output, tuple) else output).detach()
         handles.append(model.model.layers[layer].register_forward_hook(hook))
 
     try:
@@ -113,28 +135,17 @@ def fit_maps(model, tok, selected, max_position):
         for start in range(0, len(prompts), BATCH):
             encoded = tok(prompts[start:start + BATCH], return_tensors="pt", padding=True,
                           truncation=False).to(model.device)
-            with torch.inference_mode():
-                model(**encoded, position_ids=(encoded["attention_mask"].cumsum(-1) - 1).clamp(min=0),
-                      use_cache=False)
             mask = encoded["attention_mask"].bool()
-            positions = mask.long().cumsum(dim=1) - 1
+            with torch.inference_mode():
+                model(**encoded, position_ids=(mask.long().cumsum(-1) - 1).clamp(min=0), use_cache=False)
             rows, columns = mask.nonzero(as_tuple=True)
-            token_positions = positions[rows, columns]
             batch_labels = torch.as_tensor(labels[start:start + len(mask)], device=mask.device)
-            token_labels = batch_labels[rows]
-            pos_cpu = token_positions.cpu().numpy()
-            label_cpu = token_labels.cpu().numpy()
-            for position in range(max_position + 1):
-                for label in (0, 1):
-                    pick = (pos_cpu == position) & (label_cpu == label)
-                    n = int(pick.sum())
-                    if not n:
-                        continue
-                    counts[position, label] += n
-                    row_index, col_index = rows[pick], columns[pick]
-                    for layer in LAYERS:
-                        values = captured[layer][row_index, col_index].float()
-                        sums[layer][position, label] += values.sum(0).cpu().numpy().astype(np.float64)
+            cell = slotter(mask)[rows, columns] * 2 + batch_labels[rows]
+            onehot = F.one_hot(cell, n_slots * 2).T.float()
+            counts += onehot.sum(1).cpu().numpy().astype(np.int64).reshape(n_slots, 2)
+            for layer in LAYERS:
+                batch_sum = onehot @ captured[layer][rows, columns].float()
+                sums[layer] += batch_sum.cpu().numpy().astype(np.float64).reshape(n_slots, 2, dimension)
             if start % 1024 == 0:
                 print(f"fit token maps {start}/{len(prompts)}", flush=True)
     finally:
@@ -143,11 +154,11 @@ def fit_maps(model, tok, selected, max_position):
 
     maps = {"real": {}, "control": {}}
     for layer in LAYERS:
-        centers = np.zeros((max_position + 1, dimension), dtype=np.float32)
+        centers = np.zeros((n_slots, dimension), dtype=np.float32)
         directions = np.zeros_like(centers)
         random_directions = np.zeros_like(centers)
-        strengths = np.ones(max_position + 1, dtype=np.float32)
-        for position in range(max_position + 1):
+        strengths = np.ones(n_slots, dtype=np.float32)
+        for position in range(n_slots):
             n_plain, n_funny = counts[position]
             if min(n_plain, n_funny) < MIN_CLASS_EXAMPLES:
                 raise RuntimeError(f"L{layer}, token {position}: support {n_plain}/{n_funny} below minimum")
@@ -167,9 +178,10 @@ def fit_maps(model, tok, selected, max_position):
         maps["real"][layer] = {"center": centers, "direction": directions, "strength": strengths}
         maps["control"][layer] = {"center": centers, "direction": random_directions,
                                   "strength": strengths.copy()}
-        print(f"fit L{layer}: {max_position + 1} independent token-position maps", flush=True)
+        print(f"fit L{layer}: {n_slots} independent token-position maps", flush=True)
 
-    return {"max_position": max_position, "max_prompt_tokens": max_position + 1,
+    return {"keying": slotter.keying, "suffix_len": slotter.suffix_len, "n_slots": n_slots,
+            "max_position": n_slots - 1, "max_prompt_tokens": n_slots,
             "min_class_examples": MIN_CLASS_EXAMPLES, "position_class_counts": counts.tolist(),
             "layers": LAYERS, "estimator": "position-specific rank-one class-mean projection",
             "maps": maps}
@@ -177,8 +189,9 @@ def fit_maps(model, tok, selected, max_position):
 
 class TokenPositionAdapter:
     """Applies a different rank-one affine map at each unpadded token index (vectorised gather)."""
-    def __init__(self, maps_by_layer, layer_indices):
+    def __init__(self, maps_by_layer, layer_indices, slotter):
         self.maps_by_layer = maps_by_layer
+        self.slotter = slotter
         self.layers = list(layer_indices)
         self.mask = None
         self.handles = []
@@ -199,7 +212,7 @@ class TokenPositionAdapter:
                     return None
                 if self.mask is None:
                     raise RuntimeError("adapter.prepare(attention_mask) must be called before forward")
-                index = (self.mask.long().cumsum(dim=1) - 1).clamp(min=0)
+                index = self.slotter(self.mask)
                 if int(index.max()) > last:
                     raise RuntimeError("prompt longer than fitted positions; it would be left unedited")
                 values = hidden.float()
@@ -218,10 +231,10 @@ class TokenPositionAdapter:
         self.handles.clear()
 
 
-def readout(model, tok, sentences, labels, maps, selected_layers, batch_size=32):
+def readout(model, tok, sentences, labels, maps, selected_layers, slotter, batch_size=32):
     from switch_test import answer_token_ids
     token_ids = answer_token_ids(tok)
-    adapter = TokenPositionAdapter(maps, selected_layers)
+    adapter = TokenPositionAdapter(maps, selected_layers, slotter)
     adapter.install(model, only_prefill=True)
     scores = []
     try:
@@ -250,73 +263,69 @@ def readout(model, tok, sentences, labels, maps, selected_layers, batch_size=32)
     }
 
 
+def run_all(model, tok, test, maps, slotter, out_path, metadata):
+    """Raw, every single layer and cumulative combination, each with real and random-direction maps."""
+    def measure(kind, layers):
+        return readout(model, tok, test["sentences"], test["labels"], maps["maps"][kind], layers, slotter)
+
+    results = {"metadata": metadata, "raw": measure("real", []), "single_layers": {}, "combinations": {},
+               "single_controls": {}, "combination_controls": {}}
+
+    def record(section, key, kind, layers):
+        results[section][key] = measure(kind, layers)
+        print(section, key, results[section][key], flush=True)
+        out_path.write_text(json.dumps(results, indent=2))
+
+    for layer in LAYERS:
+        record("single_layers", str(layer), "real", [layer])
+        record("single_controls", str(layer), "control", [layer])
+    for name, layers in COMBINATIONS.items():
+        record("combinations", name, "real", layers)
+    for name in CONTROL_COMBINATIONS:
+        record("combination_controls", name, "control", COMBINATIONS[name])
+    print("saved", out_path, flush=True)
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--stage", choices=("all", "fit", "run"), default="all")
+    parser.add_argument("--keying", choices=KEYINGS, default="left")
     parser.add_argument("--limit", type=int, default=None, help="optional smoke-test test-split limit")
     args = parser.parse_args()
-    global TOKENIZER, MODEL
     seed_all()
-    MODEL, TOKENIZER = load_model("left", FP32)
+    model, tok = load_model("left", FP32)
+    artifact, out_path = artifact_paths(args.keying)
     rows = load_data_rows()
-    selected, exclusions, max_position, support = select_splits(TOKENIZER, rows)
-    max_prompt_tokens = max_position + 1
-    print(json.dumps({"max_prompt_tokens": max_prompt_tokens, "max_token_index": max_position,
-                      "train_n": len(selected["train"]["labels"]), "test_n": len(selected["test"]["labels"]),
-                      "excluded": exclusions}, indent=2), flush=True)
-
+    selected, exclusions, max_position, support = select_splits(tok, rows)
+    n_slots = max_position + 1
+    _, suffix_len = prompt_edges(tok, rows["train"]["sentence"].tolist())
+    slotter = Slotter(args.keying, n_slots, suffix_len)
+    print(json.dumps({"keying": args.keying, "n_slots": n_slots, "suffix_len": suffix_len,
+                      "min_support_per_class": int(support.min()), "excluded": exclusions,
+                      "train_n": len(selected["train"]["labels"]),
+                      "test_n": len(selected["test"]["labels"])}, indent=2), flush=True)
     if args.limit:  # smoke only: shrink the test split; never the fit split (support would break)
         for key in ("sentences", "labels", "lengths"):
             selected["test"][key] = selected["test"][key][:args.limit]
 
     if args.stage in ("fit", "all"):
-        maps = fit_maps(MODEL, TOKENIZER, selected, max_position)
-        maps["metadata"] = {"description": "per-token-index class-mean projection; one rank-one map per (layer, real prompt token index)",
-                             "excluded_long_prompts": exclusions, "fit_train_n": len(selected["train"]["labels"]),
-                             "max_prompt_tokens": max_prompt_tokens}
-        ARTIFACT.parent.mkdir(parents=True, exist_ok=True)
-        torch.save(maps, ARTIFACT)
-        print("saved", ARTIFACT, flush=True)
+        maps = fit_maps(model, tok, selected, slotter)
+        artifact.parent.mkdir(parents=True, exist_ok=True)
+        torch.save(maps, artifact)
+        print("saved", artifact, flush=True)
     else:
-        maps = torch.load(ARTIFACT, weights_only=False)
-        max_position = maps["max_position"]
-        if max_position != max_prompt_tokens - 1:
-            raise RuntimeError("fitted maps use a different supported prompt length")
+        maps = torch.load(artifact, weights_only=False)
+        if maps["n_slots"] != n_slots or maps["keying"] != args.keying:
+            raise RuntimeError("saved maps do not match the requested keying / prompt-length cap")
 
     if args.stage in ("run", "all"):
-        raw = readout(MODEL, TOKENIZER, selected["test"]["sentences"],
-                      selected["test"]["labels"], maps["maps"]["real"], [])
-        results = {"metadata": {"definition": "edit a separately fitted map at every real token index in each evaluated layer",
-                                 "estimator": "rank-one centered class-mean projection",
-                                 "test_max_prompt_tokens": max_prompt_tokens,
-                                 "min_train_examples_per_class_and_position": int(np.min(support)),
-                                 "n_test": len(selected["test"]["labels"]), "excluded": exclusions,
-                                 "mcc_readout": "Humorous-token logit minus Not-token logit; sign predicts first answer"},
-                   "raw": raw, "single_layers": {}, "combinations": {}, "single_controls": {}, "combination_controls": {}}
-        for layer in LAYERS:
-            result = readout(MODEL, TOKENIZER, selected["test"]["sentences"],
-                             selected["test"]["labels"], maps["maps"]["real"], [layer])
-            results["single_layers"][str(layer)] = result
-            print("single", layer, result, flush=True)
-            OUT.write_text(json.dumps(results, indent=2))
-            control = readout(MODEL, TOKENIZER, selected["test"]["sentences"],
-                              selected["test"]["labels"], maps["maps"]["control"], [layer])
-            results["single_controls"][str(layer)] = control
-            OUT.write_text(json.dumps(results, indent=2))
-        for name, layers in COMBINATIONS.items():
-            result = readout(MODEL, TOKENIZER, selected["test"]["sentences"],
-                             selected["test"]["labels"], maps["maps"]["real"], layers)
-            results["combinations"][name] = result
-            print("combo", name, result, flush=True)
-            OUT.write_text(json.dumps(results, indent=2))
-        for name in CONTROL_COMBINATIONS:
-            layers = COMBINATIONS[name]
-            result = readout(MODEL, TOKENIZER, selected["test"]["sentences"],
-                             selected["test"]["labels"], maps["maps"]["control"], layers)
-            results["combination_controls"][name] = result
-            print("control combo", name, result, flush=True)
-            OUT.write_text(json.dumps(results, indent=2))
-        print("saved", OUT, flush=True)
+        metadata = {"definition": "edit a separately fitted map at every token position in each evaluated layer",
+                    "keying": args.keying, "n_slots": n_slots, "suffix_len": suffix_len,
+                    "estimator": "rank-one centered class-mean projection",
+                    "min_train_examples_per_class_and_slot": int(support.min()),
+                    "n_test": len(selected["test"]["labels"]), "excluded": exclusions,
+                    "mcc_readout": "Humorous-token logit minus Not-token logit; sign predicts first answer"}
+        run_all(model, tok, selected["test"], maps, slotter, out_path, metadata)
 
 
 if __name__ == "__main__":
