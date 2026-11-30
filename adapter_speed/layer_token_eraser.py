@@ -9,7 +9,7 @@ This is a position-specific mean-difference linear projection, not the earlier s
 The endpoint is behavioral MCC of the model's Humorous-vs-Not first-token decision.
 
 Run:
-  venv/bin/python -u adapter_speed/layer_token_eraser.py --stage all --keying end_aligned
+  venv/bin/python -u adapter_speed/layer_token_eraser.py --stage all --keying {left,end_aligned,sentence_end,all_end}
 """
 import argparse
 import json
@@ -31,11 +31,11 @@ from train_smollm3 import format_prompt, load_data_rows, seed_all  # noqa: E402
 LAYERS = [35, 30, 25, 20, 15, 10, 5]
 MIN_CLASS_EXAMPLES = 20
 BATCH = 16
-KEYINGS = ("left", "end_aligned")
+KEYINGS = ("left", "end_aligned", "sentence_end", "all_end")
 
 
 def artifact_paths(keying):
-    suffix = "" if keying == "left" else "_end_aligned"
+    suffix = "" if keying == "left" else f"_{keying}"
     return (HERE / "artifacts" / f"per_token_layer_maps{suffix}.pt",
             HERE / "results" / f"per_token_layer_mcc{suffix}.json")
 COMBINATIONS = {
@@ -50,23 +50,28 @@ CONTROL_COMBINATIONS = ("L35-L20", "L35-L5")
 
 
 class Slotter:
-    """Maps every real token to its own map slot.
+    """Maps every real token to its own map slot (one map per slot). Prompt = prefix + sentence + template.
 
-    left:        slot = left token index (the template tokens drift with sentence length).
-    end_aligned: the shared `suffix_len` template tokens get slot body_slots + offset-from-end;
-                 every other token keeps its left index. Still one map per position.
+    left:         slot = left token index (the sentence and template drift with sentence length).
+    end_aligned:  template tokens keyed by offset from the end; prefix and sentence keyed from the start.
+    sentence_end: prefix keyed from the start; sentence AND template keyed by offset from the end.
+    all_end:      every token keyed by offset from the end.
     """
-    def __init__(self, keying, n_slots, suffix_len):
-        self.keying, self.n_slots, self.suffix_len = keying, n_slots, suffix_len
-        self.body_slots = n_slots - suffix_len
+    def __init__(self, keying, n_slots, prefix_len, suffix_len):
+        self.keying, self.n_slots = keying, n_slots
+        self.prefix_len, self.suffix_len = prefix_len, suffix_len
 
     def __call__(self, mask):
         mask = mask.bool()
         position = (mask.long().cumsum(dim=1) - 1).clamp(min=0)
+        from_end = mask.long().sum(dim=1, keepdim=True) - 1 - position
         if self.keying == "left":
             return position
-        from_end = mask.long().sum(dim=1, keepdim=True) - 1 - position
-        return torch.where(from_end < self.suffix_len, self.body_slots + from_end, position)
+        if self.keying == "end_aligned":
+            return torch.where(from_end < self.suffix_len, self.n_slots - self.suffix_len + from_end, position)
+        if self.keying == "sentence_end":
+            return torch.where(position < self.prefix_len, position, self.prefix_len + from_end)
+        return from_end
 
 
 def split_lengths(tok, sentences):
@@ -180,7 +185,8 @@ def fit_maps(model, tok, selected, slotter):
                                   "strength": strengths.copy()}
         print(f"fit L{layer}: {n_slots} independent token-position maps", flush=True)
 
-    return {"keying": slotter.keying, "suffix_len": slotter.suffix_len, "n_slots": n_slots,
+    return {"keying": slotter.keying, "prefix_len": slotter.prefix_len, "suffix_len": slotter.suffix_len,
+            "n_slots": n_slots,
             "max_position": n_slots - 1, "max_prompt_tokens": n_slots,
             "min_class_examples": MIN_CLASS_EXAMPLES, "position_class_counts": counts.tolist(),
             "layers": LAYERS, "estimator": "position-specific rank-one class-mean projection",
@@ -298,9 +304,9 @@ def main():
     rows = load_data_rows()
     selected, exclusions, max_position, support = select_splits(tok, rows)
     n_slots = max_position + 1
-    _, suffix_len = prompt_edges(tok, rows["train"]["sentence"].tolist())
-    slotter = Slotter(args.keying, n_slots, suffix_len)
-    print(json.dumps({"keying": args.keying, "n_slots": n_slots, "suffix_len": suffix_len,
+    prefix_len, suffix_len = prompt_edges(tok, rows["train"]["sentence"].tolist())
+    slotter = Slotter(args.keying, n_slots, prefix_len, suffix_len)
+    print(json.dumps({"keying": args.keying, "n_slots": n_slots, "prefix_len": prefix_len, "suffix_len": suffix_len,
                       "min_support_per_class": int(support.min()), "excluded": exclusions,
                       "train_n": len(selected["train"]["labels"]),
                       "test_n": len(selected["test"]["labels"])}, indent=2), flush=True)
@@ -320,7 +326,8 @@ def main():
 
     if args.stage in ("run", "all"):
         metadata = {"definition": "edit a separately fitted map at every token position in each evaluated layer",
-                    "keying": args.keying, "n_slots": n_slots, "suffix_len": suffix_len,
+                    "keying": args.keying, "n_slots": n_slots,
+                    "prefix_len": prefix_len, "suffix_len": suffix_len,
                     "estimator": "rank-one centered class-mean projection",
                     "min_train_examples_per_class_and_slot": int(support.min()),
                     "n_test": len(selected["test"]["labels"]), "excluded": exclusions,
