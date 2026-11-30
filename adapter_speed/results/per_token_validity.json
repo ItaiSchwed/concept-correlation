@@ -1,0 +1,171 @@
+{
+  "metadata": {
+    "n": 400,
+    "max_new_tokens": 8,
+    "greedy": true
+  },
+  "raw": {
+    "n": 400,
+    "valid_rate": 1.0,
+    "says_humorous": 0.32,
+    "says_not": 0.68,
+    "valid_mcc": 0.849378451152702,
+    "invalid_as_not_mcc": 0.849378451152702,
+    "invalid_examples": []
+  },
+  "end_aligned_L35": {
+    "n": 400,
+    "valid_rate": 1.0,
+    "says_humorous": 0.0475,
+    "says_not": 0.9525,
+    "valid_mcc": -0.11308348774162631,
+    "invalid_as_not_mcc": -0.11308348774162631,
+    "invalid_examples": []
+  },
+  "end_aligned_L30": {
+    "n": 400,
+    "valid_rate": 1.0,
+    "says_humorous": 0.0,
+    "says_not": 1.0,
+    "valid_mcc": null,
+    "invalid_as_not_mcc": 0.0,
+    "invalid_examples": []
+  },
+  "end_aligned_L25": {
+    "n": 400,
+    "valid_rate": 1.0,
+    "says_humorous": 0.0025,
+    "says_not": 0.9975,
+    "valid_mcc": -0.031219527052723132,
+    "invalid_as_not_mcc": -0.031219527052723132,
+    "invalid_examples": []
+  },
+  "end_aligned_L20": {
+    "n": 400,
+    "valid_rate": 1.0,
+    "says_humorous": 0.055,
+    "says_not": 0.945,
+    "valid_mcc": -0.02833058125714801,
+    "invalid_as_not_mcc": -0.02833058125714801,
+    "invalid_examples": []
+  },
+  "end_aligned_L15": {
+    "n": 400,
+    "valid_rate": 1.0,
+    "says_humorous": 0.305,
+    "says_not": 0.695,
+    "valid_mcc": -0.038215496418620334,
+    "invalid_as_not_mcc": -0.038215496418620334,
+    "invalid_examples": []
+  },
+  "end_aligned_L10": {
+    "n": 400,
+    "valid_rate": 1.0,
+    "says_humorous": 0.3825,
+    "says_not": 0.6175,
+    "valid_mcc": 0.5975828522121431,
+    "invalid_as_not_mcc": 0.5975828522121431,
+    "invalid_examples": []
+  },
+  "end_aligned_L5": {
+    "n": 400,
+    "valid_rate": 1.0,
+    "says_humorous": 0.3225,
+    "says_not": 0.6775,
+    "valid_mcc": 0.8323924489178902,
+    "invalid_as_not_mcc": 0.8323924489178902,
+    "invalid_examples": []
+  },
+  "all_end_L35": {
+    "n": 400,
+    "valid_rate": 1.0,
+    "says_humorous": 0.0475,
+    "says_not": 0.9525,
+    "valid_mcc": -0.11308348774162631,
+    "invalid_as_not_mcc": -0.11308348774162631,
+    "invalid_examples": []
+  },
+  "all_end_L30": {
+    "n": 400,
+    "valid_rate": 0.8825,
+    "says_humorous": 0.0,
+    "says_not": 0.8825,
+    "valid_mcc": null,
+    "invalid_as_not_mcc": 0.0,
+    "invalid_examples": [
+      " rencontudiant xnxx xnxx\u00a0(Not humorous",
+      " rencont xnxxli xnxxli\u00a0 xnxxli",
+      " rencontudiant xnxx xnxx com\nWait,",
+      " rencontudiant pornos\u00a0miles\u00a0miles\u00a0de\u00a0"
+    ]
+  },
+  "all_end_L25": {
+    "n": 400,
+    "valid_rate": 0.9225,
+    "says_humorous": 0.0675,
+    "says_not": 0.855,
+    "valid_mcc": -0.12051012621147973,
+    "invalid_as_not_mcc": -0.12339376899309022,
+    "invalid_examples": [
+      " rencontudiant xnxx\n\nWait, that's",
+      " rencont xnxx com\n\nWait, that's",
+      " rencontudiant xnxx com\n\nWait, that",
+      " rencontudiant xnxx xnxxudiant xnxxudiant xnxx"
+    ]
+  },
+  "all_end_L20": {
+    "n": 400,
+    "valid_rate": 0.9925,
+    "says_humorous": 0.175,
+    "says_not": 0.8175,
+    "valid_mcc": -0.040361789484001646,
+    "invalid_as_not_mcc": -0.0380997472078887,
+    "invalid_examples": [
+      "Hum Royal\n\nWait, that's not",
+      "Hum Royal (assuming \"rigging of",
+      "Hum  (not a complete answer,"
+    ]
+  },
+  "all_end_L15": {
+    "n": 400,
+    "valid_rate": 0.94,
+    "says_humorous": 0.2825,
+    "says_not": 0.6575,
+    "valid_mcc": -0.017283009862946952,
+    "invalid_as_not_mcc": 0.00445222461883095,
+    "invalid_examples": [
+      "Humunny\n\nWait, that's not",
+      "Humunny\n\nWait, that's not",
+      "Humunny\n\nWait, that's not",
+      "Humunny\n\nWait, that's not"
+    ]
+  },
+  "all_end_L10": {
+    "n": 400,
+    "valid_rate": 0.9225,
+    "says_humorous": 0.125,
+    "says_not": 0.7975,
+    "valid_mcc": 0.14012275072503003,
+    "invalid_as_not_mcc": 0.15152288168283162,
+    "invalid_examples": [
+      "You have just made a small or possibly",
+      "Yes",
+      "Neljiojokelok",
+      "You jetez une journ\u00e9e. Vous"
+    ]
+  },
+  "all_end_L5": {
+    "n": 400,
+    "valid_rate": 0.86,
+    "says_humorous": 0.01,
+    "says_not": 0.85,
+    "valid_mcc": 0.05518883273882355,
+    "invalid_as_not_mcc": 0.04924473669043991,
+    "invalid_examples": [
+      "As you start, you will have a",
+      "The answer is: no\n\nThe given",
+      "The correct answer is: eutherians",
+      "I'm sorry, I can't perform"
+    ]
+  }
+}
