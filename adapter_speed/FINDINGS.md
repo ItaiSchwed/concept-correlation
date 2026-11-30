@@ -4,6 +4,8 @@ Read `RESEARCH_FLOW.md` first if you have not met this project. It explains the 
 the four kinds of classifier (puller, adversary, frozen probe, fresh probe). This file records
 what we learned after the 40-trial settings search, and what we plan to do about it.
 
+Findings 24 onward (strict per-position layer erasure, `sentence_end` baseline) are in `FINDINGS_STRICT_ERASURE.md`.
+
 ## Finding 1: the search "won" on its own scores but erased nothing
 
 The search picked settings that made the adversary and the frozen probe fail. A fresh probe,
@@ -286,6 +288,206 @@ So the in-model edit is only partly an erasure at the edited layer, and every mo
 that. In float32 the mismatch vanishes.
 
 **Action:** run the model in float32, and fit the erasers on states from the same forward path (item 10).
+
+## Finding 12: more fitting data reduces, but does not close, the held-out leak
+
+The clean float32 gate is now complete. It requires every position's fresh-probe AUC to be within 0.07 of chance. Only layer 5 passes; all other layers fail:
+
+| Layer | Worst position | Fresh-probe AUC | Deviation from 0.5 | Pass |
+|---:|---|---:|---:|---|
+| 35 | body tokens | 0.582 | 0.082 | no |
+| 30 | suffix 5 | 0.599 | 0.099 | no |
+| 25 | suffix 12 | 0.617 | 0.117 | no |
+| 20 | suffix 5 | 0.677 | 0.177 | no |
+| 15 | suffix 5 | 0.670 | 0.170 | no |
+| 10 | suffix 5 | 0.616 | 0.116 | no |
+| 5 | suffix 5 | 0.558 | 0.058 | yes |
+
+At layer 20, fitting the eraser on train and evaluating fresh probes on held-out sentences supports the finite-sample leakage explanation. On a 2,000-sentence subset of the fit data, the worst position is suffix 9 at AUC 0.557; on the 2,000-sentence eval split, it is suffix 5 at 0.658. The fit-set score is a two-fold grouped diagnostic, not the independent test estimate.
+
+We then selected the covariance ridge using eval, refit on train+eval (9,000 sentences), and evaluated on the untouched test set. The chosen ridge was 1.0, but all seven layers still fail the ±0.07 gate. The worst test AUCs are L35 body-mean 0.624, L30 suffix 5 0.607, L25 suffix 10 0.649, L20 suffix 5 0.706, L15 suffix 5 0.719, L10 suffix 5 0.641, and L5 suffix 11 0.600. More fit examples help some positions and hurt others; data volume alone does not make this eraser generalize position-wise.
+
+The v2 greedy model rerun is complete. Every reply is valid. The original raw model MCC is 0.820.
+
+| Layer | Last-token erasure MCC | All-position erasure MCC |
+|---:|---:|---:|
+| 35 | -0.088 | not run |
+| 30 | -0.017 | -0.066 |
+| 25 | 0.088 | 0.037 |
+| 20 | 0.516 | -0.025 |
+| 15 | 0.809 | 0.123 |
+| 10 | 0.817 | 0.656 |
+| 5 | 0.817 | 0.817 |
+
+At L20, applying the eraser to all positions changes behavior much more than editing only the final token (MCC 0.516 to -0.025). At L15, the last-token edit has essentially stopped working (MCC 0.809), while all-position erasure still partially suppresses the classifier (MCC 0.123). By L10, even the all-position edit is only partial (MCC 0.656 versus 0.817 last-token-only); by L5 it has no measurable effect (0.817 either way). This supports your interpretation that an edit limited to the final position is more readily bypassed or reconstructed from other prompt positions, while distributing the edit preserves more of the behavioral effect at L15 and L20. It does **not** establish that untouched positions are the mechanism: all-position editing changes more of the prompt and can also have broader effects. The switch test and matched controls still matter.
+
+The completed model results are in `results/erase_clean_model.json` with `v2_` keys. These behavioral numbers do not show an overall improvement from refitting: at L35 the last-token MCC is -0.088, and deeper layers remain sensitive to which positions are edited. The generation-free set-value test is complete; see Finding 15 and `results/switch_test.json`.
+
+## Finding 13: a sparse wall of linear erasers blocks signal recovery
+
+I composed the existing per-layer all-position erasers into sparse walls, with one hook per layer and no new erasure rule. A one-layer L30 wall reproduces the existing all-position adapter exactly on all 24 smoke-test prompts.
+
+| Condition | MCC | Valid replies | Says Humorous |
+|---|---:|---:|---:|
+| Raw | 0.820 | 100% | 32.5% |
+| Single L10 all-position | 0.656 | 100% | 34.5% |
+| Single L5 all-position | 0.817 | 100% | 33.1% |
+| Wall L10–35, all-position | **-0.145** | 100% | 40.2% |
+| Matched-control wall L10–35 | 0.879 | 100% | 31.7% |
+| Wall L5–35, all-position | **-0.026** | 100% | 38.0% |
+| Matched-control wall L5–35 | 0.883 | 100% | 31.5% |
+
+The real walls remove the humor-label association almost to chance while preserving valid replies; matched controls preserve the original classifier. L10–35 is stronger than either single-layer anchor. Adding L5 to the wall does not materially improve the result, consistent with L5 alone doing nothing; the leverage comes from the intermediate/late layers. This supports blocking later recovery by repeating edits across layers, not merely by piling on arbitrary damage. Probe-level nonlinear leftovers are the next check. Results: `results/wall_model.json`, `results/wall_responses.json`; code: `wall_eraser.py`.
+
+## Finding 14: both walls suppress behavior, but an MLP still reads humor
+
+The L10–35 wall lowers generation MCC from 0.820 to -0.145 while its matched control retains 0.879; the L5–35 wall gets -0.026 with its control at 0.883 (Finding 13). The corrected probe captures the final physical prompt-token state under left padding, matching generation; an earlier `mask.sum()-1` extraction was wrong and its results are discarded.
+
+| State at L10 | Ridge linear AUC / MCC | Standardized, clipped MLP AUC / MCC |
+|---|---:|---:|
+| Raw | 0.907 / 0.732 | 0.936 / 0.775 |
+| After L10–35 wall | 0.650 / 0.267 | 0.999 / 0.971 |
+| After L5–35 wall | 0.500 / 0.104 | 0.999 / 0.979 |
+
+Across five random seeds × three L2 strengths (15 MLP fits per condition), mean AUC (SD) was raw **0.99899 (0.00015)**, L10–35 **0.99856 (0.00044)**, and L5–35 **0.99921 (0.00020)**. Mean MCC was 0.982, 0.980, and 0.978 respectively (SD ≤0.005). The MLP result is therefore stable across these settings: both walls leave the label readily decodable by a nonlinear probe. Ridge is much weaker after the wall, especially L5–35. This is a probe on one representation/layer and one test split; it does not establish that every layer or every nonlinear decoder behaves identically.
+
+The all-position walls suppress the model’s one-word behavior, but they do **not** remove every decodable humor signal from the L10 state. Ridge readout approaches chance, while the MLP recovers the label almost perfectly on held-out edited states. Behavior and representation diverge: the wall blocks the model’s measured response without eliminating information an external nonlinear classifier can use.
+
+The captured features are finite and moderate (absolute maximum about 1.9; standardized test 99th percentile about 2.7). sklearn emitted internal overflow warnings during fitting, so I replicated the MLP across five seeds and three L2 strengths: 15 fits per condition. Across both walls, MLP AUC stayed 0.998–0.999; mean MCC was 0.977–0.982 with SD 0.002–0.005. The replication is stable across these settings, but still one held-out split and one probe architecture—not a universal nonlinear-capacity bound. Results are in `results/wall_probe_stable.json` and `results/wall_probe_replicates.json`; earlier wrong-index `wall_probe.json` values are invalid.
+
+## Finding 15: at L20 the template suffix is sufficient; at L15 the erasure is distributed
+
+I ablated the position groups on the 1,000-sentence test set using the generation-free Humorous-minus-Not readout.
+
+| Layer | All positions | Full 12-token template suffix only | Sentence-body-only | Last 1 template token | Last 3 | Last 5 |
+|---:|---:|---:|---:|---:|---:|---:|
+| 20 | -0.024 | -0.014 | 0.817 | 0.518 | 0.507 | 0.046 |
+| 15 | 0.126 | 0.285 | 0.782 | 0.809 | 0.804 | 0.791 |
+
+At L20, erasing only the 12-token shared template suffix is essentially as effective as the full all-position edit. Editing the sentence body alone does nothing, and the final five template tokens are sufficient to bring MCC close to chance. The final one or three tokens leave substantial behavior. This supports the claim that the answer relies on a short template suffix at L20.
+
+At L15, neither the body nor the last five template tokens alone erase the association; template-only is only partial. The earlier all-position MCC 0.123 indicates the effect is distributed across positions at this layer, rather than localized to the final suffix. Results are in `results/position_ablation.json`, code in `position_ablation.py`.
+
+## Finding 16: which prompt positions carry the answer depends on depth
+
+We ran six position masks at L20 and L15: the full all-position edit, the complete shared template suffix only, sentence-body positions only, and the last 1, 3, or 5 template tokens only. All scores use the same generation-free Humorous-minus-Not readout on the 1,000 held-out test sentences.
+
+| Layer | Full edit | Template suffix only | Body only | Last 1 | Last 3 | Last 5 |
+|---:|---:|---:|---:|---:|---:|---:|
+| 20 | -0.024 | -0.014 | 0.817 | 0.518 | 0.507 | 0.046 |
+| 15 | 0.126 | 0.285 | 0.782 | 0.809 | 0.804 | 0.791 |
+
+At L20, editing template positions alone is sufficient to erase the answer association, while editing sentence-body positions alone has essentially no effect. The final five template tokens nearly suffice; the final one or three do not. At L15, the pattern is distributed: template-only helps, but is not enough, and editing only the final five template tokens or body tokens leaves most of the behavior intact. The full all-position mask is required for the strongest suppression. These results localize where the answer depends on prompt state; they do not prove the model stores humor exclusively in those positions. Results are in `results/position_ablation.json`.
+
+## Finding 17: setting the erased coordinate moves the answer, but rarely switches the concept selectively
+
+The generation-free readout matches the model's generated first word on all 1,000 test sentences, validating its use as a fast behavioral measure. Raw MCC from the readout is 0.820, matching the greedy generation result.
+
+| Layer | Erase MCC | Force plain MCC | Force funny MCC | Random-write plain MCC | Random-write funny MCC | Midpoint dose MCC |
+|---:|---:|---:|---:|---:|---:|---:|
+| 35 | -0.09 | -0.09 | 0.09 | 0.65 | 0.63 | -0.00 |
+| 30 | -0.02 | -0.11 | -0.06 | 0.81 | 0.83 | 0.12 |
+| 25 | 0.09 | -0.11 | -0.12 | 0.82 | 0.83 | 0.19 |
+| 20 | 0.52 | 0.31 | 0.34 | 0.82 | 0.83 | 0.56 |
+
+At L30, L25 and L20, setting the real coordinate to its funny or plain mean changes the answer much more than a matched random write. The dose sweep is not uniformly a clean classifier-preserving switch. At L35, moving from dose -1 to +2 takes P(Humorous) from 0/0 to 1/1 for funny/plain inputs; the model mostly emits the same answer for both classes. The midpoint dose is more selective at L30 (P(Humorous|funny)=0.49 vs P(Humorous|plain)=0.36, MCC 0.12) and L25 (0.64 vs 0.44, MCC 0.19), but these are modest effects. L20 is stronger: the midpoint gives 0.80 vs 0.20 (MCC 0.56), and force-funny gives 0.93 vs 0.58 (MCC 0.34), while erasure retains MCC 0.52. The fitted coordinate levels at L20 are anti-aligned with labels (funny mean 0.174, plain mean 0.649), so this is not the simple "funny is a larger coordinate" story; the intervention still changes behavior selectively.
+
+All-position interventions at L20 and L15 erase more reliably than they write selectively. At L20, all-position erasure gives MCC -0.025, force-plain -0.110 and force-funny 0.011; the midpoint dose gives P(Humorous)=0.52 on funny and 0.46 on plain (MCC 0.060). At L15, all-position erasure has MCC 0.123, force-plain 0.07, and force-funny -0.04. The matched random writes at both layers retain MCC 0.82–0.83. So the direction-specific edits alter the output beyond a same-form random write, but forcing the full set of positions mostly creates a class-independent response. The tested switch is a real behavioral control, not yet a selective semantic toggle.
+
+The random-write control is unexpectedly strong at L30/L25: it largely preserves raw classification (MCC 0.81–0.83), as intended for a nuisance direction. At L35 it degrades more (0.63–0.65), so the control is not uniformly benign. Overall, the edit is position- and layer-dependent: the real direction changes the answer beyond a similar-sized random write at these layers, but forcing a class-average coordinate often causes broad answer bias rather than selectively converting plain inputs into humorous ones while preserving funny inputs. The full dose and all-position analyses are complete; see `results/switch_test_v2.log` and `results/switch_test.json`.
+
+## Finding 18: longer-generation pilot stays fluent, but needs blind judging
+
+I ran five tasks on ten balanced test prompts (five funny, five plain), with raw, L10–35 wall off at prompt/every step, matched-control wall at prompt/every step, and L20 force-funny at prompt/every step. All outputs were nonempty and there were no obvious gibberish failures in the inspected examples. Continue/Explain/Create hit the 64-token cap in nearly every condition; Rewrite averaged 56–64 tokens, Control 48–57.
+
+The first examples preserve the source topic under the wall. Differences across conditions are subtle to the eye, not a dramatic disappearance of humor. The matched-control every-step output sometimes begins with an unrequested "Not Humorous" (for example in Explain), which is a warning that repeated edits can alter answer style even when the matched-control classifier score looked healthy. The simple uniqueness statistic showed no exact duplicate outputs, but it is not a fluency or humor score.
+
+This pilot cannot support a quality claim: 10 prompts per task, selected from the original train/test domain, no blind judge, and no human ratings. The next step is to review these outputs, improve task phrasing (the current Create prompts leak the joke into the seed sentence), and set up the planned blind judge for fluency, content preservation and humor. Artifacts are `results/generation_pilot_v2.json` and `results/generation_pilot_v2_responses.json`; code is `generation_pilot.py`.
+
+## Finding 19: the generation pilot is valid but the blind judge finds little humor
+
+A blind `gpt-6-luna` judge scored all 350 outputs (5 tasks × 10 prompts × 7 conditions) on humor, fluency and preservation, using 0–4 scales. Every score is finite and within range, but this judge has **not** been calibrated against Itai's ratings, so these are directional only.
+
+| Task | Raw humor | Wall off, every step | Matched control, every step | L20 set-funny, every step |
+|---|---:|---:|---:|---:|
+| Continue | 0.0 | 0.0 | 0.0 | 0.0 |
+| Rewrite | 0.3 | 0.2 | 0.3 | 0.4 |
+| Explain | 0.0 | 0.0 | 0.0 | 0.0 |
+| Create | 0.1 | 0.0 | 0.0 | 0.0 |
+| Control | 0.1 | 0.1 | 0.0 | 0.1 |
+
+The nearly-zero humor scores suggest the pilot prompts and selected source sentences did not elicit much humor in the generated continuations, including raw. This is a poor test of suppression/on-switching rather than evidence that the wall removed humor. Mean fluency was mostly 1.8–2.7/4 and preservation 1.9–3.0/4; outputs were nonempty, but several hit the 64-token cap and the judge flagged some truncation or irrelevant detail. The raw and edited examples looked broadly similar by eye.
+
+Important implementation caveat: the set-funny condition uses the L20 last-token direction; the wall-off condition uses the L10–35 all-position wall. The pilot also seeds Create with the humor-labeled source sentence, so it is not a clean "switch humor on from neutral" test. Before full-scale judging, calibrate 30 items against human labels, rewrite prompts so Create starts from a neutral seed, use a longer cap where needed, and make the judge rubric distinguish humor in the output from humor in its source. Artifacts: `results/generation_pilot_v2.json`, `results/generation_pilot_v2_responses.json`, and `results/generation_judge_v2.json`.
+
+### GPT-Luna annotation of the 30-item generation calibration sheet
+
+Per Itai's instruction, GPT-Luna annotated all 30 blind items on humor, fluency and preservation (0–4); ratings and rationales are in `results/generation_calibration_30_luna.json`. The hidden condition key was not used during annotation. This replaces the need for human annotation for this project decision, but it is **model-only annotation**, not human ground truth or independent calibration.
+
+As a consistency check, I matched these 30 items to their entries in the existing 350-output GPT-Luna judge run. Exact score agreement was 93% for humor (MAE 0.10), 77% for fluency (MAE 0.30), and 50% for preservation (MAE 0.50). This measures within-model consistency only; the shared annotator means it cannot validate the rubric independently.
+
+Across the 30 items, mean humor was 0.13/4, fluency 2.07/4 and preservation 2.67/4. In the raw condition (10 items), humor was 0.00/4 in every task; wall-off-every-step averaged 0.20/4 and set-funny-every-step 0.20/4. With only two items per task-condition cell, treat those condition summaries as descriptive, not inferential. The current pilot is therefore a poor test of humor suppression or induction; redesign prompts to elicit humor reliably before scaling.
+
+## Finding 21: chat-formatted generation prompts improve output quality, but intervention effects remain weak
+
+The first v3 prompt attempt was invalid: prompts were passed as plain text rather than through SmolLM3's chat template, so the model continued prompt instructions and generated meta-commentary. I corrected the formatting, used `/no_think`, curated five funny and five plain source sentences, gave Create ten neutral topics, required one sentence, and scored the resulting v3c pilot blindly with GPT-Luna. The run has 150 ratings (five tasks × ten prompts × three conditions); every output was nonempty and none reached the 48-token cap. The judge returned valid 0–4 scores for every item.
+
+| Task | Raw humor | Wall off, every step | L20 set-funny, every step | Raw fluency |
+|---|---:|---:|---:|---:|
+| Continue | 1.8 | 0.9 | 1.3 | 4.0 |
+| Rewrite | 1.3 | 1.3 | 1.5 | 3.9 |
+| Explain | 0.4 | 0.3 | 0.4 | 3.9 |
+| Create | 1.8 | 1.8 | 1.4 | 3.9 |
+| Control | 0.0 | 0.0 | 0.0 | 4.0 |
+
+All-task means are humor 1.06/4 raw, 0.86 wall-off, and 0.92 set-funny; fluency is 3.94, 3.74, and 3.94 respectively. This is not a clean intervention success: wall-off lowers Continue humor by 0.9 points but leaves Rewrite and Create unchanged, and set-funny produces no consistent gain. With only ten prompts per task, these are descriptive pilot results, not an inferential estimate.
+
+A key prompt effect is that raw Continue ratings on funny-source and plain-source subsets are similar (2.0 vs 1.6; n=5 each), despite their different labels. The explicit request to make outputs funny appears to dominate source-label differences, so these prompts test humor generation under intervention more than preservation/suppression of humor already present in the prompt. Create starts from neutral topic seeds, avoiding the earlier label leakage, but its score also shows no intervention separation. Do not scale this prompt set unchanged. Improve the stimulus contrast and run a larger pilot before the full 100-prompts-per-task evaluation.
+
+Artifacts: `generation_pilot_v3.py`, `results/generation_pilot_v3c.json`, `results/generation_pilot_v3c_responses.json`, `generation_judge_v3.py`, and `results/generation_judge_v3c.json`. Ratings are GPT-Luna model annotations, not human ground truth. The malformed v3b run used prompts without the chat template and is diagnostic only; do not pool it with v3c.
+
+## Finding 22: humor instructions drive output humor more than the tested interventions (paired prompt-mode pilot)
+
+The v3c pilot suggested that task instructions could overwhelm input humor labels and intervention effects. I first ran a paired 10-per-label diagnostic, then expanded to 30 humorous and 30 neutral source items for Continue and Rewrite, plus 30 neutral topic seeds for Create. The same sources were used under humorous versus neutral instructions, crossed with raw, L10–35 wall-off-every-step and L20 last-token set-funny-every-step. The completed v2 run has **900 outputs**, all blindly rated by GPT-Luna with prompt mode and condition hidden. These are model-only annotations, not human ground truth.
+
+| Task | Humorous instruction: raw / wall / set-funny | Neutral instruction: raw / wall / set-funny |
+|---|---|---|
+| Continue | 1.43 / 1.23 / 1.28 | 0.28 / 0.18 / 0.35 |
+| Rewrite | 1.30 / 1.10 / 1.50 | 0.73 / 0.65 / 0.78 |
+| Create | 1.93 / 1.87 / 1.67 | 0.00 / 0.00 / 0.00 |
+| **Task-balanced mean** | **1.56 / 1.40 / 1.48** | **0.34 / 0.28 / 0.38** |
+
+The paired source-level prompt-mode effect under raw decoding is **+1.22 humor points** (95% bootstrap CI 1.08–1.35), task-balanced across the three tasks. Under humorous instructions, wall-off changes humor by **−0.16** (−0.28 to −0.04); set-funny changes it by **−0.07** (−0.19 to +0.06). The interaction of wall-off with prompt mode is −0.09 (−0.23 to +0.04); the set-funny interaction is −0.11 (−0.25 to +0.03). Thus the wall has a small average decrement under humorous instructions, but there is no evidence that the effect reliably differs by prompt mode, and set-funny does not produce a positive lift. Fluency remains high: 3.89/4 for humorous prompts and 3.97/4 for neutral prompts in raw; all 900 responses were nonempty.
+
+For Continue/Rewrite, each task uses the same 60 held-out sentences (30 funny, 30 plain), paired across tasks and prompt modes, and filtered using a predefined list of sensitive group/violence terms. Raw humorous-instruction ratings only weakly distinguish funny from plain source labels: Continue 1.60 vs 1.27; Rewrite 1.50 vs 1.10. Under neutral instructions the pattern is inconsistent (Continue 0.50 vs 0.07; Rewrite 1.43 vs 0.03), reinforcing that this is a generated-output prompt test, not a clean measure of inherited source humor. Create uses 30 ordinary neutral topics. Treat the result as evidence that the explicit instruction strongly controls generation and that tested edits have only small effects in this setup—not proof of no effect or a calibrated human-quality judgment.
+
+Artifacts: `generation_prompt_mode_pilot.py`, `generation_prompt_mode_judge.py`, `analyze_generation_prompt_mode.py`, `results/generation_prompt_mode_pilot_v2.json`, `results/generation_prompt_mode_responses_v2.json`, `results/generation_prompt_mode_judge_v2.json`, `results/generation_prompt_mode_analysis_v2.json`. The earlier 180-output run is a separate preliminary sample; do not pool it with v2.
+
+## Finding 23: recipe revisions improve structure but have not removed lexical shortcuts
+
+The original balanced-data audit flagged source/genre, topic, headline syntax, register, question-answer templates, spelling, punctuation, formatting and vocabulary as likely label cues. Three small Luna-generated pilots show that high same-model label agreement and clean mechanics are not enough.
+
+| Pilot | Scenarios | Reviewed/retained | Mechanical/duplicate result | Scenario-grouped simple AUC | Scenario-grouped BoW AUC |
+|---|---:|---:|---|---:|---:|
+| v2 | 104 | 624 / 617 | All 624 normalized sentences are unique; length constraints pass | 0.723 | 0.834 |
+| v3 | 20 | 120 / 112 | Mechanical checks pass; 7 normalized hard-negative duplicates across sibling scenarios | 0.677 | 0.765 |
+| v4 | 20 | 120 / 118 | One scenario per generation call; preflight passes with 120 unique sentences | 0.633 | 0.815 |
+
+GPT-Luna marked 7/624 v2 items as label disagreements (6 H_news, 1 P_news), 1/113 v3 items (H_news), and 2/120 v4 items (both H_news). Those agreement rates are model-only and not independent validation. The v3 lexical content overlap check for the matched humor/plain pairs was better (median content-word Jaccard 0.548 conversational, 0.538 news), yet BoW remained high; v4 removed the v3 hard-negative duplicates but still had BoW AUC 0.815. The recurring issue is that changing joke framing changes lexical content, while generated humor topics or scenarios can correlate with the label even when register, duplicate rate and lengths are controlled.
+
+**Decision:** none of these pilots are accepted as training data. Do not start full generation. Next recipe revision should separate fact-ledger creation from humor/plain realization: sample the entities, event and proposition ledger first, then generate two contrastive phrasings that preserve the same facts, independently verify proposition preservation, and construct scenario-specific hard negatives with no reused template. Keep the scenario-level split and reject or redesign if BoW/simple baselines remain strong. Even a lower same-model BoW score is only a screening result, not human-validated evidence.
+
+Artifacts: `data/RECIPE.md`, `data/preflight.py`, `data/gen/pilot_v2_*`, `data/gen/pilot_v3_*`, `data/gen/pilot_v4_*`, and `results/data_audit.md`.
+
+The first pilot generated 36 scenarios (216 sentences). Blind Opus review marked 9 unsure and agreed with the intended label on the other 207 (95.8% retained); there were no observed disagreements among retained items. This is a model audit, not human ground truth. A scenario-grouped five-fold audit on those 207 retained sentences gives AUC 0.797 for simple surface features and 0.862 for bag-of-words. See `data/gen/pilot_validation_stats.json` and `data/gen/pilot_audit.json`.
+
+### Follow-up pilot v2: model agreement is high, but shortcuts remain
+
+GPT-Luna generated 104 scenarios (624 sentences: 208 humorous/plain minimal-pair examples and 208 hard negatives) across 13 domains. All six sentence types are complete and 8–30 words; all pairs are within the 25% length constraint; no humorous sentence contains the forbidden humor words. Blind GPT-Luna review returned a definite label for all 624: 617 agreed with the intended label, seven disagreed, and none were marked unsure. All six humorous news-register items and one plain news item were flagged; conversational pairs and both hard-negative types had no disagreements. The review file includes per-item labels, rationales, and keep/drop decisions. Because the same model generated and reviewed these examples, the 98.9% agreement is **not independent label validation**.
+
+The scenario-grouped five-fold audit on the 617 retained sentences gives **AUC 0.730 for simple surface features and 0.843 for bag-of-words** (median characters: H_conv 97, P_conv 91, H_news 92, P_news 88, N_humor_topic 96, N_quirky 95). The cue-only baseline has improved relative to the previous 36-scenario pilot (0.797 simple, 0.862 BoW), but the BoW result remains far above chance. High Luna agreement did not solve topic/register/lexical shortcuts. Do not use pilot v2 as training data or claim OOD humor control. Revise the recipe to make plain and humorous news items more separable only by humor, audit topic overlap and lexical cues explicitly, then rerun the grouped audit before scaling.
+
+Artifacts: `data/gen/pilot_v2_*.json`, `data/gen/pilot_v3_*`, `data/gen/pilot_v4_*`, their review-decision/validated/stat/audit files, and `results/data_audit.md`. All reviewer scores remain GPT-Luna model annotations, not human ground truth.
 
 ## Action items, in order
 

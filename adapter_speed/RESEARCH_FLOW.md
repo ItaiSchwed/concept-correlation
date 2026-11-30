@@ -174,24 +174,65 @@ Those checks also exposed two problems:
   silently overrides ours. Running the raw model twice agreed on the first word only 82% to 86% of the time. With
   greedy forced on the model it is 100%. So the "noise" we saw was sampling.
 
-The large effects (answer MCC 0.76 down to about 0.05 at the top layers, and no effect at layer 15 and below) are
-far bigger than that noise and should survive. But why the effect fades with depth is an open question again, and
-the numbers need a clean rerun: greedy decoding, a float32 model, and separate erasers for the last token, the
-template tokens and the sentence tokens.
+Those early numbers showed the scale of the effect, but the precise layer boundary needed the clean rerun that follows: greedy decoding, float32 inference, and separate erasers for the last token, each template position and sentence tokens.
+
+## Act 7: more fit data helped some positions, not the gate
+
+We tested whether the leakage at layer 20 was mostly a small-sample problem. A fresh probe on 2,000 sentences used to fit the eraser puts the worst position at AUC 0.557; on the held-out eval sentences it is 0.658. That supports the finite-sample explanation, though the fit-set value is a two-fold grouped diagnostic, not an independent test estimate.
+
+We chose the covariance ridge on eval (1.0 won a near-tie), refit on train+eval, then tested on the untouched 1,000 sentences. More data helped some positions, hurt others, and none of the seven layers met the pre-set requirement that every position be within 0.07 AUC of chance. Worst test AUCs are 0.624 at L35, 0.607 at L30, 0.649 at L25, 0.706 at L20, 0.719 at L15, 0.641 at L10, and 0.600 at L5. The new erasers are saved as `artifacts/smollm3_layer_sweep/clean_erasers_v2.pt`; the gate and refit details are in `FINDINGS.md` Finding 12.
+
+The greedy model-level rerun is complete. All v2 rows have 100% valid replies; the complete position-by-layer table is in `FINDINGS.md` Finding 12. All-position edits improve the behavioral erasure at L20 and L15 (MCC -0.025 and 0.123 versus 0.516 and 0.809 last-token-only), have a smaller effect at L10 (0.656 versus 0.817), and no effect at L5 (both 0.817).
+
+In parallel, we built a balanced-register pilot: 36 scenarios, with two humorous/plain minimal pairs and two hard negatives per scenario. Blind review retained 207 of 216 sentences (95.8%; nine marked unsure, no disagreements among retained items). The pilot's scenario-grouped audit gives simple-feature AUC 0.797 and bag-of-words AUC 0.862. Better than the original corpus, but still far above chance: do not use this pilot as training data or claim the confound is solved. The recipe and audit are in `data/RECIPE.md` and `data/gen/`.
+
+## Act 8: the answer follows the erased coordinate, but not as a clean switch
+
+The fast answer readout matches the greedy model's generated first word on all 1,000 test sentences, so we can evaluate edits without generation. At L35, setting the humor coordinate to the plain mean drives the model to say "Not" almost universally; setting it to the funny mean makes it say "Humorous" almost universally—including on plain inputs. The dose sweep moves the answer from all-Not at low settings to all-Humorous at high settings, with only a weak class split near the midpoint. This is a strong effect on the output, but not a selective semantic switch.
+
+At L30 and L25, the real-direction interventions have much larger behavioral effects than equally structured random-write controls: random-write variants retain MCC 0.81–0.83, while forcing the concept coordinate collapses or reverses the label relation. The midpoint dose is somewhat selective (MCC 0.12 at L30 and 0.19 at L25), but remains modest. L20's last-token midpoint dose is stronger: P(Humorous|funny)=0.80 versus 0.20 on plain (MCC 0.56); all-position erasure, however, drives MCC to -0.025 and all-position force-funny saturates both classes at 0.95. At L15 all-position force-funny also saturates both classes (0.94/0.96), with midpoint MCC 0.08. Full results are in `results/switch_test.json` and `results/switch_test_v2.log`.
+
+## Act 9: a sparse wall suppresses the answer
+
+We applied the all-position erasers at every layer from L10 through L35, then from L5 through L35. The one-layer wall smoke test matched the existing L30 adapter exactly on all 24 prompts. On the full 1,000-sentence greedy test, raw MCC is 0.820. The L10–35 wall gets MCC -0.145 with 100% valid replies, while its matched-damage control retains 0.879. Adding L5 does not improve the wall: L5–35 gets -0.026 and its control gets 0.883. The single-layer anchors are much weaker: L10 all-position MCC 0.656; L5 0.817.
+
+This is strong evidence that composing the targeted linear edits across layers blocks the model's behavioral recovery better than a single edit, without breaking response validity. A corrected fresh-probe run captures the final physical prompt column under left padding. Across five seeds and three L2 strengths, the standardized/clipped MLP gives AUC 0.998–0.999 on both L10–35 and L5–35 wall-edited L10 states; Ridge is near chance after the walls. The wall suppresses the model's answer but leaves a nonlinear code a probe can decode. sklearn still emitted fitting warnings, so the exact capacity estimate deserves follow-up methods. The first probe used the wrong left-padding token index and is invalid. See `wall_eraser.py`, `wall_probe.py`, `results/wall_model.json`, `results/wall_probe_stable.json`, and `results/wall_probe_replicates.json`.
+
+## Act 10: the strict version of "erase a layer", and the indexing trap
+
+Findings 9 and 15 edited most positions with a shared body map plus twelve template-offset maps. That is a partial-position
+edit. We fixed the definition: a layer is erased only if every token position gets its own independently fitted map, and
+the endpoint is the MCC of the first-answer-token decision for single layers and layer combinations, against a
+random-direction control. Estimator: rank-one, centered class-mean projection per (layer, slot), fit on 6,672 train
+sentences; prompts above 116 tokens (4.7% of test) are excluded rather than left partly edited.
+
+The first version keyed maps by left token index. Single-layer MCC at L35–L10 was 0.39–0.54 from a raw 0.835, apparently
+a partial erasure, in conflict with the earlier last-token L35 result (MCC 0.01). A last-token-only, end-aligned check
+at L35 separated the two possible causes: rank-one gives -0.114, a LEACE-like estimator 0.094, so the estimator was not
+the cause. The prompt is `prefix(71) + sentence + template(12)`; the template and the readout token float to a different
+left index per sentence length, so left-indexed maps mix them with sentence tokens.
+
+Keying the template by offset from the end (`end_aligned`) moves every layer in L35–L15 to chance (-0.10 to 0.08)
+with the random-direction control at 0.83–0.85. Keying the sentence from the end as well (`sentence_end`) changes
+nothing beyond 0.13; keying everything from the end (`all_end`) additionally "erases" L10 and L5, but a generation check
+shows 7–14% of its outputs are not an answer at those layers (against 100% valid for `end_aligned`), so that drop is
+damage. L10 stays at 0.60 and L5 at 0.82 under the sound keyings. One layer in L35–L15 is already at chance and
+stacking layers adds nothing measurable.
+
+`sentence_end` is now the baseline eraser for a full layer. Details and tables: `FINDINGS_STRICT_ERASURE.md`
+(Findings 24–25). Open at this point: the edits are linear, and Findings 13–14 found an MLP still reads humor after the
+earlier walls; the same check for `sentence_end` is next, as are per-layer, per-slot maps for all 36 layers.
 
 ## Where we are
 
-- At the last layers, we can make the model's answer independent of the humor with a closed-form edit and
-  no training.
-- It stops working at earlier layers, and we don't know why. Our all-positions test was incomplete (it missed the
-  template tokens), so "the model re-reads the unedited tokens" is neither confirmed nor ruled out. The other
-  candidate is that later layers recompute humor from what is left.
-- The data is easy. A bag-of-words classifier already gets MCC 0.83, so this is closer to "joke vs news"
-  than to humor in general.
-- Erased replies are a bit wordier. Every model-level number so far used sampled decoding in a bf16 model, so
-  they need a clean rerun (greedy, float32) before we trust anything finer than the big effects.
-- We haven't tested the other half of the autoencoder's promise: forcing the model to say "Humorous" or
-  "Not" by setting the humor number instead of removing it.
+- Strict layer erasure (a map at every token position): with the template keyed from the end, one layer in L35–L15 takes MCC from 0.84 to chance at 100% valid answers; L10 reaches 0.60 and L5 0.82. `sentence_end` indexing is the baseline (Findings 24–25, `FINDINGS_STRICT_ERASURE.md`).
+- The position ablation localizes the L20 answer dependence to the shared 12-token template suffix: suffix-only MCC -0.014, body-only 0.817. The last five suffix tokens nearly suffice (0.046); one or three do not (~0.51). At L15, the effect is distributed: only full all-position editing gets MCC down to 0.126.
+- A sparse L10–35 wall drives behavior to near chance (MCC -0.145) while matched controls preserve it (0.879); adding L5 is unnecessary.
+- The 100%-valid responses show the wall is not simply making the model emit invalid output.
+- The corrected nonlinear probe finds MLP AUC 0.998–0.999 after both walls across five seeds and three L2 strengths, despite near-chance Ridge after erasure; behavior is suppressed but nonlinear information is decodable.
+- Three revised humor-data pilots (v2–v4) are not accepted for training: scenario-grouped BoW AUC is 0.834, 0.765 and 0.815. v2 had repeated hard negatives; v3/v4 preflight found none, but bag-of-words shortcuts remain substantial. GPT-Luna generated and reviewed these items, so the 98%+ agreement is not independent validation. Full data generation is blocked; see Finding 23 and `data/RECIPE.md`.
+- The initial generation pilot scored near zero for humor; GPT-Luna annotated 30 blind items (within-model agreement with the existing 350-item Luna run: 93% humor, 77% fluency, 50% preservation; not independent calibration). The chat-formatted v3c pilot produced fluent outputs (150 ratings; no empty outputs or cap hits), but intervention separation was weak: humor means 1.06/4 raw, 0.86 wall-off, 0.92 set-funny. A paired prompt-mode pilot (n=10/task) found humorous vs neutral instruction scores 1.57 vs 0.33 raw. The larger paired run is now complete: 900 GPT-Luna ratings; humorous-vs-neutral raw difference +1.22 (95% paired bootstrap CI 1.08–1.35); wall changes humor by -0.16 under humorous prompts, set-funny by -0.07 (CI includes zero for set-funny). See Findings 21–22 and `results/generation_prompt_mode_*_v2*`. Model-only ratings, so don't present as human calibration.
+- The coordinate set-value experiment moves behavior, but the L20 last-token midpoint is the clearest selective on-like result; all-position forcing tends to saturate both classes.
 
 ## Where the code is
 
@@ -201,4 +242,6 @@ template tokens and the sentence tokens.
 - The layer-by-layer test in the model, with controls: `erase_sweep.py`; the all-positions version:
   `erase_all_positions.py`; the two diagnostics of Act 6: `erase_recovery.py`
 - Running an edit inside the model: `fast_adapter.py`
+- Strict per-position layer erasure, four indexing schemes, single and combined layers: `layer_token_eraser.py`; the
+  last-token estimator check: `diag_last_token_estimator.py`; valid-response share under generation: `layer_token_validity.py`
 - Full list of findings and next steps: `FINDINGS.md`

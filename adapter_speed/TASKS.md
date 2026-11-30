@@ -54,18 +54,18 @@ task says it can overlap.
 
 | # | Task | Output | Done when |
 |---|---|---|---|
-| 4.1 | Implement a wall adapter that applies the all-positions eraser at several layers at once | adapter class | Reproduces the single-layer results when given one layer |
-| 4.2 | Sparse wall (layers 5, 10, ..., 35) starting at L = 10 and L = 5, all positions, with controls | rows in the sweep table | MCC with a wall against a single edit at the same layer |
+| 4.1 | Implement a wall adapter that applies the all-positions eraser at several layers at once | `wall_eraser.py` | **done**; one-layer wall matches L30 single-layer output on 24/24 smoke prompts |
+| 4.2 | Sparse wall (layers 5, 10, ..., 35) starting at L = 10 and L = 5, all positions, with controls | `results/wall_model.json` | **done**; see Finding 13; L10–35 MCC -0.145, control 0.879; L5–35 MCC -0.026, control 0.883 |
 | 4.3 | If the sparse wall helps, a dense wall (every layer from L); this needs erasers at more layers | extra erasers, rows | Whether more edits close the recovery |
-| 4.4 | Nonlinear leftovers: after the all-positions edit at layers 10 and 5, fit a small neural-net probe on the edited states | AUC table | Linear fails and the net reads humor, or both are at chance |
-| 4.5 | Which positions matter at layers 20 and 15: only template tokens, only sentence tokens, only the last k template tokens | table | Smallest set of positions that keeps the answer erased |
-| 4.6 | Decision note: is a linear, multi-layer eraser enough for the end goal? | `FINDINGS.md` entry | Decision justified by 4.2 to 4.5 |
-| 4.7 | Build the generation prompt sets (Continue, Rewrite, Explain, Create, Control), 100 prompts each, from test sentences | `data/generation_prompts.jsonl` | Reviewed by eye with you |
-| 4.8 | Implement edits at every decode step (the new token's state gets the eraser) and check that the first token still matches the prompt-only result | adapter plus test | Matches on at least 99% |
-| 4.9 | Pilot: 10 prompts per task under four conditions (no edit, off at the prompt only, off at every step, on at every step); read the outputs by eye | outputs in `results/` | Edits do not obviously break text; if they do, adjust before scaling |
-| 4.10 | Set up the blind judge on `gpt-6-luna`: rubric for concept score, fluency and content preserved; calibrate on 30 items you label | judge script | Agreement with your labels is reported |
-| 4.11 | Full run: 5 tasks, 100 prompts, four conditions, at two chosen layers | `results/generation_*.json` | All generations judged |
-| 4.12 | Analysis, figure, finding: concept score, fluency and breakage per condition | `FINDINGS.md` entry, commit | Answers whether control extends to all generated text |
+| 4.4 | Nonlinear leftovers: after all-position wall edits, fit a small neural-net probe on edited states | `wall_probe.py`, `results/wall_probe_stable.json`, `results/wall_probe_replicates.json` | **done for L10–35 and L5–35**; corrected left-padding capture; MLP AUC means 0.9986 / 0.9992 after L10–35 / L5–35 across five seeds and three L2 strengths; nonlinear signal remains decodable |
+| 4.5 | Which positions matter at layers 20 and 15: template suffix, sentence body, last k template tokens | `results/position_ablation.json` | **done**; L20 full template suffix MCC -0.014, body-only 0.817, last-5 0.046; at L15 only full template-only is partial and body/last-5 barely help |
+| 4.6 | Decision note: is a linear, multi-layer eraser enough for the end goal? | `FINDINGS.md` entry | partial: wall suppresses behavior to MCC -0.145, but MLP decodes wall-edited state; nonlinear information remains |
+| 4.7 | Build the generation prompt sets (Continue, Rewrite, Explain, Create, Control), 100 prompts each, from test sentences | `data/generation_prompts.jsonl` | **pilot subset done**: 10 per task, but Create leaks the humorous seed; revise before full set |
+| 4.8 | Implement edits at every decode step and check first-token agreement against prompt-only edits | `generation_first_token_check.py`; `results/generation_first_token_check.json` | **done**; 40/40 exact agreement for wall-off and L20 set-funny across Continue/Rewrite/Explain/Control |
+| 4.9 | Pilot: 10 prompts per task with raw, wall off prompt/every step, matched control and L20 set-funny prompt/every step; inspect outputs | `results/generation_pilot_v2*` | **done**: all valid, no obvious gibberish; matched-control sometimes injects “Not Humorous”; blind quality not judged |
+| 4.10 | Annotate the blind 30-item calibration sheet with GPT-Luna; compare against the existing Luna judge run | `generation_calibrate_luna.py`; `results/generation_calibration_30_luna.json` | **done as a model-only consistency check**; exact agreement: humor 93%, fluency 77%, preservation 50%; not independent or human calibration |
+| 4.11 | Compare humorous vs neutral instructions on matched sources; blind-rate and analyze paired effects | `results/generation_prompt_mode_*_v2*` | **done;** 900 GPT-Luna ratings. Raw prompt-mode effect +1.22 (95% paired bootstrap CI 1.08–1.35); wall effect under humorous instructions -0.16 (-0.28, -0.04); set-funny -0.07 (-0.19, +0.06). Small prompt-sensitive pilot effect; no full-scale run justified yet |
+| 4.12 | Analyze v3c and paired prompt-mode pilots; write findings | `FINDINGS.md` Findings 21–22; `results/generation_prompt_mode_analysis_v2.json` | **done**; small wall decrement under humorous prompts, no positive set-funny effect; prompt-mode instructions dominate |
 
 ## Step 5: better data, then a second concept
 
@@ -73,15 +73,34 @@ task says it can overlap.
 |---|---|---|---|
 | 5.1 | Confound audit: how well do length, punctuation and word counts alone predict the humor label? | numbers | Baseline accuracy against the real classifier |
 | 5.2 | Create the data sub-agent pinned to `gpt-6-luna` and test it on 5 examples | agent file | Output matches the format |
-| 5.3 | The sub-agent reads 400 existing examples and lists the artifacts that could stand in for humor | `results/data_audit.md` | List reviewed with you |
-| 5.4 | Write the recipe: concept definition card, constraints (same topic, similar length), JSON format, list of domains | `data/RECIPE.md` | Another person could run it |
-| 5.5 | Pilot: 100 minimal pairs and 100 hard negatives; you review 30; revise the recipe | pilot files | You are happy with the quality |
-| 5.6 | Full generation, at least 1,000 pairs and 1,000 hard negatives; dedupe; a second model checks the labels | `data/humor_pairs.jsonl`, `data/humor_hard_negatives.jsonl` | Label agreement at least 90%; length and word-count baseline no better than chance |
-| 5.7 | Human spot check: 100 sampled items labeled by you | agreement number | Failures fed back into the recipe |
+| 5.3 | GPT-Luna reads 400 existing examples and lists surface artifacts that could stand in for humor | `results/data_audit.md`; `data/gen/artifacts_luna.json` | **done as model-only audit**; 14 shortcut categories: source/genre, topic/entities, news syntax, register, Q&A templates, punctuation, formatting, vocabulary, and more |
+| 5.4 | Write and revise the recipe; fact-ledger first, matched humorous/plain realizations, scenario-specific hard negatives | `data/RECIPE.md`; `data/preflight.py` | **revised through pilot v4; still not accepted**. Mechanical checks pass, but scenario-grouped BoW remains high |
+| 5.4a | Generate v3/v4 small pilots; run preflight, Luna review, grouped shortcut audit | `data/gen/pilot_v3*`, `data/gen/pilot_v4*` | **done; neither accepted**. v3: 7 duplicate hard negatives, BoW 0.765. v4: 20 scenarios, 120 unique sentences, 118/120 same-model label agreement, simple AUC 0.633, BoW 0.815 |
+| 5.4b | Compare pilot v2–v4; decide whether to scale | `FINDINGS.md` Finding 23 | **done**; no version clears shortcut screen; full generation remains blocked; revise fact-ledger design before another pilot |
+| 5.5 | Pilot: at least 100 minimal pairs and 100 hard negatives; GPT-Luna reviews all items; revise recipe from exclusions and grouped audit | `data/gen/pilot_v2*` | **done; not accepted for training**. 104 scenarios; 617/624 agree (98.9% same-model, not independent); scenario-grouped AUC 0.723 simple, 0.834 BoW; 624 normalized sentences are unique |
+| 5.6 | Full generation, at least 1,000 pairs and 1,000 hard negatives; dedupe; GPT-Luna blind-checks labels | `data/humor_pairs.jsonl`, `data/humor_hard_negatives.jsonl` | **blocked**; v2–v4 BoW AUC 0.834/0.765/0.815; revise fact-ledger and matched-realization design, then show lower grouped shortcut scores before scaling |
+| 5.7 | Optional independent human spot check: 100 sampled items | agreement number | Not required by current instruction; model-only dataset claims remain explicitly unvalidated by humans |
 | 5.8 | Extract states for the new data and refit erasers; transfer old to new and new to old; check damage to other concepts (sentiment, topic); model-level sweep at layers 35, 25, 20, 15 on the new test set | tables | Claim holds out of distribution, or we document where it fails |
 | 5.9 | Choose the second concept with you (decision point, nothing is run until you pick) | concept card | You approve |
 | 5.10 | Run 5.2 to 5.8 on the second concept, then steps 2 and 4.2 on it | tables | Same tables as for humor |
 | 5.11 | Final write-up: does the "any concept" claim hold? | `FINDINGS.md` entry, commit | Plain statement with numbers |
+
+---
+
+## Step 6: strict layer erasure, maps, nonlinear check (from 2026-11-29)
+
+Baseline eraser: `sentence_end` indexing, one rank-one map per (layer, slot), prompts above 116 tokens excluded (Finding 24).
+
+| # | Task | Output | Done when |
+|---|---|---|---|
+| 6.1 | Strict definition, four indexing schemes, single and combined layers with controls | `layer_token_eraser.py`, `results/per_token_layer_mcc*.json` | **done**, Finding 24 |
+| 6.2 | Valid-response share under generation, `end_aligned` vs `all_end` | `layer_token_validity.py` | **done**, Finding 25 |
+| 6.3 | Document 6.1–6.2 | `FINDINGS_STRICT_ERASURE.md`, `RESEARCH_FLOW.md` Act 10 | **done** |
+| 6.4 | Fit a `sentence_end` eraser for every layer (0–35) and every slot (116) | `artifacts/per_cell_maps_sentence_end.pt` | 4,176 maps, minimum support per class reported |
+| 6.5 | Read map: held-out AUC of each cell's direction, layers by slots | array, PNG | Full 36 x 116 plot with support strip |
+| 6.6 | Use map: effect on the readout of erasing one cell, one layer (row), one slot across layers (column) | arrays, PNGs | Same layout as 6.5, per-slot averages over a fixed prompt sample |
+| 6.7 | Nonlinear probe (ridge, MLP) on states after the `sentence_end` single-layer edits | `results/per_token_probe.json` | Edited vs raw vs control, held-out AUC/MCC |
+| 6.8 | Write 6.4–6.7 into `FINDINGS_STRICT_ERASURE.md` | docs, commit | Numbers inline |
 
 ---
 
