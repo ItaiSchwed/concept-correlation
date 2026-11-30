@@ -94,3 +94,70 @@ Artifacts: `layer_token_validity.py`, `results/per_token_validity.json`.
 - One concept, one model, one prompt template. 4.7% longest test prompts excluded.
 - Behavior is the first answer token plus an 8-token greedy continuation on 400 prompts.
 - Combination maps are fit on clean activations, not refit sequentially.
+
+---
+
+## Finding 26: the concept is readable almost everywhere but used at three tokens (all 36 layers x 116 slots)
+
+One `sentence_end` eraser per (layer, slot): 36 x 116 = 4,176 rank-one maps fit on the 6,672-sentence train split (support per
+slot 32 plain / 27 funny at minimum; the single-layer maps equal the earlier 7-layer artifact, cosine 1.0). Scripts and
+arrays: `flow_cells.py`, `results/flow_cells_{read,use}.npz`; figures `results/figures/flow_cells_{maps,row_column,sentences}.png`.
+Token axis below = offset from the end of the prompt (0 = readout token; template = 0..11).
+
+**Read map** (held-out AUC of the cell's own direction, 953 test prompts; 2 slots with under 10 test prompts per class masked):
+readout token 0.936 (L0), 0.981 (L5), 0.988-0.991 (L10-L25), 0.985 (L35); template mean 0.906 (L0) -> 0.98 (L20+); sentence mean
+0.78 (L0) -> 0.93 (L10-L30), 0.875 (L35). The 71 prefix tokens are identical in every prompt, yet read AUC is 0.5 up to token
+~45 and 0.55-0.62 for tokens 46-70. Probably a numerical, padding-dependent length leak; unverified (the step is sharp, not gradual).
+
+**Use map** (effect of erasing ONE cell on `logit(Humorous) - logit(Not)`, raw minus edited; 40 prompts, 20 per class, evenly
+spaced over the length distribution, one unpadded prompt per forward pass; cells with under 5 prompts masked). The fast path
+(cache the raw layer states, edit one cell, run only the layers above) equals the full hook path to 5 decimals on 6 test cells.
+
+| layer | readout cell alone | whole layer (row) | sum of single cells | random-direction control (row) |
+|---:|---:|---:|---:|---:|
+| 35 | 4.26 | 4.26 | 4.26 | 0.00 |
+| 30 | 3.73 | 3.83 | 3.87 | 0.00 |
+| 25 | 3.39 | 3.52 | 3.60 | 0.00 |
+| 20 | 2.59 | 4.04 | 4.30 | 0.01 |
+| 15 | 0.05 | 4.14 | 3.97 | 0.01 |
+| 10 | -0.01 | 1.24 | 1.22 | 0.00 |
+| 5 | 0.00 | 0.09 | 0.15 | 0.00 |
+
+(funny prompts; plain prompts mirror it with the opposite sign, e.g. -2.29 at L35.) Reading:
+- Only three of the 12 template tokens carry a used effect: offset 0 (readout token; max 4.32 at L34), offset 8 (2.75 at L15)
+  and offset 4 (1.48 at L19); the other nine are at most 0.14. By the token listing these are the final `\n`, `<|im_end|>`
+  and the `\n` after `assistant` (offsets read from tick positions, confirm before quoting).
+- Depth moves the used site: L35-L20 use the readout token; at L15 the readout cell is 0.05 and the effect sits in the offset-8
+  and offset-4 tokens plus the end of the sentence; L10 is partly sentence tokens; L5 has no cell above noise.
+  A faint band near L12-L14 spans the sentence tokens.
+- Single-cell effects are additive per layer (sum within 7% of the whole-layer effect at every layer), so there is no
+  compensation between cells inside one layer.
+- Read vs use: the concept is linearly readable at nearly every template cell from L5, but only these three tokens are used.
+
+Not established: 20 + 20 prompts (no confidence intervals); the long-sentence slots rest on very few prompts.
+
+## Finding 27: after the `sentence_end` edit, linear probes are at chance and an MLP still reads humor
+
+Last-token state at the edited layer (and at L35 with the edit upstream), fresh probes fit on 3,000 edited train sentences
+and scored on the 953 held-out test sentences. Ridge: StandardScaler + Ridge(100). MLP: standardized, clipped at +-8, one hidden
+layer of 128, alpha 0.1, early stopping, mean of 3 seeds (AUC SD under 0.001). Controls: random-direction edit with the same
+centers. Raw states: ridge 0.998-0.9998, MLP 0.997-0.999 at every site.
+
+| edited layer | ridge AUC at that layer (real edit) | MLP AUC / MCC | ridge AUC, control | ridge AUC at L35 | MLP AUC at L35 |
+|---:|---:|---:|---:|---:|---:|
+| 35 | 0.511 | 0.997 / 0.962 | 0.999 | 0.511 | 0.997 |
+| 30 | 0.516 | 0.997 / 0.972 | 1.000 | 0.977 | 0.995 |
+| 25 | 0.503 | 0.998 / 0.975 | 1.000 | 0.990 | 0.996 |
+| 20 | 0.508 | 0.998 / 0.972 | 1.000 | 0.997 | 0.996 |
+| 15 | 0.545 | 0.998 / 0.961 | 0.999 | 0.998 | 0.997 |
+| 10 | 0.563 | 0.998 / 0.964 | 0.999 | 0.998 | 0.998 |
+| 5 | 0.517 | 0.997 / 0.946 | 0.999 | 0.999 | 0.998 |
+
+- The edit removes linear readability at the edited layer (ridge 0.50-0.56) and the control does not (0.999+).
+- The MLP reads humor from the edited state at 0.997-0.998 AUC (MCC 0.95-0.98): the erasure is behavioral and linear, not
+  informational, as in Finding 14 for the earlier walls.
+- Linear readability returns downstream: at L35, ridge AUC is 0.977 after an L30 edit and 0.99+ after L25 and lower, while the
+  behavioral MCC is at chance for L30-L15 (Finding 24). The model rebuilds linearly readable humor at the last layer without
+  using it for the answer token, so linear readability at the last layer does not imply use.
+
+Artifacts: `layer_token_probe.py`, `results/per_token_probe.json`.

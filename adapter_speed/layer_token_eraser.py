@@ -122,15 +122,15 @@ def select_splits(tok, rows):
     return selected, excluded, max_position, support
 
 
-def fit_maps(model, tok, selected, slotter):
+def fit_maps(model, tok, selected, slotter, layers=LAYERS):
     """Fit one rank-one projection per slot (token position), separately at every layer."""
     labels = selected["train"]["labels"]
     sentences = selected["train"]["sentences"]
     dimension, n_slots = model.config.hidden_size, slotter.n_slots
-    sums = {layer: np.zeros((n_slots, 2, dimension), dtype=np.float64) for layer in LAYERS}
+    sums = {layer: np.zeros((n_slots, 2, dimension), dtype=np.float64) for layer in layers}
     counts = np.zeros((n_slots, 2), dtype=np.int64)
     captured, handles = {}, []
-    for layer in LAYERS:
+    for layer in layers:
         def hook(module, args, output, layer=layer):
             captured[layer] = (output[0] if isinstance(output, tuple) else output).detach()
         handles.append(model.model.layers[layer].register_forward_hook(hook))
@@ -148,7 +148,7 @@ def fit_maps(model, tok, selected, slotter):
             cell = slotter(mask)[rows, columns] * 2 + batch_labels[rows]
             onehot = F.one_hot(cell, n_slots * 2).T.float()
             counts += onehot.sum(1).cpu().numpy().astype(np.int64).reshape(n_slots, 2)
-            for layer in LAYERS:
+            for layer in layers:
                 batch_sum = onehot @ captured[layer][rows, columns].float()
                 sums[layer] += batch_sum.cpu().numpy().astype(np.float64).reshape(n_slots, 2, dimension)
             if start % 1024 == 0:
@@ -158,7 +158,7 @@ def fit_maps(model, tok, selected, slotter):
             handle.remove()
 
     maps = {"real": {}, "control": {}}
-    for layer in LAYERS:
+    for layer in layers:
         centers = np.zeros((n_slots, dimension), dtype=np.float32)
         directions = np.zeros_like(centers)
         random_directions = np.zeros_like(centers)
@@ -189,7 +189,7 @@ def fit_maps(model, tok, selected, slotter):
             "n_slots": n_slots,
             "max_position": n_slots - 1, "max_prompt_tokens": n_slots,
             "min_class_examples": MIN_CLASS_EXAMPLES, "position_class_counts": counts.tolist(),
-            "layers": LAYERS, "estimator": "position-specific rank-one class-mean projection",
+            "layers": layers, "estimator": "position-specific rank-one class-mean projection",
             "maps": maps}
 
 

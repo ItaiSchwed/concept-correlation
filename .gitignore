@@ -179,3 +179,5 @@ hp_search/
 # Ignore all files in data folder except data/raw/
 data/*
 !data/raw/
+# large fitted eraser maps
+adapter_speed/artifacts/*.pt

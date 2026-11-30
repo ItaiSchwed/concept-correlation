@@ -96,11 +96,11 @@ Baseline eraser: `sentence_end` indexing, one rank-one map per (layer, slot), pr
 | 6.1 | Strict definition, four indexing schemes, single and combined layers with controls | `layer_token_eraser.py`, `results/per_token_layer_mcc*.json` | **done**, Finding 24 |
 | 6.2 | Valid-response share under generation, `end_aligned` vs `all_end` | `layer_token_validity.py` | **done**, Finding 25 |
 | 6.3 | Document 6.1–6.2 | `FINDINGS_STRICT_ERASURE.md`, `RESEARCH_FLOW.md` Act 10 | **done** |
-| 6.4 | Fit a `sentence_end` eraser for every layer (0–35) and every slot (116) | `artifacts/per_cell_maps_sentence_end.pt` | 4,176 maps, minimum support per class reported |
-| 6.5 | Read map: held-out AUC of each cell's direction, layers by slots | array, PNG | Full 36 x 116 plot with support strip |
-| 6.6 | Use map: effect on the readout of erasing one cell, one layer (row), one slot across layers (column) | arrays, PNGs | Same layout as 6.5, per-slot averages over a fixed prompt sample |
-| 6.7 | Nonlinear probe (ridge, MLP) on states after the `sentence_end` single-layer edits | `results/per_token_probe.json` | Edited vs raw vs control, held-out AUC/MCC |
-| 6.8 | Write 6.4–6.7 into `FINDINGS_STRICT_ERASURE.md` | docs, commit | Numbers inline |
+| 6.4 | Fit a `sentence_end` eraser for every layer (0–35) and every slot (116) | `artifacts/per_cell_maps_sentence_end.pt` | **done**, 4,176 maps |
+| 6.5 | Read map: held-out AUC of each cell's direction, layers by slots | array, PNG | **done**, Finding 26 |
+| 6.6 | Use map: effect on the readout of erasing one cell, one layer (row), one slot across layers (column) | arrays, PNGs | **done**, Finding 26; 40 prompts |
+| 6.7 | Nonlinear probe (ridge, MLP) on states after the `sentence_end` single-layer edits | `results/per_token_probe.json` | **done**, Finding 27 |
+| 6.8 | Write 6.4–6.7 into `FINDINGS_STRICT_ERASURE.md` | docs, commit | **done** |
 
 ---
 

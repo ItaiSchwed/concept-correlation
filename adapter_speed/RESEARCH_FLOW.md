@@ -223,6 +223,18 @@ stacking layers adds nothing measurable.
 (Findings 24–25). Open at this point: the edits are linear, and Findings 13–14 found an MLP still reads humor after the
 earlier walls; the same check for `sentence_end` is next, as are per-layer, per-slot maps for all 36 layers.
 
+## Act 11: where the concept flows, and what the edit leaves behind
+
+With `sentence_end` as the baseline we fit one eraser per layer and token slot (36 x 116) and made two maps. The read map
+(held-out AUC of each cell's own direction) is high almost everywhere in the template from L5 up. The use map (erase one cell,
+record the readout change) is not: only the readout token (L35-L20), the `<|im_end|>` token (peak 2.75 at L15) and the newline
+after `assistant` (1.48 at L19) matter, and single-cell effects sum to the whole-layer effect within 7% at every layer. Depth
+moves the used site from the readout token (late layers) to those template tokens (L15) and partly the sentence (L10).
+
+The probe check on the edited states repeats Finding 14: ridge AUC falls to 0.50-0.56 at the edited layer, an MLP stays at
+0.997-0.998, and linear readability returns at L35 after upstream edits (ridge 0.98-0.999) without changing the answer.
+Linear erasure switches the behavior off; it does not remove the information. Tables: `FINDINGS_STRICT_ERASURE.md` (26-27).
+
 ## Where we are
 
 - Strict layer erasure (a map at every token position): with the template keyed from the end, one layer in L35–L15 takes MCC from 0.84 to chance at 100% valid answers; L10 reaches 0.60 and L5 0.82. `sentence_end` indexing is the baseline (Findings 24–25, `FINDINGS_STRICT_ERASURE.md`).
@@ -242,6 +254,7 @@ earlier walls; the same check for `sentence_end` is next, as are per-layer, per-
 - The layer-by-layer test in the model, with controls: `erase_sweep.py`; the all-positions version:
   `erase_all_positions.py`; the two diagnostics of Act 6: `erase_recovery.py`
 - Running an edit inside the model: `fast_adapter.py`
+- Per-layer, per-slot maps, read/use heatmaps and single-sentence plots: `flow_cells.py`; probes on edited states: `layer_token_probe.py`
 - Strict per-position layer erasure, four indexing schemes, single and combined layers: `layer_token_eraser.py`; the
   last-token estimator check: `diag_last_token_estimator.py`; valid-response share under generation: `layer_token_validity.py`
 - Full list of findings and next steps: `FINDINGS.md`
