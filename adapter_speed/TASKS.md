@@ -25,6 +25,8 @@ task says it can overlap.
 
 ## Step 2: switch test (set the number to funny or not funny)
 
+**Done in strict form (2026-12-01): whole layer, every slot, calibrated 1%/99%, Finding 28 in `FINDINGS_STRICT_ERASURE.md`; rows below are the original plan.**
+
 | # | Task | Output | Done when |
 |---|---|---|---|
 | 2.1 | Build the generation-free readout: the model's score for "Humorous" minus "Not" at the first answer token | function in `erase_clean.py` or a new module | Agrees with the generated first word on at least 99% of test sentences for the raw model |

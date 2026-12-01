@@ -161,3 +161,45 @@ centers. Raw states: ridge 0.998-0.9998, MLP 0.997-0.999 at every site.
   using it for the answer token, so linear readability at the last layer does not imply use.
 
 Artifacts: `layer_token_probe.py`, `results/per_token_probe.json`.
+
+---
+
+## Finding 28: setting a whole layer to P(funny) = 99% or 1% switches the answer at L35-L20
+
+Step 2 (switch test), strict form: one layer at a time, every slot edited separately in the `sentence_end` manner,
+`x <- x + (z* - z) d` per slot, where `z* = (logit p - b) / a` from a per-cell 1-D logistic calibration (class-balanced,
+fit on 6,672 train projections of the unedited layer). `z* = 0` is plain erasure. Slots 0-70 (the identical prefix) carry no
+humor information, so they have no calibration and are left unedited here. Control: a random unit direction with the same
+centers, set to the same numeric `z*`. Test n = 953 (4.7% longest excluded); raw P(Humorous) = 0.92 on funny, 0.06 on plain.
+Calibrated targets at the readout slot, e.g. L35: plain mean -4.75, funny mean +9.93, `z*` at 1%/50%/99% = -8.73/+1.65/+12.02.
+
+| edited layer | set 1%: P(H) funny / plain | set 99%: P(H) funny / plain | follow-MCC (control) | valid answers at 1% / 99% |
+|---:|---:|---:|---:|---:|
+| 35 | 0.00 / 0.00 | 1.00 / 1.00 | 0.999 (-0.009) | 100% / 100% |
+| 30 | 0.00 / 0.00 | 1.00 / 1.00 | 1.000 (+0.002) | 100% / 100% |
+| 25 | 0.00 / 0.00 | 1.00 / 1.00 | 1.000 (+0.005) | 100% / 100% |
+| 20 | 0.00 / 0.00 | 1.00 / 1.00 | 0.999 (+0.024) | 100% / 100% |
+| 15 | 0.03 / 0.02 | 0.98 / 0.98 | 0.954 (+0.009) | 100% / 100% |
+| 10 | 0.65 / 0.06 | 0.94 / 0.68 | 0.527 (-0.006) | 100% / 100% |
+| 5 | 0.82 / 0.06 | 0.93 / 0.16 | 0.112 (+0.034) | 100% / 100% |
+
+Follow-MCC = MCC between the requested setting (1% -> 0, 99% -> 1) and the model's answer, pooled over all test prompts.
+Validity: greedy generation on a 400-prompt subsample, same parser as Finding 25; the random-direction control also stays 100% valid.
+
+- At L35-L20 the answer follows the setting for every prompt, funny or plain: the concept is a switch, not just an erase.
+  The random-direction control with the same numeric target does nothing (follow-MCC within 0.03 of 0), so the effect is the
+  humor direction, not the size of the edit.
+- L15 still follows (0.954). L10 is partial and asymmetric: turn-off leaves 65% of funny prompts "Humorous", turn-on flips only
+  68% of plain ones. L5 does not follow (0.112), matching its absence from the use map (Finding 26).
+- The generated answers stay valid in every condition, so the switch is not achieved by breaking the output.
+- Setting 50% is not neutral for the answer: at L35 it gives P(H) 0.15 funny / 0.32 plain (the calibration midpoint is not
+  the readout's decision boundary). Dose curve (P(Humorous) over the test set at 1/10/50/90/99%): L35 0.00/0.00/0.27/0.94/1.00,
+  L20 0.00/0.01/0.47/0.96/1.00, L15 0.02/0.19/0.53/0.85/0.98, L10 0.23/0.32/0.47/0.63/0.76, L5 0.29/0.31/0.33/0.36/0.39
+  (approximate: funny/plain mixed with weights 0.3/0.7).
+- Finding 17 (old shared-body erasers, targets at class means) found the switch rarely selective. With a map at every slot and
+  calibrated targets the switch is selective down to L15.
+
+Not established: only the first answer token is read for the dose curve; one concept, one model; the prefix is unedited by
+construction; the edits are large (targets beyond the class means at the late layers).
+
+Artifacts: `layer_token_switch.py`, `results/switch_calibration.npz`, `results/per_token_switch.json`, `results/per_token_switch_validity.json`.

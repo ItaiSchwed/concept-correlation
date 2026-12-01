@@ -210,9 +210,12 @@ class TokenPositionAdapter:
             entry = self.maps_by_layer[layer_index]
             center, direction, strength = (torch.as_tensor(entry[key], device=model.device)
                                            for key in ("center", "direction", "strength"))
+            # optional per-slot target for the humor coordinate; 0 = erase, otherwise "set the coordinate to target"
+            target = torch.as_tensor(entry.get("target", np.zeros(center.shape[0], dtype=np.float32)), device=model.device)
             last = center.shape[0] - 1
 
-            def hook(module, args, output, center=center, direction=direction, strength=strength, last=last):
+            def hook(module, args, output, center=center, direction=direction, strength=strength, target=target,
+                     last=last):
                 hidden = output[0] if isinstance(output, tuple) else output
                 if only_prefill and hidden.shape[1] == 1:
                     return None
@@ -223,7 +226,8 @@ class TokenPositionAdapter:
                     raise RuntimeError("prompt longer than fitted positions; it would be left unedited")
                 values = hidden.float()
                 unit = direction[index]
-                coef = ((values - center[index]) * unit).sum(-1, keepdim=True) * strength[index].unsqueeze(-1)
+                coord = ((values - center[index]) * unit).sum(-1, keepdim=True)
+                coef = (coord - target[index].unsqueeze(-1)) * strength[index].unsqueeze(-1)
                 edited = (values - coef * unit).to(hidden.dtype)
                 hidden = torch.where(self.mask.unsqueeze(-1), edited, hidden)
                 return (hidden,) + tuple(output[1:]) if isinstance(output, tuple) else hidden
@@ -237,7 +241,7 @@ class TokenPositionAdapter:
         self.handles.clear()
 
 
-def readout(model, tok, sentences, labels, maps, selected_layers, slotter, batch_size=32):
+def readout(model, tok, sentences, labels, maps, selected_layers, slotter, batch_size=32, return_scores=False):
     from switch_test import answer_token_ids
     token_ids = answer_token_ids(tok)
     adapter = TokenPositionAdapter(maps, selected_layers, slotter)
@@ -259,7 +263,7 @@ def readout(model, tok, sentences, labels, maps, selected_layers, slotter, batch
     score_array = np.asarray(scores)
     labels = np.asarray(labels, dtype=np.int64)
     predictions = (score_array > 0).astype(np.int64)
-    return {
+    result = {
         "n": int(len(labels)), "mcc": float(matthews_corrcoef(labels, predictions)),
         "accuracy": float(np.mean(labels == predictions)),
         "p_humorous_given_funny": float(np.mean(predictions[labels == 1])),
@@ -267,6 +271,7 @@ def readout(model, tok, sentences, labels, maps, selected_layers, slotter, batch
         "mean_score_funny": float(score_array[labels == 1].mean()),
         "mean_score_plain": float(score_array[labels == 0].mean()),
     }
+    return (result, score_array) if return_scores else result
 
 
 def run_all(model, tok, test, maps, slotter, out_path, metadata):

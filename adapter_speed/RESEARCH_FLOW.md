@@ -235,6 +235,14 @@ The probe check on the edited states repeats Finding 14: ridge AUC falls to 0.50
 0.997-0.998, and linear readability returns at L35 after upstream edits (ridge 0.98-0.999) without changing the answer.
 Linear erasure switches the behavior off; it does not remove the information. Tables: `FINDINGS_STRICT_ERASURE.md` (26-27).
 
+## Act 12: the switch, strictly
+
+Finding 17 set the erased coordinate to class means with the old shared-body erasers and found the answer rarely followed. Redone
+with a map at every slot and targets calibrated to P(funny) = 1% and 99% (per-cell logistic on train), setting one whole layer
+makes the answer follow the request for every test prompt at L35, L30, L25 and L20 (follow-MCC 0.999-1.000, random-direction control
+within 0.03 of 0, 100% valid generated answers), and still 0.954 at L15. L10 is partial and asymmetric (0.527) and L5 does not
+follow (0.112). Details: `FINDINGS_STRICT_ERASURE.md` (Finding 28).
+
 ## Where we are
 
 - Strict layer erasure (a map at every token position): with the template keyed from the end, one layer in L35–L15 takes MCC from 0.84 to chance at 100% valid answers; L10 reaches 0.60 and L5 0.82. `sentence_end` indexing is the baseline (Findings 24–25, `FINDINGS_STRICT_ERASURE.md`).
@@ -254,6 +262,7 @@ Linear erasure switches the behavior off; it does not remove the information. Ta
 - The layer-by-layer test in the model, with controls: `erase_sweep.py`; the all-positions version:
   `erase_all_positions.py`; the two diagnostics of Act 6: `erase_recovery.py`
 - Running an edit inside the model: `fast_adapter.py`
+- The strict switch test (calibrated 1%/99%): `layer_token_switch.py`
 - Per-layer, per-slot maps, read/use heatmaps and single-sentence plots: `flow_cells.py`; probes on edited states: `layer_token_probe.py`
 - Strict per-position layer erasure, four indexing schemes, single and combined layers: `layer_token_eraser.py`; the
   last-token estimator check: `diag_last_token_estimator.py`; valid-response share under generation: `layer_token_validity.py`
