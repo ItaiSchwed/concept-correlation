@@ -102,6 +102,8 @@ Baseline eraser: `sentence_end` indexing, one rank-one map per (layer, slot), pr
 | 6.5 | Read map: held-out AUC of each cell's direction, layers by slots | array, PNG | **done**, Finding 26 |
 | 6.6 | Use map: effect on the readout of erasing one cell, one layer (row), one slot across layers (column) | arrays, PNGs | **done**, Finding 26; 40 prompts |
 | 6.7 | Nonlinear probe (ridge, MLP) on states after the `sentence_end` single-layer edits | `results/per_token_probe.json` | **done**, Finding 27 |
+| 6.9 | Strict switch test: whole layer set to calibrated 1%/99% (every slot) | `layer_token_switch.py`, Finding 28 | **done**, Step 2 closed |
+| 6.10 | Multi-task humor dataset design (cards, 8 JSON tasks, gates) | `data/DESIGN_MULTITASK.md` | **design written, awaiting owner approval; nothing generated** |
 | 6.8 | Write 6.4–6.7 into `FINDINGS_STRICT_ERASURE.md` | docs, commit | **done** |
 
 ---
