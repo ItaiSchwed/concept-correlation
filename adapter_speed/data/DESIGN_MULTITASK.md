@@ -232,6 +232,37 @@ edits are rated unfunny, so keep the clearly funny and clearly unfunny ends of `
 diffs are derived from the edit, not hand-labeled spans, so spot-check a sample; most licenses are "not stated", so confirm that
 research use is acceptable before relying on them.
 
+## Inspection of the downloaded data (2026-12-02; real counts, `inspect_external.py`, output in `external_inspection.txt`)
+
+All nine sources downloaded (109 files, 0 failures). Shortcut audit = scenario-grouped five-fold AUC of a case-insensitive
+bag-of-words (1-2 grams) and of word count alone; gate for detect pools: bag-of-words at most 0.65.
+
+| source | what is in it | usable after filter | shortcut audit (bow / length) |
+|---|---|---|---|
+| Humicroedit | 23,343 edited headlines (train 9,652, funlines 8,248, dev 2,419, test 3,024), 14,028 unique originals; every row has exactly one `<word/>` marker | funny edits (meanGrade >= 1.6): 5,672; unfunny (<= 0.4): 4,743; 3,153 distinct replaced words among the funny ones; locate gold = the edit word | funny edits vs originals 0.740 / 0.511; funny vs unfunny edits 0.682 / 0.522 (both above the gate) |
+| Humicroedit pairs | 16,654 pairs (`label` 1: 7,481, 2: 7,387, tie 0: 1,786) | gap >= 0.5: 8,287 pairs; gap >= 1.0: 3,474 pairs | not applicable (same headline, only the edit differs) |
+| Unfun | curated pairs: train 3,882, val 186, test 375, prompting 76 (4,519); raw file: 11,830 rows with an unfunned headline | 4,519 pairs (Onion headline vs crowd-written serious version) | 0.596 / 0.565 (passes); **casing alone gives AUC 0.831** (81.8% of the unfunned headlines are mostly upper-case): normalize case on both sides |
+| SemEval-2017 Task 7 | test only (trial has 6 texts): heterographic 1,780 (1,271 puns, 509 not), homographic 2,250 (1,607 puns, 643 not) | location gold for 2,878 puns (a word id); interpretation gold for 2,396 (WordNet sense keys, e.g. `save%2:40:02::`) | not audited; no train split, so evaluation only |
+| Reddit jokes | 194,553 | score >= 10: 61,478; question-style title and body <= 25 words and score >= 10: 19,294 | no labels (prompts only) |
+| Short Jokes | 231,657 | no labels, no setup/punchline split | not used |
+| ColBERT | 200,000 (100,000 humor) | not usable for detect | **0.972 / 0.751** (20k sample, random split): source shortcut |
+| HaHackathon | 8,000 (4,932 humor); humor_rating median 2.28 among humor | not usable for detect | **0.923 / 0.528**: source shortcut |
+| New Yorker (text-only) | explanation 2,340 / 130 / 131 (`label` is a human-written explanation); ranking 4,788 / 507 / 513 (`label` is the letter of the best caption); matching 4,896 / 531 / 528; cartoon text in `image_description` | explanation: 2,601 explanations as free text | not applicable |
+
+Disk: the New Yorker download is 7.9 GB in 100 parquet files, mostly redundant variants (`_1`.._`4` folds and `_from_pixels`);
+only the base `explanation`, `ranking` and `matching` configs are needed.
+
+Changes to the sourcing plan:
+- **detect:** ColBERT and HaHackathon are dropped (bag-of-words alone gives 0.97 and 0.92). Humicroedit detect fails the 0.65 gate
+  (0.68-0.74: the replaced word itself is lexically informative), so it is used for compare, locate and transform and, for detect,
+  only with that caveat. Unfun after case normalization (4,519 pairs, 0.596) and our own cards (hard negatives) are the detect sources.
+- **compare:** Humicroedit pairs with gap >= 1.0 (3,474, clean gold) or >= 0.5 (8,287).
+- **locate:** Humicroedit (edit word) and SemEval-2017 (2,878 pun words, evaluation only).
+- **produce prompts:** 19,294 Reddit question-style setups (score >= 10).
+- **transform:** Humicroedit (both directions) and Unfun, with references.
+- **explain:** New Yorker explanations exist (2,601, free text, judge needed) and SemEval-2017 senses (2,396), but there is no
+  mechanism label anywhere, so mechanism, trigger and `none` for hard negatives still come from our cards.
+
 ## Decisions for the owner
 
 1. Are the 8 mechanisms and 5 formats the right spread?

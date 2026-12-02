@@ -1,0 +1,48 @@
+
+=== Humicroedit (SemEval-2020 Task 7)
+rows by split: {'train': 9652, 'train_funlines': 8248, 'test': 3024, 'dev': 2419} | rows without exactly one <word/> marker: 0
+meanGrade quantiles: {0.1: 0.2, 0.25: 0.6, 0.5: 1.0, 0.75: 1.4, 0.9: 1.8}
+clearly funny edits (meanGrade >= 1.6): 5672 (24.3%); clearly unfunny (<= 0.4): 4743; unique original headlines: 14028; unique replaced words in funny edits: 3153
+locate gold = edit word. Example: {'edited': 'Pentagon claims 2,000 % increase in Russian trolls after bowling strikes . What does that mean ?', 'edit': 'bowling', 'meanGrade': 1.6}
+  shortcut AUC (bow, length), grouped by headline - funny edits vs original headlines: n=19700 (0.74, 0.511)
+  shortcut AUC (bow, length), grouped by headline - funny vs unfunny edits: n=10415 (0.682, 0.522)
+compare pairs: 16654 | gap >= 0.5: 8287 | gap >= 1.0: 3474 | label values: {1: 7481, 2: 7387, 0: 1786}
+
+=== Unfun (paired TSV: unfunned id, unfunned, onion id, onion, url)
+{'human_unique_training': 3882, 'val_unique_pairs_no_leakage': 186, 'test_unique_pairs_no_leakage': 375, 'train_for_prompting': 76}
+unfunned headlines mostly upper-case: 81.8%; onion headlines title-case style example: 'Strange New Culture Forming On Other End Of Office'; unfunned: 'STRANGE NEW BIOCULTURE FORMING ON OTHER END OF OFFICE'
+  shortcut AUC (bow, length), grouped by pair; the bag-of-words is case-insensitive: n=7764 (0.596, 0.565)
+  casing alone (share of upper-case letters), AUC: 0.831 -> normalize the case of BOTH sides before any use
+raw file rows: 26541 | rows with an unfunned headline: 11830
+
+=== SemEval-2017 Task 7 puns (trial + test; no train split)
+  trial heterographic: texts=3 pun=2 not-pun=1 | location gold=2 | interpretation gold=2
+  trial homographic: texts=3 pun=2 not-pun=1 | location gold=2 | interpretation gold=2
+  test heterographic: texts=1780 pun=1271 not-pun=509 | location gold=1271 | interpretation gold=1098
+  test homographic: texts=2250 pun=1607 not-pun=643 | location gold=1607 | interpretation gold=1298
+  example: 'They hid from the gunman in a sauna where they could sweat it out .' | pun word id hom_1_12 -> 'sweat' | interpretation line: 'hom_2_9\tsave%2:40:02::\tsave%2:41:02::'
+
+=== Reddit jokes (taivop) and Short Jokes
+reddit rows=194553; score>=10: 61478; score>=100: 18757; title ends with '?': 74783; body <= 25 words: 145150; question-title and short body and score>=10: 19294
+short jokes rows: 231657 (no labels, no setup/punchline split)
+
+=== ColBERT and HaHackathon (single-source labels: audit the shortcuts)
+colbert rows: 200000 positives: 100000
+  shortcut AUC (bow, length), 20k sample: (0.972, 0.751)
+hahackathon rows: 8000 humor: 4932 | humor_rating quantiles (humor only): {0.1: 1.55, 0.5: 2.28, 0.9: 3.0}
+  shortcut AUC (bow, length): (0.923, 0.528)
+
+=== New Yorker Caption Contest (text columns only; the image column is never loaded)
+  explanation: columns=['contest_number', 'image_location', 'image_description', 'image_uncanny_description', 'entities', 'questions', 'caption_choices', 'from_description', 'label', 'n_tokens_label', 'instance_id']
+  explanation/train: rows=2340 | example label: 'The real man inside of the snowman is apparently the sort of person who will take a seasonal job as a seasonally-appropriate anthropomorphic sculpture, e.g., a '
+  explanation/validation: rows=130
+  explanation/test: rows=131
+  ranking: columns=['contest_number', 'image_location', 'image_description', 'image_uncanny_description', 'entities', 'questions', 'caption_choices', 'from_description', 'winner_source', 'label', 'n_tokens_label', 'instance_id']
+  ranking/train: rows=4788 | example label: 'B'
+  ranking/validation: rows=507
+  ranking/test: rows=513
+  matching: columns=['contest_number', 'image_location', 'image_description', 'image_uncanny_description', 'entities', 'questions', 'caption_choices', 'from_description', 'label', 'n_tokens_label', 'instance_id']
+  matching/train: rows=4896 | example label: 'C'
+  matching/validation: rows=531
+  matching/test: rows=528
+  (configs with _1.._4 and _from_pixels are folds/variants of the same data)
