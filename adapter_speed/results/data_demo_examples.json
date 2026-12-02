@@ -1,0 +1,82 @@
+{
+  "detect": {
+    "input": "Text: Why did the spreadsheet get promoted? Because its formulas were accurate and it met every deadline.",
+    "model_output": "{\"reasoning\": \"The text uses a play on words with'spreadsheet' and'spread its legs', but the humor comes from the pun on'spreadsheet' and'spread its legs', which is a common idiom for being promiscuous. However, the context here is about a spreadsheet being promoted for its accuracy and meeting deadlines, which is a more straightforward interpretation.\", \"answer\": \"humorous\"}",
+    "new_tokens": 86,
+    "checks": {
+      "json_ok": true,
+      "schema_ok": true,
+      "reasoning_words": 52,
+      "answer_ok": false
+    }
+  },
+  "compare": {
+    "input": "A: The spreadsheet got promoted to the team's main reporting tool because its formulas were reliable.\nB: Why did the spreadsheet get promoted? It had a talent for making formulas excel.",
+    "model_output": "{\"reasoning\": \"A provides a straightforward explanation, while B uses a playful metaphor.\", \"answer\": \"A\"}",
+    "new_tokens": 25,
+    "checks": {
+      "json_ok": true,
+      "schema_ok": true,
+      "reasoning_words": 11,
+      "answer_ok": false
+    }
+  },
+  "locate": {
+    "input": "Text: Why did the spreadsheet get promoted? It had a talent for making formulas excel.",
+    "model_output": "{\"reasoning\": \"The humor comes from the wordplay in 'excel' meaning both to perform well and to create spreadsheets.\", \"answer\": \"It had a talent for making formulas excel.\"}",
+    "new_tokens": 42,
+    "checks": {
+      "json_ok": true,
+      "schema_ok": true,
+      "reasoning_words": 17,
+      "substring_ok": true,
+      "answer_ok": true
+    }
+  },
+  "produce": {
+    "input": "Write a one-sentence punchline for this setup using wordplay: \"Why did the spreadsheet get promoted?\" 5-20 words. Do not use the words joke, funny or pun.",
+    "model_output": "{\"reasoning\": \"Spreadsheets can be'spread' out, and'spread' can also mean to increase in number.\", \"answer\": {\"text\": \"It was promoted to a larger spreadsheet.\"}}",
+    "new_tokens": 44,
+    "checks": {
+      "json_ok": true,
+      "schema_ok": true,
+      "reasoning_words": 12,
+      "text_present": true,
+      "no_banned_words": true,
+      "length_ok": true,
+      "not_a_copy": true,
+      "constraints_ok": true
+    }
+  },
+  "transform": {
+    "input": "Rewrite so it is plain and factual. Keep these facts: spreadsheet, promoted.\nText: Why did the spreadsheet get promoted? It had a talent for making formulas excel.",
+    "model_output": "{\"reasoning\": \"I removed the metaphorical twist and stated the factual reason directly.\", \"answer\": {\"text\": \"The spreadsheet was promoted because it had a talent for creating and managing complex formulas.\"}}",
+    "new_tokens": 43,
+    "checks": {
+      "json_ok": true,
+      "schema_ok": true,
+      "reasoning_words": 11,
+      "text_present": true,
+      "no_banned_words": true,
+      "entities_kept": true,
+      "length_ratio_ok": true,
+      "differs": true,
+      "constraints_ok": true
+    }
+  },
+  "explain": {
+    "input": "Text: Why did the spreadsheet get promoted? It had a talent for making formulas excel.",
+    "model_output": "{\"reasoning\": \"The joke relies on the double meaning of 'excel', which can mean to do well or to create spreadsheets. The phrase'make formulas excel' is a pun, playing on the two meanings of the word.\", \"answer\": {\"mechanism\": \"wordplay\", \"trigger\": \"excel\"}}",
+    "new_tokens": 67,
+    "checks": {
+      "json_ok": true,
+      "schema_ok": true,
+      "reasoning_words": 34,
+      "trigger_substring_ok": true,
+      "mechanism_ok": true,
+      "trigger_ok": true,
+      "explanation_long_enough": true,
+      "answer_ok": true
+    }
+  }
+}
