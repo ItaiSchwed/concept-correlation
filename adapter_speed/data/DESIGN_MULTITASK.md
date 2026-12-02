@@ -146,7 +146,7 @@ If a gate fails we revise and rerun the pilot; we do not scale.
 
 ## Volume and cost (planned)
 
-- Full run: 480 cards (8 mechanisms x 60) and about 6,200 task items (detect about 1,900, compare about 1,400, locate 480,
+- Full run (generated part): about 240 cards (8 mechanisms x about 30) if the external sources above are used; 480 cards and about 6,200 task items if everything is generated:  (detect about 1,900, compare about 1,400, locate 480,
   produce about 960, transform about 960, explain about 540). Items are built by scripts.
 - Annotator calls: about 3 per card (write card, write realizations and negatives, blind verification), about 1,500 calls.
   Judge calls happen later and scale with the experimental conditions (see cost control).
@@ -198,10 +198,45 @@ What the survey says about gaps (agent's summary, our reading):
   transform; SemEval-2017 Task 7 for locate and explain on puns. Raw joke corpora are probably in the model's pretraining data,
   which is a memorization risk for any task built on them.
 
+## Sourcing plan: take from outside what exists, generate the rest
+
+Rule of thumb: if a public dataset supplies the gold, use it; generate only what no public data provides. Fields below were
+confirmed by the web-retriever agent from the primary pages on 2026-12-02 (sample rows seen); our own download from the shell failed
+(corporate proxy answers HTTP 407), so nothing is downloaded or inspected by us yet.
+
+| dataset | download | fields | license as stated |
+|---|---|---|---|
+| Humicroedit | Rochester zip (CSV) | `id, original, edit, grades, meanGrade`; pairs: `original1, edit1, meanGrade1, original2, edit2, meanGrade2, label`; the replaced word is marked `<word/>` in `original` | not stated |
+| Unfun | GitHub (TSV; original SQL dump) | `headlines_original.title`, `headlines_unfunned.title` (crowd-written serious version), `ratings.rating`; processed TSV has unlabeled columns | not stated |
+| SemEval-2017 Task 7 | official tar.xz (XML); HF mirror is test only | HF: `id, label, type, text`; pun-word location and sense annotations are in the official XML (not yet inspected) | CC BY-NC |
+| Reddit jokes (taivop) | GitHub raw JSON | `title, body, id, score` | research use, no ownership claim, avoid commercial use |
+| ColBERT humor | HF CSV | `text, humor` | cc-by-2.0 |
+| HaHackathon | HF CSV | `id, text, is_humor, humor_rating, humor_controversy, offense_rating` | not stated |
+| New Yorker Caption Contest (Hessel) | HF parquet | `image_description, image_uncanny_description, caption_choices, label, from_description, ...`; text-only use is possible through the cartoon descriptions; which field holds the human explanation is not yet verified | annotations CC-BY-4.0 |
+| UR-FUNNY | Dropbox pickle only | `punchline_sentence`, `context_sentences`, `humor_label_sdk` | not stated; skipped (no direct URL) |
+
+| task | take from outside | generate ourselves |
+|---|---|---|
+| detect | Humicroedit (funny edit vs original), Unfun (Onion vs unfunned); ColBERT and HaHackathon for diversity after a bag-of-words shortcut audit (their negatives come from other sources) | hard-negative slice (literal completion, near-miss, recombined); formats other than headlines |
+| compare | Humicroedit pairs (`label`, ratings), Unfun funny vs unfunned | graded 2/1/0 and hard pairs across all 8 mechanisms |
+| locate | SemEval-2017 Task 7 (pun word); Humicroedit (the replaced word is the trigger) | non-pun mechanisms; punchline spans in Q&A, dialogue, micro-story |
+| produce | prompts only: Reddit jokes (title as setup), Humicroedit headlines; judged, so no gold needed | mechanism-conditioned prompts (templates, no LLM calls); judge anchors from our cards |
+| transform | Humicroedit (original vs edit, both directions), Unfun (funny to serious) with references | other formats, with a fact ledger |
+| explain | SemEval-2017 Task 7 (the two senses); possibly New Yorker explanations via descriptions | mechanism, trigger, explanation and `none` for hard negatives (no public mechanism taxonomy) |
+
+Consequences: cards are only for the gaps, so about 240 cards (about 30 per mechanism) instead of 480, about half the annotator
+cost; the six tasks and the `{"reasoning", "answer"}` wrapper are unchanged (the output format is ours, the data is borrowed);
+external data is also the out-of-distribution test. Caveats: Humicroedit and Unfun are news headlines (a narrow register); Onion
+headlines and Reddit jokes are probably in the model's pretraining data, so report them separately from fresh cards; many Humicroedit
+edits are rated unfunny, so keep the clearly funny and clearly unfunny ends of `meanGrade`; Humicroedit's trigger gold and Unfun
+diffs are derived from the edit, not hand-labeled spans, so spot-check a sample; most licenses are "not stated", so confirm that
+research use is acceptable before relying on them.
+
 ## Decisions for the owner
 
 1. Are the 8 mechanisms and 5 formats the right spread?
 2. Hold out `dark` and `satire` as the out-of-distribution mechanisms?
 3. Run the 48-card pilot first (about 150 annotator calls plus the judge sanity checks), then decide on the full run?
 4. Annotator and primary judge GPT-Luna, second judge Opus on a 20% subset?
-5. Add Humicroedit, Unfun and SemEval-2017 Task 7 as external evaluation sets (license check first)?
+5. Use the external sources as in the sourcing plan (as training and test data, not only as external evaluation)?
+6. Getting the files: my shell cannot download (proxy 407). Download Humicroedit, Unfun, SemEval-2017 Task 7 (and the small CSVs) yourself into `adapter_speed/data/external/`, or let the web-retriever agent try to save them there?

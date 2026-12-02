@@ -181,3 +181,4 @@ data/*
 !data/raw/
 # large fitted eraser maps
 adapter_speed/artifacts/*.pt
+adapter_speed/data/external/
