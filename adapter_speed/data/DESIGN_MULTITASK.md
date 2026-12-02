@@ -170,9 +170,38 @@ If a gate fails we revise and rerun the pilot; we do not scale.
 - Longer structured prompts change the token layout, so the `sentence_end` slot definition (prefix, sentence, template) must be
   re-derived per task format before any eraser is fit.
 
+## Related public datasets (survey by the web-retriever agent, 2026-12-02; sources not re-opened by us)
+
+Task numbers as in this design: 1 detect, 2 compare, 3 locate, 4 produce, 5 transform, 6 explain. Licenses are "unknown" wherever
+the opened page did not state one; check before any redistribution.
+
+| dataset | size | covers | matched same-facts pairs? | relevance to us |
+|---|---:|---|---|---|
+| Humicroedit / SemEval-2020 Task 7 (2019) | 15,095 edited headlines, 5 ratings each | 1, 2, 5 | **yes** (headline vs its edits) | closest to compare and transform; external test set |
+| Unfun (Horvitz et al., 2024) | ~11k Onion headlines with "unfunned" serious versions | 1, 5 | **yes** (same facts) | closest to our matched funny/plain pairs; external test set |
+| SemEval-2017 Task 7 puns | 4,031 rows in the HF test mirror (full total not verified) | 1, 3, 6 | no | pun word location and interpretation: external test for locate and explain |
+| SemEval-2017 Task 6 #HashtagWars | not verified | 2 | no | pairwise funnier |
+| HaHackathon / SemEval-2021 Task 7 | 10,000 texts, 20 annotators each | 1 | no | detect with graded ratings |
+| ColBERT humor detection (2020) | 200,000 (100k/100k) | 1 | no (statistics matched, not facts) | detect only; large |
+| UR-FUNNY (2019) | 16,514 segments | 1, 3 | no | multimodal, punchline sentences |
+| New Yorker Caption Contest (Hessel et al., 2023) | 704 cartoons, ~3.5M captions, 651 explanations | 2, 6 | no | matching, ranking, explanation (needs cartoons) |
+| OxfordTVG-HIC, PunchBench, HumorBench, StandUp4AI, Chumor | various | 1, 2, 3, 4, 6 | partial (PunchBench variants) | image, video or Chinese; not text-only English |
+| Short Jokes (231k), Reddit jokes (208k) | large | 4 (raw text) | no | no labels or references; likely in the model's pretraining data |
+
+What the survey says about gaps (agent's summary, our reading):
+- Detect and compare are well covered; transform exists only in Humicroedit and Unfun; locate exists mainly for puns and
+  punchline sentences, not general spans; explain is covered by image-caption sets and one Chinese set.
+- **No dataset we found offers all of:** several humor mechanisms with a fact ledger, matched funny/plain/near-miss versions of the
+  same facts, machine-checkable answers for six tasks over the same content, multi-token structured answers, recombination
+  negatives, and held-out mechanisms.
+- **Use public data as an external check, not a replacement:** Humicroedit and Unfun (same-facts pairs) for compare, detect and
+  transform; SemEval-2017 Task 7 for locate and explain on puns. Raw joke corpora are probably in the model's pretraining data,
+  which is a memorization risk for any task built on them.
+
 ## Decisions for the owner
 
 1. Are the 8 mechanisms and 5 formats the right spread?
 2. Hold out `dark` and `satire` as the out-of-distribution mechanisms?
 3. Run the 48-card pilot first (about 150 annotator calls plus the judge sanity checks), then decide on the full run?
 4. Annotator and primary judge GPT-Luna, second judge Opus on a 20% subset?
+5. Add Humicroedit, Unfun and SemEval-2017 Task 7 as external evaluation sets (license check first)?
