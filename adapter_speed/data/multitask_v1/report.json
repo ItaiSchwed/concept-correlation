@@ -1,0 +1,236 @@
+{
+ "detect": {
+  "n": 800,
+  "problems": [],
+  "n_problems": 0,
+  "duplicate_inputs": 0,
+  "source": {
+   "humicroedit": 200,
+   "unfun": 200,
+   "cards": 400
+  },
+  "template": {
+   "0": 132,
+   "1": 135,
+   "2": 135,
+   "3": 133,
+   "4": 133,
+   "5": 132
+  },
+  "split": {
+   "test": 120,
+   "train": 500,
+   "ood": 100,
+   "dev": 80
+  },
+  "gold": {},
+  "shortcuts": {
+   "all": {
+    "n": 800,
+    "humorous_share": 0.5,
+    "bow_auc": 0.628,
+    "length_auc": 0.504,
+    "case_auc": 0.515
+   },
+   "cards": {
+    "n": 400,
+    "humorous_share": 0.5,
+    "bow_auc": 0.694,
+    "length_auc": 0.51,
+    "case_auc": 0.514
+   },
+   "humicroedit": {
+    "n": 200,
+    "humorous_share": 0.5,
+    "bow_auc": 0.575,
+    "length_auc": 0.39,
+    "case_auc": 0.543
+   },
+   "unfun": {
+    "n": 200,
+    "humorous_share": 0.5,
+    "bow_auc": 0.512,
+    "length_auc": 0.516,
+    "case_auc": 0.5
+   }
+  }
+ },
+ "compare": {
+  "n": 800,
+  "problems": [],
+  "n_problems": 0,
+  "duplicate_inputs": 0,
+  "source": {
+   "cards": 250,
+   "humicroedit": 400,
+   "unfun": 150
+  },
+  "template": {
+   "0": 132,
+   "1": 134,
+   "2": 134,
+   "3": 134,
+   "4": 134,
+   "5": 132
+  },
+  "split": {
+   "ood": 63,
+   "test": 143,
+   "train": 523,
+   "dev": 71
+  },
+  "gold": {},
+  "a_share": 0.501,
+  "length_difference_auc": 0.552,
+  "difficulty": {
+   "hard": 78,
+   "easy": 477,
+   "medium": 245
+  }
+ },
+ "locate": {
+  "n": 800,
+  "problems": [],
+  "n_problems": 0,
+  "duplicate_inputs": 0,
+  "source": {
+   "semeval": 300,
+   "cards": 200,
+   "humicroedit": 300
+  },
+  "template": {
+   "0": 133,
+   "1": 134,
+   "2": 134,
+   "3": 133,
+   "4": 133,
+   "5": 133
+  },
+  "split": {
+   "train": 500,
+   "test": 166,
+   "dev": 75,
+   "ood": 59
+  },
+  "gold": {},
+  "span_in_text": 1.0,
+  "span_is_last_word": 0.295,
+  "span_words": {
+   "1": 605,
+   "3": 68,
+   "4": 32,
+   "2": 72,
+   "5": 20,
+   "6": 3
+  }
+ },
+ "produce": {
+  "n": 789,
+  "problems": [],
+  "n_problems": 0,
+  "duplicate_inputs": 0,
+  "source": {
+   "cards": 417,
+   "reddit": 372
+  },
+  "template": {
+   "0": 131,
+   "1": 132,
+   "2": 132,
+   "3": 132,
+   "4": 131,
+   "5": 131
+  },
+  "split": {
+   "ood": 121,
+   "dev": 69,
+   "train": 459,
+   "test": 140
+  },
+  "gold": {},
+  "mechanism": {
+   "dark": 73,
+   "self_deprecating": 58,
+   "wordplay": 284,
+   "incongruity": 103,
+   "observational": 95,
+   "irony": 73,
+   "satire": 82,
+   "deadpan": 21
+  },
+  "gold_words_median": 9
+ },
+ "transform": {
+  "n": 800,
+  "problems": [],
+  "n_problems": 0,
+  "duplicate_inputs": 0,
+  "source": {
+   "unfun": 250,
+   "cards": 250,
+   "humicroedit": 300
+  },
+  "template": {
+   "0": 132,
+   "1": 134,
+   "2": 134,
+   "3": 134,
+   "4": 134,
+   "5": 132
+  },
+  "split": {
+   "dev": 73,
+   "train": 528,
+   "ood": 65,
+   "test": 134
+  },
+  "gold": {},
+  "direction": {
+   "to_funny": 397,
+   "to_plain": 403
+  },
+  "reference_length_ratio_quartiles": [
+   0.91,
+   1.0,
+   1.04
+  ]
+ },
+ "explain": {
+  "n": 799,
+  "problems": [],
+  "n_problems": 0,
+  "duplicate_inputs": 0,
+  "source": {
+   "cards": 399,
+   "nycc": 250,
+   "semeval": 150
+  },
+  "template": {
+   "0": 132,
+   "1": 134,
+   "2": 134,
+   "3": 134,
+   "4": 133,
+   "5": 132
+  },
+  "split": {
+   "train": 467,
+   "test": 145,
+   "ood": 108,
+   "dev": 79
+  },
+  "gold": {},
+  "mechanism": {
+   "incongruity": 125,
+   "observational": 35,
+   "irony": 83,
+   "none": 79,
+   "self_deprecating": 46,
+   "wordplay": 274,
+   "satire": 67,
+   "deadpan": 29,
+   "dark": 61
+  },
+  "none_share": 0.099
+ }
+}

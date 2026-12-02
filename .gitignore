@@ -182,3 +182,7 @@ data/*
 # large fitted eraser maps
 adapter_speed/artifacts/*.pt
 adapter_speed/data/external/
+adapter_speed/data/build/*.log
+adapter_speed/data/build/gen/cards_gen_*.json
+adapter_speed/data/build/gen/cards_verify_*.json
+adapter_speed/data/build/gen/annot_*.json

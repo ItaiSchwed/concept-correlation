@@ -1,4 +1,9 @@
-# Multi-task humor dataset: design v2 (not yet generated)
+# Multi-task humor dataset: design v2
+
+**Status (2026-12-03): built. The dataset is `multitask_v1/` (4,788 points; see its README for the final design, counts, audit and calibration).
+Deviations from this design: the gold JSON is flat (no `answer` wrapper; `explain` has `mechanism`, `trigger`, `explanation`), prompts have 6
+templates per task, public data supplies most of the gold (Humicroedit, Unfun, SemEval-2017, Reddit, New Yorker) and Luna cards fill the gaps.
+The text below is the original plan.**
 
 **Status: design only. Nothing in this file has been generated or annotated.** Decision points for the owner are at the end.
 v2 replaces the eight tasks of v1 by six that differ in what the model does (the owner merged the rest), and adds an LLM judge.
