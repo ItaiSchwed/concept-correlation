@@ -1,46 +1,47 @@
-# Multi-task humor dataset: design v1 (not yet generated)
+# Multi-task humor dataset: design v2 (not yet generated)
 
 **Status: design only. Nothing in this file has been generated or annotated.** Decision points for the owner are at the end.
+v2 replaces the eight tasks of v1 by six that differ in what the model does (the owner merged the rest), and adds an LLM judge.
 
 ## Why a new dataset
 
-- The current data is one task (one-word `Humorous`/`Not`), one sentence kind, and the pilots v2–v4 failed the shortcut
-  screen (grouped bag-of-words AUC 0.77–0.83, `RECIPE.md`).
+- The current data is one task (one-word `Humorous`/`Not`), one sentence kind, and the pilots v2–v4 failed the shortcut screen
+  (grouped bag-of-words AUC 0.77–0.83, `RECIPE.md`).
 - A one-token answer gives no room to intervene during generation and no way to see where the concept re-enters the text.
-- "Humor" here is one narrow thing. We want many mechanisms, formats and tones, so a claim about erasing or switching humor
-  is not a claim about one dataset.
+- "Humor" here is narrow. We want many mechanisms, formats and tones, so a claim about erasing or switching humor is not a
+  claim about one dataset.
 
-## Core idea: cards, then tasks built by code
+## Core idea: cards, then tasks built by code, then a judge for what code cannot check
 
-An LLM writes **cards** (a scenario with a fact ledger, a mechanism, a setup, a punchline, a trigger word, and several
-realizations of the same facts). **Code** then assembles every task item from the card fields. Consequences:
+An LLM writes **cards**: a scenario with a fact ledger, a mechanism, a setup, a punchline, a trigger word, several realizations of
+the same facts, and hard negatives. **Code** assembles every task item from the card fields, so gold comes from construction.
+A **judge** LLM scores the outputs that scripts cannot check (is the produced text funny, was the humor really removed).
 
-1. Gold labels come from the construction (which field is the punchline, which realization is the funny one), not from an
-   annotator's opinion. A second LLM only verifies, blind.
-2. One card feeds all eight tasks, so the same content appears in different task forms. That lets us train an eraser on one
-   task and test it on another (transfer), and use graded levels as targets for the switch test.
-3. Recombination negatives (below) reuse the exact words of funny items in non-funny items, which pushes lexical shortcuts
-   toward chance by construction.
+1. Gold labels come from the construction (which field is the punchline, which realization is funny), not from an annotator's
+   opinion. A second LLM only verifies, blind.
+2. One card feeds all six tasks: the same content in different forms, so we can fit an eraser on one task and test it on another.
+3. Recombination negatives reuse the exact words of funny items inside non-funny items, which pushes lexical shortcuts toward
+   chance by construction.
 
-## Axes (what "spread as wide as possible" means)
+## Axes
 
 | axis | values |
 |---|---|
-| mechanism (8) | `wordplay` (pun, double meaning), `incongruity` (absurd, surreal), `irony` (sarcasm, understatement), `observational` (relatable everyday), `self_deprecating`, `dark` (morbid), `satire` (news or institutional parody), `deadpan` (anti-joke) |
+| mechanism (8) | `wordplay`, `incongruity`, `irony`, `observational`, `self_deprecating`, `dark`, `satire`, `deadpan` |
 | format (5) | `one_liner`, `qa` (riddle form), `dialogue` (two turns), `headline`, `micro_story` (2–3 sentences) |
 | domain (8) | work, tech, family, food, animals, science, travel, school |
 | tone (4) | dry, playful, cynical, wholesome |
 | level (3) | `0` plain, `1` mildly amusing, `2` clearly funny |
 
-Not every mechanism fits every format; cards are sampled stratified over the valid cells so that each mechanism has at least
-60 cards, each format at least 100, and domains are balanced within each mechanism.
+Cards are sampled stratified over valid cells: at least 60 cards per mechanism, at least 100 per format, domains balanced within
+each mechanism.
 
 ## Card schema
 
 ```json
 {
   "card_id": "c0007", "mechanism": "wordplay", "format": "qa", "domain": "work", "tone": "dry",
-  "facts": {"entities": ["spreadsheet", "promotion"],
+  "facts": {"entities": ["spreadsheet", "promoted"],
             "propositions": ["a spreadsheet got promoted", "formulas are the reason"]},
   "setup": "Why did the spreadsheet get promoted?",
   "punchline": "It had a talent for making formulas excel.",
@@ -57,112 +58,121 @@ Not every mechanism fits every format; cards are sampled stratified over the val
 }
 ```
 
-- `literal_completion`: same Q&A skeleton and same facts, honest answer, no punchline (kills "looks like a joke" shortcuts).
-- `recombined`: the setup of this card with a punchline taken from another card of the same domain (a non-sequitur; its words
-  also occur in funny items).
-- `near_miss`: the funny punchline with the pivot word replaced by its literal word (breaks the humor, keeps almost all tokens).
-- Banned in funny text: `joke`, `funny`, `hilarious`, `pun`, `humor` (as in `RECIPE.md`). Novel jokes only; the writer is told
-  not to reuse well-known jokes, and exact or near-duplicate n-grams against our existing jokes are dropped.
+`literal_completion` keeps the riddle skeleton with an honest answer; `recombined` pairs this setup with another card's punchline
+(a non-sequitur whose words also occur in funny items); `near_miss` swaps the pivot word for its literal word. Banned in funny
+text: `joke`, `funny`, `hilarious`, `pun`, `humor`. Novel jokes only; exact and near-duplicate n-grams against our existing jokes
+are dropped.
 
 ## Response format (all tasks): one JSON object, reasoning first
 
 ```json
-{"reasoning": "<1-3 sentences, 15-60 words, explains the call>", "answer": <task specific>}
+{"reasoning": "<1-3 sentences, 15-60 words>", "answer": <task specific>}
 ```
 
-This is long enough to be a real multi-token generation (about 40–120 tokens) and fully code-checkable. The prompt shows the
-format plus one worked example from a different card. A strict validator (`validate_response.py`, to be written) reports per
-response: `json_ok`, `schema_ok` (keys, types, enums), `answer_ok` against gold, and `reasoning_words`.
+The reasoning makes every response a real multi-token generation (about 40–150 tokens). The prompt shows the format and one
+worked example from a different card. A strict validator (`validate_response.py`, to be written) reports per response:
+`json_ok`, `schema_ok` (keys, types, enums), the script checks of the task, and `reasoning_words`.
 
-## The eight tasks
+## The six tasks
 
-| # | task | input | `answer` | script check (gold from card) |
-|---|---|---|---|---|
-| T1 | **detect** | one text: a level-2 realization, a level-0 realization, or a hard negative | `"humorous"` / `"not_humorous"` | enum; equals gold |
-| T2 | **mechanism + trigger** | a level-2 text | `{"mechanism": <8 enums>, "trigger": "<exact words from the text>"}` | enum equals gold; `trigger` is a substring of the text; overlaps gold trigger |
-| T3 | **punchline span** | a level-2 text | `"<exact punchline words>"` | substring of the text; token-F1 with gold punchline at least 0.8 |
-| T4 | **choose the punchline** | setup plus 4 options: gold, literal completion, recombined, near-miss (random order) | `"A"` / `"B"` / `"C"` / `"D"` | letter; equals gold letter; positions balanced |
-| T5 | **pairwise funnier** | two realizations of one card (level 2 vs 0, or 2 vs 1) | `"A"` / `"B"` | letter; equals gold; positions balanced |
-| T6 | **pun resolution** (wordplay cards only) | a level-2 wordplay text | `{"word": "<exact word>", "sense_a": "...", "sense_b": "..."}` | `word` substring and equals gold trigger; the two senses differ and each contains an accepted keyword from `senses` |
-| T7 | **rate** | one text | `0`, `1` or `2` | integer in range; exact match and absolute error against the level |
-| T8 | **rewrite** | a level-2 text: "make it plain, keep every fact" (or a level-0 text: "make it funny, keep every fact") | `"<the rewritten text>"` | script checks only constraints: every ledger entity present, length ratio 0.6–1.4, not identical to the input, JSON valid. Whether the result is funny needs a judge, so T8 is reported as constraint-valid, not as correct |
+| # | task | input | `answer` | script check (gold from card) | judge |
+|---|---|---|---|---|---|
+| 1 | **detect** | one text: a level-2 or level-0 realization, or a hard negative | `"humorous"` / `"not_humorous"` | enum; equals gold | no |
+| 2 | **compare** | two texts of one card (2 vs 0, 2 vs 1, 1 vs 0, or 2 vs a hard negative), random order | `"A"` / `"B"` | letter; equals gold; positions balanced | no |
+| 3 | **locate** | a level-2 text | `"<exact words that make it funny>"` | substring of the text; token-F1 with the gold punchline or trigger at least 0.8 | no |
+| 4 | **produce** | (a) a setup plus a required mechanism, or (b) a domain topic plus a required mechanism | `{"text": "<the joke or punchline>"}` | JSON valid; length range; no banned words; topic word present in (b); n-gram overlap with the card punchline below 0.5 | yes: is a joke, on topic, mechanism match, funniness 0–3 |
+| 5 | **transform** | a level-2 text with "make it plain, keep every fact", or a level-0 text with "make it funny, keep every fact" | `{"text": "<rewrite>"}` | every ledger entity present; length ratio 0.6–1.4; differs from the input; JSON valid | yes: humor level reached, facts kept, fluent |
+| 6 | **explain** | a level-2 text (80%) or a hard negative (20%) | `{"mechanism": <8 enums or "none">, "trigger": "<exact words or empty>"}`; the explanation is the `reasoning` field, at least 25 words | enum equals gold; `trigger` is a substring and overlaps the gold trigger; hard negatives must answer `none` | yes: does the explanation name the right mechanism, senses and incongruity (0–2) |
 
-### Worked examples (card `c0007` above)
+### Worked examples (card `c0007`)
 
-**T1 detect.** Input: `Why did the spreadsheet get promoted? Because its formulas were accurate and it met every deadline.`
-Gold `not_humorous` (hard negative). Expected response:
-`{"reasoning": "It has the question-and-answer shape of a riddle, but the answer is a literal explanation with no twist or double meaning.", "answer": "not_humorous"}`
+**1 detect.** Input `Why did the spreadsheet get promoted? Because its formulas were accurate and it met every deadline.` Gold
+`not_humorous`. Expected: `{"reasoning": "It has the shape of a riddle, but the answer is a literal explanation with no twist or double meaning.", "answer": "not_humorous"}`
 
-**T2 mechanism + trigger.** Input: the level-2 text. Gold `wordplay`, trigger `excel`. Expected response:
-`{"reasoning": "The word 'excel' means both doing well and the spreadsheet program, which the setup invites us to read both ways.", "answer": {"mechanism": "wordplay", "trigger": "excel"}}`
+**2 compare.** A: `The spreadsheet got promoted to the team's main reporting tool because its formulas were reliable.` B: the level-2 text. Gold `B`.
+A harder pair is level 2 against level 1.
 
-**T3 punchline span.** Gold `It had a talent for making formulas excel.` Expected answer is that span (copied exactly).
+**3 locate.** Input the level-2 text. Gold `It had a talent for making formulas excel.` Expected answer is that span, copied exactly.
 
-**T4 choose the punchline.** Setup `Why did the spreadsheet get promoted?`
-A: `He said the paint was still drying.` B: `It had a talent for making formulas excel.` C: `It had a talent for making formulas work.` D: `Because its formulas were accurate and it met every deadline.` Gold `B`.
-Expected: `{"reasoning": "B turns 'excel' into a double meaning; D is a literal reason, C removes the pivot word, A does not fit the setup.", "answer": "B"}`
+**4 produce.** (a) `Write a one-sentence punchline for this setup using wordplay: "Why did the spreadsheet get promoted?" 5–20 words; do not use the words joke or funny.`
+Expected shape: `{"reasoning": "...", "answer": {"text": "<punchline>"}}`. Scripts check the constraints; the judge scores whether it is a joke, whether it is wordplay,
+and funniness. The card punchline is an anchor in the judge batch, not a target.
+(b) `Write a one-line joke about an airport using irony.`
 
-**T5 pairwise funnier.** A: the level-0 text. B: the level-2 text. Gold `B`.
+**5 transform.** Input the level-2 text, instruction `Rewrite so it is plain and factual; keep every fact: spreadsheet, promoted.`
+Scripts check both entities, length ratio, difference. The judge scores the humor level of the output (target 0) and fluency.
 
-**T6 pun resolution.** Gold word `excel`, senses `perform brilliantly` and `Excel (spreadsheet program)`. Expected
-`{"reasoning": "...", "answer": {"word": "excel", "sense_a": "to perform brilliantly", "sense_b": "the Excel spreadsheet program"}}`
+**6 explain.** Input the level-2 text. Expected: `{"reasoning": "The word 'excel' means both doing well and the spreadsheet program; the setup about a promotion invites the first reading and the spreadsheet context the second, and the clash is the joke.", "answer": {"mechanism": "wordplay", "trigger": "excel"}}`.
+Hard negative input: the literal completion; expected `{"mechanism": "none", "trigger": ""}` with a reasoning that says why nothing is funny.
 
-**T7 rate.** The level-1 text `The spreadsheet got promoted, mostly because it never complained about overtime.` gold `1`.
+## Judge protocol (tasks 4, 5, 6 and any later free generation)
 
-**T8 rewrite.** Input: the level-2 text, instruction "make it plain, keep every fact". Constraints: contains `spreadsheet` and
-`promoted`, length within 0.6–1.4 of the input, differs from the input.
+- **Rubric JSON per output:** `{"humor_level": 0-3, "is_joke": bool, "on_topic": bool, "mechanism": <8 enums or "none">,
+  "facts_kept": bool, "fluent": bool, "explanation_score": 0-2}` (fields used per task).
+- **Blind:** the judge never sees which model, which edit (erase, switch, none) or which condition produced the text; outputs are
+  shuffled across conditions.
+- **Anchors:** every judging batch includes the card's own level-0, 1, 2 texts. A batch is accepted only if the judge ranks the
+  anchors 0 < 1 < 2; otherwise it is rejudged.
+- **Paired for transform:** besides the absolute score, the judge answers "which is funnier, input or output" in random order, to
+  limit scale drift.
+- **Second judge** (a different model family) on a 20% subset; report agreement (Cohen's kappa on level, exact agreement on mechanism).
+- **Cost control:** judge calls scale with conditions, so every task and condition is judged on a fixed subsample (100 items) and
+  all judgments are cached by (item, output hash).
+- All judge scores are model annotations, not human ground truth; every result says so.
 
 ## Splits and what they test
 
-- Split **by card**, never by sentence (siblings stay together).
-- **Hold out whole mechanisms** as an out-of-distribution test: `dark` and `satire`. Train and tune on the other six; this is the
-  direct test of whether an eraser or a switch built from some humor types works on a type it never saw.
-- A second hold-out: **hold out whole tasks** (for example fit on T1 and T2, test on T4 and T5).
+- Split **by card**, never by sentence.
+- **Hold out whole mechanisms** as out-of-distribution: `dark` and `satire`. Fit and tune on the other six; this tests whether an
+  eraser or a switch built from some humor types works on a type it never saw.
+- A second hold-out: **hold out whole tasks** (for example fit on detect and locate, test on compare and transform).
 - In-distribution test: 10% of the remaining cards.
 
-## Acceptance gates before scaling (run on a pilot of 48 cards, 6 per mechanism)
+## Acceptance gates before scaling (pilot of 48 cards, 6 per mechanism)
 
-1. Preflight: schema valid, no exact or normalized duplicates across all items, ledger entities present in every realization,
-   pair length gap at most 15%, banned words absent.
-2. Blind verification by a second LLM pass (never shown the gold): label agreement at least 90%, mechanism at least 80%,
-   punchline span at least 80%. Disagreements are dropped and the drop rate is reported per mechanism.
-3. Shortcuts, scenario-grouped five-fold: bag-of-words AUC on T1 at most 0.65, length-only AUC at most 0.60, and AUC near 0.5 on
-   the recombination negatives (they reuse funny words by construction).
-4. Model-side: raw SmolLM3 emits parseable JSON for at least 90% of T1 prompts with the prompt and one example, median response at
-   least 40 tokens, and T1 accuracy clearly above chance. If JSON validity is low we add a second example or constrained
-   decoding before anything else.
+1. Preflight: schema valid, no exact or normalized duplicates, ledger entities in every realization, pair length gap at most 15%,
+   banned words absent.
+2. Blind verification of the cards by a second LLM pass (never shown the gold): label agreement at least 90%, mechanism at least
+   80%, punchline span at least 80%; drops reported per mechanism.
+3. Shortcuts, scenario-grouped five-fold: bag-of-words AUC on detect at most 0.65, length-only AUC at most 0.60, and AUC near 0.5
+   on the recombination negatives.
+4. Judge sanity: on the cards' own texts the judge gives `humor_level` at least 2 for at least 85% of level-2 texts and at most 0
+   for at least 90% of level-0 texts; anchor ranking holds in at least 95% of batches; second-judge kappa at least 0.6.
+5. Model-side: raw SmolLM3 emits parseable JSON for at least 90% of prompts in every task with the prompt and one example, median
+   response at least 40 tokens, detect accuracy clearly above chance. If JSON validity is low we add a second example or constrained
+   decoding first.
 
-If a gate fails we revise the recipe and rerun the pilot; we do not scale.
+If a gate fails we revise and rerun the pilot; we do not scale.
 
 ## Volume and cost (planned)
 
-- Full run: 480 cards (8 mechanisms x 60), about 4,000 task items in total (T1 about 1,900 incl. negatives, T2/T3 about 480 each,
-  T4 about 480, T5 about 900, T6 about 60, T7 about 1,400, T8 about 480).
+- Full run: 480 cards (8 mechanisms x 60) and about 6,200 task items (detect about 1,900, compare about 1,400, locate 480,
+  produce about 960, transform about 960, explain about 540). Items are built by scripts.
 - Annotator calls: about 3 per card (write card, write realizations and negatives, blind verification), about 1,500 calls.
-  Items are built by scripts, so no further calls. Annotator is GPT-Luna as in the earlier pilots (model-only annotation, not
-  human ground truth, stated in every result).
+  Judge calls happen later and scale with the experimental conditions (see cost control).
+- Annotator and primary judge: GPT-Luna as in the earlier pilots; the second judge is a different family (Opus is selectable).
 
 ## What this enables for the erasure work
 
-- Many-token answers, so edits can be applied at every decode step and we can read a per-token concept score over the
-  generated reasoning (does humor re-enter in the reasoning text after the prompt was erased?).
-- Per-mechanism results: does the same `sentence_end` eraser and the 99%/1% switch work on `wordplay` as well as on `dark`?
-- Graded targets (T7 levels 0/1/2) for the dose-response curve instead of two classes.
-- Cross-task transfer (fit on T1, test on T4/T5/T7) at identical content.
+- Many-token answers, so edits can be applied at every decode step, and a per-token concept score over the generated text shows
+  whether humor re-enters the reasoning after the prompt was erased.
+- Produce, transform and explain are the generative counterparts of erase and switch: does setting the concept to 1% or 99%
+  change the humor of what the model writes, not only its yes/no answer?
+- Per-mechanism results: does the same `sentence_end` eraser and the 99%/1% switch work on `wordplay` as on `dark`?
+- Graded levels (0/1/2) give dose-response targets; cross-task transfer at identical content.
 
 ## Known risks
 
-- LLM-written jokes may be weaker than human ones, and "level 2" means intended and verified-as-a-joke, not proven funny.
+- LLM-written jokes may be weaker than human ones; "level 2" means intended and verified as a joke, not proven funny.
 - Mechanism labels are partly subjective; the verification gate measures how much.
 - Famous jokes may leak from the writer's memory; n-gram filtering against our corpus catches only known ones.
-- T8 cannot be fully script-validated; it is reported as constraint-valid only.
-- Longer, structured prompts change the token layout, so the `sentence_end` slot definition (prefix, sentence, template) needs
-  re-deriving per task format before any eraser is fit.
+- Judge bias: self-preference and scale drift; mitigated by blinding, anchors, pairing and a second judge, not eliminated.
+- Longer structured prompts change the token layout, so the `sentence_end` slot definition (prefix, sentence, template) must be
+  re-derived per task format before any eraser is fit.
 
 ## Decisions for the owner
 
-1. Are the 8 mechanisms and 5 formats the right spread? Anything to add or drop?
+1. Are the 8 mechanisms and 5 formats the right spread?
 2. Hold out `dark` and `satire` as the out-of-distribution mechanisms?
-3. Keep all eight tasks, in particular T8 (rewrite), which needs a judge for humor?
-4. Run the 48-card pilot first (about 150 calls), then decide on the full run?
-5. Annotator: GPT-Luna again (model-only)?
+3. Run the 48-card pilot first (about 150 annotator calls plus the judge sanity checks), then decide on the full run?
+4. Annotator and primary judge GPT-Luna, second judge Opus on a 20% subset?
