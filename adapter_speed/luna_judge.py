@@ -79,9 +79,10 @@ def load_replies(path):
     return out
 
 
-def pick_ids(per_task, replies, seed=11):
+def pick_ids(per_task, replies, seed=11, ids_file=None):
     """The fixed, source-stratified judging sample: created from the first replies file, reused by every later tag."""
-    ids = read_json(IDS_FILE) if IDS_FILE.exists() else {}
+    ids_file = ids_file or IDS_FILE
+    ids = read_json(ids_file) if ids_file.exists() else {}
     rng = random.Random(seed)
     for task in TASKS:
         if task in ids or task not in replies:
@@ -94,7 +95,7 @@ def pick_ids(per_task, replies, seed=11):
         chosen = [i for group in by_source.values() for i in rng.sample(sorted(group), round(per_task * len(group) / total))]
         rest = sorted(set(i for g in by_source.values() for i in g) - set(chosen))
         ids[task] = (chosen + rng.sample(rest, max(0, per_task - len(chosen))))[:per_task]
-    write_json(IDS_FILE, ids)
+    write_json(ids_file, ids)
     return ids
 
 
@@ -141,9 +142,9 @@ def ask_luna(task, chunk):
     return None
 
 
-def judge_replies(replies, tag, per_task=30):
+def judge_replies(replies, tag, per_task=30, ids_file=None):
     """Judge the fixed sample of `replies` ({task: {id: reply}}) under `tag`; returns {task: {id: {score, reason, key}}}."""
-    ids = pick_ids(per_task, replies)
+    ids = pick_ids(per_task, replies, ids_file=ids_file)
     STORE.mkdir(parents=True, exist_ok=True)
     path = STORE / f"{tag}.json"
     store = read_json(path) if path.exists() else {}
@@ -169,14 +170,14 @@ def judge_replies(replies, tag, per_task=30):
     return store
 
 
-def load_scores(tag):
+def load_scores(tag, ids_file=None):
     """{task: {id: score}} for the fixed sample (what a later analysis needs)."""
-    store, ids = read_json(STORE / f"{tag}.json"), read_json(IDS_FILE)
+    store, ids = read_json(STORE / f"{tag}.json"), read_json(ids_file or IDS_FILE)
     return {task: {i: store[task][i]["score"] for i in ids[task] if i in store.get(task, {})} for task in ids if task in store}
 
 
-def report(tags):
-    scores = {tag: load_scores(tag) for tag in tags}
+def report(tags, ids_file=None):
+    scores = {tag: load_scores(tag, ids_file) for tag in tags}
     ref = tags[0]
     head = f"{'task':10s} {'n':>3s}" + "".join(f" {t[:14]:>14s}" for t in tags) + ("   (paired change vs " + ref + ": better/worse items)" if len(tags) > 1 else "   #1/#0.5/#0")
     print(head)
@@ -204,11 +205,14 @@ if __name__ == "__main__":
     run.add_argument("--replies", required=True)
     run.add_argument("--tag", required=True)
     run.add_argument("--per-task", type=int, default=30)
+    run.add_argument("--ids", help="item-ids file (default results/luna_judge_ids.json)")
     rep = sub.add_parser("report")
     rep.add_argument("--tags", required=True, help="comma separated; the first is the reference")
+    rep.add_argument("--ids")
     args = parser.parse_args()
     if args.command == "judge":
-        judge_replies(load_replies(args.replies), args.tag, args.per_task)
-        report([args.tag])
+        ids_file = Path(args.ids) if args.ids else None
+        judge_replies(load_replies(args.replies), args.tag, args.per_task, ids_file)
+        report([args.tag], ids_file)
     else:
-        report(args.tags.split(","))
+        report(args.tags.split(","), Path(args.ids) if args.ids else None)

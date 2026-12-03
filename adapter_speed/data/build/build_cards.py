@@ -47,7 +47,9 @@ SETS = {"a": {"per_mechanism": 60, "formats": list(FORMATS), "prefix": "cards_ge
         "b": {"per_mechanism": 30, "formats": ["qa", "dialogue"], "prefix": "cards_gen_b_", "verify": "cards_verify_b_", "id": "d", "out": "cards_v3_b.json", "seed": 17},
         # set c: the produce task is wordplay-heavy (Reddit question jokes are puns), so add qa/dialogue cards for the other mechanisms
         "c": {"per_mechanism": 36, "formats": ["qa", "dialogue"], "prefix": "cards_gen_c_", "verify": "cards_verify_c_", "id": "e", "out": "cards_v3_c.json", "seed": 27,
-              "mechanisms": [m for m in MECHANISMS if m != "wordplay"]}}
+              "mechanisms": [m for m in MECHANISMS if m != "wordplay"]},
+        # set d: FIT-ONLY cards for the eraser fit pool (step 7); deliberately not read by assemble.py, so the benchmark stays unchanged
+        "d": {"per_mechanism": 60, "formats": list(FORMATS), "prefix": "cards_gen_d_", "verify": "cards_verify_d_", "id": "f", "out": "cards_fit_d.json", "seed": 37}}
 BANNED = re.compile(r"\b(joke|jokes|funny|hilarious|pun|humor|humour|comedy|laugh\w*)\b", re.I)
 KINDS = ["level2", "level1", "level0", "literal_completion", "near_miss", "recombined"]
 
