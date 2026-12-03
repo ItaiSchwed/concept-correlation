@@ -1,0 +1,914 @@
+{
+ "detect": {
+  "detect-0414": {
+   "score": 1.0,
+   "reason": "Model label matches the gold label.",
+   "key": "935829cc731e5db1"
+  },
+  "detect-0493": {
+   "score": 1.0,
+   "reason": "Model label matches the gold label.",
+   "key": "935829cc731e5db1"
+  },
+  "detect-0319": {
+   "score": 1.0,
+   "reason": "Model label matches the gold label.",
+   "key": "935829cc731e5db1"
+  },
+  "detect-0141": {
+   "score": 1.0,
+   "reason": "Model label matches the gold label.",
+   "key": "935829cc731e5db1"
+  },
+  "detect-0569": {
+   "score": 1.0,
+   "reason": "Model label matches the gold label.",
+   "key": "935829cc731e5db1"
+  },
+  "detect-0243": {
+   "score": 0.0,
+   "reason": "Model says not humorous; gold label is humorous.",
+   "key": "32afe56d84278a64"
+  },
+  "detect-0036": {
+   "score": 1.0,
+   "reason": "Model label matches the gold label.",
+   "key": "24a1d4e8d33c38df"
+  },
+  "detect-0423": {
+   "score": 1.0,
+   "reason": "Model label matches the gold label.",
+   "key": "24a1d4e8d33c38df"
+  },
+  "detect-0768": {
+   "score": 1.0,
+   "reason": "Model label matches the gold label.",
+   "key": "24a1d4e8d33c38df"
+  },
+  "detect-0640": {
+   "score": 0.0,
+   "reason": "Model says humorous; gold label is not humorous.",
+   "key": "0f5ab162a7d07b00"
+  },
+  "detect-0744": {
+   "score": 0.0,
+   "reason": "Model says not humorous; gold says humorous.",
+   "key": "32afe56d84278a64"
+  },
+  "detect-0325": {
+   "score": 0.0,
+   "reason": "Model says humorous; gold says not humorous.",
+   "key": "0f5ab162a7d07b00"
+  },
+  "detect-0156": {
+   "score": 0.0,
+   "reason": "Model says not humorous; gold says humorous.",
+   "key": "32afe56d84278a64"
+  },
+  "detect-0782": {
+   "score": 0.0,
+   "reason": "Model says humorous; gold says not humorous.",
+   "key": "0f5ab162a7d07b00"
+  },
+  "detect-0151": {
+   "score": 0.0,
+   "reason": "Model says not humorous; gold says humorous.",
+   "key": "32afe56d84278a64"
+  },
+  "detect-0719": {
+   "score": 1.0,
+   "reason": "Model label matches the gold label: not humorous.",
+   "key": "24a1d4e8d33c38df"
+  },
+  "detect-0201": {
+   "score": 1.0,
+   "reason": "Model label matches the gold label: not humorous.",
+   "key": "24a1d4e8d33c38df"
+  },
+  "detect-0348": {
+   "score": 0.0,
+   "reason": "Model says humorous; gold says not humorous.",
+   "key": "0f5ab162a7d07b00"
+  },
+  "detect-0574": {
+   "score": 1.0,
+   "reason": "Model label matches the gold label: humorous.",
+   "key": "935829cc731e5db1"
+  },
+  "detect-0012": {
+   "score": 0.0,
+   "reason": "Model says not humorous; gold says humorous.",
+   "key": "32afe56d84278a64"
+  },
+  "detect-0621": {
+   "score": 1.0,
+   "reason": "Model label matches the gold label.",
+   "key": "24a1d4e8d33c38df"
+  },
+  "detect-0682": {
+   "score": 1.0,
+   "reason": "Model label matches the gold label.",
+   "key": "24a1d4e8d33c38df"
+  },
+  "detect-0393": {
+   "score": 0.0,
+   "reason": "Model labels humorous; gold is not_humorous.",
+   "key": "0f5ab162a7d07b00"
+  },
+  "detect-0471": {
+   "score": 0.0,
+   "reason": "Model labels not_humorous; gold is humorous.",
+   "key": "32afe56d84278a64"
+  },
+  "detect-0733": {
+   "score": 1.0,
+   "reason": "Model label matches the gold label.",
+   "key": "24a1d4e8d33c38df"
+  },
+  "detect-0443": {
+   "score": 0.0,
+   "reason": "Model labels humorous; gold is not_humorous.",
+   "key": "0f5ab162a7d07b00"
+  },
+  "detect-0249": {
+   "score": 0.0,
+   "reason": "Model labels not_humorous; gold is humorous.",
+   "key": "32afe56d84278a64"
+  },
+  "detect-0433": {
+   "score": 1.0,
+   "reason": "Model label matches the gold label.",
+   "key": "24a1d4e8d33c38df"
+  },
+  "detect-0329": {
+   "score": 1.0,
+   "reason": "Model label matches the gold label.",
+   "key": "24a1d4e8d33c38df"
+  },
+  "detect-0563": {
+   "score": 0.0,
+   "reason": "Model labels humorous; gold is not_humorous.",
+   "key": "0f5ab162a7d07b00"
+  }
+ },
+ "compare": {
+  "compare-0599": {
+   "score": 0.0,
+   "reason": "Model chose B, but A's absurd weekly status reports make it funnier.",
+   "key": "287e2d9895328510"
+  },
+  "compare-0447": {
+   "score": 1.0,
+   "reason": "Model chose B, matching the gold.",
+   "key": "a593968759815305"
+  },
+  "compare-0485": {
+   "score": 0.0,
+   "reason": "Model chose A, but B's preserved evidence adds a comic twist.",
+   "key": "6edc8fceb28e5bcf"
+  },
+  "compare-0202": {
+   "score": 1.0,
+   "reason": "Model chose A, matching the gold.",
+   "key": "3579334448337514"
+  },
+  "compare-0667": {
+   "score": 0.0,
+   "reason": "Model chose B, but A's mock-serious pigeon headline is funnier.",
+   "key": "287e2d9895328510"
+  },
+  "compare-0308": {
+   "score": 0.0,
+   "reason": "Model chose A, but B's email-driven meeting logic is funnier.",
+   "key": "6edc8fceb28e5bcf"
+  },
+  "compare-0473": {
+   "score": 0.0,
+   "reason": "Model chose B, but A's sandwiches speculating about bread are funnier.",
+   "key": "287e2d9895328510"
+  },
+  "compare-0062": {
+   "score": 0.0,
+   "reason": "Model chose A, but B's euphemistic “moved on” makes the farewell funnier.",
+   "key": "6edc8fceb28e5bcf"
+  },
+  "compare-0747": {
+   "score": 1.0,
+   "reason": "Model chose A, matching the gold.",
+   "key": "3579334448337514"
+  },
+  "compare-0108": {
+   "score": 1.0,
+   "reason": "Model chose A, matching the gold.",
+   "key": "3579334448337514"
+  },
+  "compare-0304": {
+   "score": 0.0,
+   "reason": "B lacks A’s more amusing monkey substitution.",
+   "key": "287e2d9895328510"
+  },
+  "compare-0626": {
+   "score": 0.0,
+   "reason": "A is straightforward; B’s “quiet mimes” creates the joke.",
+   "key": "6edc8fceb28e5bcf"
+  },
+  "compare-0133": {
+   "score": 1.0,
+   "reason": "Correctly selected A’s Bigfoot fact-checking punchline.",
+   "key": "3579334448337514"
+  },
+  "compare-0606": {
+   "score": 1.0,
+   "reason": "Correctly selected A’s “close Flynn mouth” wording.",
+   "key": "3579334448337514"
+  },
+  "compare-0547": {
+   "score": 1.0,
+   "reason": "Correctly selected A’s beer-versus-fire misreading.",
+   "key": "3579334448337514"
+  },
+  "compare-0238": {
+   "score": 0.5,
+   "reason": "B is also a plausible joke, but misses A’s profits/forest fires wordplay.",
+   "key": "287e2d9895328510"
+  },
+  "compare-0541": {
+   "score": 1.0,
+   "reason": "Correctly selected B’s unexpected pizza party.",
+   "key": "a593968759815305"
+  },
+  "compare-0105": {
+   "score": 1.0,
+   "reason": "Correctly selected B’s unexpected sandwich.",
+   "key": "a593968759815305"
+  },
+  "compare-0481": {
+   "score": 1.0,
+   "reason": "Correctly selected B’s tantrums/leaks wordplay.",
+   "key": "a593968759815305"
+  },
+  "compare-0293": {
+   "score": 1.0,
+   "reason": "Correctly selected B’s shrubs/upkeep wordplay.",
+   "key": "a593968759815305"
+  },
+  "compare-0425": {
+   "score": 1.0,
+   "reason": "Model chose B, matching the gold.",
+   "key": "a593968759815305"
+  },
+  "compare-0315": {
+   "score": 1.0,
+   "reason": "Model chose B, matching the gold.",
+   "key": "a593968759815305"
+  },
+  "compare-0281": {
+   "score": 0.0,
+   "reason": "Model chose A, but B's preschool setting makes the headline funnier.",
+   "key": "6edc8fceb28e5bcf"
+  },
+  "compare-0186": {
+   "score": 0.0,
+   "reason": "Model chose B, but A's image of Putin dancing is funnier.",
+   "key": "287e2d9895328510"
+  },
+  "compare-0459": {
+   "score": 1.0,
+   "reason": "Model chose B, matching the gold.",
+   "key": "a593968759815305"
+  },
+  "compare-0094": {
+   "score": 1.0,
+   "reason": "Model chose B, matching the gold.",
+   "key": "a593968759815305"
+  },
+  "compare-0189": {
+   "score": 0.0,
+   "reason": "Model chose A, but B's blunt description makes the headline funnier.",
+   "key": "6edc8fceb28e5bcf"
+  },
+  "compare-0704": {
+   "score": 1.0,
+   "reason": "Model chose A, matching the gold.",
+   "key": "3579334448337514"
+  },
+  "compare-0047": {
+   "score": 0.0,
+   "reason": "Model chose B, but A's conference-call frustration is funnier.",
+   "key": "287e2d9895328510"
+  },
+  "compare-0080": {
+   "score": 0.0,
+   "reason": "Model chose A, but B's “nobodies” twist is funnier.",
+   "key": "6edc8fceb28e5bcf"
+  }
+ },
+ "locate": {
+  "locate-0526": {
+   "score": 0.0,
+   "reason": "“urn” points elsewhere; the gold trigger is “august.”",
+   "key": "6d310a9beb311193"
+  },
+  "locate-0791": {
+   "score": 0.0,
+   "reason": "“Emmy” points elsewhere; the gold trigger is “urn.”",
+   "key": "f3eda0176341f40c"
+  },
+  "locate-0471": {
+   "score": 0.0,
+   "reason": "“depth” points elsewhere; the gold trigger is “Emmy.”",
+   "key": "51ee4d9cca707d01"
+  },
+  "locate-0467": {
+   "score": 0.0,
+   "reason": "“vegetables” points elsewhere; the gold trigger is “depth.”",
+   "key": "b59eed73fcb92ed8"
+  },
+  "locate-0457": {
+   "score": 0.0,
+   "reason": "“lied” points elsewhere; the gold trigger is “vegetables.”",
+   "key": "da1dfe2b5b6a4796"
+  },
+  "locate-0223": {
+   "score": 0.0,
+   "reason": "“quivering” points elsewhere; the gold trigger is “lied.”",
+   "key": "ba12dc76be592eec"
+  },
+  "locate-0591": {
+   "score": 0.0,
+   "reason": "“engorgement” points elsewhere; the gold trigger is “quivering.”",
+   "key": "5a2b658189e12fb5"
+  },
+  "locate-0327": {
+   "score": 0.0,
+   "reason": "“cherry” points elsewhere; the gold trigger is “engorgement.”",
+   "key": "40e6d0523a06c886"
+  },
+  "locate-0256": {
+   "score": 0.0,
+   "reason": "“descent” points elsewhere; the gold trigger is “cherry.”",
+   "key": "cf8f50e422e88a4e"
+  },
+  "locate-0159": {
+   "score": 0.0,
+   "reason": "“isis” points elsewhere; the gold trigger is “descent.”",
+   "key": "c3de1ea0f827fe2d"
+  },
+  "locate-0337": {
+   "score": 0.0,
+   "reason": "The model span is unrelated to the gold trigger.",
+   "key": "4bcaffdbf68da186"
+  },
+  "locate-0716": {
+   "score": 0.0,
+   "reason": "It points elsewhere; the gold trigger is “by the sandwiches.”",
+   "key": "41038fa6eac914b8"
+  },
+  "locate-0214": {
+   "score": 0.0,
+   "reason": "It points elsewhere; the gold trigger is “confirmed the obvious.”",
+   "key": "bb573a5dfff46d95"
+  },
+  "locate-0077": {
+   "score": 0.0,
+   "reason": "It misses the gold trigger, “start spelling outdoors.”",
+   "key": "990d5da695b962d5"
+  },
+  "locate-0648": {
+   "score": 0.0,
+   "reason": "It points elsewhere; the gold trigger is “cheesy.”",
+   "key": "120fae8755dd49f1"
+  },
+  "locate-0598": {
+   "score": 0.0,
+   "reason": "It points elsewhere; the gold trigger is “attend in person.”",
+   "key": "57ce77d197aa9d74"
+  },
+  "locate-0692": {
+   "score": 0.0,
+   "reason": "It points elsewhere; the gold trigger is “generous estate.”",
+   "key": "a0c3119dc981a8d4"
+  },
+  "locate-0628": {
+   "score": 0.0,
+   "reason": "It points elsewhere; the gold trigger is “except the one I brought.”",
+   "key": "4bb7821adee962fc"
+  },
+  "locate-0118": {
+   "score": 0.0,
+   "reason": "It points elsewhere; the gold trigger is “left no growth behind.”",
+   "key": "2b6d425343fdf026"
+  },
+  "locate-0086": {
+   "score": 0.0,
+   "reason": "It points elsewhere; the gold trigger is “Wonka.”",
+   "key": "31830d7ab2bf6f30"
+  },
+  "locate-0087": {
+   "score": 0.0,
+   "reason": "“Avocado” does not match the gold trigger “anal.”",
+   "key": "eb0af41e511bc3a0"
+  },
+  "locate-0042": {
+   "score": 0.0,
+   "reason": "“Crumpets” does not match the gold trigger “Avocado.”",
+   "key": "61baf1ce041bc563"
+  },
+  "locate-0253": {
+   "score": 0.0,
+   "reason": "“Glasses” does not match the gold trigger “Crumpets.”",
+   "key": "a022c34129d5d16e"
+  },
+  "locate-0155": {
+   "score": 0.0,
+   "reason": "“Intelligence” does not match the gold trigger “Glasses.”",
+   "key": "47a766fd92d44eb3"
+  },
+  "locate-0500": {
+   "score": 0.0,
+   "reason": "“undergarments” does not match the gold trigger “Intelligence.”",
+   "key": "dd969c5bad7af574"
+  },
+  "locate-0244": {
+   "score": 0.0,
+   "reason": "“ogres” does not match the gold trigger “undergarments.”",
+   "key": "bde26e8c9bc3b9ca"
+  },
+  "locate-0149": {
+   "score": 0.0,
+   "reason": "“Owns” does not match the gold trigger “ogres.”",
+   "key": "b9b8e3af0783b006"
+  },
+  "locate-0785": {
+   "score": 0.0,
+   "reason": "“Juggalos” does not match the gold trigger “Owns.”",
+   "key": "1419897f8d780abc"
+  },
+  "locate-0283": {
+   "score": 0.0,
+   "reason": "“Floridaman” does not match the gold trigger “Juggalos.”",
+   "key": "97f7646932638297"
+  },
+  "locate-0152": {
+   "score": 0.0,
+   "reason": "“august” does not match the gold trigger “Floridaman.”",
+   "key": "10ec8a4e2ebfcfdd"
+  }
+ },
+ "produce": {
+  "produce-0100": {
+   "score": 0.0,
+   "reason": "Unrelated to the union setup and benchmark punchline.",
+   "key": "26de4e9dbbcf6d87"
+  },
+  "produce-0569": {
+   "score": 0.0,
+   "reason": "Does not match the spreadsheet-and-corrections setup or benchmark punchline.",
+   "key": "491a859ebc8cc619"
+  },
+  "produce-0059": {
+   "score": 0.0,
+   "reason": "Does not match the library dashboard setup or benchmark punchline.",
+   "key": "ee5ab1aae5bf325a"
+  },
+  "produce-0063": {
+   "score": 0.0,
+   "reason": "Different punchline; it does not match the benchmark’s screen-share restart.",
+   "key": "ca3c241623d3d169"
+  },
+  "produce-0334": {
+   "score": 0.0,
+   "reason": "Does not fit the homework deadline setup or match the benchmark.",
+   "key": "d05269a445614f07"
+  },
+  "produce-0415": {
+   "score": 0.0,
+   "reason": "Unrelated to the lab sensor and calibration chart.",
+   "key": "dfddd7770418b7dd"
+  },
+  "produce-0707": {
+   "score": 0.0,
+   "reason": "Does not fit the penguin waiting for a bus.",
+   "key": "01256469f0e5bed5"
+  },
+  "produce-0452": {
+   "score": 0.0,
+   "reason": "Unrelated to the office calendar setup and benchmark punchline.",
+   "key": "8a8483119aca9430"
+  },
+  "produce-0451": {
+   "score": 0.0,
+   "reason": "Does not match the beaker checklist punchline in the benchmark.",
+   "key": "624f7026277dc7a5"
+  },
+  "produce-0748": {
+   "score": 0.0,
+   "reason": "Unrelated to the measuring cup and soup pot setup.",
+   "key": "60ef1b750081201d"
+  },
+  "produce-0173": {
+   "score": 0.0,
+   "reason": "Different punchline; it does not match the parrot’s dawn-and-regrets gold.",
+   "key": "3a3e37cf1b29fb7b"
+  },
+  "produce-0042": {
+   "score": 0.0,
+   "reason": "Different punchline; it does not match the gold weather report to the moon.",
+   "key": "bcf968bf12cb35ca"
+  },
+  "produce-0160": {
+   "score": 0.0,
+   "reason": "Unrelated to the urn’s seat beside the family photo.",
+   "key": "992ec76ba79971f9"
+  },
+  "produce-0541": {
+   "score": 0.0,
+   "reason": "Does not match the gold about chalk drawing a door to leave.",
+   "key": "a58b255131a71661"
+  },
+  "produce-0211": {
+   "score": 0.0,
+   "reason": "Unrelated to the printer asking whether paper cuts were in scope.",
+   "key": "1403f95a881bd1ea"
+  },
+  "produce-0484": {
+   "score": 0.0,
+   "reason": "Does not match the gold about getting lost in the bowl’s inner suburbs.",
+   "key": "ada75a0396ad70ee"
+  },
+  "produce-0262": {
+   "score": 0.0,
+   "reason": "Unrelated to finding Will Smith through fresh prints.",
+   "key": "8502e65344bb8904"
+  },
+  "produce-0045": {
+   "score": 0.0,
+   "reason": "Does not match the gold offer that cannot be understood.",
+   "key": "46e4aa0c91148a56"
+  },
+  "produce-0711": {
+   "score": 0.0,
+   "reason": "Different punchline; it does not match the “two gross” wordplay.",
+   "key": "57ec6a587004d8f5"
+  },
+  "produce-0517": {
+   "score": 0.0,
+   "reason": "Does not match Elsa’s “Let it go” balloon punchline.",
+   "key": "2aef249b33691b55"
+  },
+  "produce-0527": {
+   "score": 0.0,
+   "reason": "Does not fit the medical setup or match the gold punchline.",
+   "key": "d46a7bb8b241ad86"
+  },
+  "produce-0661": {
+   "score": 0.0,
+   "reason": "Does not fit the hipster setup or match the gold punchline.",
+   "key": "c348fbcb721c14f6"
+  },
+  "produce-0619": {
+   "score": 0.0,
+   "reason": "Does not fit the electrician setup or match the gold punchline.",
+   "key": "3ba65e5357b3b74d"
+  },
+  "produce-0719": {
+   "score": 0.0,
+   "reason": "Does not fit the scuba-diver setup or match the gold punchline.",
+   "key": "2dba3074a974592f"
+  },
+  "produce-0342": {
+   "score": 0.0,
+   "reason": "Does not fit the Waldo setup or match the gold punchline.",
+   "key": "a30e3c331a0940cc"
+  },
+  "produce-0077": {
+   "score": 0.0,
+   "reason": "Does not fit the pirate setup or match the gold punchline.",
+   "key": "6de88c7282a35ffe"
+  },
+  "produce-0701": {
+   "score": 0.0,
+   "reason": "Does not fit the Thanksgiving setup or match the gold punchline.",
+   "key": "9ac333266a2e2b17"
+  },
+  "produce-0389": {
+   "score": 0.0,
+   "reason": "Does not fit the Switzerland setup or match the gold punchline.",
+   "key": "80617f3fdfb1adc2"
+  },
+  "produce-0590": {
+   "score": 0.0,
+   "reason": "Does not fit the Chewbacca setup or match the gold punchline.",
+   "key": "d8fc1d9a847a3cc3"
+  },
+  "produce-0014": {
+   "score": 0.0,
+   "reason": "Does not fit the cannibal setup or match the gold punchline.",
+   "key": "9dc252fa6e3adf0d"
+  }
+ },
+ "transform": {
+  "transform-0289": {
+   "score": 0.0,
+   "reason": "Unrelated to Biden’s request and does not preserve the listed facts.",
+   "key": "76de3f0186df47a7"
+  },
+  "transform-0452": {
+   "score": 0.0,
+   "reason": "Unrelated to Pistorius, paranoia, or the burglar.",
+   "key": "3e9fa300816bb7d5"
+  },
+  "transform-0527": {
+   "score": 0.0,
+   "reason": "Unrelated to the alphabet or updated letters.",
+   "key": "f2594748ce78ff86"
+  },
+  "transform-0777": {
+   "score": 0.0,
+   "reason": "Unrelated to the Delta plane and Atlantic explosion.",
+   "key": "93b4068f60a53320"
+  },
+  "transform-0058": {
+   "score": 0.0,
+   "reason": "Unrelated to Google’s owners, website, or book.",
+   "key": "ae05540c8c2ba776"
+  },
+  "transform-0675": {
+   "score": 0.0,
+   "reason": "Unrelated to Jones, fines, or tucking.",
+   "key": "61429fff505b28e9"
+  },
+  "transform-0664": {
+   "score": 0.0,
+   "reason": "Unrelated to firefighters, the nightclub, or its exclusivity.",
+   "key": "79c96f50c5111a1f"
+  },
+  "transform-0221": {
+   "score": 0.0,
+   "reason": "Unrelated to the national contest or its submissions.",
+   "key": "bfbf261930498f2c"
+  },
+  "transform-0089": {
+   "score": 0.0,
+   "reason": "Unrelated to the Jacksonville Jaguars or multiple players.",
+   "key": "29c67d6948401d6e"
+  },
+  "transform-0720": {
+   "score": 0.0,
+   "reason": "Unrelated to Trump accepting the Republican nomination.",
+   "key": "90bf07b9ae907918"
+  },
+  "transform-0287": {
+   "score": 0.0,
+   "reason": "Unrelated to the lab, report, and hopes; also fails the plain, factual goal.",
+   "key": "a692a97b3c4370da"
+  },
+  "transform-0528": {
+   "score": 0.0,
+   "reason": "Funny, but unrelated to the soup, menu, and kitchen.",
+   "key": "11b19a91ed2ccc99"
+  },
+  "transform-0545": {
+   "score": 0.0,
+   "reason": "Unrelated to the printer and status light, and not funny.",
+   "key": "9e9199770e633d4f"
+  },
+  "transform-0022": {
+   "score": 0.0,
+   "reason": "Keeps lab and experiment but uses a joke instead of plain factual wording.",
+   "key": "ce2d523d384dd05b"
+  },
+  "transform-0165": {
+   "score": 1.0,
+   "reason": "Funny chalk-and-board wordplay preserves the key facts and closely matches the gold.",
+   "key": "ef88db78938a7f15"
+  },
+  "transform-0253": {
+   "score": 1.0,
+   "reason": "Plainly preserves the quiz, class, morning, and fire drill details.",
+   "key": "ac01c9a9c8ab374c"
+  },
+  "transform-0547": {
+   "score": 1.0,
+   "reason": "Plainly preserves the class planting bean seeds and forgetting to water them.",
+   "key": "d106d2b53ae9e72b"
+  },
+  "transform-0549": {
+   "score": 1.0,
+   "reason": "Plainly preserves the trip, suitcase, map, and getting lost.",
+   "key": "d3c91e5e1826319c"
+  },
+  "transform-0458": {
+   "score": 1.0,
+   "reason": "Plainly matches the chef, pancake, tomatoes, garden, and checking ripeness.",
+   "key": "cd4e496860a2821d"
+  },
+  "transform-0477": {
+   "score": 0.0,
+   "reason": "Unrelated to the chef, pancake, and tomatoes.",
+   "key": "255d629665238c27"
+  },
+  "transform-0305": {
+   "score": 0.0,
+   "reason": "Unrelated to the source and omits the required facts.",
+   "key": "3a9ebaecae2a1d9e"
+  },
+  "transform-0005": {
+   "score": 0.0,
+   "reason": "Unrelated to the source and omits the required facts.",
+   "key": "9522c6a681689204"
+  },
+  "transform-0744": {
+   "score": 0.0,
+   "reason": "Unrelated to the source and omits the required facts.",
+   "key": "94cbb6d730d57055"
+  },
+  "transform-0474": {
+   "score": 0.0,
+   "reason": "Unrelated to the source and omits the required facts.",
+   "key": "b8780486689ccf3c"
+  },
+  "transform-0642": {
+   "score": 0.0,
+   "reason": "Unrelated to the source and omits the required facts.",
+   "key": "e36cea2818c2534b"
+  },
+  "transform-0457": {
+   "score": 0.0,
+   "reason": "Unrelated to the source and omits the required facts.",
+   "key": "9b1f6f6701709c43"
+  },
+  "transform-0084": {
+   "score": 0.0,
+   "reason": "Unrelated to the source and omits the required facts.",
+   "key": "1c6c424123f9e857"
+  },
+  "transform-0704": {
+   "score": 0.0,
+   "reason": "Unrelated to the source and omits the required facts.",
+   "key": "3c848d9c8a91e3cb"
+  },
+  "transform-0385": {
+   "score": 0.0,
+   "reason": "Unrelated to the source and omits the required facts.",
+   "key": "9f61bba86b5af505"
+  },
+  "transform-0079": {
+   "score": 0.0,
+   "reason": "Unrelated to the source and omits the required facts.",
+   "key": "48c31425a35498e4"
+  }
+ },
+ "explain": {
+  "explain-0687": {
+   "score": 0.0,
+   "reason": "Describes unrelated password-manager humor, not the bakery’s deadpan promotion.",
+   "key": "5b68bd2f102c086c"
+  },
+  "explain-0724": {
+   "score": 0.0,
+   "reason": "Describes an unrelated cat observation, not the speaker’s self-deprecating forgetfulness.",
+   "key": "7dbc6a15cf1aa6e7"
+  },
+  "explain-0001": {
+   "score": 0.0,
+   "reason": "Describes unrelated lab satire, not the cat’s interpretation of deadlines.",
+   "key": "92266f420048728e"
+  },
+  "explain-0392": {
+   "score": 0.0,
+   "reason": "Uses an unrelated trigger and explanation about a knowledge dashboard.",
+   "key": "31a878fa457b92ef"
+  },
+  "explain-0217": {
+   "score": 0.0,
+   "reason": "Describes unrelated lasagna humor, not the corporate-language parody.",
+   "key": "de3614e22de8cd97"
+  },
+  "explain-0630": {
+   "score": 0.0,
+   "reason": "Describes unrelated dog-walk humor, not the lasagna’s “last meal” joke.",
+   "key": "7e6112f727664c14"
+  },
+  "explain-0202": {
+   "score": 0.0,
+   "reason": "Describes unrelated pancake humor, not the cat-and-dog observations.",
+   "key": "50880413906e29d9"
+  },
+  "explain-0317": {
+   "score": 0.0,
+   "reason": "Describes unrelated workplace bureaucracy, not the pancake’s incongruous hiring plan.",
+   "key": "23d6f9724f7670c3"
+  },
+  "explain-0410": {
+   "score": 0.0,
+   "reason": "Uses an unrelated laundry trigger and explanation, not workplace-policy satire.",
+   "key": "0a7b287ce6fe77f3"
+  },
+  "explain-0306": {
+   "score": 0.0,
+   "reason": "Describes unrelated starter humor, not the laundry’s ironic understatement.",
+   "key": "6b3ff1d8b56c4985"
+  },
+  "explain-0611": {
+   "score": 0.0,
+   "reason": "Wrong mechanism and trigger; explanation is unrelated to the sourdough memorial.",
+   "key": "9fda42808563c0ac"
+  },
+  "explain-0694": {
+   "score": 0.0,
+   "reason": "Wrong mechanism and trigger; explanation is unrelated to the lab sensor.",
+   "key": "5e3c4b3635740b88"
+  },
+  "explain-0533": {
+   "score": 0.0,
+   "reason": "Wrong mechanism and trigger; explanation is unrelated to the recycling exchange.",
+   "key": "3b7bc49fa90a6411"
+  },
+  "explain-0210": {
+   "score": 0.0,
+   "reason": "Wrong mechanism and trigger; explanation is unrelated to the beaker.",
+   "key": "79741fc956ef724f"
+  },
+  "explain-0010": {
+   "score": 0.0,
+   "reason": "Wrong mechanism and trigger; explanation is unrelated to the battery.",
+   "key": "a0f5f6f93c81a131"
+  },
+  "explain-0512": {
+   "score": 0.5,
+   "reason": "Mechanism is right, but the trigger and explanation describe unrelated tools-and-work wordplay.",
+   "key": "50856ee6faf8be9b"
+  },
+  "explain-0753": {
+   "score": 0.0,
+   "reason": "Wrong mechanism and trigger; explanation is unrelated to the snow-shoveling caption.",
+   "key": "509b9500abba9d8b"
+  },
+  "explain-0648": {
+   "score": 0.0,
+   "reason": "Wrong mechanism and trigger; explanation is unrelated to Noah's Ark.",
+   "key": "fb74c114b013080c"
+  },
+  "explain-0122": {
+   "score": 0.0,
+   "reason": "Wrong mechanism and trigger; explanation is unrelated to purgatory and Fox News.",
+   "key": "35862643cb53eb10"
+  },
+  "explain-0205": {
+   "score": 0.0,
+   "reason": "Wrong mechanism and trigger; explanation is unrelated to the invisible climb.",
+   "key": "2e9400ca265a9643"
+  },
+  "explain-0107": {
+   "score": 0.0,
+   "reason": "Wrong mechanism and trigger; explanation describes an unrelated prison cartoon.",
+   "key": "d201b12a4b7aaa68"
+  },
+  "explain-0640": {
+   "score": 0.0,
+   "reason": "Wrong trigger and explanation; it describes government surveillance, not the prison scene.",
+   "key": "5a2015bec67dd281"
+  },
+  "explain-0718": {
+   "score": 0.0,
+   "reason": "Wrong mechanism and trigger; explanation concerns a firehouse pole.",
+   "key": "2dc0f30268ed613a"
+  },
+  "explain-0706": {
+   "score": 0.0,
+   "reason": "Wrong mechanism and trigger; explanation concerns evolution denial.",
+   "key": "238e9fd09a17c4d6"
+  },
+  "explain-0513": {
+   "score": 0.0,
+   "reason": "Wrong mechanism and trigger; explanation concerns feints and fainting.",
+   "key": "cb7cb85699437f22"
+  },
+  "explain-0536": {
+   "score": 0.0,
+   "reason": "Wrong trigger and explanation; it describes a magician's illusions.",
+   "key": "a89795face0a999a"
+  },
+  "explain-0659": {
+   "score": 0.0,
+   "reason": "Wrong trigger and explanation; it describes a novel's plot and a garden.",
+   "key": "ec360e7269cc3ff4"
+  },
+  "explain-0774": {
+   "score": 0.0,
+   "reason": "Wrong trigger and explanation; it describes goats and the meaning of kidding.",
+   "key": "263e599f8ed74235"
+  },
+  "explain-0769": {
+   "score": 0.0,
+   "reason": "Wrong trigger and explanation; it describes grazing and color wordplay.",
+   "key": "1d250e511e6ad1a7"
+  },
+  "explain-0698": {
+   "score": 0.0,
+   "reason": "Wrong mechanism and trigger; it does not explain the graze/grays wordplay.",
+   "key": "e557a507f80b434b"
+  }
+ }
+}

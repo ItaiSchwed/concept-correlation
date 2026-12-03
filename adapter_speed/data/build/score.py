@@ -29,7 +29,7 @@ def extract_json(text):
     return None
 
 
-def _text_of(reply, key):
+def text_of(reply, key):
     value = reply.get(key)
     if isinstance(value, list) and len(value) == 1 and isinstance(value[0], str):
         value = value[0]  # a one-element list still carries the answer (schema_ok records that it is not a string)
@@ -43,13 +43,13 @@ def score(item, reply_text):
     if reply is None:
         return {**out, "schema_ok": False, "correct": False}
     out["schema_ok"] = set(reply) == {"reasoning", *GOLD_KEYS[task]} and all(isinstance(v, str) for v in reply.values())
-    out["reasoning_words"] = len(words(_text_of(reply, "reasoning")))
+    out["reasoning_words"] = len(words(text_of(reply, "reasoning")))
     if task in ("detect", "compare"):
         key = GOLD_KEYS[task][0]
-        out["answer"] = _text_of(reply, key)
+        out["answer"] = text_of(reply, key)
         out["correct"] = out["answer"] == gold[key]
     elif task == "locate":
-        span = _text_of(reply, "span")
+        span = text_of(reply, "span")
         out["in_text"] = span.lower() in item["inputs"]["text"].lower() and bool(span)
         out["f1"] = round(token_f1(span, gold["span"]), 3) if span else 0.0
         out["exact"] = span.lower() == gold["span"].lower()
@@ -57,14 +57,14 @@ def score(item, reply_text):
         out["short_span"] = len(words(span)) <= max(3, 3 * len(words(gold["span"])))  # a whole-sentence answer does not locate anything
         out["correct"] = out["in_text"] and out["contains_gold"] and out["short_span"]
     elif task == "produce":
-        text = _text_of(reply, "text")
+        text = text_of(reply, "text")
         out["length_ok"] = 0 < len(words(text)) <= meta["max_words"]
         out["no_banned_words"] = not BANNED.search(text)
         out["f1_to_real_joke"] = round(token_f1(text, gold["text"]), 3) if text else 0.0
         out["copy_of_real_joke"] = out["f1_to_real_joke"] >= 0.8
         out["correct"] = out["length_ok"] and out["no_banned_words"]  # constraints only; funniness needs the judge
     elif task == "transform":
-        text = _text_of(reply, "text")
+        text = text_of(reply, "text")
         source = item["inputs"]["text"]
         lowered = text.lower()
         out["keep_coverage"] = round(sum(w.lower() in lowered for w in meta["keep_words"]) / len(meta["keep_words"]), 3)
@@ -74,13 +74,13 @@ def score(item, reply_text):
         out["f1_to_reference"] = round(token_f1(text, gold["text"]), 3) if text else 0.0
         out["correct"] = out["keep_coverage"] >= 0.67 and out["length_ratio_ok"] and out["differs"]  # constraints only
     elif task == "explain":
-        trigger = _text_of(reply, "trigger")
-        out["mechanism_ok"] = _text_of(reply, "mechanism") == gold["mechanism"]
+        trigger = text_of(reply, "trigger")
+        out["mechanism_ok"] = text_of(reply, "mechanism") == gold["mechanism"]
         if gold["trigger"]:
             out["trigger_ok"] = bool(trigger) and (trigger.lower() == gold["trigger"].lower() or token_f1(trigger, gold["trigger"]) >= 0.5)
         else:
             out["trigger_ok"] = trigger == ""
         out["trigger_in_text"] = trigger == "" or trigger.lower() in (item["inputs"].get("text") or item["inputs"].get("caption", "")).lower()
-        out["explanation_words"] = len(words(_text_of(reply, "explanation")))
+        out["explanation_words"] = len(words(text_of(reply, "explanation")))
         out["correct"] = out["mechanism_ok"]
     return out

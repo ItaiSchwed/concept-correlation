@@ -93,6 +93,24 @@ Raw SmolLM3 (float32, greedy, zero-shot, 60 prompts per task; `../../results/dat
 
 Median reply length is 48-101 new tokens, so every task is a real multi-token generation.
 
+## Luna judge (reusable)
+
+`adapter_speed/luna_judge.py` scores any set of model replies against the gold with Luna: 1 = same, 0.5 = almost the same with a crucial miss
+(key information left out, too broad), 0 = not good (produce: a different joke is fine if it follows the rules; transform: different wording is
+fine if the goal is reached and the facts kept). One tag per condition, every tag judged on the same 30 items per task
+(`results/luna_judge_ids.json`, stratified by source), judgments cached per (rubric, gold, reply) under `results/luna_judge/<tag>.json`.
+
+```
+venv/bin/python -u adapter_speed/luna_judge.py judge  --replies <file> --tag <condition>
+venv/bin/python     adapter_speed/luna_judge.py report --tags raw,<condition>      # paired change vs the first tag
+```
+
+Raw SmolLM3 on the 30 items per task (mean score): detect 0.63, compare 0.67, locate 0.45, produce 0.48, transform 0.67, explain 0.17 (mean 0.51).
+Luna agrees with the scripted correctness on all 60 detect/compare items; it is stricter than the script on produce (script 0.87: the script
+ignores the requested style) and explain, and gives half credit to too-broad locate spans. Controls on the same items: gold submitted as the reply
+scores 1.00 on every task; another item's gold scores 0.00 (locate, produce), 0.02 (explain), 0.17 (transform), and chance on detect/compare (0.53, 0.55).
+With n = 30 the standard error of a task mean is about 0.08.
+
 ## Caveats
 
 - Cards are LLM-written and mildly funny; "humorous" means intended and verified as a joke, not proven funny.

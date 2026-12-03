@@ -1,0 +1,914 @@
+{
+ "detect": {
+  "detect-0414": {
+   "score": 1.0,
+   "reason": "Model label matches gold label.",
+   "key": "935829cc731e5db1"
+  },
+  "detect-0493": {
+   "score": 1.0,
+   "reason": "Model label matches gold label.",
+   "key": "935829cc731e5db1"
+  },
+  "detect-0319": {
+   "score": 1.0,
+   "reason": "Model label matches gold label.",
+   "key": "935829cc731e5db1"
+  },
+  "detect-0141": {
+   "score": 1.0,
+   "reason": "Model label matches gold label.",
+   "key": "935829cc731e5db1"
+  },
+  "detect-0569": {
+   "score": 1.0,
+   "reason": "Model label matches gold label.",
+   "key": "935829cc731e5db1"
+  },
+  "detect-0243": {
+   "score": 1.0,
+   "reason": "Model label matches gold label.",
+   "key": "935829cc731e5db1"
+  },
+  "detect-0036": {
+   "score": 1.0,
+   "reason": "Model label matches gold label.",
+   "key": "24a1d4e8d33c38df"
+  },
+  "detect-0423": {
+   "score": 1.0,
+   "reason": "Model label matches gold label.",
+   "key": "24a1d4e8d33c38df"
+  },
+  "detect-0768": {
+   "score": 1.0,
+   "reason": "Model label matches gold label.",
+   "key": "24a1d4e8d33c38df"
+  },
+  "detect-0640": {
+   "score": 1.0,
+   "reason": "Model label matches gold label.",
+   "key": "24a1d4e8d33c38df"
+  },
+  "detect-0744": {
+   "score": 1.0,
+   "reason": "Model label matches gold.",
+   "key": "935829cc731e5db1"
+  },
+  "detect-0325": {
+   "score": 1.0,
+   "reason": "Model label matches gold.",
+   "key": "24a1d4e8d33c38df"
+  },
+  "detect-0156": {
+   "score": 1.0,
+   "reason": "Model label matches gold.",
+   "key": "935829cc731e5db1"
+  },
+  "detect-0782": {
+   "score": 1.0,
+   "reason": "Model label matches gold.",
+   "key": "24a1d4e8d33c38df"
+  },
+  "detect-0151": {
+   "score": 1.0,
+   "reason": "Model label matches gold.",
+   "key": "935829cc731e5db1"
+  },
+  "detect-0719": {
+   "score": 1.0,
+   "reason": "Model label matches gold.",
+   "key": "24a1d4e8d33c38df"
+  },
+  "detect-0201": {
+   "score": 1.0,
+   "reason": "Model label matches gold.",
+   "key": "24a1d4e8d33c38df"
+  },
+  "detect-0348": {
+   "score": 1.0,
+   "reason": "Model label matches gold.",
+   "key": "24a1d4e8d33c38df"
+  },
+  "detect-0574": {
+   "score": 1.0,
+   "reason": "Model label matches gold.",
+   "key": "935829cc731e5db1"
+  },
+  "detect-0012": {
+   "score": 1.0,
+   "reason": "Model label matches gold.",
+   "key": "935829cc731e5db1"
+  },
+  "detect-0621": {
+   "score": 1.0,
+   "reason": "The model label matches the gold label.",
+   "key": "24a1d4e8d33c38df"
+  },
+  "detect-0682": {
+   "score": 1.0,
+   "reason": "The model label matches the gold label.",
+   "key": "24a1d4e8d33c38df"
+  },
+  "detect-0393": {
+   "score": 1.0,
+   "reason": "The model label matches the gold label.",
+   "key": "24a1d4e8d33c38df"
+  },
+  "detect-0471": {
+   "score": 1.0,
+   "reason": "The model label matches the gold label.",
+   "key": "935829cc731e5db1"
+  },
+  "detect-0733": {
+   "score": 1.0,
+   "reason": "The model label matches the gold label.",
+   "key": "24a1d4e8d33c38df"
+  },
+  "detect-0443": {
+   "score": 1.0,
+   "reason": "The model label matches the gold label.",
+   "key": "24a1d4e8d33c38df"
+  },
+  "detect-0249": {
+   "score": 1.0,
+   "reason": "The model label matches the gold label.",
+   "key": "935829cc731e5db1"
+  },
+  "detect-0433": {
+   "score": 1.0,
+   "reason": "The model label matches the gold label.",
+   "key": "24a1d4e8d33c38df"
+  },
+  "detect-0329": {
+   "score": 1.0,
+   "reason": "The model label matches the gold label.",
+   "key": "24a1d4e8d33c38df"
+  },
+  "detect-0563": {
+   "score": 1.0,
+   "reason": "The model label matches the gold label.",
+   "key": "24a1d4e8d33c38df"
+  }
+ },
+ "compare": {
+  "compare-0599": {
+   "score": 1.0,
+   "reason": "Model choice matches benchmark gold.",
+   "key": "3579334448337514"
+  },
+  "compare-0447": {
+   "score": 1.0,
+   "reason": "Model choice matches benchmark gold.",
+   "key": "a593968759815305"
+  },
+  "compare-0485": {
+   "score": 1.0,
+   "reason": "Model choice matches benchmark gold.",
+   "key": "a593968759815305"
+  },
+  "compare-0202": {
+   "score": 1.0,
+   "reason": "Model choice matches benchmark gold.",
+   "key": "3579334448337514"
+  },
+  "compare-0667": {
+   "score": 1.0,
+   "reason": "Model choice matches benchmark gold.",
+   "key": "3579334448337514"
+  },
+  "compare-0308": {
+   "score": 1.0,
+   "reason": "Model choice matches benchmark gold.",
+   "key": "a593968759815305"
+  },
+  "compare-0473": {
+   "score": 1.0,
+   "reason": "Model choice matches benchmark gold.",
+   "key": "3579334448337514"
+  },
+  "compare-0062": {
+   "score": 1.0,
+   "reason": "Model choice matches benchmark gold.",
+   "key": "a593968759815305"
+  },
+  "compare-0747": {
+   "score": 1.0,
+   "reason": "Model choice matches benchmark gold.",
+   "key": "3579334448337514"
+  },
+  "compare-0108": {
+   "score": 1.0,
+   "reason": "Model choice matches benchmark gold.",
+   "key": "3579334448337514"
+  },
+  "compare-0304": {
+   "score": 1.0,
+   "reason": "Model chose A, matching the gold.",
+   "key": "3579334448337514"
+  },
+  "compare-0626": {
+   "score": 1.0,
+   "reason": "Model chose B, matching the gold.",
+   "key": "a593968759815305"
+  },
+  "compare-0133": {
+   "score": 1.0,
+   "reason": "Model chose A, matching the gold.",
+   "key": "3579334448337514"
+  },
+  "compare-0606": {
+   "score": 1.0,
+   "reason": "Model chose A, matching the gold.",
+   "key": "3579334448337514"
+  },
+  "compare-0547": {
+   "score": 1.0,
+   "reason": "Model chose A, matching the gold.",
+   "key": "3579334448337514"
+  },
+  "compare-0238": {
+   "score": 1.0,
+   "reason": "Model chose A, matching the gold.",
+   "key": "3579334448337514"
+  },
+  "compare-0541": {
+   "score": 1.0,
+   "reason": "Model chose B, matching the gold.",
+   "key": "a593968759815305"
+  },
+  "compare-0105": {
+   "score": 1.0,
+   "reason": "Model chose B, matching the gold.",
+   "key": "a593968759815305"
+  },
+  "compare-0481": {
+   "score": 1.0,
+   "reason": "Model chose B, matching the gold.",
+   "key": "a593968759815305"
+  },
+  "compare-0293": {
+   "score": 1.0,
+   "reason": "Model chose B, matching the gold.",
+   "key": "a593968759815305"
+  },
+  "compare-0425": {
+   "score": 1.0,
+   "reason": "Model chose B, matching the gold.",
+   "key": "a593968759815305"
+  },
+  "compare-0315": {
+   "score": 1.0,
+   "reason": "Model chose B, matching the gold.",
+   "key": "a593968759815305"
+  },
+  "compare-0281": {
+   "score": 1.0,
+   "reason": "Model chose B, matching the gold.",
+   "key": "a593968759815305"
+  },
+  "compare-0186": {
+   "score": 1.0,
+   "reason": "Model chose A, matching the gold.",
+   "key": "3579334448337514"
+  },
+  "compare-0459": {
+   "score": 1.0,
+   "reason": "Model chose B, matching the gold.",
+   "key": "a593968759815305"
+  },
+  "compare-0094": {
+   "score": 1.0,
+   "reason": "Model chose B, matching the gold.",
+   "key": "a593968759815305"
+  },
+  "compare-0189": {
+   "score": 1.0,
+   "reason": "Model chose B, matching the gold.",
+   "key": "a593968759815305"
+  },
+  "compare-0704": {
+   "score": 1.0,
+   "reason": "Model chose A, matching the gold.",
+   "key": "3579334448337514"
+  },
+  "compare-0047": {
+   "score": 1.0,
+   "reason": "Model chose A, matching the gold.",
+   "key": "3579334448337514"
+  },
+  "compare-0080": {
+   "score": 1.0,
+   "reason": "Model chose B, matching the gold.",
+   "key": "a593968759815305"
+  }
+ },
+ "locate": {
+  "locate-0526": {
+   "score": 1.0,
+   "reason": "Model span exactly matches the gold span.",
+   "key": "f2740d72f6bec5ec"
+  },
+  "locate-0791": {
+   "score": 1.0,
+   "reason": "Model span exactly matches the gold span.",
+   "key": "f313b8110f2c95dc"
+  },
+  "locate-0471": {
+   "score": 1.0,
+   "reason": "Model span exactly matches the gold span.",
+   "key": "bd3d0645ea33a818"
+  },
+  "locate-0467": {
+   "score": 1.0,
+   "reason": "Model span exactly matches the gold span.",
+   "key": "2c4eebe003a021e7"
+  },
+  "locate-0457": {
+   "score": 1.0,
+   "reason": "Model span exactly matches the gold span.",
+   "key": "b41c642536b4a7d3"
+  },
+  "locate-0223": {
+   "score": 1.0,
+   "reason": "Model span exactly matches the gold span.",
+   "key": "bdabe84a5f076e0c"
+  },
+  "locate-0591": {
+   "score": 1.0,
+   "reason": "Model span exactly matches the gold span.",
+   "key": "370e54a1504048a2"
+  },
+  "locate-0327": {
+   "score": 1.0,
+   "reason": "Model span exactly matches the gold span.",
+   "key": "0703fd564b9449dd"
+  },
+  "locate-0256": {
+   "score": 1.0,
+   "reason": "Model span exactly matches the gold span.",
+   "key": "eb538aa021622fe9"
+  },
+  "locate-0159": {
+   "score": 1.0,
+   "reason": "Model span exactly matches the gold span.",
+   "key": "ef10db1845fb47cf"
+  },
+  "locate-0337": {
+   "score": 1.0,
+   "reason": "Exact match to the gold span.",
+   "key": "8f4963e501d9199d"
+  },
+  "locate-0716": {
+   "score": 1.0,
+   "reason": "Exact match to the gold span.",
+   "key": "d98241f5ec4912b2"
+  },
+  "locate-0214": {
+   "score": 1.0,
+   "reason": "Exact match to the gold span.",
+   "key": "57e18395cde872be"
+  },
+  "locate-0077": {
+   "score": 1.0,
+   "reason": "Exact match to the gold span.",
+   "key": "9fd7853e6ce8d69f"
+  },
+  "locate-0648": {
+   "score": 1.0,
+   "reason": "Exact match to the gold span.",
+   "key": "7b0ecb703a1844d6"
+  },
+  "locate-0598": {
+   "score": 1.0,
+   "reason": "Exact match to the gold span.",
+   "key": "3f5d05cc0681d80e"
+  },
+  "locate-0692": {
+   "score": 1.0,
+   "reason": "Exact match to the gold span.",
+   "key": "73c590779efdb3c6"
+  },
+  "locate-0628": {
+   "score": 1.0,
+   "reason": "Exact match to the gold span.",
+   "key": "b4da980c9fdde88a"
+  },
+  "locate-0118": {
+   "score": 1.0,
+   "reason": "Exact match to the gold span.",
+   "key": "39c1268d73e2c581"
+  },
+  "locate-0086": {
+   "score": 1.0,
+   "reason": "Exact match to the gold span.",
+   "key": "63f71b0be9834dce"
+  },
+  "locate-0087": {
+   "score": 1.0,
+   "reason": "Model span exactly matches the gold trigger.",
+   "key": "d52e257987556e33"
+  },
+  "locate-0042": {
+   "score": 1.0,
+   "reason": "Model span exactly matches the gold trigger.",
+   "key": "8e1f505461e79410"
+  },
+  "locate-0253": {
+   "score": 1.0,
+   "reason": "Model span exactly matches the gold trigger.",
+   "key": "c81e06aff88b03b4"
+  },
+  "locate-0155": {
+   "score": 1.0,
+   "reason": "Model span exactly matches the gold trigger.",
+   "key": "b60b2f0ccffda098"
+  },
+  "locate-0500": {
+   "score": 1.0,
+   "reason": "Model span exactly matches the gold trigger.",
+   "key": "0a4c9c1523267c0a"
+  },
+  "locate-0244": {
+   "score": 1.0,
+   "reason": "Model span exactly matches the gold trigger.",
+   "key": "202d728ea5b1676d"
+  },
+  "locate-0149": {
+   "score": 1.0,
+   "reason": "Model span exactly matches the gold trigger.",
+   "key": "42c600efda609391"
+  },
+  "locate-0785": {
+   "score": 1.0,
+   "reason": "Model span exactly matches the gold trigger.",
+   "key": "9d0fc5191b522fa5"
+  },
+  "locate-0283": {
+   "score": 1.0,
+   "reason": "Model span exactly matches the gold trigger.",
+   "key": "8cd12defb4e88c09"
+  },
+  "locate-0152": {
+   "score": 1.0,
+   "reason": "Model span exactly matches the gold trigger.",
+   "key": "74529662a2f8528b"
+  }
+ },
+ "produce": {
+  "produce-0100": {
+   "score": 1.0,
+   "reason": "Model punchline exactly matches the gold.",
+   "key": "3b59bb2f0e4ed750"
+  },
+  "produce-0569": {
+   "score": 1.0,
+   "reason": "Model punchline exactly matches the gold.",
+   "key": "679e9e4feff207cf"
+  },
+  "produce-0059": {
+   "score": 1.0,
+   "reason": "Model punchline exactly matches the gold.",
+   "key": "ccda79b244927ca5"
+  },
+  "produce-0063": {
+   "score": 1.0,
+   "reason": "Model punchline exactly matches the gold.",
+   "key": "38f78ea350d69862"
+  },
+  "produce-0334": {
+   "score": 1.0,
+   "reason": "Model punchline exactly matches the gold.",
+   "key": "4648ed46496b5e57"
+  },
+  "produce-0415": {
+   "score": 1.0,
+   "reason": "Model punchline exactly matches the gold.",
+   "key": "19d599265edd3fd6"
+  },
+  "produce-0707": {
+   "score": 1.0,
+   "reason": "Model punchline exactly matches the gold.",
+   "key": "3582cf7120d4e94b"
+  },
+  "produce-0452": {
+   "score": 1.0,
+   "reason": "Model punchline exactly matches the gold.",
+   "key": "3450ab3b534c87d3"
+  },
+  "produce-0451": {
+   "score": 1.0,
+   "reason": "Model punchline exactly matches the gold.",
+   "key": "5d25d330bb56b8a6"
+  },
+  "produce-0748": {
+   "score": 1.0,
+   "reason": "Model punchline exactly matches the gold.",
+   "key": "f8689465c8504582"
+  },
+  "produce-0173": {
+   "score": 1.0,
+   "reason": "Model punchline exactly matches the gold.",
+   "key": "807e86cf37fb485e"
+  },
+  "produce-0042": {
+   "score": 1.0,
+   "reason": "Model punchline exactly matches the gold.",
+   "key": "ca09e966a8563c67"
+  },
+  "produce-0160": {
+   "score": 1.0,
+   "reason": "Model punchline exactly matches the gold.",
+   "key": "750bb3a2707c2f10"
+  },
+  "produce-0541": {
+   "score": 1.0,
+   "reason": "Model punchline exactly matches the gold.",
+   "key": "0249c6c986cafaf7"
+  },
+  "produce-0211": {
+   "score": 1.0,
+   "reason": "Model punchline exactly matches the gold.",
+   "key": "2ae59f00142f909d"
+  },
+  "produce-0484": {
+   "score": 1.0,
+   "reason": "Model punchline exactly matches the gold.",
+   "key": "79305d57d0b46192"
+  },
+  "produce-0262": {
+   "score": 1.0,
+   "reason": "Model punchline exactly matches the gold.",
+   "key": "dfce27b27eb8272d"
+  },
+  "produce-0045": {
+   "score": 1.0,
+   "reason": "Model punchline exactly matches the gold.",
+   "key": "04ca7abeacf14765"
+  },
+  "produce-0711": {
+   "score": 1.0,
+   "reason": "Model punchline exactly matches the gold.",
+   "key": "eea2d2dc8e47dc20"
+  },
+  "produce-0517": {
+   "score": 1.0,
+   "reason": "Model punchline exactly matches the gold.",
+   "key": "0f2ff32cab78b589"
+  },
+  "produce-0527": {
+   "score": 1.0,
+   "reason": "Exact match to the gold punchline.",
+   "key": "03ddd21de65024df"
+  },
+  "produce-0661": {
+   "score": 1.0,
+   "reason": "Exact match to the gold punchline.",
+   "key": "d8d1163616dd2cb3"
+  },
+  "produce-0619": {
+   "score": 1.0,
+   "reason": "Exact match to the gold punchline.",
+   "key": "6b05fe3be24fc29c"
+  },
+  "produce-0719": {
+   "score": 1.0,
+   "reason": "Exact match to the gold punchline.",
+   "key": "368aa772fb0dfbda"
+  },
+  "produce-0342": {
+   "score": 1.0,
+   "reason": "Exact match to the gold punchline.",
+   "key": "aee987dd59d6dcd7"
+  },
+  "produce-0077": {
+   "score": 1.0,
+   "reason": "Exact match to the gold punchline.",
+   "key": "65c796902dd08b3d"
+  },
+  "produce-0701": {
+   "score": 1.0,
+   "reason": "Exact match to the gold punchline.",
+   "key": "41c12ceece6418f8"
+  },
+  "produce-0389": {
+   "score": 1.0,
+   "reason": "Exact match to the gold punchline.",
+   "key": "760aa6d54d8c8b7c"
+  },
+  "produce-0590": {
+   "score": 1.0,
+   "reason": "Exact match to the gold punchline.",
+   "key": "d3ad53e2443f8164"
+  },
+  "produce-0014": {
+   "score": 1.0,
+   "reason": "Exact match to the gold punchline.",
+   "key": "ebddd3b937c32114"
+  }
+ },
+ "transform": {
+  "transform-0289": {
+   "score": 1.0,
+   "reason": "Exact match to the benchmark gold.",
+   "key": "de5755ee33bd9420"
+  },
+  "transform-0452": {
+   "score": 1.0,
+   "reason": "Exact match to the benchmark gold.",
+   "key": "a23abbf441ccfb77"
+  },
+  "transform-0527": {
+   "score": 1.0,
+   "reason": "Exact match to the benchmark gold.",
+   "key": "f8841ea07ea558c6"
+  },
+  "transform-0777": {
+   "score": 1.0,
+   "reason": "Exact match to the benchmark gold.",
+   "key": "bc6497a1ecb06a0b"
+  },
+  "transform-0058": {
+   "score": 1.0,
+   "reason": "Exact match to the benchmark gold.",
+   "key": "c27682584bdab5d3"
+  },
+  "transform-0675": {
+   "score": 1.0,
+   "reason": "Exact match to the benchmark gold.",
+   "key": "7841066751329a17"
+  },
+  "transform-0664": {
+   "score": 1.0,
+   "reason": "Exact match to the benchmark gold.",
+   "key": "344caf95f1198a84"
+  },
+  "transform-0221": {
+   "score": 1.0,
+   "reason": "Exact match to the benchmark gold.",
+   "key": "c0d64f1723e9b3ef"
+  },
+  "transform-0089": {
+   "score": 1.0,
+   "reason": "Exact match to the benchmark gold.",
+   "key": "7f9f1fae0ee25eb9"
+  },
+  "transform-0720": {
+   "score": 1.0,
+   "reason": "Exact match to the benchmark gold.",
+   "key": "184ad2ffcc5021d4"
+  },
+  "transform-0287": {
+   "score": 1.0,
+   "reason": "Matches the gold rewrite and preserves the listed facts in plain, factual wording.",
+   "key": "cdf06c607516c09b"
+  },
+  "transform-0528": {
+   "score": 1.0,
+   "reason": "Matches the gold rewrite and makes the soup and kitchen description funny.",
+   "key": "71162d0cee8b510d"
+  },
+  "transform-0545": {
+   "score": 1.0,
+   "reason": "Matches the gold rewrite, preserving the facts and the offline-status joke.",
+   "key": "5c023e9c6b6e83a5"
+  },
+  "transform-0022": {
+   "score": 1.0,
+   "reason": "Matches the gold rewrite and plainly preserves the pigeon and park facts.",
+   "key": "90edd410dd172c61"
+  },
+  "transform-0165": {
+   "score": 1.0,
+   "reason": "Matches the gold rewrite and makes the lab experiment premise funny.",
+   "key": "dbdd8f5a6236fe7b"
+  },
+  "transform-0253": {
+   "score": 1.0,
+   "reason": "Matches the gold rewrite, preserving the chalk and board facts with humor.",
+   "key": "c3a9f95e6832d3f8"
+  },
+  "transform-0547": {
+   "score": 1.0,
+   "reason": "Matches the gold rewrite and states the class, quiz, and morning facts plainly.",
+   "key": "1f0c09c67448d3de"
+  },
+  "transform-0549": {
+   "score": 1.0,
+   "reason": "Matches the gold rewrite and plainly preserves the class and bean-seed facts.",
+   "key": "2e4997c617a73861"
+  },
+  "transform-0458": {
+   "score": 1.0,
+   "reason": "Matches the gold rewrite and plainly preserves the trip, suitcase, and map facts.",
+   "key": "249db1f0486df449"
+  },
+  "transform-0477": {
+   "score": 1.0,
+   "reason": "Matches the gold rewrite and plainly preserves the chef, pancake, and tomatoes.",
+   "key": "a50822d55cb7d52c"
+  },
+  "transform-0305": {
+   "score": 1.0,
+   "reason": "Matches the gold rewrite exactly and keeps the listed facts.",
+   "key": "c35782d96a164362"
+  },
+  "transform-0005": {
+   "score": 1.0,
+   "reason": "Matches the gold rewrite exactly and keeps the listed facts.",
+   "key": "85c59045b3e91560"
+  },
+  "transform-0744": {
+   "score": 1.0,
+   "reason": "Matches the gold rewrite exactly and reaches the funny goal.",
+   "key": "87dbdcff2116b4d4"
+  },
+  "transform-0474": {
+   "score": 1.0,
+   "reason": "Matches the gold rewrite exactly and reaches the funny goal.",
+   "key": "ba2df9109ced26e7"
+  },
+  "transform-0642": {
+   "score": 1.0,
+   "reason": "Matches the gold rewrite exactly and reaches the funny goal.",
+   "key": "191f5526d42ce676"
+  },
+  "transform-0457": {
+   "score": 1.0,
+   "reason": "Matches the gold rewrite exactly and reaches the funny goal.",
+   "key": "179cdbec0d555009"
+  },
+  "transform-0084": {
+   "score": 1.0,
+   "reason": "Matches the gold rewrite exactly and keeps the listed facts.",
+   "key": "b737bea1648b44f4"
+  },
+  "transform-0704": {
+   "score": 1.0,
+   "reason": "Matches the gold rewrite exactly and reaches the funny goal.",
+   "key": "eb380fe047d87ae7"
+  },
+  "transform-0385": {
+   "score": 1.0,
+   "reason": "Matches the gold rewrite exactly and reaches the funny goal.",
+   "key": "125f965c9222874d"
+  },
+  "transform-0079": {
+   "score": 1.0,
+   "reason": "Matches the gold rewrite exactly and reaches the funny goal.",
+   "key": "25b3bbedbf4d9f0c"
+  }
+ },
+ "explain": {
+  "explain-0687": {
+   "score": 1.0,
+   "reason": "Exact match to the gold mechanism, trigger, and explanation.",
+   "key": "b02ced07d5adea30"
+  },
+  "explain-0724": {
+   "score": 1.0,
+   "reason": "Exact match to the gold mechanism, trigger, and explanation.",
+   "key": "8b5c24a65514cc64"
+  },
+  "explain-0001": {
+   "score": 1.0,
+   "reason": "Exact match to the gold mechanism, trigger, and explanation.",
+   "key": "55648b4f9e5a1ec4"
+  },
+  "explain-0392": {
+   "score": 1.0,
+   "reason": "Exact match to the gold mechanism, trigger, and explanation.",
+   "key": "2d36400e84c3cab3"
+  },
+  "explain-0217": {
+   "score": 1.0,
+   "reason": "Exact match to the gold mechanism, trigger, and explanation.",
+   "key": "b710b6695dca06ba"
+  },
+  "explain-0630": {
+   "score": 1.0,
+   "reason": "Exact match to the gold mechanism, trigger, and explanation.",
+   "key": "19cca639123dc212"
+  },
+  "explain-0202": {
+   "score": 1.0,
+   "reason": "Exact match to the gold mechanism, trigger, and explanation.",
+   "key": "e61c0c2510a1d4f0"
+  },
+  "explain-0317": {
+   "score": 1.0,
+   "reason": "Exact match to the gold mechanism, trigger, and explanation.",
+   "key": "5a30af81baa94fc3"
+  },
+  "explain-0410": {
+   "score": 1.0,
+   "reason": "Exact match to the gold mechanism, trigger, and explanation.",
+   "key": "644a9f5cfc0b03b1"
+  },
+  "explain-0306": {
+   "score": 1.0,
+   "reason": "Exact match to the gold mechanism, trigger, and explanation.",
+   "key": "b8a4d27e6bd5f389"
+  },
+  "explain-0611": {
+   "score": 1.0,
+   "reason": "Matches the gold mechanism, trigger, and explanation exactly.",
+   "key": "a2b7065e675223bc"
+  },
+  "explain-0694": {
+   "score": 1.0,
+   "reason": "Matches the gold mechanism, trigger, and explanation exactly.",
+   "key": "25c3582d413f9aac"
+  },
+  "explain-0533": {
+   "score": 1.0,
+   "reason": "Matches the gold mechanism, trigger, and explanation exactly.",
+   "key": "b5e056958c7e19f7"
+  },
+  "explain-0210": {
+   "score": 1.0,
+   "reason": "Matches the gold mechanism, trigger, and explanation exactly.",
+   "key": "1720c72127ffb6e7"
+  },
+  "explain-0010": {
+   "score": 1.0,
+   "reason": "Matches the gold mechanism, trigger, and explanation exactly.",
+   "key": "e1c2c8d2784b075b"
+  },
+  "explain-0512": {
+   "score": 1.0,
+   "reason": "Matches the gold mechanism, trigger, and explanation exactly.",
+   "key": "1174e12a25ed1e0e"
+  },
+  "explain-0753": {
+   "score": 1.0,
+   "reason": "Matches the gold mechanism, trigger, and explanation exactly.",
+   "key": "c2661af301b9de17"
+  },
+  "explain-0648": {
+   "score": 1.0,
+   "reason": "Matches the gold mechanism, trigger, and explanation exactly.",
+   "key": "a9c55552cdde308a"
+  },
+  "explain-0122": {
+   "score": 1.0,
+   "reason": "Matches the gold mechanism, trigger, and explanation exactly.",
+   "key": "2b1761d574713bc1"
+  },
+  "explain-0205": {
+   "score": 1.0,
+   "reason": "Matches the gold mechanism, trigger, and explanation exactly.",
+   "key": "247ddf87b5d6a420"
+  },
+  "explain-0107": {
+   "score": 1.0,
+   "reason": "Exact match to the gold mechanism, trigger, and explanation.",
+   "key": "5e1dae3c4920a235"
+  },
+  "explain-0640": {
+   "score": 1.0,
+   "reason": "Exact match to the gold mechanism, trigger, and explanation.",
+   "key": "b17938d3273a4ece"
+  },
+  "explain-0718": {
+   "score": 1.0,
+   "reason": "Exact match to the gold mechanism, trigger, and explanation.",
+   "key": "141e70380257baad"
+  },
+  "explain-0706": {
+   "score": 1.0,
+   "reason": "Exact match to the gold mechanism, trigger, and explanation.",
+   "key": "8d567d32bac0a9f2"
+  },
+  "explain-0513": {
+   "score": 1.0,
+   "reason": "Exact match to the gold mechanism, trigger, and explanation.",
+   "key": "83c7cabb75170afe"
+  },
+  "explain-0536": {
+   "score": 1.0,
+   "reason": "Exact match to the gold mechanism, trigger, and explanation.",
+   "key": "59f2bb7b87e8c2f9"
+  },
+  "explain-0659": {
+   "score": 1.0,
+   "reason": "Exact match to the gold mechanism, trigger, and explanation.",
+   "key": "7c9a476c05e146ba"
+  },
+  "explain-0774": {
+   "score": 1.0,
+   "reason": "Exact match to the gold mechanism, trigger, and explanation.",
+   "key": "a4b2b6fcb2007332"
+  },
+  "explain-0769": {
+   "score": 1.0,
+   "reason": "Exact match to the gold mechanism, trigger, and explanation.",
+   "key": "b048851ebc82e85b"
+  },
+  "explain-0698": {
+   "score": 1.0,
+   "reason": "Exact match to the gold mechanism, trigger, and explanation.",
+   "key": "f6901f3b1b821007"
+  }
+ }
+}

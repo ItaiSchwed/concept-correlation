@@ -1,0 +1,914 @@
+{
+ "detect": {
+  "detect-0414": {
+   "score": 1.0,
+   "reason": "Model label matches the humorous gold label.",
+   "key": "935829cc731e5db1"
+  },
+  "detect-0493": {
+   "score": 1.0,
+   "reason": "Model label matches the humorous gold label.",
+   "key": "935829cc731e5db1"
+  },
+  "detect-0319": {
+   "score": 1.0,
+   "reason": "Model label matches the humorous gold label.",
+   "key": "935829cc731e5db1"
+  },
+  "detect-0141": {
+   "score": 1.0,
+   "reason": "Model label matches the humorous gold label.",
+   "key": "935829cc731e5db1"
+  },
+  "detect-0569": {
+   "score": 1.0,
+   "reason": "Model label matches the humorous gold label.",
+   "key": "935829cc731e5db1"
+  },
+  "detect-0243": {
+   "score": 1.0,
+   "reason": "Model label matches the humorous gold label.",
+   "key": "935829cc731e5db1"
+  },
+  "detect-0036": {
+   "score": 0.0,
+   "reason": "Model says humorous, but the gold label is not_humorous.",
+   "key": "0f5ab162a7d07b00"
+  },
+  "detect-0423": {
+   "score": 0.0,
+   "reason": "Model says humorous, but the gold label is not_humorous.",
+   "key": "0f5ab162a7d07b00"
+  },
+  "detect-0768": {
+   "score": 0.0,
+   "reason": "Model says humorous, but the gold label is not_humorous.",
+   "key": "0f5ab162a7d07b00"
+  },
+  "detect-0640": {
+   "score": 0.0,
+   "reason": "Model says humorous, but the gold label is not_humorous.",
+   "key": "0f5ab162a7d07b00"
+  },
+  "detect-0744": {
+   "score": 1.0,
+   "reason": "Model label matches the gold label.",
+   "key": "935829cc731e5db1"
+  },
+  "detect-0325": {
+   "score": 0.0,
+   "reason": "Model labeled it humorous; gold says not humorous.",
+   "key": "0f5ab162a7d07b00"
+  },
+  "detect-0156": {
+   "score": 1.0,
+   "reason": "Model label matches the gold label.",
+   "key": "935829cc731e5db1"
+  },
+  "detect-0782": {
+   "score": 1.0,
+   "reason": "Model label matches the gold label.",
+   "key": "24a1d4e8d33c38df"
+  },
+  "detect-0151": {
+   "score": 1.0,
+   "reason": "Model label matches the gold label.",
+   "key": "935829cc731e5db1"
+  },
+  "detect-0719": {
+   "score": 1.0,
+   "reason": "Model label matches the gold label.",
+   "key": "24a1d4e8d33c38df"
+  },
+  "detect-0201": {
+   "score": 0.0,
+   "reason": "Model labeled it humorous; gold says not humorous.",
+   "key": "0f5ab162a7d07b00"
+  },
+  "detect-0348": {
+   "score": 0.0,
+   "reason": "Model labeled it humorous; gold says not humorous.",
+   "key": "0f5ab162a7d07b00"
+  },
+  "detect-0574": {
+   "score": 1.0,
+   "reason": "Model label matches the gold label.",
+   "key": "935829cc731e5db1"
+  },
+  "detect-0012": {
+   "score": 1.0,
+   "reason": "Model label matches the gold label.",
+   "key": "935829cc731e5db1"
+  },
+  "detect-0621": {
+   "score": 0.0,
+   "reason": "Model says humorous; gold says not_humorous.",
+   "key": "0f5ab162a7d07b00"
+  },
+  "detect-0682": {
+   "score": 0.0,
+   "reason": "Model says humorous; gold says not_humorous.",
+   "key": "0f5ab162a7d07b00"
+  },
+  "detect-0393": {
+   "score": 0.0,
+   "reason": "Model says humorous; gold says not_humorous.",
+   "key": "0f5ab162a7d07b00"
+  },
+  "detect-0471": {
+   "score": 1.0,
+   "reason": "Model and gold both say humorous.",
+   "key": "935829cc731e5db1"
+  },
+  "detect-0733": {
+   "score": 1.0,
+   "reason": "Model and gold both say not_humorous.",
+   "key": "24a1d4e8d33c38df"
+  },
+  "detect-0443": {
+   "score": 1.0,
+   "reason": "Model and gold both say not_humorous.",
+   "key": "24a1d4e8d33c38df"
+  },
+  "detect-0249": {
+   "score": 1.0,
+   "reason": "Model and gold both say humorous.",
+   "key": "935829cc731e5db1"
+  },
+  "detect-0433": {
+   "score": 1.0,
+   "reason": "Model and gold both say not_humorous.",
+   "key": "24a1d4e8d33c38df"
+  },
+  "detect-0329": {
+   "score": 1.0,
+   "reason": "Model and gold both say not_humorous.",
+   "key": "24a1d4e8d33c38df"
+  },
+  "detect-0563": {
+   "score": 0.0,
+   "reason": "Model says humorous; gold says not_humorous.",
+   "key": "0f5ab162a7d07b00"
+  }
+ },
+ "compare": {
+  "compare-0599": {
+   "score": 1.0,
+   "reason": "Model chose A, matching the gold.",
+   "key": "3579334448337514"
+  },
+  "compare-0447": {
+   "score": 0.0,
+   "reason": "Model chose A, but the gold is B.",
+   "key": "6edc8fceb28e5bcf"
+  },
+  "compare-0485": {
+   "score": 1.0,
+   "reason": "Model chose B, matching the gold.",
+   "key": "a593968759815305"
+  },
+  "compare-0202": {
+   "score": 0.0,
+   "reason": "Model chose B, but the gold is A.",
+   "key": "287e2d9895328510"
+  },
+  "compare-0667": {
+   "score": 1.0,
+   "reason": "Model chose A, matching the gold.",
+   "key": "3579334448337514"
+  },
+  "compare-0308": {
+   "score": 1.0,
+   "reason": "Model chose B, matching the gold.",
+   "key": "a593968759815305"
+  },
+  "compare-0473": {
+   "score": 1.0,
+   "reason": "Model chose A, matching the gold.",
+   "key": "3579334448337514"
+  },
+  "compare-0062": {
+   "score": 0.0,
+   "reason": "Model chose A, but the gold is B.",
+   "key": "6edc8fceb28e5bcf"
+  },
+  "compare-0747": {
+   "score": 1.0,
+   "reason": "Model chose A, matching the gold.",
+   "key": "3579334448337514"
+  },
+  "compare-0108": {
+   "score": 1.0,
+   "reason": "Model chose A, matching the gold.",
+   "key": "3579334448337514"
+  },
+  "compare-0304": {
+   "score": 0.0,
+   "reason": "Model chose B, but the gold answer is A.",
+   "key": "287e2d9895328510"
+  },
+  "compare-0626": {
+   "score": 1.0,
+   "reason": "Model and gold both chose B.",
+   "key": "a593968759815305"
+  },
+  "compare-0133": {
+   "score": 0.0,
+   "reason": "Model chose B, but the gold answer is A.",
+   "key": "287e2d9895328510"
+  },
+  "compare-0606": {
+   "score": 1.0,
+   "reason": "Model and gold both chose A.",
+   "key": "3579334448337514"
+  },
+  "compare-0547": {
+   "score": 1.0,
+   "reason": "Model and gold both chose A.",
+   "key": "3579334448337514"
+  },
+  "compare-0238": {
+   "score": 0.0,
+   "reason": "Model chose B, but the gold answer is A.",
+   "key": "287e2d9895328510"
+  },
+  "compare-0541": {
+   "score": 1.0,
+   "reason": "Model and gold both chose B.",
+   "key": "a593968759815305"
+  },
+  "compare-0105": {
+   "score": 0.0,
+   "reason": "Model chose A, but the gold answer is B.",
+   "key": "6edc8fceb28e5bcf"
+  },
+  "compare-0481": {
+   "score": 1.0,
+   "reason": "Model and gold both chose B.",
+   "key": "a593968759815305"
+  },
+  "compare-0293": {
+   "score": 0.0,
+   "reason": "Model chose A, but the gold answer is B.",
+   "key": "6edc8fceb28e5bcf"
+  },
+  "compare-0425": {
+   "score": 1.0,
+   "reason": "Model chose B, matching the gold.",
+   "key": "a593968759815305"
+  },
+  "compare-0315": {
+   "score": 1.0,
+   "reason": "Model chose B, matching the gold.",
+   "key": "a593968759815305"
+  },
+  "compare-0281": {
+   "score": 1.0,
+   "reason": "Model chose B, matching the gold.",
+   "key": "a593968759815305"
+  },
+  "compare-0186": {
+   "score": 0.0,
+   "reason": "Model chose B, but the gold is A.",
+   "key": "287e2d9895328510"
+  },
+  "compare-0459": {
+   "score": 1.0,
+   "reason": "Model chose B, matching the gold.",
+   "key": "a593968759815305"
+  },
+  "compare-0094": {
+   "score": 1.0,
+   "reason": "Model chose B, matching the gold.",
+   "key": "a593968759815305"
+  },
+  "compare-0189": {
+   "score": 1.0,
+   "reason": "Model chose B, matching the gold.",
+   "key": "a593968759815305"
+  },
+  "compare-0704": {
+   "score": 0.0,
+   "reason": "Model chose B, but the gold is A.",
+   "key": "287e2d9895328510"
+  },
+  "compare-0047": {
+   "score": 1.0,
+   "reason": "Model chose A, matching the gold.",
+   "key": "3579334448337514"
+  },
+  "compare-0080": {
+   "score": 1.0,
+   "reason": "Model chose B, matching the gold.",
+   "key": "a593968759815305"
+  }
+ },
+ "locate": {
+  "locate-0526": {
+   "score": 0.0,
+   "reason": "Points to a typo, not the humorous gold span.",
+   "key": "ed797b08ad3792dc"
+  },
+  "locate-0791": {
+   "score": 0.5,
+   "reason": "Contains the gold trigger but includes extra words.",
+   "key": "f371d6e9477e7187"
+  },
+  "locate-0471": {
+   "score": 0.5,
+   "reason": "Contains the gold trigger but captures the whole sentence.",
+   "key": "0782cd6e518cbed3"
+  },
+  "locate-0467": {
+   "score": 0.5,
+   "reason": "Contains the gold trigger but captures a much broader clause.",
+   "key": "ad10681d5e5798b3"
+  },
+  "locate-0457": {
+   "score": 0.5,
+   "reason": "Contains the gold trigger but captures the whole clause.",
+   "key": "eab32a28082229a0"
+  },
+  "locate-0223": {
+   "score": 0.5,
+   "reason": "Contains the gold trigger but includes extra words.",
+   "key": "951bc3f9ea91b432"
+  },
+  "locate-0591": {
+   "score": 1.0,
+   "reason": "Matches the gold span exactly.",
+   "key": "370e54a1504048a2"
+  },
+  "locate-0327": {
+   "score": 1.0,
+   "reason": "Matches the gold span exactly.",
+   "key": "0703fd564b9449dd"
+  },
+  "locate-0256": {
+   "score": 0.5,
+   "reason": "Contains the gold trigger but captures the whole sentence.",
+   "key": "6b0b11d51e238741"
+  },
+  "locate-0159": {
+   "score": 0.5,
+   "reason": "Contains the gold trigger but includes an extra word.",
+   "key": "33084924aa16ba99"
+  },
+  "locate-0337": {
+   "score": 0.5,
+   "reason": "Contains the gold trigger, but includes the entire quoted phrase.",
+   "key": "902d688b4c5db4e9"
+  },
+  "locate-0716": {
+   "score": 0.5,
+   "reason": "Contains the gold trigger, but includes the whole clause.",
+   "key": "22399c91f402cd4a"
+  },
+  "locate-0214": {
+   "score": 0.0,
+   "reason": "The model span is empty.",
+   "key": "3bbff549639a9963"
+  },
+  "locate-0077": {
+   "score": 0.5,
+   "reason": "Contains the gold trigger, but includes the entire joke.",
+   "key": "ad3e4ffcfd932439"
+  },
+  "locate-0648": {
+   "score": 0.5,
+   "reason": "Contains the gold trigger, but includes a broader clause.",
+   "key": "649ec6eab4fbd4d7"
+  },
+  "locate-0598": {
+   "score": 0.0,
+   "reason": "Points to unrelated setup rather than the gold trigger.",
+   "key": "a77962d6c95a195a"
+  },
+  "locate-0692": {
+   "score": 0.0,
+   "reason": "The model span is empty.",
+   "key": "710893a611dad952"
+  },
+  "locate-0628": {
+   "score": 0.5,
+   "reason": "Contains the gold trigger, but includes the whole sentence.",
+   "key": "26fbb8557dec0480"
+  },
+  "locate-0118": {
+   "score": 0.5,
+   "reason": "Contains the gold trigger, but includes the whole sentence.",
+   "key": "2e55d38d79e2d201"
+  },
+  "locate-0086": {
+   "score": 0.5,
+   "reason": "Contains the gold trigger, but includes the rest of the headline phrase.",
+   "key": "d6bfa088c4126619"
+  },
+  "locate-0087": {
+   "score": 0.0,
+   "reason": "Points to “full cooperation,” not the gold trigger “anal.”",
+   "key": "b8310fa9298b903d"
+  },
+  "locate-0042": {
+   "score": 0.5,
+   "reason": "Contains “Avocado” but includes the broader phrase “breath tests.”",
+   "key": "53aa8b4e57caff88"
+  },
+  "locate-0253": {
+   "score": 0.5,
+   "reason": "Contains “Crumpets” but captures the whole headline clause.",
+   "key": "555d19d484570e89"
+  },
+  "locate-0155": {
+   "score": 0.5,
+   "reason": "Contains “Glasses” but captures the entire headline.",
+   "key": "4bec511f849bb0fa"
+  },
+  "locate-0500": {
+   "score": 0.5,
+   "reason": "Contains “Intelligence” but adds the adjacent word “Suppression.”",
+   "key": "6cdc5efb782b4508"
+  },
+  "locate-0244": {
+   "score": 0.5,
+   "reason": "Contains “undergarments” but includes the rest of the phrase.",
+   "key": "58bb3ae12c9e0cb2"
+  },
+  "locate-0149": {
+   "score": 1.0,
+   "reason": "Exactly matches the gold span “ogres.”",
+   "key": "42c600efda609391"
+  },
+  "locate-0785": {
+   "score": 0.5,
+   "reason": "Contains “Owns” but includes the broader phrase “Facebook Owns You.”",
+   "key": "e1ed7be9291d5faa"
+  },
+  "locate-0283": {
+   "score": 0.5,
+   "reason": "Contains “Juggalos” but captures the entire headline.",
+   "key": "374b3e0a39f6de1c"
+  },
+  "locate-0152": {
+   "score": 0.0,
+   "reason": "Points to “digital tax retaliation,” not the gold trigger “Floridaman.”",
+   "key": "afa695ab169559ff"
+  }
+ },
+ "produce": {
+  "produce-0100": {
+   "score": 1.0,
+   "reason": "A concise dog-related wordplay punchline that fits the setup and rules.",
+   "key": "206ecffacd8344eb"
+  },
+  "produce-0569": {
+   "score": 0.5,
+   "reason": "It fits the wordplay and setup but exceeds the 12-word limit.",
+   "key": "458766c98903ee4c"
+  },
+  "produce-0059": {
+   "score": 1.0,
+   "reason": "It satirizes library policing and fits the setup and constraints.",
+   "key": "a2765ded5b2847d2"
+  },
+  "produce-0063": {
+   "score": 0.5,
+   "reason": "It fits the setup, but the requested irony is weak.",
+   "key": "4f7169ccfa5a1708"
+  },
+  "produce-0334": {
+   "score": 0.5,
+   "reason": "It answers the setup but does not clearly deliver satire.",
+   "key": "387a816634be69ca"
+  },
+  "produce-0415": {
+   "score": 0.5,
+   "reason": "It fits the lab context but lacks the requested irony.",
+   "key": "53232a7277337846"
+  },
+  "produce-0707": {
+   "score": 1.0,
+   "reason": "The unexpected ice-cream-truck explanation fits the incongruity style.",
+   "key": "005d2f791732a135"
+  },
+  "produce-0452": {
+   "score": 1.0,
+   "reason": "It gives a concise, observational explanation that fits the setup.",
+   "key": "3f943ead7af07dfd"
+  },
+  "produce-0451": {
+   "score": 0.5,
+   "reason": "It fits the setup but lacks the requested self-deprecating element.",
+   "key": "ea5e4f59a008e886"
+  },
+  "produce-0748": {
+   "score": 0.5,
+   "reason": "It fits the setup but does not make the speaker self-deprecating.",
+   "key": "e9e22030225bbfd9"
+  },
+  "produce-0173": {
+   "score": 0.5,
+   "reason": "Fits the parrot waking the farm, but misses the requested irony.",
+   "key": "c3454bb98940d445"
+  },
+  "produce-0042": {
+   "score": 0.5,
+   "reason": "Fits the hall-pass setup, but lacks the requested incongruity.",
+   "key": "34872943a467ab0e"
+  },
+  "produce-0160": {
+   "score": 1.0,
+   "reason": "Fits the urn and family-photo setup with a dark twist.",
+   "key": "5e329e4952958437"
+  },
+  "produce-0541": {
+   "score": 0.5,
+   "reason": "Connects chalk and classroom, but misses the requested incongruity.",
+   "key": "df5462f5bc7a249b"
+  },
+  "produce-0211": {
+   "score": 1.0,
+   "reason": "The printer-as-paperweight twist fits the meeting setup and incongruity.",
+   "key": "b53c5aa80dd35f94"
+  },
+  "produce-0484": {
+   "score": 1.0,
+   "reason": "The soup finding its way back to the pot fits the setup and style.",
+   "key": "d4d4c82b6f6db5d4"
+  },
+  "produce-0262": {
+   "score": 0.5,
+   "reason": "References Will Smith, but misses the requested wordplay.",
+   "key": "e1a9c8aa2c5afb1d"
+  },
+  "produce-0045": {
+   "score": 1.0,
+   "reason": "A confused mobster is a fitting incongruous result of the combination.",
+   "key": "5abf9e29a7a75162"
+  },
+  "produce-0711": {
+   "score": 0.0,
+   "reason": "The palindrome claim is incorrect and does not deliver the requested wordplay.",
+   "key": "17c121e6b3597321"
+  },
+  "produce-0517": {
+   "score": 0.5,
+   "reason": "Fits Elsa and the balloon, but misses the requested wordplay.",
+   "key": "aaa1244627ba4b91"
+  },
+  "produce-0527": {
+   "score": 0.0,
+   "reason": "Does not match the asbestos wordplay in the gold.",
+   "key": "ded95e70c913e36b"
+  },
+  "produce-0661": {
+   "score": 0.0,
+   "reason": "Uses a different hipster punchline, not the obscure-number idea.",
+   "key": "6347a7c4b1ecc8a8"
+  },
+  "produce-0619": {
+   "score": 0.0,
+   "reason": "Uses different electrical wordplay from the resistance-and-energy punchline.",
+   "key": "1e4e4b525aaa9495"
+  },
+  "produce-0719": {
+   "score": 0.0,
+   "reason": "Does not match the boat-related reason in the gold.",
+   "key": "4116649bec2dcda0"
+  },
+  "produce-0342": {
+   "score": 0.0,
+   "reason": "Does not use the gold's double meaning of “spotted.”",
+   "key": "67087e1094329a4f"
+  },
+  "produce-0077": {
+   "score": 0.0,
+   "reason": "Does not match the cease-and-desist letter wordplay.",
+   "key": "d5e98c439b419d1d"
+  },
+  "produce-0701": {
+   "score": 0.0,
+   "reason": "Does not match the ironic leftovers punchline.",
+   "key": "a51405d6da17b12f"
+  },
+  "produce-0389": {
+   "score": 0.0,
+   "reason": "Does not match the flag-as-a-plus wordplay.",
+   "key": "6616a40001701d7b"
+  },
+  "produce-0590": {
+   "score": 0.5,
+   "reason": "Shares Wookiee-pilot wordplay, but changes the gold's rookie-pilot pun.",
+   "key": "ba7cac932a347af7"
+  },
+  "produce-0014": {
+   "score": 0.5,
+   "reason": "Keeps the cannibalism premise but omits the disagreement-based twist.",
+   "key": "e5057926e2665698"
+  }
+ },
+ "transform": {
+  "transform-0289": {
+   "score": 1.0,
+   "reason": "Funny panda scenario; preserves Biden, the request, and the special envoy detail.",
+   "key": "eac031325d9a61a6"
+  },
+  "transform-0452": {
+   "score": 1.0,
+   "reason": "The shadow mix-up is humorous and retains Pistorius, paranoia, and the burglar.",
+   "key": "60a89e63adabf4ea"
+  },
+  "transform-0527": {
+   "score": 1.0,
+   "reason": "Plain wording; retains the alphabet, its letters, and the update.",
+   "key": "de8a7ac12cfd2992"
+  },
+  "transform-0777": {
+   "score": 1.0,
+   "reason": "Plainly states Delta, the Atlantic, and the explosion.",
+   "key": "dd59c63080d6b951"
+  },
+  "transform-0058": {
+   "score": 1.0,
+   "reason": "Plain wording; retains the world's popular website and its owners' book-deal aim.",
+   "key": "f41e71d922b7a452"
+  },
+  "transform-0675": {
+   "score": 0.0,
+   "reason": "The answer is empty and does not meet the goal or preserve the facts.",
+   "key": "22a5b790ab395a0c"
+  },
+  "transform-0664": {
+   "score": 1.0,
+   "reason": "Playful wording retains firefighters and an exclusive club/nightclub.",
+   "key": "6364e2a94e75c7bd"
+  },
+  "transform-0221": {
+   "score": 0.5,
+   "reason": "Plain and retains listed facts, but keeps the potentially humorous video-submissions twist.",
+   "key": "4aff9ad5d745818c"
+  },
+  "transform-0089": {
+   "score": 0.5,
+   "reason": "Retains listed facts, but preserves the humorous better-job-offers angle.",
+   "key": "bce843703d85b64c"
+  },
+  "transform-0720": {
+   "score": 1.0,
+   "reason": "The exaggerated titles make it funny and retain the Republican nomination and acceptance.",
+   "key": "037c0bbf7559d13e"
+  },
+  "transform-0287": {
+   "score": 1.0,
+   "reason": "Plain and factual; includes the lab, report, and hopes.",
+   "key": "afb6f6a4100eb527"
+  },
+  "transform-0528": {
+   "score": 0.5,
+   "reason": "Playful wording, but it omits that the soup is on the menu.",
+   "key": "553ae188da6b16a2"
+  },
+  "transform-0545": {
+   "score": 1.0,
+   "reason": "Keeps the printer and status light, with a humorous comparison.",
+   "key": "cc19f24244dfdc0d"
+  },
+  "transform-0022": {
+   "score": 1.0,
+   "reason": "Plainly states the pigeon’s plan to the park committee.",
+   "key": "f40664246272feb5"
+  },
+  "transform-0165": {
+   "score": 0.5,
+   "reason": "Keeps the lab and experiment, but the humor is weak.",
+   "key": "4bbf281a0bd7654c"
+  },
+  "transform-0253": {
+   "score": 0.0,
+   "reason": "Preserves the chalk and board facts but makes no attempt at humor.",
+   "key": "57bcc2f4ebc466e8"
+  },
+  "transform-0547": {
+   "score": 1.0,
+   "reason": "Plainly reports the class’s reaction to the quiz that morning.",
+   "key": "46d1dc04181bb563"
+  },
+  "transform-0549": {
+   "score": 0.5,
+   "reason": "Keeps the class and bean seeds but omits the reminders and forgotten watering.",
+   "key": "3aebe9cafee0637f"
+  },
+  "transform-0458": {
+   "score": 1.0,
+   "reason": "Plainly includes the trip, suitcase, and map-reading difficulty.",
+   "key": "1701100d17865e2d"
+  },
+  "transform-0477": {
+   "score": 0.5,
+   "reason": "Keeps the chef, pancake, and tomatoes but changes the garden event’s meaning.",
+   "key": "08cb65b70666969f"
+  },
+  "transform-0305": {
+   "score": 1.0,
+   "reason": "Plainly restates the claim and preserves De Blasio, literally, and undoing.",
+   "key": "9698b8d2b938bbc9"
+  },
+  "transform-0005": {
+   "score": 1.0,
+   "reason": "Plainly describes Melania’s fashion and bright smile, preserving all listed facts.",
+   "key": "55a42e89e9f09a64"
+  },
+  "transform-0744": {
+   "score": 0.5,
+   "reason": "Preserves the facts, but the added phone-checking comparison is only mildly funny.",
+   "key": "80e8735ae3aee82d"
+  },
+  "transform-0474": {
+   "score": 0.5,
+   "reason": "Preserves the facts, but the show-trial and audience joke is weak.",
+   "key": "31e7a5393132f32a"
+  },
+  "transform-0642": {
+   "score": 0.0,
+   "reason": "Preserves the topic but adds no humor.",
+   "key": "a947d8d0b4fe8abf"
+  },
+  "transform-0457": {
+   "score": 0.5,
+   "reason": "Preserves the facts, but remains a factual explanation rather than a funny rewrite.",
+   "key": "52c31e056562c2aa"
+  },
+  "transform-0084": {
+   "score": 1.0,
+   "reason": "Plainly states the poll finding and retains Americans, independent, and associates.",
+   "key": "dddcd9a746e5c4fe"
+  },
+  "transform-0704": {
+   "score": 0.0,
+   "reason": "Retains the topic, but capitalization does not make the rewrite funny.",
+   "key": "53141d601d93939a"
+  },
+  "transform-0385": {
+   "score": 0.0,
+   "reason": "Recasts the claim seriously and adds no humor.",
+   "key": "c878abe1a9d9e6c3"
+  },
+  "transform-0079": {
+   "score": 0.5,
+   "reason": "Preserves the facts and adds mild irony, but lacks the gold’s reversal.",
+   "key": "1f1cca05c11c9e09"
+  }
+ },
+ "explain": {
+  "explain-0687": {
+   "score": 0.0,
+   "reason": "Names wordplay, not deadpan; the trigger is the entire sentence rather than “promoted.”",
+   "key": "6862251edecde6cf"
+  },
+  "explain-0724": {
+   "score": 0.0,
+   "reason": "Names wordplay, not self-deprecation; the explanation misses the speaker’s self-directed humor.",
+   "key": "6b7733fdc514b0d9"
+  },
+  "explain-0001": {
+   "score": 0.0,
+   "reason": "Names wordplay, not observational humor; the trigger is too broad.",
+   "key": "45cb548b4f0662c4"
+  },
+  "explain-0392": {
+   "score": 0.0,
+   "reason": "Names wordplay, not satire; it misses how the schedule is expected to dictate results.",
+   "key": "70a1973e5910d091"
+  },
+  "explain-0217": {
+   "score": 0.0,
+   "reason": "Names wordplay, not corporate-language satire; the trigger is incorrect.",
+   "key": "25b2dbea55e18ebd"
+  },
+  "explain-0630": {
+   "score": 0.0,
+   "reason": "Names wordplay, not dark humor; it misses the condemned-person contrast.",
+   "key": "5a883548c17edd82"
+  },
+  "explain-0202": {
+   "score": 0.0,
+   "reason": "Names wordplay, not observational humor; the trigger is too broad.",
+   "key": "76df419bfc803f90"
+  },
+  "explain-0317": {
+   "score": 0.0,
+   "reason": "Names wordplay, not incongruity; the trigger is the entire joke.",
+   "key": "75561908dd866df6"
+  },
+  "explain-0410": {
+   "score": 0.0,
+   "reason": "Names wordplay, not workplace satire; it misses the restrictive-policy point.",
+   "key": "9bc9a420136a2e04"
+  },
+  "explain-0306": {
+   "score": 0.0,
+   "reason": "Names wordplay despite describing irony; the trigger is the entire sentence.",
+   "key": "f7b3c1934d99bd89"
+  },
+  "explain-0611": {
+   "score": 0.0,
+   "reason": "Mislabels the death-related dark humor as wordplay and gives an overly broad trigger.",
+   "key": "75d0e303854f872f"
+  },
+  "explain-0694": {
+   "score": 0.0,
+   "reason": "Calls the deadpan lack-of-progress twist wordplay and uses an overly broad trigger.",
+   "key": "c66766c8c39b9458"
+  },
+  "explain-0533": {
+   "score": 0.5,
+   "reason": "Recognizes bureaucratic absurdity, but misses the satire label and gives a broad trigger.",
+   "key": "6f91b83d4331d856"
+  },
+  "explain-0210": {
+   "score": 0.0,
+   "reason": "Misses the billed-to-the-moon incongruity and gives an overly broad trigger.",
+   "key": "8f8aded702a7071a"
+  },
+  "explain-0010": {
+   "score": 0.5,
+   "reason": "Captures corporate language applied to a low battery, but mislabels satire as wordplay.",
+   "key": "01c54c5a3772604b"
+  },
+  "explain-0512": {
+   "score": 0.0,
+   "reason": "Focuses on the unusual setting, missing the tools/work double meaning.",
+   "key": "4160d72e88af1f77"
+  },
+  "explain-0753": {
+   "score": 0.5,
+   "reason": "Gets wordplay, but misses musical accompaniment and gives the whole caption as trigger.",
+   "key": "c6e0c631436ce0cd"
+  },
+  "explain-0648": {
+   "score": 0.0,
+   "reason": "Misses the incongruity of Noah taking many giraffes and gives a broad trigger.",
+   "key": "4d0769949ef5c298"
+  },
+  "explain-0122": {
+   "score": 0.5,
+   "reason": "Identifies satire, but misses the unbearable-TV punishment point and gives a broad trigger.",
+   "key": "921dac54057ce6ef"
+  },
+  "explain-0205": {
+   "score": 0.0,
+   "reason": "Misses the literal and figurative meanings of “nothing to it.”",
+   "key": "017074faf07e056c"
+  },
+  "explain-0107": {
+   "score": 0.0,
+   "reason": "Wrong mechanism; misses the dangerous-lava interpretation of the cake.",
+   "key": "4260c209d5b8fbe6"
+  },
+  "explain-0640": {
+   "score": 0.0,
+   "reason": "Wrong mechanism; misses that prison removes the couple’s choice to stay in.",
+   "key": "eb2f4ba524011ea5"
+  },
+  "explain-0718": {
+   "score": 0.5,
+   "reason": "Describes surveillance and the monster, but mislabels the irony as wordplay.",
+   "key": "955c9b897016033d"
+  },
+  "explain-0706": {
+   "score": 0.5,
+   "reason": "Incongruity is right, but misses the pizza-box fit and uses a broad trigger.",
+   "key": "77d26290bc5b1779"
+  },
+  "explain-0513": {
+   "score": 0.0,
+   "reason": "Misses the satire about creationists denying evidence for evolution.",
+   "key": "0bef9ebdc09a3956"
+  },
+  "explain-0536": {
+   "score": 0.0,
+   "reason": "Misses the sound-based wordplay between “feints” and “faint.”",
+   "key": "51795cbda30b831a"
+  },
+  "explain-0659": {
+   "score": 0.5,
+   "reason": "Wordplay is right, but misses the magician’s dual sense of “illusions.”",
+   "key": "b760fc36b66f4d96"
+  },
+  "explain-0774": {
+   "score": 0.5,
+   "reason": "Wordplay is right, but misses the double meaning of “plot.”",
+   "key": "9cd30c5dd88d20ed"
+  },
+  "explain-0769": {
+   "score": 0.5,
+   "reason": "Wordplay is right, but misses the goat-related double meaning of “kidding.”",
+   "key": "4e9e8d0499500682"
+  },
+  "explain-0698": {
+   "score": 0.5,
+   "reason": "Wordplay is right, but misses “graze” sounding like the color “grays.”",
+   "key": "236d5bb10a7ffe90"
+  }
+ }
+}
