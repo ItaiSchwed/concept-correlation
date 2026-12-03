@@ -142,13 +142,23 @@ def ask_luna(task, chunk):
     return None
 
 
+def known_judgments():
+    """Every judgment made so far under any tag, by content key: an identical (rubric, gold, reply) is never judged twice."""
+    known = {}
+    for path in STORE.glob("*.json"):
+        for rows in read_json(path).values():
+            for row in rows.values():
+                known[row["key"]] = row
+    return known
+
+
 def judge_replies(replies, tag, per_task=30, ids_file=None):
     """Judge the fixed sample of `replies` ({task: {id: reply}}) under `tag`; returns {task: {id: {score, reason, key}}}."""
     ids = pick_ids(per_task, replies, ids_file=ids_file)
     STORE.mkdir(parents=True, exist_ok=True)
     path = STORE / f"{tag}.json"
     store = read_json(path) if path.exists() else {}
-    jobs = []
+    jobs, known, reused = [], known_judgments(), 0
     for task in TASKS:
         if task not in replies:
             continue
@@ -156,10 +166,15 @@ def judge_replies(replies, tag, per_task=30, ids_file=None):
         pending = []
         for item_id in ids[task]:
             answer = model_answer(replies[task][item_id])  # KeyError = this condition has no reply for a sampled item
-            if done.get(item_id, {}).get("key") != item_key(task, benchmark[item_id], answer):
+            key = item_key(task, benchmark[item_id], answer)
+            if done.get(item_id, {}).get("key") == key:
+                continue
+            if key in known:  # same reply to the same gold was judged under another tag
+                done[item_id], reused = known[key], reused + 1
+            else:
                 pending.append((item_id, benchmark[item_id], answer))
         jobs += [(task, pending[i:i + PER_CALL]) for i in range(0, len(pending), PER_CALL)]
-    print(f"[{tag}] {sum(len(c) for _, c in jobs)} items to judge in {len(jobs)} Luna calls", flush=True)
+    print(f"[{tag}] {sum(len(c) for _, c in jobs)} items to judge in {len(jobs)} Luna calls ({reused} reused from other tags)", flush=True)
     for (task, chunk), rows in zip(jobs, parallel(lambda job: ask_luna(*job), jobs, workers=WORKERS)):
         for (item_id, item, answer), row in zip(chunk, rows or []):
             store[task][item_id] = {**row, "key": item_key(task, item, answer)}

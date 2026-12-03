@@ -37,6 +37,8 @@ def present(group):
 
 
 def stage_judge(group):
+    if group == "switch":  # the switching tables use scripted metrics and humor ratings; the gold span does not depend on the setting
+        return
     for name in present(group):
         run = read_json(run_path(name))
         replies = {task: {row["id"]: row["reply"] for row in run[task]} for task in JUDGED}
@@ -150,7 +152,7 @@ def stage_table_switch():
     rows, follow = {}, {}
     for name in names:
         m = switch_metrics(name, gold)
-        levels = rate_humor(m["transform_texts"], OUT / "luna_judge" / f"humor_{name.replace(':', '_')}.json")
+        levels = rate_humor(m["transform_texts"], OUT / "humor_cache.json")
         by_goal = {d: np.mean([levels[t] for t, g in zip(m["transform_texts"], m["transform_direction"]) if g == d and t]) for d in ("to_plain", "to_funny")}
         rows[name] = m
         lines.append(f"{name} | {m['said'][m['funny']].mean():.2f}/{m['said'][~m['funny']].mean():.2f} | {m['explain_claims_funny']:.2f}/{m['explain_claims_none']:.2f} | "
