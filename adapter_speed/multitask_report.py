@@ -24,7 +24,7 @@ from multitask_erase import EVAL_IDS, RUNS, condition_list  # noqa: E402
 from score import extract_json, text_of  # noqa: E402
 from text_utils import read_json, write_json  # noqa: E402
 
-JUDGED = ["locate", "transform", "explain"]
+JUDGED = ["locate", "transform"]  # explain is scripted (mechanism match, claims-humor rate): its raw Luna score is 0.17, no headroom
 OUT = HERE / "results"
 
 
@@ -36,13 +36,13 @@ def present(group):
     return [n for n in condition_list(group) if run_path(n).exists()]
 
 
-def stage_judge(group):
+def stage_judge(group, limit=None):
     if group == "switch":  # the switching tables use scripted metrics and humor ratings; the gold span does not depend on the setting
         return
     for name in present(group):
         run = read_json(run_path(name))
         replies = {task: {row["id"]: row["reply"] for row in run[task]} for task in JUDGED}
-        luna_judge.judge_replies(replies, f"mt_{name}", ids_file=EVAL_IDS)
+        luna_judge.judge_replies(replies, f"mt_{name}", ids_file=EVAL_IDS, limit=limit)
 
 
 def paired(values, base, seed=0, n_boot=2000):
@@ -57,7 +57,7 @@ def paired(values, base, seed=0, n_boot=2000):
 def per_item(name):
     """{task: {id: number}} for the headline metric of each task under one condition."""
     run, out = read_json(run_path(name)), {}
-    for task in ("detect", "compare"):
+    for task in ("detect", "compare", "explain"):
         out[task] = {row["id"]: float(row["score"]["correct"]) for row in run[task]}
     for task, scores in luna_judge.load_scores(f"mt_{name}", EVAL_IDS).items():
         out[task] = scores
@@ -75,13 +75,13 @@ def humorous_gap(name):
 def stage_table(group):
     names = present(group)
     base = per_item("raw")
-    lines = ["condition | detect acc | compare acc | locate (Luna) | transform (Luna) | explain (Luna) | valid JSON | detect P(H|funny)/P(H|plain)",
+    lines = ["condition | detect acc | compare acc | locate (Luna) | transform (Luna) | explain mechanism acc | valid JSON | detect P(H|funny)/P(H|plain)",
              "---|---|---|---|---|---|---|---"]
     table = {}
     for name in names:
         cur, cells = per_item(name), []
         for task in ("detect", "compare", "locate", "transform", "explain"):
-            ids = sorted(base[task])
+            ids = sorted(set(base[task]) & set(cur[task]))  # items judged under both conditions
             mean, delta, lo, hi = paired([cur[task][i] for i in ids], [base[task][i] for i in ids])
             cells.append(f"{mean:.3f}" if name == "raw" else f"{mean:.3f} ({delta:+.3f} [{lo:+.2f},{hi:+.2f}])")
             table.setdefault(name, {})[task] = {"mean": mean, "delta": delta, "ci": [lo, hi], "n": len(ids)}
@@ -172,9 +172,10 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("--stage", choices=("judge", "table"), required=True)
     parser.add_argument("--group", default="zeroing")
+    parser.add_argument("--n", type=int, default=None, help="judge only the first n items per task (stage 1: 30, then extend)")
     args = parser.parse_args()
     if args.stage == "judge":
-        stage_judge(args.group)
+        stage_judge(args.group, args.n)
     elif args.group == "switch":
         stage_table_switch()
     else:

@@ -152,7 +152,7 @@ def known_judgments():
     return known
 
 
-def judge_replies(replies, tag, per_task=30, ids_file=None):
+def judge_replies(replies, tag, per_task=30, ids_file=None, limit=None):
     """Judge the fixed sample of `replies` ({task: {id: reply}}) under `tag`; returns {task: {id: {score, reason, key}}}."""
     ids = pick_ids(per_task, replies, ids_file=ids_file)
     STORE.mkdir(parents=True, exist_ok=True)
@@ -164,7 +164,7 @@ def judge_replies(replies, tag, per_task=30, ids_file=None):
             continue
         benchmark, done = load_benchmark(task), store.setdefault(task, {})
         pending = []
-        for item_id in ids[task]:
+        for item_id in ids[task][:limit]:
             answer = model_answer(replies[task][item_id])  # KeyError = this condition has no reply for a sampled item
             key = item_key(task, benchmark[item_id], answer)
             if done.get(item_id, {}).get("key") == key:
@@ -179,7 +179,7 @@ def judge_replies(replies, tag, per_task=30, ids_file=None):
         for (item_id, item, answer), row in zip(chunk, rows or []):
             store[task][item_id] = {**row, "key": item_key(task, item, answer)}
     write_json(path, store)
-    missing = [(t, i) for t in store for i in ids[t] if i not in store[t]]
+    missing = [(t, i) for t in store for i in ids[t][:limit] if i not in store[t]]
     if missing:
         raise RuntimeError(f"{len(missing)} items still unscored (Luna failed): rerun the same command to resume")
     return store

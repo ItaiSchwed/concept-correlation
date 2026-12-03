@@ -176,6 +176,9 @@ class AllPositionsAdapter(Adapter):
     @torch.no_grad()
     def apply(self, hs):
         lin = lambda x, m: F.linear(x.to(self.dtype), m[0], m[1]).to(hs.dtype)
+        if hs.shape[1] == 1:  # decode step (only reached when installed with only_prefill=False): the new token
+            hs[:, 0] = lin(hs[:, 0], self.body)  # is sentence-like content, so it gets the sentence-token eraser
+            return hs
         tails = [lin(hs[:, -k], m) for k, m in enumerate(self.tail, 1)]  # compute everything before writing
         hs[self.edit_body] = lin(hs[self.edit_body], self.body)
         for k, t in enumerate(tails, 1):

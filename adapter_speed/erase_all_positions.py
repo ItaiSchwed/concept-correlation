@@ -103,11 +103,11 @@ def removed_variance_share(eraser, cov):
     return float(np.trace(M @ cov @ M.T) / np.trace(cov))
 
 
-def token_erasers(stats):
-    """(real eraser, damage-matched control, info) for the pooled non-last tokens."""
+def token_erasers(stats, ridge=RIDGE):
+    """(real eraser, damage-matched control, info) for one kind of position, fit from its moments."""
     mu, cov, cross, ybar = token_moments(stats)
-    real = LinearEraser.from_moments(mu, cov, cross, RIDGE)
-    ridge_cov = cov + RIDGE * np.trace(cov) / len(cov) * np.eye(len(cov))
+    real = LinearEraser.from_moments(mu, cov, cross, ridge)
+    ridge_cov = cov + ridge * np.trace(cov) / len(cov) * np.eye(len(cov))
     target = removed_variance_share(real, cov)
     vals, vecs = np.linalg.eigh(cov)
     vals, vecs = vals[::-1], vecs[:, ::-1]

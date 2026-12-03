@@ -297,7 +297,9 @@ def stage_evalset(seed=3):
         for group in by_source.values():
             take += rng.sample(group, min(len(group), round(EVAL_SIZE[task] * len(group) / len(fits))))
         take += rng.sample([r["id"] for r in fits if r["id"] not in take], max(0, EVAL_SIZE[task] - len(take)))
-        ids[task] = take[:EVAL_SIZE[task]]
+        take = take[:EVAL_SIZE[task]]
+        rng.shuffle(take)  # any prefix of the list is then a fair sample (the Luna judging is done in stages)
+        ids[task] = take
         report[task] = {"eligible": len(fits), "of": len(pool), "by_source": {s: len(v) for s, v in by_source.items()}}
     write_json(EVAL_IDS, ids)
     print(json.dumps(report))
