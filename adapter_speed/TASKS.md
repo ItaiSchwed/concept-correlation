@@ -112,3 +112,22 @@ Baseline eraser: `sentence_end` indexing, one rank-one map per (layer, slot), pr
 ## Parked (not in your list; not dropped)
 Rerun of the six-model selection with true greedy decoding. It matters for the model-choice claim, not for the
 concept-control goal. Say the word to schedule it.
+
+---
+
+## Step 7: strict erasure and switching on the multi-task benchmark (from 2026-12-03)
+
+Same estimator, layers and walls as Findings 24-28, on `data/multitask_v1`. Decisions (Itai, 2026-12-03):
+item-humor axis only; every prompt token edited with its own map, prefill only, generated tokens never edited;
+layers 35, 30, 25, 20, 15, 10, 5 singly and as walls; go to every layer / dense wall only after these results.
+Parked until the item-axis result is read: the instruction-humor axis (humor-neutral twins of the 36 templates, rank-2 erase).
+Expectation to check: a layer-L edit changes prompt K/V only above L, so generated tokens can re-read the raw cache below L (single layers may leak).
+
+| # | Task | Output | Done when |
+|---|---|---|---|
+| 7.1 | Prompt anatomy per template: token span of the item, pre-item region (no edit: causal, cannot depend on the item), item region keyed by offset from the item end, post region keyed by offset from the prompt end | `multitask_erase.py` | Spans verified on all 4,788 prompts |
+| 7.2 | Fit pool: funny and plain texts disjoint from the eval items, rendered in all 36 templates (transform goal and produce style decorrelated from the label; compare pairs homogeneous) | `data/multitask_v1_fit/` | Class support >= 20 at every slot, exclusions of eval items listed |
+| 7.3 | Fit one rank-one map per (template, layer, slot) plus random-direction controls | `artifacts/multitask_maps.pt` | Maps for the 7 layers |
+| 7.4 | Zeroing: raw; 7 singles; cumulative from L35 (30, 25, 20, 15, 10, 5); sparse walls L10-35 and L5-35; random controls; detect/compare by script on n items, locate/produce/transform/explain by Luna (`luna_judge.py`, paired vs raw), valid-JSON share | `results/multitask_zeroing.json` | Table with paired intervals |
+| 7.5 | Switching: the 7 singles at calibrated 1% / 99% with control; same readouts | `results/multitask_switch.json` | Table with paired intervals |
+| 7.6 | Read the tables; decide on every layer, dense wall, instruction axis | `FINDINGS_STRICT_ERASURE.md` Finding 29 | Decision recorded |
