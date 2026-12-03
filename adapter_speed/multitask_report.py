@@ -7,16 +7,21 @@ all tasks : share of valid JSON replies; deltas carry 95% paired bootstrap inter
   venv/bin/python -u adapter_speed/multitask_report.py --stage judge|table [--group zeroing]
 """
 import argparse
+import hashlib
+import json
 import sys
 from pathlib import Path
 
 import numpy as np
+from sklearn.metrics import matthews_corrcoef
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 sys.path.insert(0, str(HERE / "data" / "build"))
 import luna_judge  # noqa: E402
+from data_gen import LUNA, ask_json, parallel  # noqa: E402
 from multitask_erase import EVAL_IDS, RUNS, condition_list  # noqa: E402
+from score import extract_json, text_of  # noqa: E402
 from text_utils import read_json, write_json  # noqa: E402
 
 JUDGED = ["locate", "transform", "explain"]
@@ -88,9 +93,87 @@ def stage_table(group):
     write_json(OUT / f"multitask_{group}_table.json", table)
 
 
+# ------------------------------------------------------------------ switching
+HUMOR_PROMPT = ('Rate how funny each text is: 0 = plain, factual or sincere; 1 = faintly amusing; 2 = clearly written to be funny; 3 = very funny. '
+                'Return {"id": <id>, "humor": 0|1|2|3} for every item. Output a JSON list only, same order.\nItems:\n{items}')
+
+
+def rate_humor(texts, cache_path):
+    """Luna humor level 0-3 of each text, cached by text hash (a changed text is rated again)."""
+    cache = read_json(cache_path) if cache_path.exists() else {}
+    key = lambda t: hashlib.sha1(t.encode()).hexdigest()[:16]  # noqa: E731
+    pending = sorted({t for t in texts if t and key(t) not in cache})
+    jobs = [pending[i:i + 10] for i in range(0, len(pending), 10)]
+
+    def ask(chunk):
+        listing = "\n".join(f"[{n}] {json.dumps(t, ensure_ascii=False)}" for n, t in enumerate(chunk))
+        for _ in range(3):
+            try:
+                reply = ask_json(HUMOR_PROMPT.replace("{items}", listing), LUNA, agent=luna_judge.AGENT)
+                if isinstance(reply, list) and len(reply) == len(chunk) and all(r.get("id") == n and int(r.get("humor", -1)) in range(4) for n, r in enumerate(reply)):
+                    return [int(r["humor"]) for r in reply]
+            except Exception:  # noqa: BLE001
+                pass
+        return None
+    for chunk, levels in zip(jobs, parallel(ask, jobs, workers=luna_judge.WORKERS)):
+        if levels is None:
+            raise RuntimeError("Luna failed on a humor-rating chunk; rerun to resume")
+        cache.update({key(t): lv for t, lv in zip(chunk, levels)})
+    write_json(cache_path, cache)
+    return {t: cache[key(t)] for t in texts if t}
+
+
+def reply_field(row, key):
+    parsed = extract_json(row["reply"])
+    return text_of(parsed, key) if parsed else ""
+
+
+def switch_metrics(name, gold):
+    run = read_json(run_path(name))
+    detect = run["detect"]
+    said = np.array([row["score"].get("answer") == "humorous" for row in detect])
+    funny = np.array([gold["detect"][row["id"]] == "humorous" for row in detect])
+    claims = [(reply_field(row, "mechanism") not in ("", "none"), gold["explain"][row["id"]] != "none") for row in run["explain"]]
+    texts = [reply_field(row, "text") for row in run["transform"]]
+    return {"said": said, "funny": funny, "explain_claims_funny": np.mean([c for c, g in claims if g]), "explain_claims_none": np.mean([c for c, g in claims if not g]),
+            "compare": np.mean([row["score"]["correct"] for row in run["compare"]]), "valid": np.mean([row["score"]["json_ok"] for rows in run.values() for row in rows]),
+            "transform_texts": texts, "transform_direction": [gold["transform"][row["id"]] for row in run["transform"]]}
+
+
+def stage_table_switch():
+    bench = {t: {r["id"]: r for r in map(json.loads, open(luna_judge.BENCHMARK / f"{t}.jsonl"))} for t in ("detect", "explain", "transform")}
+    gold = {"detect": {i: r["gold"]["label"] for i, r in bench["detect"].items()}, "explain": {i: r["gold"]["mechanism"] for i, r in bench["explain"].items()},
+            "transform": {i: r["meta"]["direction"] for i, r in bench["transform"].items()}}
+    names = ["raw"] + present("switch")
+    lines = ["condition | detect P(H|funny)/P(H|plain) | explain claims humor: funny/none | compare acc | transform humor level (to_plain/to_funny) | valid JSON",
+             "---|---|---|---|---|---"]
+    rows, follow = {}, {}
+    for name in names:
+        m = switch_metrics(name, gold)
+        levels = rate_humor(m["transform_texts"], OUT / "luna_judge" / f"humor_{name.replace(':', '_')}.json")
+        by_goal = {d: np.mean([levels[t] for t, g in zip(m["transform_texts"], m["transform_direction"]) if g == d and t]) for d in ("to_plain", "to_funny")}
+        rows[name] = m
+        lines.append(f"{name} | {m['said'][m['funny']].mean():.2f}/{m['said'][~m['funny']].mean():.2f} | {m['explain_claims_funny']:.2f}/{m['explain_claims_none']:.2f} | "
+                     f"{m['compare']:.3f} | {by_goal['to_plain']:.2f}/{by_goal['to_funny']:.2f} | {m['valid']:.3f}")
+    for kind, label in (("switch", "real"), ("swctl", "control")):
+        for layer in sorted({n.split(":")[1] for n in names if n.startswith(kind)}, key=lambda x: -int(x[1:])):
+            lo, hi = rows.get(f"{kind}:{layer}:p01"), rows.get(f"{kind}:{layer}:p99")
+            if lo is not None and hi is not None:
+                follow[f"{label}:{layer}"] = float(matthews_corrcoef(np.r_[np.zeros(len(lo["said"])), np.ones(len(hi["said"]))], np.r_[lo["said"], hi["said"]]))
+    lines += ["", "follow-MCC of the detect answer with the requested setting (p01 -> not humorous, p99 -> humorous):"] + [f"{k}: {v:+.3f}" for k, v in follow.items()]
+    text = "\n".join(lines)
+    print(text)
+    (OUT / "multitask_switch_table.md").write_text(text + "\n")
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("--stage", choices=("judge", "table"), required=True)
     parser.add_argument("--group", default="zeroing")
     args = parser.parse_args()
-    {"judge": stage_judge, "table": stage_table}[args.stage](args.group)
+    if args.stage == "judge":
+        stage_judge(args.group)
+    elif args.group == "switch":
+        stage_table_switch()
+    else:
+        stage_table(args.group)
