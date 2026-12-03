@@ -38,7 +38,12 @@ from text_utils import read_json  # noqa: E402
 from train_smollm3 import seed_all  # noqa: E402
 
 ART = HERE / "artifacts"
-BANK = ART / "global_bank.pt"
+MOMENTS = ART / "global_moments.pt"   # per (layout, layer, slot, task, label) sums and counts: every estimator is computed offline from these
+
+
+def bank_path(estimator):
+    return ART / f"global_bank_{estimator}.pt"
+
 TASKS = ["detect", "compare", "locate", "produce", "transform", "explain"]
 N_LAYERS = 36
 MIN_CLASS = 20          # pooled examples per class a slot needs
@@ -206,32 +211,59 @@ def fit_bank(model, tok, rows, spans, layouts, layers):
     return {k: {l: sums[k][l].cpu() for l in layers} for k in layouts}, {k: v.cpu() for k, v in counts.items()}
 
 
-def bank_from_sums(layout, sums, counts, layers):
-    """Direction = unit task-averaged class-mean difference, center = task-averaged midpoint; strength 0 where a slot has no support."""
+def task_moments(layout, total, counts):
+    """Per (slot, task): do the two classes have MIN_TASK_CLASS examples (vote), class-mean difference, class midpoint."""
     n, t = layout.n_slots, len(TASKS)
     cnt = counts.view(n, t, 2).double()
-    pooled_ok = (cnt.sum(1) >= MIN_CLASS).all(-1)                   # (n,) both classes pooled
-    vote = (cnt >= MIN_TASK_CLASS).all(-1)                          # (n, t) tasks that vote at the slot
-    usable = pooled_ok & vote.any(1)
-    usable[layout.null] = False
+    vote = (cnt >= MIN_TASK_CLASS).all(-1)
+    mean = total.view(n, t, 2, -1).double() / cnt.clamp(min=1)[..., None]
+    return cnt, vote, mean[:, :, 1] - mean[:, :, 0], (mean[:, :, 1] + mean[:, :, 0]) / 2
+
+
+def estimator_maps(layout, total, counts, estimator):
+    """Maps of one slot space from the per-task class moments. estimator:
+      mean : task-averaged raw class-mean difference (a task with a big contrast outvotes the others)
+      unit : task-averaged UNIT class-mean differences (every voting task counts equally)
+      own  : one direction per (slot, task), the upper bound of what a task-specific eraser separates; NOT a one-for-all bank
+    returns center, direction, level, usable; (n, dim) tensors, or (n, t, dim) for own. level = half the class gap along the direction."""
+    cnt, vote, diff, mid = task_moments(layout, total, counts)
+    norm = diff.norm(dim=-1, keepdim=True)
+    unit = diff / norm.clamp(min=1e-12)
+    if estimator == "own":
+        ok = vote & (norm[..., 0] > 1e-8)
+        return mid, torch.where(ok[..., None], unit, torch.zeros_like(unit)), (diff * unit).sum(-1) / 2, ok
     weight = vote.double() / vote.sum(1, keepdim=True).clamp(min=1)
+    pooled_ok = (cnt.sum(1) >= MIN_CLASS).all(-1)
+    basis = unit if estimator == "unit" else diff
+    mixed = (basis * weight[..., None]).sum(1)
+    center = (mid * weight[..., None]).sum(1)
+    size = mixed.norm(dim=-1, keepdim=True)
+    ok = pooled_ok & vote.any(1) & (size[:, 0] > 1e-8)
+    ok[layout.null] = False
+    direction = torch.where(ok[:, None], mixed / size.clamp(min=1e-12), torch.zeros_like(mixed))
+    level = ((diff * direction[:, None, :]).sum(-1) * weight).sum(1).div(2).clamp(min=0)   # class gap along d, task-averaged
+    return center, direction, level, ok
+
+
+def bank_from_sums(layout, sums, counts, estimator):
+    """Bank of one estimator: real maps plus random-direction controls of the same support and level (the switching target is shared)."""
     bank = {}
     for layer, total in sums.items():
-        mean = total.view(n, t, 2, -1).double() / cnt.clamp(min=1)[..., None]
-        diff = ((mean[:, :, 1] - mean[:, :, 0]) * weight[..., None]).sum(1)
-        center = (((mean[:, :, 1] + mean[:, :, 0]) / 2) * weight[..., None]).sum(1)
-        norm = diff.norm(dim=-1, keepdim=True)
-        ok = usable & (norm[:, 0] > 1e-8)
-        direction = torch.where(ok[:, None], diff / norm.clamp(min=1e-12), torch.zeros_like(diff))
-        gen = torch.Generator().manual_seed(401 + layer)
-        rand = torch.randn(diff.shape, generator=gen, dtype=torch.float64)
+        center, direction, level, ok = estimator_maps(layout, total, counts, estimator)
+        rand = torch.randn(direction.shape, generator=torch.Generator().manual_seed(401 + layer), dtype=torch.float64)
         rand = torch.where(ok[:, None], rand / rand.norm(dim=-1, keepdim=True), torch.zeros_like(rand))
-        half_gap = (norm[:, 0] / 2).float().numpy()                 # class-mean level along the direction, for switching
         strength = ok.float().numpy()
-        center = center.float().numpy()
-        bank[layer] = {"real": {"center": center, "direction": direction.float().numpy(), "strength": strength, "level": half_gap},
-                       "control": {"center": center, "direction": rand.float().numpy(), "strength": strength.copy(), "level": half_gap}}
+        shared = {"center": center.float().numpy(), "strength": strength, "level": level.float().numpy()}
+        bank[layer] = {"real": {**shared, "direction": direction.float().numpy()}, "control": {**shared, "direction": rand.float().numpy()}}
     return bank
+
+
+def stage_bank(estimator):
+    blob = torch.load(MOMENTS, weights_only=False)
+    layouts = {k: SharedLayout(v["keying"], v["caps"]) for k, v in blob["layouts"].items()}
+    banks = {k: bank_from_sums(layouts[k], blob["sums"][k], blob["counts"][k], estimator) for k in layouts}
+    torch.save({"layouts": blob["layouts"], "banks": banks, "layers": blob["layers"], "estimator": estimator}, bank_path(estimator))
+    print("saved", bank_path(estimator))
 
 
 def stage_inspect():
@@ -265,16 +297,15 @@ def stage_fit(limit):
     model, tok = load_model("left", FP32)
     layers = list(range(N_LAYERS))
     sums, counts = fit_bank(model, tok, rows, spans, layouts, layers)
-    banks = {k: bank_from_sums(layouts[k], sums[k], counts[k], layers) for k in LAYOUTS}
     ART.mkdir(exist_ok=True)
-    torch.save({"layouts": {k: v.to_json() for k, v in layouts.items()}, "banks": banks, "layers": layers, "n_fit": len(rows),
-                "counts": {k: v.view(-1, len(TASKS), 2).numpy() for k, v in counts.items()}}, BANK)
-    print("saved", BANK)
+    torch.save({"layouts": {k: v.to_json() for k, v in layouts.items()}, "sums": sums, "counts": counts, "layers": layers, "n_fit": len(rows)}, MOMENTS)
+    print("saved", MOMENTS)
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
-    parser.add_argument("--stage", choices=("inspect", "fit"), required=True)
+    parser.add_argument("--stage", choices=("inspect", "fit", "bank"), required=True)
     parser.add_argument("--limit", type=int, default=10 ** 9)
+    parser.add_argument("--estimator", choices=("mean", "unit"), default="unit")
     args = parser.parse_args()
-    {"inspect": stage_inspect, "fit": lambda: stage_fit(args.limit)}[args.stage]()
+    {"inspect": stage_inspect, "fit": lambda: stage_fit(args.limit), "bank": lambda: stage_bank(args.estimator)}[args.stage]()
