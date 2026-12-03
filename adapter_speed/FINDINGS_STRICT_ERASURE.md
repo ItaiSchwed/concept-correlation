@@ -340,9 +340,9 @@ Switching targets are the class-mean levels (+-half the task-averaged class gap 
 | unit, structured, L35 / L5 | 0.581 / 0.596 | 0.567 / 0.604 | 0.556 / 0.567 | 0.557 / 0.597 | 0.587 / 0.607 | 0.901 / 0.912 | 0.955 / 0.969 |
 | unit, user_end, L20 | 0.584 | 0.588 | 0.571 | 0.570 | 0.576 | 0.907 | 0.830 |
 
-- **`mean` was dominated by produce** (0.95-0.98 on produce, 0.53-0.58 elsewhere); `unit` fixes most of that, and **`own` is only about 0.01-0.02 better than `unit` on the five item-humor tasks**: the tasks' humor directions at a slot largely agree, so a shared direction costs little in separability.
+- **`mean` was dominated by produce** (0.96-0.98 on produce, 0.54-0.59 on the item-humor tasks at L20); `unit` fixes most of that, and **`own` is only about 0.01-0.02 better than `unit` on the five item-humor tasks**: the tasks' humor directions at a slot largely agree, so a shared direction costs little in separability.
 - **Separability per slot is low for item humor even with task-specific directions (0.58-0.63).** Most slots (format boilerplate, chat tail, early item tokens) carry little humor signal alone; this metric is a poor predictor of an edit's cumulative effect.
-- `structured` beats `user_end` in separability at every layer (largest at the instruction slots: produce 0.97 vs 0.87 for `mean`; 0.98 vs 0.83 for `unit` at L20).
+- `structured` beats `user_end` in separability at every layer (largest at the instruction slots, L20: produce instruction 0.983 vs 0.892 for `mean`, 0.979 vs 0.830 for `unit`).
 - Pre-item slots are not noise even for tasks whose instruction is label-independent: transform templates put `{keep}` (keep-words derived from the text) before the item, a real label-correlated signal; each pre direction is therefore a mixture of produce's instruction contrast and transform's keep-word contrast.
 
 **Zeroing, free generation** (`unit`; `results/global_runs_unit/`; detect P(H) = P("humorous") given funny / plain gold; "answers changed" = share of detect answers different from raw):
@@ -356,12 +356,12 @@ Switching targets are the class-mean levels (+-half the task-averaged class gap 
 | sparse wall, random | 0.633 | 0.91 / 0.70 | +0.21 | 0.03 | 0.587 | 0.300 | 0.412 | 1.00 / 1.00 | 0.997 |
 | L35 only / L20 only | 0.642 / 0.642 | 0.91 / 0.69 each | +0.22 | 0.00 / 0.02 | 0.565 / 0.576 | 0.275 / 0.250 | 0.412 | 1.00 / 1.00 | 1.000 / 0.995 |
 | dense wall, `user_end` baseline | 0.600 | 0.89 / 0.76 | +0.13 | 0.12 | 0.554 | 0.175 | 0.382 | 0.97 / 1.00 | 0.995 |
-| dense wall, `user_end`, random | pending | | | | | | | | |
+| dense wall, `user_end`, random | 0.667 | 0.91 / 0.63 | +0.28 | 0.04 | 0.565 | - | - | - | 0.997 |
 
 - **The shared bank does not erase in free generation.** The dense wall moves the detect gap by 0.04 (control: +0.02, i.e. the other way) and changes 10% of the answers (control 3%); the sparse wall and the L35 / L20 singles are indistinguishable from raw (the singles are a predicted null: the K/V mechanism in Finding 30).
   Compare, locate, explain, claims and validity do not move beyond control noise (n = 40-120; +-0.04 to +-0.1).
 - **Compared with the per-(task, template) bank (Finding 30)** at the same kind of wall: the sparse wall L35-L5 there closed the detect gap from +0.25 to +0.08; here from +0.22 to +0.20. The shared bank is weaker. The `user_end` baseline is the strongest of the shared variants on zeroing (gap +0.13, 12% changed)
-  although its held-out separability is the worst, so separability and the cumulative effect do not rank the layouts the same way.
+  although its held-out separability is the worst, so separability and the cumulative effect do not rank the layouts the same way. Against its own random control (+0.28) the `user_end` real wall closes the gap by 0.15 (structured: 0.06 against its control +0.24); still small next to Finding 29 (MCC 0.84 to -0.06) and Finding 30's sparse wall (0.17).
 - The single-sentence dense wall (Finding 29) erased completely (MCC 0.84 to -0.06). What differs between that and these runs: a single fixed context, the answer token inside the edited prefill (no generated tokens before the readout), first-token readout.
 
 **Pending (filled when the runs finish; do not read this finding as complete without them):** the Luna humor level of produce outputs by instruction arm (funny-instruction vs plain-instruction) and of transform outputs by goal, per condition; the switching group

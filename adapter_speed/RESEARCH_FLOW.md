@@ -264,7 +264,7 @@ Itai's requirement: one eraser per aligned token position and layer, fitted join
 punchline vs a plain continuation; 151 Luna-annotated pairs; the instruction is the contrast). Alignment: instruction by offset from the user-message start, item by offset from the item end, everything after the item by offset from the sequence end;
 the baseline is every user token by offset from the end. Estimation from per-(slot, task, label) sums saved once, so estimators are compared offline.
 
-What failed first: the task-averaged raw class-mean difference (`mean`) is dominated by produce, whose instruction contrast is huge (held-out per-slot AUC 0.95-0.98 on produce, 0.53-0.58 on the five item-humor tasks). Averaging **unit** per-task
+What failed first: the task-averaged raw class-mean difference (`mean`) is dominated by produce, whose instruction contrast is huge (held-out per-slot AUC 0.96-0.98 on produce, 0.54-0.59 on the five item-humor tasks at L20). Averaging **unit** per-task
 directions (`unit`) lifts the others to 0.57-0.63, and the task-specific upper bound (`own`) is only 0.01-0.02 higher: the tasks' directions at a slot largely agree, so the shared direction is not what limits separability; per-slot item-humor
 signal is weak everywhere. Structured alignment beats the whole-user-from-the-end baseline in separability at every layer.
 

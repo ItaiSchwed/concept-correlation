@@ -130,7 +130,7 @@ Expectation to check: a layer-L edit changes prompt K/V only above L, so generat
 | 7.3 | Fit one rank-one map per (template, layer, slot) plus random-direction controls | `artifacts/multitask_maps.pt` | Maps for the 7 layers |
 | 7.4 | Zeroing: raw; 7 singles; cumulative from L35 (30, 25, 20, 15, 10, 5); sparse walls L10-35 and L5-35; random controls; detect/compare by script on n items, locate/produce/transform/explain by Luna (`luna_judge.py`, paired vs raw), valid-JSON share | `results/multitask_zeroing.json` | Table with paired intervals |
 | 7.5 | Switching: the 7 singles at calibrated 1% / 99% with control; same readouts | `results/multitask_switch.json` | Table with paired intervals |
-| 7.6 | Read the tables; decide on every layer, dense wall, instruction axis | `FINDINGS_STRICT_ERASURE.md` Finding 29 | Decision recorded |
+| 7.6 | Read the tables; decide on every layer, dense wall, instruction axis | `FINDINGS_STRICT_ERASURE.md` Findings 29-30 (dense wall; per-template bank), then Step 8 | Decision recorded: dense wall run (Finding 29), instruction axis taken up as Step 8 |
 
 **Step 7 status (2026-12-04).** 7.1-7.5 done with the per-(task, template) bank: zeroing and switching tables are in `FINDINGS_STRICT_ERASURE.md` Finding 30 (single layers L35-L20 are null in free generation by the K/V mechanism; L15 switches the
 detect answer completely; the sparse wall L35-L5 closes the detect gap from +0.25 to +0.08). 7.6 (decision): the instruction axis was un-parked by Itai on 2026-12-03 and became Step 8; the dense wall on the single-sentence setup is Finding 29.
