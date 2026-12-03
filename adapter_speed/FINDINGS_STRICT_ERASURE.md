@@ -364,7 +364,9 @@ Switching targets are the class-mean levels (+-half the task-averaged class gap 
   although its held-out separability is the worst, so separability and the cumulative effect do not rank the layouts the same way. Against its own random control (+0.28) the `user_end` real wall closes the gap by 0.15 (structured: 0.06 against its control +0.24); still small next to Finding 29 (MCC 0.84 to -0.06) and Finding 30's sparse wall (0.17).
 - The single-sentence dense wall (Finding 29) erased completely (MCC 0.84 to -0.06). What differs between that and these runs: a single fixed context, the answer token inside the edited prefill (no generated tokens before the readout), first-token readout.
 
-**Pending (filled when the runs finish; do not read this finding as complete without them):** the Luna humor level of produce outputs by instruction arm (funny-instruction vs plain-instruction) and of transform outputs by goal, per condition; the switching group
+**Interim switching result (dense wall only, `unit` bank, targets = class-mean levels; detect n = 120; 4 of 16 switching conditions finished when this was written):** raw P(H) funny / plain 0.91 / 0.69 (says "Humorous" 81%); wall set to funny 0.98 / 0.81 (91%); set to plain 0.79 / 0.70 (75%); random-direction control set funny 0.89 / 0.69 (80%), set plain 0.91 / 0.70 (82%); compare 0.576 raw, 0.641 / 0.565 real, 0.598 / 0.554 control; valid 1.000 / 0.995. The shared dense wall moves the answer by +0.10 / -0.06 in the requested direction, against Finding 30's single-layer L15 per-template bank (0.17 / 1.00 says-"Humorous") and Finding 29 (0 / 1). Sparse, L15 and L10 conditions and all Luna levels remain pending.
+
+**Pending (filled when the runs finish; do not read this finding as complete without them):** the Luna humor level of produce outputs by instruction arm (funny-instruction vs plain-instruction) and of transform outputs by goal, per condition; the rest of the switching group
 (`funny` / `plain` targets for dense wall, sparse wall, and single L15 / L10, real vs random-direction control), which is the direct comparison with Finding 30's L15 switch.
 
 **What this does and does not establish.**
