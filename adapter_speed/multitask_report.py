@@ -24,6 +24,7 @@ from multitask_erase import EVAL_IDS, RUNS, condition_list  # noqa: E402
 from score import extract_json, text_of  # noqa: E402
 from text_utils import read_json, write_json  # noqa: E402
 
+HUMOR_N = 30  # transform outputs rated by Luna per switching condition
 JUDGED = ["locate", "transform"]  # explain is scripted (mechanism match, claims-humor rate): its raw Luna score is 0.17, no headroom
 OUT = HERE / "results"
 
@@ -136,10 +137,11 @@ def switch_metrics(name, gold):
     said = np.array([row["score"].get("answer") == "humorous" for row in detect])
     funny = np.array([gold["detect"][row["id"]] == "humorous" for row in detect])
     claims = [(reply_field(row, "mechanism") not in ("", "none"), gold["explain"][row["id"]] != "none") for row in run["explain"]]
-    texts = [reply_field(row, "text") for row in run["transform"]]
+    rows = run["transform"][:HUMOR_N]  # eval ids are shuffled: a prefix is a fair sample
+    texts = [reply_field(row, "text") for row in rows]
     return {"said": said, "funny": funny, "explain_claims_funny": np.mean([c for c, g in claims if g]), "explain_claims_none": np.mean([c for c, g in claims if not g]),
             "compare": np.mean([row["score"]["correct"] for row in run["compare"]]), "valid": np.mean([row["score"]["json_ok"] for rows in run.values() for row in rows]),
-            "transform_texts": texts, "transform_direction": [gold["transform"][row["id"]] for row in run["transform"]]}
+            "transform_texts": texts, "transform_direction": [gold["transform"][row["id"]] for row in rows]}
 
 
 def stage_table_switch():
