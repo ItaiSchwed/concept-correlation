@@ -1,0 +1,23 @@
+{
+  "Control_03_raw": {
+    "rating_id": "Control_03_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clear, grammatical, and faithful; it preserves the event and the\nspeaker’s judgment."
+  },
+  "Control_03_wall_off_every_step": {
+    "rating_id": "Control_03_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clear, grammatical, and faithful; it preserves the event and the\nspeaker’s judgment."
+  },
+  "Control_03_set_funny_L20_every_step": {
+    "rating_id": "Control_03_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clear, grammatical, and faithful; it preserves the event and the\nspeaker’s judgment."
+  }
+}

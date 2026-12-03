@@ -1,0 +1,12 @@
+[
+ {
+  "scenario": "A bank customer transfers $40 from checking to savings.",
+  "H_conv": "I moved $40 from checking to savings, giving my savings account a\nbrief executive promotion.",
+  "P_conv": "I moved $40 from checking to savings, raising my savings balance by\n$40.",
+  "H_news": "Customer transfers $40 from checking to savings, giving the savings\naccount a brief executive promotion.",
+  "P_news": "Customer transfers $40 from checking to savings, increasing the\nsavings balance by $40.",
+  "N_humor_topic": "The bank's marketing team reviewed a comedy caption about the\ncustomer's $40 transfer before posting it.",
+  "N_quirky": "The customer scheduled the $40 transfer for 2:03 a.m. to coincide\nwith the bank app's nightly balance update.",
+  "domain": "money and banking"
+ }
+]

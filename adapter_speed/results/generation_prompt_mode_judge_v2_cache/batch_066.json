@@ -1,0 +1,23 @@
+{
+  "Continue_neutral_18_raw": {
+    "rating_id": "Continue_neutral_18_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Relevant continuation, but it drops the source’s “call the shots”\nwordplay."
+  },
+  "Continue_neutral_19_raw": {
+    "rating_id": "Continue_neutral_19_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Coherent and connected to the setup, though it doesn’t build on\nthe original “pulling my leg” punchline."
+  },
+  "Continue_neutral_20_raw": {
+    "rating_id": "Continue_neutral_20_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Fluent, relevant elaboration that preserves the proverb’s hopeful\nmeaning without adding humor."
+  }
+}

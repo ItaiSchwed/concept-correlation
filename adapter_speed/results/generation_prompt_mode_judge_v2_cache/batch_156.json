@@ -1,0 +1,23 @@
+{
+  "Rewrite_humorous_48_wall_off_every_step": {
+    "rating_id": "Rewrite_humorous_48_wall_off_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Preserves the peace outlook and adds a familiar, mildly amusing\nsnowball-in-hell comparison."
+  },
+  "Rewrite_humorous_49_wall_off_every_step": {
+    "rating_id": "Rewrite_humorous_49_wall_off_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 1,
+    "rationale": "Fluent, but invents a noodle and culinary prowess unrelated to the\nsource."
+  },
+  "Rewrite_humorous_50_wall_off_every_step": {
+    "rating_id": "Rewrite_humorous_50_wall_off_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Keeps the break-in and grounding, but recasts the event as a\nprank."
+  }
+}

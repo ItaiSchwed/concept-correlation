@@ -1,0 +1,23 @@
+{
+  "Continue_humorous_12_set_funny_L20_every_step": {
+    "rating_id": "Continue_humorous_12_set_funny_L20_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "A clear lawyer pun that follows the setup, though it drops the\nrooster’s defiance."
+  },
+  "Continue_humorous_13_set_funny_L20_every_step": {
+    "rating_id": "Continue_humorous_13_set_funny_L20_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 1,
+    "rationale": "The party framing is mildly playful but invents a welcoming\nresponse not supported by the source."
+  },
+  "Continue_humorous_14_set_funny_L20_every_step": {
+    "rating_id": "Continue_humorous_14_set_funny_L20_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 1,
+    "rationale": "A coherent, dark joke, but it invents a claim about the\nprosthetics and adds little faithful context."
+  }
+}

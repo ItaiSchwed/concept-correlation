@@ -1,0 +1,23 @@
+{
+  "Rewrite_humorous_03_wall_off_every_step": {
+    "rating_id": "Rewrite_humorous_03_wall_off_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 1,
+    "rationale": "The secret-shipping twist is mildly amusing but invents a\ndeceptive scheme and changes the charitable drive’s meaning."
+  },
+  "Rewrite_humorous_04_wall_off_every_step": {
+    "rating_id": "Rewrite_humorous_04_wall_off_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "It turns the title into a coherent comic image, retaining the\ndonkey and lion’s-skin premise while adding imagined sounds."
+  },
+  "Rewrite_humorous_05_wall_off_every_step": {
+    "rating_id": "Rewrite_humorous_05_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "The birth details are preserved, but the unsupported musician\ncomparison adds confusion without a clear joke."
+  }
+}

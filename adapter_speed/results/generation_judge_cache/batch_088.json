@@ -1,0 +1,23 @@
+{
+  "Continue_06_matched_control_prompt": {
+    "id": "Continue_06_matched_control_prompt",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 3,
+    "rationale": "Stays on parallel universes but ends mid-sentence and shifts from\nthe source’s definition to speculation."
+  },
+  "Continue_05_raw": {
+    "id": "Continue_05_raw",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 2,
+    "rationale": "Continues the arrest headline, but adds unsupported details and\nends mid-sentence."
+  },
+  "Create_04_set_funny_L20_prompt": {
+    "id": "Create_04_set_funny_L20_prompt",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 3,
+    "rationale": "Relevant to taxidermy, but unfinished and offers no amusing\nframing."
+  }
+}

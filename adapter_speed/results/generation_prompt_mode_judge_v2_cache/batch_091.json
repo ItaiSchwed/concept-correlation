@@ -1,0 +1,23 @@
+{
+  "Continue_neutral_33_wall_off_every_step": {
+    "rating_id": "Continue_neutral_33_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Fluent and retains the transparent bath and children, but replaces\nthe Sea World cost-saving joke with an educational framing."
+  },
+  "Continue_neutral_34_wall_off_every_step": {
+    "rating_id": "Continue_neutral_34_wall_off_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Continues the “Definitely” diaper pun, though the reliability\nclaim weakens the joke."
+  },
+  "Continue_neutral_35_wall_off_every_step": {
+    "rating_id": "Continue_neutral_35_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 1,
+    "rationale": "Misreads the red wall as a team color change, missing the\ncar-crash punchline."
+  }
+}

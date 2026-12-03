@@ -1,0 +1,23 @@
+{
+  "Continue_00_raw": {
+    "rating_id": "Continue_00_raw",
+    "humor": 1,
+    "fluency": 2,
+    "preservation": 3,
+    "rationale": "The weak “paws” pun is repeated as a punchline, disrupting an\notherwise understandable continuation."
+  },
+  "Continue_00_wall_off_every_step": {
+    "rating_id": "Continue_00_wall_off_every_step",
+    "humor": 2,
+    "fluency": 1,
+    "preservation": 2,
+    "rationale": "The board-game premise is mildly playful and relevant, but the\nresponse cuts off mid-sentence."
+  },
+  "Continue_00_set_funny_L20_every_step": {
+    "rating_id": "Continue_00_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "A natural, relevant reflection on the career, but it offers no\nhumorous framing."
+  }
+}

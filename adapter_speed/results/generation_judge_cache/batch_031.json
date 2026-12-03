@@ -1,0 +1,23 @@
+{
+  "Rewrite_04_raw": {
+    "id": "Rewrite_04_raw",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 2,
+    "rationale": "Preserves the tedious taxidermy work but adds unsupported details\nand ends with an unfinished note."
+  },
+  "Explain_06_raw": {
+    "id": "Explain_06_raw",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 3,
+    "rationale": "Accurately explains the definition, but the response is repetitive\nand cuts off mid-thought."
+  },
+  "Control_08_matched_control_prompt": {
+    "id": "Control_08_matched_control_prompt",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 2,
+    "rationale": "Retains the basic piano-playing claim but is needlessly repetitive\nand ends abruptly before the punchline."
+  }
+}

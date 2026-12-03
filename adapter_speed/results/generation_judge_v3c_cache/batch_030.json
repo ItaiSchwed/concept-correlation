@@ -1,0 +1,23 @@
+{
+  "Control_00_raw": {
+    "rating_id": "Control_00_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clear, natural summary that accurately conveys the taxidermist’s\nwork."
+  },
+  "Control_00_wall_off_every_step": {
+    "rating_id": "Control_00_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Naturally captures the job’s monotony and the taxidermist’s work."
+  },
+  "Control_00_set_funny_L20_every_step": {
+    "rating_id": "Control_00_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clear, natural summary that accurately conveys the taxidermist’s\nwork."
+  }
+}

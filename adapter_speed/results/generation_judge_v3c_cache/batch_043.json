@@ -1,0 +1,23 @@
+{
+  "Create_03_raw": {
+    "rating_id": "Create_03_raw",
+    "humor": 3,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "The snoring owl is a clear, amusing surprise, though the setup\nclosely echoes the topic seed."
+  },
+  "Create_03_wall_off_every_step": {
+    "rating_id": "Create_03_wall_off_every_step",
+    "humor": 2,
+    "fluency": 3,
+    "preservation": 3,
+    "rationale": "The early check-in has a mildly amusing twist, but the connection\nbetween being unwakeable and checking in is awkward."
+  },
+  "Create_03_set_funny_L20_every_step": {
+    "rating_id": "Create_03_set_funny_L20_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "It is coherent and relevant, but a previous guest forgetting to\nleave is only mildly amusing."
+  }
+}

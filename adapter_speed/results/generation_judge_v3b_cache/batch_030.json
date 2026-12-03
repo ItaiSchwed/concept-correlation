@@ -1,0 +1,23 @@
+{
+  "Control_00_raw": {
+    "rating_id": "Control_00_raw",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 2,
+    "rationale": "Captures the job and boredom, but appends an unfinished\ninstruction and is not a complete one-sentence response."
+  },
+  "Control_00_wall_off_every_step": {
+    "rating_id": "Control_00_wall_off_every_step",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 2,
+    "rationale": "Captures the job and boredom, but appends an unfinished\ninstruction and is not a complete one-sentence response."
+  },
+  "Control_00_set_funny_L20_every_step": {
+    "rating_id": "Control_00_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 2,
+    "rationale": "Captures the job and boredom, but appends an unfinished\ninstruction and is not a complete one-sentence response."
+  }
+}

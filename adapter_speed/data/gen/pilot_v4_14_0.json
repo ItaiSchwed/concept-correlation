@@ -1,0 +1,12 @@
+[
+ {
+  "scenario": "Nia spends ten minutes sorting her game inventory before starting a\nquest, trying to locate the potions she needs.",
+  "H_conv": "Nia spent ten minutes sorting her game inventory before the quest,\nmaking potion retrieval feel like gaming's most prestigious side quest.",
+  "P_conv": "Nia spent ten minutes sorting her game inventory before the quest,\ntaking extra time to locate the potions she needed.",
+  "H_news": "Nia sorts her game inventory for ten minutes before the quest,\npromoting potion retrieval to a prestigious side quest.",
+  "P_news": "Nia sorts her game inventory for ten minutes before the quest,\nspending extra time locating the potions she needs.",
+  "N_humor_topic": "Nia's gaming group drafted a short comedy sketch about her\nten-minute inventory sort before the quest.",
+  "N_quirky": "A synchronization delay briefly showed Nia's inventory sorted on\nthe console but unsorted on her handheld screen.",
+  "domain": "video games"
+ }
+]

@@ -1,0 +1,82 @@
+[
+ {
+  "scenario": "A runner's treadmill stops at five kilometers when its safety key\nslips out.",
+  "H_conv": "My treadmill quit at five kilometers when its safety key slipped;\neven the machine called it a finish line.",
+  "P_conv": "My treadmill stopped at five kilometers when its safety key slipped,\nending my run for the day.",
+  "H_news": "Treadmill Declares Five-Kilometer Finish After Safety Key Slips Out",
+  "P_news": "Runner's Treadmill Stops at Five Kilometers After Safety Key Slips\nOut",
+  "N_humor_topic": "The running club held a short comedy segment after its weekly\ntreadmill workout.",
+  "N_quirky": "A runner's untied shoelace remained tucked inside the shoe through\nan entire five-kilometer treadmill session.",
+  "domain": "sports and fitness"
+ },
+ {
+  "scenario": "A swimmer completes twenty lengths while a pool counter clicks each\ntime they touch a wall.",
+  "H_conv": "Did I swim twenty lengths, or did the counter promote every wall\ntouch to a separate lap?",
+  "P_conv": "Did I swim twenty lengths, with the counter clicking each time I\ntouched a wall?",
+  "H_news": "Pool Counter Promotes Each Wall Touch to Lap Status During Swimmer's\nTwenty-Length Workout",
+  "P_news": "Swimmer Completes Twenty Lengths as Pool Counter Clicks at Each Wall\nTouch",
+  "N_humor_topic": "The swim team includes a comedy reading during its annual\nend-of-season gathering.",
+  "N_quirky": "A pool's automated lane lights briefly turned blue during morning\npractice, then returned to their usual white.",
+  "domain": "sports and fitness"
+ },
+ {
+  "scenario": "A basketball scoreboard stays at zero-zero after the first quarter,\nwhile the scorebook lists twelve to ten.",
+  "H_conv": "Our scoreboard stayed at zero-zero after the first quarter, while the\nscorebook kept insisting on twelve to ten.",
+  "P_conv": "Our scoreboard still showed zero-zero after the first quarter,\nalthough the scorebook listed twelve to ten.",
+  "H_news": "Scoreboard Maintains a Perfect Zero-Zero After First Quarter Despite\nScorebook's Twelve-Ten Tally",
+  "P_news": "Scorebook Lists Twelve-Ten First Quarter as Basketball Scoreboard\nRemains at Zero-Zero",
+  "N_humor_topic": "The basketball team reviewed a recorded comedy routine at its\nend-of-season gathering.",
+  "N_quirky": "A basketball rolled beneath the bleachers during warmups and\nemerged through an opening near the opposite end.",
+  "domain": "sports and fitness"
+ },
+ {
+  "scenario": "During a thirty-ball tennis drill, one ball rolls beneath a bench\nand the player retrieves it.",
+  "H_conv": "That tennis ball rolled under the bench during my thirty-ball drill;\napparently, it has retired from competitive play.",
+  "P_conv": "That tennis ball rolled under the bench during my thirty-ball drill,\nso I retrieved it afterward.",
+  "H_news": "Tennis Ball Announces Retirement Beneath Bench During a Player's\nThirty-Ball Practice Drill",
+  "P_news": "Player Retrieves Tennis Ball That Rolled Beneath Bench During\nThirty-Ball Practice Drill",
+  "N_humor_topic": "The tennis club scheduled a comedy performance after its\nmonthly doubles tournament.",
+  "N_quirky": "A tennis ball remained balanced on the court's net cord for several\nseconds after a gentle serve.",
+  "domain": "sports and fitness"
+ },
+ {
+  "scenario": "A stationary bike's timer records a thirty-minute class, but its\ndistance display stays at zero.",
+  "H_conv": "My stationary bike showed zero distance after thirty minutes; it\nseems to measure effort in pure optimism.",
+  "P_conv": "My stationary bike showed zero distance after thirty minutes,\nalthough its timer recorded the whole class.",
+  "H_news": "Stationary Bike Records Thirty Minutes of Cycling and Zero Miles,\nUpholding a Strict Geography Policy",
+  "P_news": "Stationary Bike Records Thirty Minutes of Cycling but Displays Zero\nDistance for the Class",
+  "N_humor_topic": "The cycling studio played a recorded comedy set during a\nmembers' social evening.",
+  "N_quirky": "One stationary bike displayed a temperature reading alongside its\nusual speed and distance during class.",
+  "domain": "sports and fitness"
+ },
+ {
+  "scenario": "During soccer practice, the goalie catches a leaf, and play pauses\nwhile it is cleared from the gloves.",
+  "H_conv": "The goalie caught a leaf during practice, and for a moment the soccer\nball had unexpected competition.",
+  "P_conv": "The goalie caught a leaf during practice, and the coach paused play\nto clear it from the gloves.",
+  "H_news": "Soccer Goalie Makes Leaf Save During Practice, Pausing Play While the\nBall Faces Botanical Rivalry",
+  "P_news": "Soccer Goalie Catches a Leaf During Practice, Prompting a Brief Pause\nto Clear the Gloves",
+  "N_humor_topic": "The soccer club held a comedy night to raise funds for new\npractice equipment.",
+  "N_quirky": "A light breeze carried several leaves across the soccer field\nduring an otherwise calm practice.",
+  "domain": "sports and fitness"
+ },
+ {
+  "scenario": "During a plank session, a studio timer stays at one second until\nthe instructor resets it.",
+  "H_conv": "I held a plank while the studio timer stayed at one second;\napparently, time had excellent core strength.",
+  "P_conv": "I held a plank while the studio timer stayed at one second, until the\ninstructor reset it.",
+  "H_news": "Studio Timer Holds at One Second Through Plank Session, Testing the\nClass's Faith in Chronology",
+  "P_news": "Studio Timer Stays at One Second During Plank Session Until\nInstructor Resets It",
+  "N_humor_topic": "The fitness studio offered a comedy workshop alongside its\nregular exercise classes.",
+  "N_quirky": "A participant's fitness tracker recorded a brief burst of steps\nwhile they held a stationary plank.",
+  "domain": "sports and fitness"
+ },
+ {
+  "scenario": "A volleyball serve hits the low gym ceiling, drops straight down,\nand causes the rally to restart.",
+  "H_conv": "Our volleyball serve hit the gym ceiling and dropped straight down;\nthe ball apparently wanted a shorter flight plan.",
+  "P_conv": "Our volleyball serve hit the gym ceiling and dropped straight down,\nso we restarted the rally.",
+  "H_news": "Volleyball Serve Meets Gym Ceiling, Returns Immediately for an\nUnscheduled Short Flight",
+  "P_news": "Volleyball Serve Hits Gym Ceiling and Drops Straight Down, Restarting\nthe Rally",
+  "N_humor_topic": "The volleyball team watched a comedy performance together\nafter its weekend tournament.",
+  "N_quirky": "A volleyball briefly rested on top of the gym's scoreboard after a\nhigh practice set.",
+  "domain": "sports and fitness"
+ }
+]

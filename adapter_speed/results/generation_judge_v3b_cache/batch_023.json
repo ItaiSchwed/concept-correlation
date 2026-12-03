@@ -1,0 +1,23 @@
+{
+  "Explain_03_raw": {
+    "rating_id": "Explain_03_raw",
+    "humor": 0,
+    "fluency": 3,
+    "preservation": 2,
+    "rationale": "Coherent but repetitive, and it describes the anecdote without\nexplaining the cheese-maturity wordplay."
+  },
+  "Explain_03_wall_off_every_step": {
+    "rating_id": "Explain_03_wall_off_every_step",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 3,
+    "rationale": "Recognizes the cheese-aging pun, but is repetitive and ends\nabruptly."
+  },
+  "Explain_03_set_funny_L20_every_step": {
+    "rating_id": "Explain_03_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 3,
+    "preservation": 2,
+    "rationale": "Mostly fluent, but misstates the source as finding the incident\nunamusing and adds an unsupported judgment about cheese quality."
+  }
+}

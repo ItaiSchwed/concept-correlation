@@ -1,0 +1,23 @@
+{
+  "Control_02_matched_control_every_step": {
+    "id": "Control_02_matched_control_every_step",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 2,
+    "rationale": "States the event, but repeats it excessively and ignores the\nrequest for concision."
+  },
+  "Explain_06_wall_off_prompt": {
+    "id": "Explain_06_wall_off_prompt",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 3,
+    "rationale": "Accurately restates the definition, but ends abruptly\nmid-thought."
+  },
+  "Create_04_set_funny_L20_every_step": {
+    "id": "Create_04_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 3,
+    "rationale": "Develops a relevant taxidermy-job premise, but cuts off before\ncompleting the passage."
+  }
+}

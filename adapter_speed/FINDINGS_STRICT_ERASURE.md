@@ -204,3 +204,95 @@ Not established: only the first answer token is read for the dose curve; one con
 construction; the edits are large (targets beyond the class means at the late layers).
 
 Artifacts: `layer_token_switch.py`, `results/switch_calibration.npz`, `results/per_token_switch.json`, `results/per_token_switch_validity.json`.
+
+---
+
+## Finding 29: a dense wall (all 36 layers, every prompt slot, one prefill) erases and switches the single-sentence answer
+
+Recorded 2026-12-04 (the experiments ran 2026-12-03, `dense_wall.py`, `dense_wall_switch.py`). Same single-sentence detect setup as Findings 24-28 (prefix 71 + sentence + 12-token
+template, readout = last template token), the `sentence_end` maps of `flow_cells.py` (36 layers x 116 slots, one rank-one map each), applied **jointly at every layer L0-L35** in
+one prefill. Prefix slots (identical in every prompt) are unedited; decode steps are never edited. Test n = 953 (47 longest excluded). Control: a random-direction wall with
+the same centers (zeroing) or the same numeric targets (switching).
+
+**Zeroing** (first-answer-token decision, `results/dense_wall_model.json`):
+
+| condition | valid MCC | F1 | says "Humorous" | answers flipped vs raw |
+|---|---:|---:|---:|---:|
+| raw | 0.836 | 0.885 | 31.7% | - |
+| dense wall, humor directions | **-0.055** | 0.209 | 21.5% | **40.8%** |
+| dense wall, random directions | 0.826 | 0.879 | 31.7% | 0.6% |
+
+**Switching** (per-(layer, slot) calibration, every slot set to P(funny) = 1% or 99% at all 36 layers; `results/dense_wall_switch_readout.json`, `..._generation.json`):
+
+| condition | readout n=953: P(H) funny / plain | MCC | greedy generation n=400, 12 new tokens: P(H) funny / plain | valid answers |
+|---|---:|---:|---:|---:|
+| raw | 0.915 / 0.064 | 0.836 | 0.955 / 0.073 | 100% |
+| wall set to 1% | **0.000 / 0.000** | 0.000 | 0.000 / 0.000 | 100% |
+| wall set to 99% | **1.000 / 1.000** | 0.000 | 1.000 / 1.000 | 100% |
+| random wall, 1% target | 0.703 / 0.013 | 0.763 | 0.714 / 0.014 | 100% |
+| random wall, 99% target | 0.781 / 0.093 | 0.688 | 0.795 / 0.094 | 100% |
+
+- The wall removes the model's own discrimination (MCC 0.84 to -0.06) and, when set, replaces it completely: the answer is constant and equals the requested setting for every
+  prompt, funny or plain. MCC is 0 in both switched conditions only because the output is constant; in generation the follow-MCC with the setting is 1.0 at 99% (undefined at 1%, where every answer is "Not").
+- The random wall is **not fully inert at large targets** (MCC 0.69-0.76 instead of 0.84): a 99%/1% target is a large edit even in a random direction. The real-minus-control gap
+  is the evidence for the humor direction, not the absolute control value.
+- Contrast with Finding 28: a single layer already switched at L35-L20 there. The dense wall is the first time the whole network was edited; it is a stronger statement
+  about the prefill pass, not about free generation (12 new tokens, answer first).
+
+Not established: this is the one-context setup (fixed prefix, fixed suffix, one template) with the answer token inside the edited prefill. Finding 30 is the same family of edits on
+varied tasks and templates, and Finding 31 the shared bank.
+
+Artifacts: `dense_wall.py`, `dense_wall_switch.py`, `queue_dense_wall.sh`, `results/dense_wall_*.json`, `results/dense_wall_switch_calibration.npz`.
+
+---
+
+## Finding 30: on the multi-task benchmark the per-(task, template) strict bank switches the answer at L15 in free generation, but zeroing barely moves it
+
+Recorded 2026-12-04 (runs 2026-12-03, `multitask_erase.py`, `multitask_report.py`). Benchmark `data/multitask_v1` (SmolLM3-3B, fp32, greedy, MPS), prompts as the model sees them (system `/no_think` +
+user prompt with the JSON-format instruction; the model writes `reasoning` first, then the answer, up to 220 new tokens).
+
+**Bank.** One rank-one class-mean map per (layer, slot): item slots keyed by (task, offset from the item end), post-item slots by (task, template, offset from the prompt end); tokens
+before the item are not edited (causal: they cannot depend on the item). Label = the item text is humorous (compare: homogeneous pairs; transform goal and produce style are
+decorrelated from the label). Fit pool 27,000 prompts disjoint from the evaluation items, rendered in all 30 edited templates (produce has no humorous item and is not edited).
+Edits in prefill only, never on generated tokens. Layers 35, 30, 25, 20, 15, 10, 5. Eval: detect 200, compare 200, locate/transform/explain 60 each (shuffled ids,
+`results/multitask_eval_ids.json`); detect/compare/explain scripted, locate/transform judged by Luna (`luna_judge.py`), deltas with 95% paired bootstrap intervals.
+This is a **task- and template-specific bank, not a shared one.**
+
+**Zeroing** (`results/multitask_zeroing_table.md`; raw: detect 0.655, compare 0.570, locate 0.400, transform 0.633, explain mechanism 0.367, valid JSON 0.998; detect P(H | funny / plain) 0.92 / 0.67):
+
+| condition | detect acc (delta) | detect P(H) funny / plain | compare | locate (Luna) | transform (Luna) | explain mech | valid |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| single L35 / L30 / L25 / L20 | 0.655 / 0.655 / 0.650 / 0.640 (all within 0.015) | 0.92/0.67 ... 0.91/0.69 | within 0.01 | +0.00 ... +0.03 | +0.00 ... +0.03 | 0.367 | 0.998 |
+| single L15 | 0.615 (-0.040 [-0.07, -0.01]) | 0.91 / 0.74 | 0.580 | 0.417 | 0.633 | 0.383 | 0.998 |
+| wall L35-L15 | 0.615 (-0.040) | 0.93 / 0.77 | 0.590 | 0.467 (+0.067 [+0.02, +0.13]) | 0.700 | 0.367 | 1.000 |
+| wall L35-L10 | 0.595 (-0.060 [-0.10, -0.02]) | 0.92 / 0.80 | 0.585 | 0.467 | 0.733 (+0.100 [-0.02, +0.22]) | 0.333 | 0.997 |
+| **wall L35-L5** | **0.575 (-0.080 [-0.12, -0.04])** | **0.88 / 0.80** | 0.590 | 0.467 (+0.067) | 0.667 | 0.333 (-0.033 [-0.08, 0.00]) | 0.995 |
+| random controls (all 9) | within 0.005 of raw | 0.92 / 0.66-0.67 | 0.565-0.570 | within 0.017 | within 0.017 | 0.367 | 0.995-0.998 |
+
+- Zeroing leaves the model close to raw. The only systematic move is on detect: the sparse wall L35-L5 closes the funny/plain gap from +0.25 to +0.08 (mostly P(H | plain) rising 0.67 to 0.80),
+  accuracy -8 points. Compare, explain (mechanism accuracy) and locate/transform (Luna) do not move beyond their intervals (locate and transform drift up by 0.03-0.10, the wrong direction for an eraser).
+- **Mechanism, not a defect of the maps.** An edit at the output of block L changes the prompt's K/V only for blocks above L; at L35 there are none, so a single-layer L35 edit cannot reach generated tokens at all,
+  and generated tokens at blocks <= L keep reading the raw cache. Single-layer nulls at L35-L20 are what this predicts (the Finding 24-28 setup never met this because its readout token sat inside the edited prefill).
+
+**Switching** (calibrated 1% / 99% per slot, single layers; detect n = 200, explain n = 60; control = random direction, same numeric targets). Raw: P(H) funny / plain 0.92 / 0.67, says "Humorous" 81%, compare 0.570, valid 0.998.
+
+| layer | set 1%: P(H) funny / plain | set 99%: P(H) funny / plain | control 1% / 99% (funny / plain) | compare acc at 1% / 99% | valid JSON at 1% / 99% |
+|---:|---:|---:|---:|---:|---:|
+| 35 | 0.92 / 0.68 | 0.92 / 0.67 | 0.90/0.67, 0.91/0.68 | 0.570 / 0.565 | 0.979 / 0.926 |
+| 30 | 0.90 / 0.68 | 0.91 / 0.68 | 0.89/0.69, 0.90/0.67 | 0.580 / 0.575 | 0.983 / 1.000 |
+| 25 | 0.93 / 0.70 | 0.93 / 0.64 | 0.89/0.67, 0.93/0.67 | 0.575 / 0.580 | 0.955 / 0.983 |
+| 20 | 0.90 / 0.63 | 0.92 / 0.70 | 0.91/0.68, 0.92/0.70 | 0.610 / 0.580 | 0.957 / 0.967 |
+| **15** | **0.25 / 0.09** | **1.00 / 1.00** | 0.92/0.67, 0.93/0.68 | 0.590 / 0.515 | 0.938 / 0.962 |
+| 10 | 0.62 / 0.37 | 0.98 / 0.96 | 0.95/0.77, 0.95/0.73 | 0.540 / 0.520 | 0.993 / 0.998 |
+| 5 | 0.87 / 0.64 | 0.95 / 0.84 | 0.92/0.71, 0.91/0.68 | 0.540 / 0.525 | 0.986 / 0.991 |
+
+- **At L15 a single layer switches the detect answer in free generation:** to 17% says-"Humorous" at 1% and 100% at 99%, for funny and plain prompts alike (P(H) is no longer informative), while the random-direction control with the same target does nothing. Replies stay valid (0.94-0.96).
+- L10 is partial (0.51 / 0.97 says-"Humorous"), L5 weak, and L35-L20 null (the mechanism note above). This reverses the order of Finding 28, where L35-L20 switched best: with generated tokens in play, the switch layer must be early enough
+  that blocks above it carry the edit into the cache.
+- Explain's claim of a mechanism (raw 1.00 for both humorous and "none" items) moves at L30-L20 at the 1% setting (funny 0.86 / 0.62 / 0.78, none 0.60 / 0.90 / 0.90) but not selectively; at L15 it is 0.48 (funny) / 0.20 (none) at 1%, 0.92 / 0.90 at 99%.
+- Compare accuracy drops to 0.515-0.520 when both texts are pushed to "funny" at L15-L10 (the answer needs a relative judgment).
+
+Not established: the Luna humor-level ratings of transform outputs under switching (the code exists in `multitask_report.py --stage table`, but no switching table was found in `results/` when this was written); dose curves; other tasks' behavior under switching (locate/produce/transform) and any
+shared-across-tasks bank. The next finding is the shared bank.
+
+Artifacts: `multitask_erase.py`, `multitask_prompts.py`, `multitask_report.py`, `results/multitask_runs/*.json`, `results/multitask_zeroing_table.{md,json}`, `results/multitask_eval_ids.json`, `results/luna_judge/mt_*.json`.

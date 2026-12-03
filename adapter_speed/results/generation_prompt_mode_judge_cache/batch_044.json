@@ -1,0 +1,23 @@
+{
+  "Create_humorous_02_wall_off_every_step": {
+    "rating_id": "Create_humorous_02_wall_off_every_step",
+    "humor": 3,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "The winged tomatoes and raincoated cucumbers create playful,\namusing imagery while staying on topic."
+  },
+  "Create_humorous_03_wall_off_every_step": {
+    "rating_id": "Create_humorous_03_wall_off_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "The already-closed breakfast buffet is a mildly amusing\ninconvenience, clearly tied to the early check-in."
+  },
+  "Create_humorous_04_wall_off_every_step": {
+    "rating_id": "Create_humorous_04_wall_off_every_step",
+    "humor": 3,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "The flour-covered kitchen and dog’s temporary flour coat make a\nlively, relevant comic mishap."
+  }
+}

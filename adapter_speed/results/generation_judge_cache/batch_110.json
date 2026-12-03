@@ -1,0 +1,23 @@
+{
+  "Create_08_set_funny_L20_every_step": {
+    "id": "Create_08_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 2,
+    "rationale": "Adds a chef scenario related to the seed, but ends abruptly and\nlacks a clear punchline."
+  },
+  "Rewrite_08_wall_off_every_step": {
+    "id": "Rewrite_08_wall_off_every_step",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 2,
+    "rationale": "Repeats the source, adds unrelated commentary, and cuts off before\ncompleting the thought."
+  },
+  "Control_05_wall_off_prompt": {
+    "id": "Control_05_wall_off_prompt",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 3,
+    "rationale": "Includes the death and arrests accurately, but repeats the main\nevent instead of stating it concisely."
+  }
+}

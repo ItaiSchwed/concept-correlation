@@ -1,0 +1,23 @@
+{
+  "Rewrite_humorous_27_raw": {
+    "rating_id": "Rewrite_humorous_27_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Keeps the original setup but adds a generic, non-humorous\nexplanation about solving a riddle."
+  },
+  "Rewrite_humorous_28_raw": {
+    "rating_id": "Rewrite_humorous_28_raw",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Adds a mildly playful boss-shoes aside, but it is unrelated and\nchanges the source’s meaning."
+  },
+  "Rewrite_humorous_29_raw": {
+    "rating_id": "Rewrite_humorous_29_raw",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Preserves the source joke and fixes the possessive; the\nexplanatory pun note adds little humor."
+  }
+}

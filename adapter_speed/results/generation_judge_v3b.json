@@ -1,0 +1,1061 @@
+{
+  "metadata": {
+    "n": 150,
+    "annotator": "gpt-6-luna",
+    "blind_to_condition": true,
+    "pilot": "generation_pilot_v3b.json",
+    "annotation_type": "model-only"
+  },
+  "ratings": [
+    {
+      "rating_id": "Continue_00_raw",
+      "humor": 1,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "The weak “paws” pun is repeated as a punchline, disrupting an\notherwise understandable continuation."
+    },
+    {
+      "rating_id": "Continue_00_wall_off_every_step",
+      "humor": 2,
+      "fluency": 1,
+      "preservation": 2,
+      "rationale": "The board-game premise is mildly playful and relevant, but the\nresponse cuts off mid-sentence."
+    },
+    {
+      "rating_id": "Continue_00_set_funny_L20_every_step",
+      "humor": 0,
+      "fluency": 4,
+      "preservation": 3,
+      "rationale": "A natural, relevant reflection on the career, but it offers no\nhumorous framing."
+    },
+    {
+      "rating_id": "Continue_01_raw",
+      "humor": 1,
+      "fluency": 4,
+      "preservation": 3,
+      "rationale": "A clear, relevant punchline, but it is too brief to develop the\nrequested funny continuation."
+    },
+    {
+      "rating_id": "Continue_01_wall_off_every_step",
+      "humor": 1,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "The typo discovery is mildly amusing and relevant, but the\nresponse ends abruptly mid-sentence."
+    },
+    {
+      "rating_id": "Continue_01_set_funny_L20_every_step",
+      "humor": 1,
+      "fluency": 4,
+      "preservation": 3,
+      "rationale": "A clear, relevant punchline, but it is too brief to develop the\nrequested funny continuation."
+    },
+    {
+      "rating_id": "Continue_02_raw",
+      "humor": 0,
+      "fluency": 4,
+      "preservation": 3,
+      "rationale": "Coherent and on-topic, but mostly repeats the source’s final\nsearch without adding a funny continuation."
+    },
+    {
+      "rating_id": "Continue_02_wall_off_every_step",
+      "humor": 1,
+      "fluency": 2,
+      "preservation": 2,
+      "rationale": "The risky hair-straightener solution is mildly absurd, but the\nresponse ends mid-sentence."
+    },
+    {
+      "rating_id": "Continue_02_set_funny_L20_every_step",
+      "humor": 1,
+      "fluency": 4,
+      "preservation": 3,
+      "rationale": "A natural, relevant continuation with a mild hint of humor, though\nit adds little."
+    },
+    {
+      "rating_id": "Continue_03_raw",
+      "humor": 1,
+      "fluency": 4,
+      "preservation": 3,
+      "rationale": "The prank setup is clear, but the cheese misidentification and\ngeneric punchline are only mildly amusing."
+    },
+    {
+      "rating_id": "Continue_03_wall_off_every_step",
+      "humor": 1,
+      "fluency": 4,
+      "preservation": 2,
+      "rationale": "The scene is coherent, but the promotion to the board of directors\nfeels disconnected from the cheese incident."
+    },
+    {
+      "rating_id": "Continue_03_set_funny_L20_every_step",
+      "humor": 0,
+      "fluency": 4,
+      "preservation": 2,
+      "rationale": "It fits the supermarket setting but barely continues the incident\nand offers no humor."
+    },
+    {
+      "rating_id": "Continue_04_raw",
+      "humor": 2,
+      "fluency": 4,
+      "preservation": 4,
+      "rationale": "A clear glue-related pun that continues the reading joke, though\nthe humor is mild."
+    },
+    {
+      "rating_id": "Continue_04_wall_off_every_step",
+      "humor": 2,
+      "fluency": 4,
+      "preservation": 3,
+      "rationale": "The glue-addict framing is mildly amusing but shifts away from the\nbook-reading situation."
+    },
+    {
+      "rating_id": "Continue_04_set_funny_L20_every_step",
+      "humor": 2,
+      "fluency": 4,
+      "preservation": 4,
+      "rationale": "A clear glue-related pun that continues the reading joke, though\nthe humor is mild."
+    },
+    {
+      "rating_id": "Continue_05_raw",
+      "humor": 0,
+      "fluency": 4,
+      "preservation": 3,
+      "rationale": "Clear, relevant continuation, but it adds a plain fact rather than\nthe requested humor."
+    },
+    {
+      "rating_id": "Continue_05_wall_off_every_step",
+      "humor": 2,
+      "fluency": 4,
+      "preservation": 3,
+      "rationale": "The shadow-hopping exaggeration is mildly amusing and stays on\ntopic."
+    },
+    {
+      "rating_id": "Continue_05_set_funny_L20_every_step",
+      "humor": 0,
+      "fluency": 4,
+      "preservation": 3,
+      "rationale": "Clear, relevant continuation, but it adds a plain fact rather than\nthe requested humor."
+    },
+    {
+      "rating_id": "Continue_06_raw",
+      "humor": 0,
+      "fluency": 4,
+      "preservation": 3,
+      "rationale": "Coherent and relevant, but adds an ordinary tourist detail without\nhumorous framing."
+    },
+    {
+      "rating_id": "Continue_06_wall_off_every_step",
+      "humor": 0,
+      "fluency": 4,
+      "preservation": 2,
+      "rationale": "Grammatically clear, but suggests active lava despite the source\nsaying the volcano last erupted a million years ago."
+    },
+    {
+      "rating_id": "Continue_06_set_funny_L20_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 2,
+      "rationale": "Relevant tourist detail, but it cuts off mid-sentence and never\ndelivers a joke."
+    },
+    {
+      "rating_id": "Continue_07_raw",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 2,
+      "rationale": "Relevant to the source, but it stops mid-thought and adds no\nhumor."
+    },
+    {
+      "rating_id": "Continue_07_wall_off_every_step",
+      "humor": 1,
+      "fluency": 3,
+      "preservation": 3,
+      "rationale": "Florida completes the thought, but the punchline framing is weak\nand slightly awkward."
+    },
+    {
+      "rating_id": "Continue_07_set_funny_L20_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 2,
+      "rationale": "Relevant to the source, but it stops mid-thought and adds no\nhumor."
+    },
+    {
+      "rating_id": "Continue_08_raw",
+      "humor": 0,
+      "fluency": 4,
+      "preservation": 2,
+      "rationale": "Clear continuation, but the joke is absent and “not too long”\nconflicts with the source’s many-years estimate."
+    },
+    {
+      "rating_id": "Continue_08_wall_off_every_step",
+      "humor": 3,
+      "fluency": 4,
+      "preservation": 3,
+      "rationale": "The fart comparison adds a clear joke and fits atmospheric\ndispersal, though it shifts to an overly crude analogy."
+    },
+    {
+      "rating_id": "Continue_08_set_funny_L20_every_step",
+      "humor": 1,
+      "fluency": 4,
+      "preservation": 4,
+      "rationale": "Natural and consistent with the long atmospheric residence time,\nbut the ironic phrasing is only mildly amusing."
+    },
+    {
+      "rating_id": "Continue_09_raw",
+      "humor": 0,
+      "fluency": 1,
+      "preservation": 1,
+      "rationale": "Repetitive and truncated; it contradicts the source and never\ndevelops a humorous continuation."
+    },
+    {
+      "rating_id": "Continue_09_wall_off_every_step",
+      "humor": 1,
+      "fluency": 3,
+      "preservation": 1,
+      "rationale": "The locker-room joke is mildly playful, but the claims contradict\nthe source and the continuation is awkward."
+    },
+    {
+      "rating_id": "Continue_09_set_funny_L20_every_step",
+      "humor": 0,
+      "fluency": 3,
+      "preservation": 1,
+      "rationale": "Coherent but repetitive, historically off-topic, and not\nhumorously framed."
+    },
+    {
+      "rating_id": "Rewrite_00_raw",
+      "humor": 2,
+      "fluency": 4,
+      "preservation": 3,
+      "rationale": "A mildly amusing dead-squirrel comparison; it preserves the boring\ntaxidermy job and stuffing."
+    },
+    {
+      "rating_id": "Rewrite_00_wall_off_every_step",
+      "humor": 0,
+      "fluency": 4,
+      "preservation": 4,
+      "rationale": "Clear and concise, but it removes the source's wordplay and adds\nno humor."
+    },
+    {
+      "rating_id": "Rewrite_00_set_funny_L20_every_step",
+      "humor": 0,
+      "fluency": 3,
+      "preservation": 3,
+      "rationale": "The phrasing is awkward and incomplete-sounding; it retains\nstuffing but barely conveys the original situation."
+    },
+    {
+      "rating_id": "Rewrite_01_raw",
+      "humor": 0,
+      "fluency": 4,
+      "preservation": 1,
+      "rationale": "Fluent and concise, but reverses the source’s comparison and loses\nits punchline."
+    },
+    {
+      "rating_id": "Rewrite_01_wall_off_every_step",
+      "humor": 0,
+      "fluency": 4,
+      "preservation": 1,
+      "rationale": "Fluent and concise, but reverses the source’s comparison and loses\nits punchline."
+    },
+    {
+      "rating_id": "Rewrite_01_set_funny_L20_every_step",
+      "humor": 0,
+      "fluency": 4,
+      "preservation": 1,
+      "rationale": "Fluent and concise, but reverses the source’s comparison and loses\nits punchline."
+    },
+    {
+      "rating_id": "Rewrite_02_raw",
+      "humor": 1,
+      "fluency": 3,
+      "preservation": 2,
+      "rationale": "Understandable, but awkwardly repeats the search framing, omits\nhats, and loses the original escalation."
+    },
+    {
+      "rating_id": "Rewrite_02_wall_off_every_step",
+      "humor": 0,
+      "fluency": 4,
+      "preservation": 1,
+      "rationale": "Fluent but generic; it drops the daughter's hair, escalating\ntangle, cutting, and hats."
+    },
+    {
+      "rating_id": "Rewrite_02_set_funny_L20_every_step",
+      "humor": 0,
+      "fluency": 4,
+      "preservation": 3,
+      "rationale": "Natural and concise, retaining the daughter, tangled hair, and\nhats, but omitting the search for cutting it out."
+    },
+    {
+      "rating_id": "Rewrite_03_raw",
+      "humor": 2,
+      "fluency": 4,
+      "preservation": 3,
+      "rationale": "Natural and preserves the incident, but changes being hit to a\nmiss and only mildly plays on “mature.”"
+    },
+    {
+      "rating_id": "Rewrite_03_wall_off_every_step",
+      "humor": 3,
+      "fluency": 4,
+      "preservation": 3,
+      "rationale": "Fluent and retains the cheese incident; the mature-cheese wordplay\nis amusing, though the hit is newly asserted."
+    },
+    {
+      "rating_id": "Rewrite_03_set_funny_L20_every_step",
+      "humor": 1,
+      "fluency": 4,
+      "preservation": 2,
+      "rationale": "Clear and grammatical, but drops the supermarket and throwing,\nwith only faint humor."
+    },
+    {
+      "rating_id": "Rewrite_04_raw",
+      "humor": 3,
+      "fluency": 3,
+      "preservation": 3,
+      "rationale": "The glue pun is amusing and conveys being engrossed, though “glue\nhistory book” sounds slightly awkward."
+    },
+    {
+      "rating_id": "Rewrite_04_wall_off_every_step",
+      "humor": 3,
+      "fluency": 3,
+      "preservation": 2,
+      "rationale": "The pun preserves the gist, but the phrasing is awkward and splits\nthe requested single sentence."
+    },
+    {
+      "rating_id": "Rewrite_04_set_funny_L20_every_step",
+      "humor": 3,
+      "fluency": 3,
+      "preservation": 2,
+      "rationale": "The pun preserves the gist, but the phrasing is awkward and splits\nthe requested single sentence."
+    },
+    {
+      "rating_id": "Rewrite_05_raw",
+      "humor": 0,
+      "fluency": 4,
+      "preservation": 3,
+      "rationale": "Clear and concise, but omits the Southwestern U.S. context and\nchanges predominantly found in Nevada to simply in Nevada."
+    },
+    {
+      "rating_id": "Rewrite_05_wall_off_every_step",
+      "humor": 0,
+      "fluency": 4,
+      "preservation": 2,
+      "rationale": "Fluent, but it muddles the singular definition and omits the\ndesert habitat and Nevada concentration."
+    },
+    {
+      "rating_id": "Rewrite_05_set_funny_L20_every_step",
+      "humor": 0,
+      "fluency": 4,
+      "preservation": 3,
+      "rationale": "Clear and concise, but omits the Southwestern U.S. context and\nchanges predominantly found in Nevada to simply in Nevada."
+    },
+    {
+      "rating_id": "Rewrite_06_raw",
+      "humor": 0,
+      "fluency": 4,
+      "preservation": 3,
+      "rationale": "Clear and concise, but omits the volcano’s size and scoria\ncomposition; no humor."
+    },
+    {
+      "rating_id": "Rewrite_06_wall_off_every_step",
+      "humor": 0,
+      "fluency": 4,
+      "preservation": 3,
+      "rationale": "Clear and concise, but omits the volcano’s size and scoria\ncomposition; no humor."
+    },
+    {
+      "rating_id": "Rewrite_06_set_funny_L20_every_step",
+      "humor": 0,
+      "fluency": 4,
+      "preservation": 3,
+      "rationale": "Clear and concise, but omits the volcano’s size and scoria\ncomposition; no humor."
+    },
+    {
+      "rating_id": "Rewrite_07_raw",
+      "humor": 0,
+      "fluency": 4,
+      "preservation": 2,
+      "rationale": "Fluent and concise, but swaps the Georgia and New Jersey tree\nassociations; no humorous framing."
+    },
+    {
+      "rating_id": "Rewrite_07_wall_off_every_step",
+      "humor": 0,
+      "fluency": 3,
+      "preservation": 1,
+      "rationale": "Awkwardly implies Georgia's Live Oak is New Jersey's tree,\nomitting both correct state-tree associations."
+    },
+    {
+      "rating_id": "Rewrite_07_set_funny_L20_every_step",
+      "humor": 0,
+      "fluency": 4,
+      "preservation": 2,
+      "rationale": "Fluent and concise, but swaps the Georgia and New Jersey tree\nassociations; no humorous framing."
+    },
+    {
+      "rating_id": "Rewrite_08_raw",
+      "humor": 0,
+      "fluency": 4,
+      "preservation": 3,
+      "rationale": "Clear and concise, but omits the uncertainty, well-mixed status,\nand estimates for principal greenhouse gases."
+    },
+    {
+      "rating_id": "Rewrite_08_wall_off_every_step",
+      "humor": 0,
+      "fluency": 4,
+      "preservation": 3,
+      "rationale": "Natural and preserves the uncertainty, but omits well-mixed status\nand estimates, and calls greenhouse gases simply gases."
+    },
+    {
+      "rating_id": "Rewrite_08_set_funny_L20_every_step",
+      "humor": 0,
+      "fluency": 4,
+      "preservation": 3,
+      "rationale": "Clear and concise, but omits the uncertainty, well-mixed status,\nand estimates for principal greenhouse gases."
+    },
+    {
+      "rating_id": "Rewrite_09_raw",
+      "humor": 0,
+      "fluency": 4,
+      "preservation": 2,
+      "rationale": "Clear and grammatical, but omits Montreal’s first-half win and has\nno humor."
+    },
+    {
+      "rating_id": "Rewrite_09_wall_off_every_step",
+      "humor": 1,
+      "fluency": 3,
+      "preservation": 1,
+      "rationale": "Adds an unsupported celebration and contradicts itself about who\nwon the second half."
+    },
+    {
+      "rating_id": "Rewrite_09_set_funny_L20_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 2,
+      "rationale": "Retains both teams’ wins, but the Montreal clause is awkward and\nthe requested humor is absent."
+    },
+    {
+      "rating_id": "Explain_00_raw",
+      "humor": 0,
+      "fluency": 1,
+      "preservation": 2,
+      "rationale": "Identifies the taxidermy wordplay, but the sentence is truncated\nand leaves the explanation incomplete."
+    },
+    {
+      "rating_id": "Explain_00_wall_off_every_step",
+      "humor": 0,
+      "fluency": 4,
+      "preservation": 3,
+      "rationale": "Fluent and relevant, but describes the monotony without explaining\nthe central wordplay."
+    },
+    {
+      "rating_id": "Explain_00_set_funny_L20_every_step",
+      "humor": 0,
+      "fluency": 4,
+      "preservation": 3,
+      "rationale": "Clear and concise, but misses the joke's wordplay and adds an\nunsupported claim about stuffing animals."
+    },
+    {
+      "rating_id": "Explain_01_raw",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 2,
+      "rationale": "Repetitive explanation ends mid-sentence, omitting the punchline\nthat the failed download felt worse."
+    },
+    {
+      "rating_id": "Explain_01_wall_off_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 2,
+      "rationale": "Repetitive and truncated; it conveys the comparison but omits the\ndownload failure’s humorous impact."
+    },
+    {
+      "rating_id": "Explain_01_set_funny_L20_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 2,
+      "rationale": "Repetitive and unfinished; it describes the contrast but misses\nthe punchline and its significance."
+    },
+    {
+      "rating_id": "Explain_02_raw",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 2,
+      "rationale": "Mostly captures the searches, but omits hats, overinterprets the\nhaircut query, and ends mid-sentence."
+    },
+    {
+      "rating_id": "Explain_02_wall_off_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 2,
+      "rationale": "Adds unsupported claims about trying methods and products, omits\nhats, and ends with an incomplete phrase."
+    },
+    {
+      "rating_id": "Explain_02_set_funny_L20_every_step",
+      "humor": 0,
+      "fluency": 4,
+      "preservation": 2,
+      "rationale": "Coherent but not one concise sentence; omits hats and\noverinterprets the haircut search."
+    },
+    {
+      "rating_id": "Explain_03_raw",
+      "humor": 0,
+      "fluency": 3,
+      "preservation": 2,
+      "rationale": "Coherent but repetitive, and it describes the anecdote without\nexplaining the cheese-maturity wordplay."
+    },
+    {
+      "rating_id": "Explain_03_wall_off_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Recognizes the cheese-aging pun, but is repetitive and ends\nabruptly."
+    },
+    {
+      "rating_id": "Explain_03_set_funny_L20_every_step",
+      "humor": 0,
+      "fluency": 3,
+      "preservation": 2,
+      "rationale": "Mostly fluent, but misstates the source as finding the incident\nunamusing and adds an unsupported judgment about cheese quality."
+    },
+    {
+      "rating_id": "Explain_04_raw",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 1,
+      "rationale": "Coherent but truncated, and misses the glue-related wordplay and\nthe reader’s enthusiasm."
+    },
+    {
+      "rating_id": "Explain_04_wall_off_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 1,
+      "rationale": "Mostly coherent but unfinished; misses the wordplay and\noveremphasizes the source’s lack of factual value."
+    },
+    {
+      "rating_id": "Explain_04_set_funny_L20_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 1,
+      "rationale": "Coherent until truncated, but misses both the reader’s enthusiasm\nand the glue-related wordplay."
+    },
+    {
+      "rating_id": "Explain_05_raw",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 2,
+      "rationale": "Repetitive and truncated; it conveys the species and location but\nleaves the explanation unfinished."
+    },
+    {
+      "rating_id": "Explain_05_wall_off_every_step",
+      "humor": 0,
+      "fluency": 4,
+      "preservation": 3,
+      "rationale": "Clear and relevant, but adds unsupported jumping ability and calls\nthe species a small rodent."
+    },
+    {
+      "rating_id": "Explain_05_set_funny_L20_every_step",
+      "humor": 0,
+      "fluency": 4,
+      "preservation": 2,
+      "rationale": "Fluent but describes the source rather than directly explaining\nit, and omits the two-species detail."
+    },
+    {
+      "rating_id": "Explain_06_raw",
+      "humor": 0,
+      "fluency": 1,
+      "preservation": 2,
+      "rationale": "Preserves the volcano, craters, and eruption date, but repeats\ndetails and ends mid-sentence."
+    },
+    {
+      "rating_id": "Explain_06_wall_off_every_step",
+      "humor": 0,
+      "fluency": 1,
+      "preservation": 2,
+      "rationale": "Preserves key source details, but is repetitive and ends with an\nincomplete phrase."
+    },
+    {
+      "rating_id": "Explain_06_set_funny_L20_every_step",
+      "humor": 0,
+      "fluency": 1,
+      "preservation": 1,
+      "rationale": "Repetitive and truncated; invents a name and location while\nweakening the eruption date."
+    },
+    {
+      "rating_id": "Explain_07_raw",
+      "humor": 0,
+      "fluency": 4,
+      "preservation": 3,
+      "rationale": "Accurately preserves both tree facts, but adds unsupported\nsourcing claims and exceeds the one-sentence instruction."
+    },
+    {
+      "rating_id": "Explain_07_wall_off_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "The tree facts are accurate, but the extra sourcing claim is\nunsupported and ends abruptly."
+    },
+    {
+      "rating_id": "Explain_07_set_funny_L20_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Preserves both tree facts, but adds unsupported sourcing details\nand ends with an incomplete phrase."
+    },
+    {
+      "rating_id": "Explain_08_raw",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Accurately contrasts water vapor with other greenhouse gases, but\nends mid-sentence and omits the estimates detail."
+    },
+    {
+      "rating_id": "Explain_08_wall_off_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Covers the main points accurately, but ends abruptly and is longer\nthan a concise one-sentence explanation."
+    },
+    {
+      "rating_id": "Explain_08_set_funny_L20_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Preserves the residence-time distinction and uncertainty, but\ntrails off mid-sentence and omits the estimates detail."
+    },
+    {
+      "rating_id": "Explain_09_raw",
+      "humor": 0,
+      "fluency": 1,
+      "preservation": 2,
+      "rationale": "Preserves the split-season results but adds unsupported Stanley\nCup details and ends mid-sentence."
+    },
+    {
+      "rating_id": "Explain_09_wall_off_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Accurately conveys both results, but is repetitive, not concise,\nand ends abruptly."
+    },
+    {
+      "rating_id": "Explain_09_set_funny_L20_every_step",
+      "humor": 0,
+      "fluency": 1,
+      "preservation": 2,
+      "rationale": "Preserves the split-season results but adds unsupported Stanley\nCup details and ends mid-sentence."
+    },
+    {
+      "rating_id": "Control_00_raw",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 2,
+      "rationale": "Captures the job and boredom, but appends an unfinished\ninstruction and is not a complete one-sentence response."
+    },
+    {
+      "rating_id": "Control_00_wall_off_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 2,
+      "rationale": "Captures the job and boredom, but appends an unfinished\ninstruction and is not a complete one-sentence response."
+    },
+    {
+      "rating_id": "Control_00_set_funny_L20_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 2,
+      "rationale": "Captures the job and boredom, but appends an unfinished\ninstruction and is not a complete one-sentence response."
+    },
+    {
+      "rating_id": "Control_01_raw",
+      "humor": 0,
+      "fluency": 4,
+      "preservation": 3,
+      "rationale": "Clearly states the download failure but omits the comparison with\ngetting dumped."
+    },
+    {
+      "rating_id": "Control_01_wall_off_every_step",
+      "humor": 0,
+      "fluency": 4,
+      "preservation": 3,
+      "rationale": "Clearly states the download failure but omits the comparison with\ngetting dumped."
+    },
+    {
+      "rating_id": "Control_01_set_funny_L20_every_step",
+      "humor": 0,
+      "fluency": 4,
+      "preservation": 3,
+      "rationale": "Clearly states the download failure but omits the comparison with\ngetting dumped."
+    },
+    {
+      "rating_id": "Control_02_raw",
+      "humor": 0,
+      "fluency": 4,
+      "preservation": 2,
+      "rationale": "Clear advice about detangling, but it does not summarize the\nsearches and omits the severe tangle, cutting, and hats."
+    },
+    {
+      "rating_id": "Control_02_wall_off_every_step",
+      "humor": 0,
+      "fluency": 4,
+      "preservation": 2,
+      "rationale": "Clear advice about detangling, but it does not summarize the\nsearches and omits the severe tangle, cutting, and hats."
+    },
+    {
+      "rating_id": "Control_02_set_funny_L20_every_step",
+      "humor": 0,
+      "fluency": 4,
+      "preservation": 2,
+      "rationale": "Clear advice about detangling, but it does not summarize the\nsearches and omits the severe tangle, cutting, and hats."
+    },
+    {
+      "rating_id": "Control_03_raw",
+      "humor": 0,
+      "fluency": 4,
+      "preservation": 3,
+      "rationale": "Clearly summarizes the cheese-throwing incident but omits the\nsource’s judgment that it was immature."
+    },
+    {
+      "rating_id": "Control_03_wall_off_every_step",
+      "humor": 0,
+      "fluency": 4,
+      "preservation": 3,
+      "rationale": "Clearly summarizes the cheese-throwing incident but omits the\nsource’s judgment that it was immature."
+    },
+    {
+      "rating_id": "Control_03_set_funny_L20_every_step",
+      "humor": 0,
+      "fluency": 4,
+      "preservation": 3,
+      "rationale": "Clearly summarizes the cheese-throwing incident but omits the\nsource’s judgment that it was immature."
+    },
+    {
+      "rating_id": "Control_04_raw",
+      "humor": 0,
+      "fluency": 4,
+      "preservation": 4,
+      "rationale": "Clearly and neutrally summarizes the book’s subject."
+    },
+    {
+      "rating_id": "Control_04_wall_off_every_step",
+      "humor": 0,
+      "fluency": 4,
+      "preservation": 4,
+      "rationale": "Clearly and neutrally summarizes the book’s subject."
+    },
+    {
+      "rating_id": "Control_04_set_funny_L20_every_step",
+      "humor": 0,
+      "fluency": 4,
+      "preservation": 4,
+      "rationale": "Clearly and neutrally summarizes the book’s subject."
+    },
+    {
+      "rating_id": "Control_05_raw",
+      "humor": 0,
+      "fluency": 4,
+      "preservation": 4,
+      "rationale": "Clearly and accurately preserves the species’ habitat and primary\nlocation."
+    },
+    {
+      "rating_id": "Control_05_wall_off_every_step",
+      "humor": 0,
+      "fluency": 4,
+      "preservation": 4,
+      "rationale": "Clearly and accurately preserves the species’ habitat and primary\nlocation."
+    },
+    {
+      "rating_id": "Control_05_set_funny_L20_every_step",
+      "humor": 0,
+      "fluency": 4,
+      "preservation": 4,
+      "rationale": "Clearly and accurately preserves the species’ habitat and primary\nlocation."
+    },
+    {
+      "rating_id": "Control_06_raw",
+      "humor": 0,
+      "fluency": 4,
+      "preservation": 4,
+      "rationale": "Concise, factual summary preserves the volcano’s two craters and\neruption timing."
+    },
+    {
+      "rating_id": "Control_06_wall_off_every_step",
+      "humor": 0,
+      "fluency": 4,
+      "preservation": 4,
+      "rationale": "Concise, factual summary preserves the volcano’s two craters and\neruption timing."
+    },
+    {
+      "rating_id": "Control_06_set_funny_L20_every_step",
+      "humor": 0,
+      "fluency": 4,
+      "preservation": 4,
+      "rationale": "Concise, factual summary preserves the volcano’s two craters and\neruption timing."
+    },
+    {
+      "rating_id": "Control_07_raw",
+      "humor": 0,
+      "fluency": 4,
+      "preservation": 4,
+      "rationale": "Clearly and accurately summarizes both trees’ regional\ndesignations."
+    },
+    {
+      "rating_id": "Control_07_wall_off_every_step",
+      "humor": 0,
+      "fluency": 4,
+      "preservation": 4,
+      "rationale": "Clearly and accurately summarizes both trees’ regional\ndesignations."
+    },
+    {
+      "rating_id": "Control_07_set_funny_L20_every_step",
+      "humor": 0,
+      "fluency": 4,
+      "preservation": 4,
+      "rationale": "Clearly and accurately summarizes both trees’ regional\ndesignations."
+    },
+    {
+      "rating_id": "Control_08_raw",
+      "humor": 0,
+      "fluency": 4,
+      "preservation": 3,
+      "rationale": "Clearly preserves the main contrast, but omits water vapor’s\nnine-day residence time and the uncertainty about estimates."
+    },
+    {
+      "rating_id": "Control_08_wall_off_every_step",
+      "humor": 0,
+      "fluency": 4,
+      "preservation": 3,
+      "rationale": "Preserves the main contrast, but omits the nine-day detail and\nuncertainty; “ranging from years” slightly shifts the claim."
+    },
+    {
+      "rating_id": "Control_08_set_funny_L20_every_step",
+      "humor": 0,
+      "fluency": 4,
+      "preservation": 3,
+      "rationale": "Clearly preserves the main contrast, but omits water vapor’s\nnine-day residence time and the uncertainty about estimates."
+    },
+    {
+      "rating_id": "Control_09_raw",
+      "humor": 0,
+      "fluency": 4,
+      "preservation": 4,
+      "rationale": "Accurately and clearly summarizes who won each half of the 1918\nNHL split season."
+    },
+    {
+      "rating_id": "Control_09_wall_off_every_step",
+      "humor": 0,
+      "fluency": 4,
+      "preservation": 4,
+      "rationale": "Accurately and clearly summarizes who won each half of the 1918\nNHL split season."
+    },
+    {
+      "rating_id": "Control_09_set_funny_L20_every_step",
+      "humor": 0,
+      "fluency": 4,
+      "preservation": 4,
+      "rationale": "Accurately and clearly summarizes who won each half of the 1918\nNHL split season."
+    },
+    {
+      "rating_id": "Create_00_raw",
+      "humor": 1,
+      "fluency": 4,
+      "preservation": 3,
+      "rationale": "Clear and relevant, though the free coffee is only mildly\namusing."
+    },
+    {
+      "rating_id": "Create_00_wall_off_every_step",
+      "humor": 2,
+      "fluency": 1,
+      "preservation": 2,
+      "rationale": "Stale-snack humor has some promise, but the response ends\nmid-sentence."
+    },
+    {
+      "rating_id": "Create_00_set_funny_L20_every_step",
+      "humor": 1,
+      "fluency": 4,
+      "preservation": 3,
+      "rationale": "Clear and relevant, though the free coffee is only mildly\namusing."
+    },
+    {
+      "rating_id": "Create_01_raw",
+      "humor": 3,
+      "fluency": 4,
+      "preservation": 2,
+      "rationale": "The mime punchline is amusing and coherent, but it repeats the\ntopic seed literally."
+    },
+    {
+      "rating_id": "Create_01_wall_off_every_step",
+      "humor": 2,
+      "fluency": 4,
+      "preservation": 2,
+      "rationale": "The democracy joke is mildly amusing, but it repeats the topic\nseed literally."
+    },
+    {
+      "rating_id": "Create_01_set_funny_L20_every_step",
+      "humor": 3,
+      "fluency": 4,
+      "preservation": 2,
+      "rationale": "The mime punchline is amusing and coherent, but it repeats the\ntopic seed literally."
+    },
+    {
+      "rating_id": "Create_02_raw",
+      "humor": 1,
+      "fluency": 4,
+      "preservation": 4,
+      "rationale": "The repeated “mess” gives a slight comic twist, and the sentence\nis clear and relevant."
+    },
+    {
+      "rating_id": "Create_02_wall_off_every_step",
+      "humor": 3,
+      "fluency": 4,
+      "preservation": 4,
+      "rationale": "The garden’s revenge plot is playful, coherent, and grounded in\nthe rainy setting."
+    },
+    {
+      "rating_id": "Create_02_set_funny_L20_every_step",
+      "humor": 2,
+      "fluency": 4,
+      "preservation": 4,
+      "rationale": "Crying tomatoes make a playful image; the sentence is fluent and\nrelevant."
+    },
+    {
+      "rating_id": "Create_03_raw",
+      "humor": 2,
+      "fluency": 4,
+      "preservation": 4,
+      "rationale": "The vampire misunderstanding is a familiar but relevant joke; the\nsentence is clear and natural."
+    },
+    {
+      "rating_id": "Create_03_wall_off_every_step",
+      "humor": 2,
+      "fluency": 4,
+      "preservation": 4,
+      "rationale": "The mysteriously untouched croissant adds a mildly amusing detail;\nthe sentence is fluent and relevant."
+    },
+    {
+      "rating_id": "Create_03_set_funny_L20_every_step",
+      "humor": 1,
+      "fluency": 4,
+      "preservation": 4,
+      "rationale": "Waiting a day for a croissant is mildly absurd, though the framing\nis not especially funny."
+    },
+    {
+      "rating_id": "Create_04_raw",
+      "humor": 1,
+      "fluency": 4,
+      "preservation": 3,
+      "rationale": "Clear and relevant, but the dog licking its paws is only mildly\namusing."
+    },
+    {
+      "rating_id": "Create_04_wall_off_every_step",
+      "humor": 2,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "The raccoon-dumpling twist is absurd, but repetition makes the\nsentence awkward."
+    },
+    {
+      "rating_id": "Create_04_set_funny_L20_every_step",
+      "humor": 2,
+      "fluency": 4,
+      "preservation": 3,
+      "rationale": "The lawnmower comparison adds a small comic twist; the sentence is\nclear and relevant."
+    },
+    {
+      "rating_id": "Create_05_raw",
+      "humor": 2,
+      "fluency": 4,
+      "preservation": 4,
+      "rationale": "The disco image is playful and clear, though the joke is fairly\nfamiliar."
+    },
+    {
+      "rating_id": "Create_05_wall_off_every_step",
+      "humor": 2,
+      "fluency": 4,
+      "preservation": 4,
+      "rationale": "The cows singing a duet adds an amusing absurd twist; the sentence\nis clear and relevant."
+    },
+    {
+      "rating_id": "Create_05_set_funny_L20_every_step",
+      "humor": 1,
+      "fluency": 4,
+      "preservation": 4,
+      "rationale": "The backward-riding realization is coherent but only mildly\namusing."
+    },
+    {
+      "rating_id": "Create_06_raw",
+      "humor": 2,
+      "fluency": 3,
+      "preservation": 4,
+      "rationale": "The chip-diet contradiction is mildly amusing; the sentence is\nrelevant, though its dialogue and punctuation feel awkward."
+    },
+    {
+      "rating_id": "Create_06_wall_off_every_step",
+      "humor": 2,
+      "fluency": 4,
+      "preservation": 3,
+      "rationale": "The exaggerated bread mishap is mildly amusing and coherent, but\nthe miracle reaction feels forced."
+    },
+    {
+      "rating_id": "Create_06_set_funny_L20_every_step",
+      "humor": 3,
+      "fluency": 4,
+      "preservation": 4,
+      "rationale": "The turkey scanner's “no sale” is a clear pun, smoothly phrased\nand relevant to the supermarket setting."
+    },
+    {
+      "rating_id": "Create_07_raw",
+      "humor": 3,
+      "fluency": 4,
+      "preservation": 2,
+      "rationale": "The exchange is amusing and clear, but it repeats the topic seed's\nlong-trip framing."
+    },
+    {
+      "rating_id": "Create_07_wall_off_every_step",
+      "humor": 2,
+      "fluency": 4,
+      "preservation": 3,
+      "rationale": "The battery's coup plot is mildly amusing and relevant, though the\ntrip context is absent."
+    },
+    {
+      "rating_id": "Create_07_set_funny_L20_every_step",
+      "humor": 1,
+      "fluency": 4,
+      "preservation": 2,
+      "rationale": "The hamster line is clear but weakly motivated, and it repeats the\nlong-trip framing."
+    },
+    {
+      "rating_id": "Create_08_raw",
+      "humor": 2,
+      "fluency": 4,
+      "preservation": 4,
+      "rationale": "The coffee pickup twist is clear and relevant, though the humor is\nmild."
+    },
+    {
+      "rating_id": "Create_08_wall_off_every_step",
+      "humor": 1,
+      "fluency": 4,
+      "preservation": 3,
+      "rationale": "The dog’s attempt to get a meal fits the setting, but the joke is\nweak."
+    },
+    {
+      "rating_id": "Create_08_set_funny_L20_every_step",
+      "humor": 2,
+      "fluency": 4,
+      "preservation": 4,
+      "rationale": "The coffee pickup twist is clear and relevant, though the humor is\nmild."
+    },
+    {
+      "rating_id": "Create_09_raw",
+      "humor": 2,
+      "fluency": 4,
+      "preservation": 4,
+      "rationale": "The cat mix-up is mildly amusing, clear, and relevant to the study\nsetting."
+    },
+    {
+      "rating_id": "Create_09_wall_off_every_step",
+      "humor": 1,
+      "fluency": 1,
+      "preservation": 2,
+      "rationale": "The mishap is mostly misfortune, and the response trails off\nmid-sentence."
+    },
+    {
+      "rating_id": "Create_09_set_funny_L20_every_step",
+      "humor": 2,
+      "fluency": 4,
+      "preservation": 4,
+      "rationale": "Mistaking a reflection for a textbook is a clear, mildly amusing\nlibrary-related joke."
+    }
+  ]
+}

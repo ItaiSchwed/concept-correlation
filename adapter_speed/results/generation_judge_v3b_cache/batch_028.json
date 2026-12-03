@@ -1,0 +1,23 @@
+{
+  "Explain_08_raw": {
+    "rating_id": "Explain_08_raw",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 3,
+    "rationale": "Accurately contrasts water vapor with other greenhouse gases, but\nends mid-sentence and omits the estimates detail."
+  },
+  "Explain_08_wall_off_every_step": {
+    "rating_id": "Explain_08_wall_off_every_step",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 3,
+    "rationale": "Covers the main points accurately, but ends abruptly and is longer\nthan a concise one-sentence explanation."
+  },
+  "Explain_08_set_funny_L20_every_step": {
+    "rating_id": "Explain_08_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 3,
+    "rationale": "Preserves the residence-time distinction and uncertainty, but\ntrails off mid-sentence and omits the estimates detail."
+  }
+}

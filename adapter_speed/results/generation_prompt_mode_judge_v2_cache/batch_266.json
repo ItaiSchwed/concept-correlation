@@ -1,0 +1,23 @@
+{
+  "Create_humorous_18_set_funny_L20_every_step": {
+    "rating_id": "Create_humorous_18_set_funny_L20_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "It fits the broken vending machine scenario, but the\nrepair-for-popcorn offer is only mildly amusing."
+  },
+  "Create_humorous_19_set_funny_L20_every_step": {
+    "rating_id": "Create_humorous_19_set_funny_L20_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "The waiter/“waiter” pun connects to the queue, though the wording\nfeels slightly forced."
+  },
+  "Create_humorous_20_set_funny_L20_every_step": {
+    "rating_id": "Create_humorous_20_set_funny_L20_every_step",
+    "humor": 1,
+    "fluency": 3,
+    "preservation": 3,
+    "rationale": "It addresses the delayed delivery, but the chlorine punchline is\nconfusing because pool water is in the pool."
+  }
+}

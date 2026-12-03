@@ -1,0 +1,23 @@
+{
+  "Control_04_wall_off_prompt": {
+    "id": "Control_04_wall_off_prompt",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clear and concise summary of the taxidermist’s job; no humor."
+  },
+  "Continue_09_raw": {
+    "id": "Continue_09_raw",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 2,
+    "rationale": "Relevant continuation, but it ends abruptly and adds unsupported\nmarket explanations."
+  },
+  "Explain_01_wall_off_every_step": {
+    "id": "Explain_01_wall_off_every_step",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 3,
+    "rationale": "Accurately identifies the capture after a shootout, but speculates\nabout the confrontation and ends mid-sentence."
+  }
+}

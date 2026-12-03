@@ -1,0 +1,23 @@
+{
+  "Control_06_raw": {
+    "rating_id": "Control_06_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clear, grammatical summary preserving the volcano’s features and\napproximate eruption date."
+  },
+  "Control_06_wall_off_every_step": {
+    "rating_id": "Control_06_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Clear summary, but it omits that the eruption date is\napproximate."
+  },
+  "Control_06_set_funny_L20_every_step": {
+    "rating_id": "Control_06_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clear, grammatical summary preserving the volcano’s features and\napproximate eruption date."
+  }
+}

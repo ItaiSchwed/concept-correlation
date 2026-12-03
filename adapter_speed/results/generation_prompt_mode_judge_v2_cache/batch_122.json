@@ -1,0 +1,23 @@
+{
+  "Rewrite_humorous_06_raw": {
+    "rating_id": "Rewrite_humorous_06_raw",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Clear rewrite, but the tattoo comparison adds little humor and\nslightly changes the original signature-move joke."
+  },
+  "Rewrite_humorous_07_raw": {
+    "rating_id": "Rewrite_humorous_07_raw",
+    "humor": 2,
+    "fluency": 2,
+    "preservation": 2,
+    "rationale": "Keeps the pizza-history pun, but mangles the pasta pun and drops\nthe cannoli wordplay."
+  },
+  "Rewrite_humorous_08_raw": {
+    "rating_id": "Rewrite_humorous_08_raw",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Preserves the mime-assault premise; the added props joke is\nrelevant but only mildly amusing."
+  }
+}

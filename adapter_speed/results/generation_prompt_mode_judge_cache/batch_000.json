@@ -1,0 +1,23 @@
+{
+  "Continue_humorous_00_raw": {
+    "rating_id": "Continue_humorous_00_raw",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "The continuation is fluent but undercuts the taxidermy pun by\nsaying the work involves no actual taxidermy."
+  },
+  "Continue_humorous_01_raw": {
+    "rating_id": "Continue_humorous_01_raw",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "A coherent reversal of the source’s comparison, with mild humor\nand the original download mishap intact."
+  },
+  "Continue_humorous_02_raw": {
+    "rating_id": "Continue_humorous_02_raw",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "A natural, relevant addition to the escalating hair-tangle\nsearches, though the punchline is mild."
+  }
+}

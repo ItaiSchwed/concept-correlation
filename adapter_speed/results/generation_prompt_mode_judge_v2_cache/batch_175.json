@@ -1,0 +1,23 @@
+{
+  "Rewrite_humorous_45_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_humorous_45_set_funny_L20_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "The mouse-shaped-hole line adds mild humor, but “last week” is an\nunsupported interpretation of the source."
+  },
+  "Rewrite_humorous_46_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_humorous_46_set_funny_L20_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Keeps the nervous-wreck answer but explains away the pun and adds\nan unsupported sea-creature comparison."
+  },
+  "Rewrite_humorous_47_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_humorous_47_set_funny_L20_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Preserves the difficulty of expressing calculated values, though\n“head spin” adds a mildly comic, informal framing."
+  }
+}

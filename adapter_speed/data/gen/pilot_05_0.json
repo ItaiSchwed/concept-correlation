@@ -1,0 +1,62 @@
+[
+ {
+  "scenario": "A phone battery falls to three percent while Maps guides its owner\nacross Cedar Falls.",
+  "H_conv": "Is my phone battery trying to reach town before it clocks out at\nthree percent?",
+  "P_conv": "Will my phone battery last long enough to guide me across town at\nthree percent?",
+  "H_news": "At three percent, phone battery begins a dramatic farewell as Maps\nguides its owner across town.",
+  "P_news": "Phone battery reaches three percent while Maps guides its owner\nacross town.",
+  "N_humor_topic": "The Maps app offers short comedy podcasts that users can\nstream while following a route.",
+  "N_quirky": "Maps continued giving turn-by-turn directions after the phone's\nscreen brightness was reduced almost to zero.",
+  "domain": "smartphones and apps"
+ },
+ {
+  "scenario": "Autocorrect changes the word meeting to meatloaf in a message sent\nto the project group.",
+  "H_conv": "Did autocorrect add meatloaf to the project agenda, or is lunch now\nleading the meeting?",
+  "P_conv": "Did autocorrect change meeting to meatloaf in the message I sent to\nthe project group?",
+  "H_news": "Autocorrect appoints meatloaf to chair the project meeting after\nchanging a group message.",
+  "P_news": "Autocorrect changes meeting to meatloaf in a message sent to the\nproject group.",
+  "N_humor_topic": "The messaging app lets users send short comedy clips and\nwritten jokes in group conversations.",
+  "N_quirky": "The messaging app restored a three-day-old draft after the phone\nrestarted overnight.",
+  "domain": "smartphones and apps"
+ },
+ {
+  "scenario": "A weather app displays a snowflake for Cedar Falls during a sunny\nafternoon in July.",
+  "H_conv": "Why is my weather app ordering snow for Cedar Falls in July; did\nsummer miss the calendar invite?",
+  "P_conv": "Why is my weather app showing snow for Cedar Falls in July despite\nthis afternoon's sunny forecast?",
+  "H_news": "Weather app schedules July snowfall for sunny Cedar Falls, apparently\ngiving summer a day off.",
+  "P_news": "Weather app displays a snowflake for Cedar Falls during a sunny\nafternoon in July.",
+  "N_humor_topic": "The weather app's city guide lists local comedy shows\nalongside forecasts and precipitation alerts.",
+  "N_quirky": "The weather app continued showing yesterday's rain alert after its\nhourly forecast changed to clear skies.",
+  "domain": "smartphones and apps"
+ },
+ {
+  "scenario": "A phone alarm set for 7:00 rings at 6:30 after the device switches\nto a half-hour-offset time zone.",
+  "H_conv": "Did my phone move my seven o'clock alarm to 6:30, or is it charging\nrent for extra morning?",
+  "P_conv": "Did my phone move my seven o'clock alarm to 6:30 after its time zone\nsetting changed?",
+  "H_news": "Phone shifts seven o'clock alarm to 6:30 after a time zone change,\nclaiming an early start.",
+  "P_news": "Phone alarm set for 7:00 rings at 6:30 after the device switches to a\nhalf-hour-offset time zone.",
+  "N_humor_topic": "The alarm app's support page includes articles about comic\ntiming and custom alert sounds.",
+  "N_quirky": "The phone's calendar displayed a local holiday in two cities after\na travel setting was enabled.",
+  "domain": "smartphones and apps"
+ },
+ {
+  "scenario": "A navigation app downloads a complete offline map of Portland,\nfilling the phone's remaining storage.",
+  "H_conv": "Has my phone run out of storage because the map app is keeping every\nstreet as a souvenir?",
+  "P_conv": "Has my phone run out of storage because the map app downloaded the\nentire city for offline use?",
+  "H_news": "Offline maps leave phone storage packed as the navigation app\ncollects the city like keepsakes.",
+  "P_news": "Offline map downloads fill phone storage after the navigation app\nsaves the entire city.",
+  "N_humor_topic": "The navigation app's store page features a comedy podcast\nplaylist for users waiting through traffic.",
+  "N_quirky": "The navigation app kept a route available offline after its map\ndownload paused at ninety-nine percent.",
+  "domain": "smartphones and apps"
+ },
+ {
+  "scenario": "A phone camera labels a blurry photograph of a houseplant as a\nmountain in its image search results.",
+  "H_conv": "Did my camera call that blurry houseplant a mountain, or is it\nplanning a hiking guide?",
+  "P_conv": "Did my camera call that blurry houseplant a mountain because the\nphoto was out of focus?",
+  "H_news": "Phone camera identifies blurry houseplant as mountain, opening an\nunexpected route to the summit.",
+  "P_news": "Phone camera labels a blurry photograph of a houseplant as a mountain\nin its image search results.",
+  "N_humor_topic": "The camera app's help page explains how users can add comedy\ncaptions and share them with friends.",
+  "N_quirky": "The camera app stored a burst of twelve nearly identical images\nafter the shutter button was tapped once.",
+  "domain": "smartphones and apps"
+ }
+]

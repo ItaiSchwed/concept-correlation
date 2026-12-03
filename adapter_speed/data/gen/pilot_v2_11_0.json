@@ -1,0 +1,82 @@
+[
+ {
+  "scenario": "On Tuesday morning, Route 12's arrival board displayed six minutes,\nand the bus arrived exactly six minutes later.",
+  "H_conv": "Route 12's arrival board said six minutes, apparently the stop's most\npunctual employee.",
+  "P_conv": "Route 12's arrival board showed six minutes, and the bus arrived six\nminutes later.",
+  "H_news": "Route 12's arrival board earned employee-of-the-month honors after\npredicting the bus's six-minute arrival.",
+  "P_news": "Route 12's arrival board accurately predicted the bus's arrival six\nminutes later on Tuesday morning.",
+  "N_humor_topic": "The city transit museum's exhibit explains how comedians use\ncrowded buses as settings for observational comedy.",
+  "N_quirky": "A sparrow boarded Route 12 at Oak Street and left at the next stop\nwithout disturbing passengers.",
+  "domain": "commuting and public transport"
+ },
+ {
+  "scenario": "At Harbor Station on Monday, the turnstile beeped twice whenever\ncommuters tapped valid fare cards.",
+  "H_conv": "The Harbor Station turnstile beeped twice for my card; apparently one\nbeep just wasn't enough.",
+  "P_conv": "The Harbor Station turnstile beeped twice when I tapped my card, as\nit usually does.",
+  "H_news": "Harbor Station's turnstile continued its two-beep review of every\nvalid fare card.",
+  "P_news": "Harbor Station's turnstile issued two beeps for each valid fare card\nduring Monday's commute.",
+  "N_humor_topic": "A transit museum guide described how stand-up performers draw\nmaterial from familiar station sounds.",
+  "N_quirky": "During Monday's commute, a passenger's paper ticket passed through\nthe turnstile while its owner held the gate open.",
+  "domain": "commuting and public transport"
+ },
+ {
+  "scenario": "On the number 4 tram, a backpack occupied an empty seat during the\nMonday morning commute.",
+  "H_conv": "Is the backpack on the number 4 tram reserving that seat for its\nowner, or has it joined the commute alone?",
+  "P_conv": "Is the backpack on the number 4 tram seat yours, or should I move it\nso someone can sit?",
+  "H_news": "A backpack claimed a seat on the number 4 tram, quietly becoming its\nmost committed passenger.",
+  "P_news": "A backpack occupied a seat on the number 4 tram during the Monday\nmorning commute.",
+  "N_humor_topic": "The neighborhood theater held a workshop on writing\nobservational comedy about crowded tram rides.",
+  "N_quirky": "At the same stop, the tram's route display briefly showed the\nterminus name upside down before correcting itself.",
+  "domain": "commuting and public transport"
+ },
+ {
+  "scenario": "At Central Station on Monday, a commuter studied the platform map\nuntil the 8:10 train departed, then boarded the 8:20.",
+  "H_conv": "I studied the platform map so carefully that the 8:10 train left\nwithout needing directions.",
+  "P_conv": "I studied the platform map, and the 8:10 train departed before I\ncould board.",
+  "H_news": "Central Station's 8:10 train departed while a commuter consulted the\nmap, leaving directions fully informed.",
+  "P_news": "A commuter consulted Central Station's platform map as the 8:10 train\ndeparted on Monday.",
+  "N_humor_topic": "A station theater advertised a comedy night featuring short\nsets about maps, missed trains, and weekday commutes.",
+  "N_quirky": "The platform map at Central Station briefly displayed two identical\ntrack numbers before staff replaced it.",
+  "domain": "commuting and public transport"
+ },
+ {
+  "scenario": "The 8:20 weekday ferry from Pier 3 announced its Bayfront\ndestination twice before leaving with commuters aboard.",
+  "H_conv": "Did the 8:20 ferry repeat Bayfront because the first announcement was\nstill on the pier?",
+  "P_conv": "Did the 8:20 ferry announce Bayfront twice before it left Pier 3?",
+  "H_news": "Pier 3's 8:20 ferry announced Bayfront twice, ensuring even the dock\nreceived the itinerary.",
+  "P_news": "The 8:20 ferry from Pier 3 announced its Bayfront destination twice\nbefore departing.",
+  "N_humor_topic": "A local comedy club scheduled an evening set about ferry\nannouncements and other sounds of the commute.",
+  "N_quirky": "Before departure, a gull stood on the ferry's empty bicycle rack\nfor nearly three minutes.",
+  "domain": "commuting and public transport"
+ },
+ {
+  "scenario": "At Elm Street station on Tuesday morning, the escalator stopped\noperating, so commuters used the stairs to reach the platform.",
+  "H_conv": "The Elm Street escalator was out, so my morning workout came with a\nplatform number.",
+  "P_conv": "The Elm Street escalator was out, so I took the stairs to reach the\nplatform.",
+  "H_news": "Elm Street commuters discovered the station's stairs had added an\nunscheduled workout to the morning timetable.",
+  "P_news": "Elm Street commuters used the stairs after the station's escalator\nstopped operating Tuesday morning.",
+  "N_humor_topic": "A station comedy workshop invited riders to write brief\nroutines about escalators and daily commuting.",
+  "N_quirky": "One commuter counted 143 steps between the Elm Street entrance and\nthe eastbound platform.",
+  "domain": "commuting and public transport"
+ },
+ {
+  "scenario": "At Market Square, a commuter tapped a bike-share dock; its green\nlight came on, but the bicycle remained locked in place.",
+  "H_conv": "The dock gave me a green light, then kept my bike firmly attached to\nits rack.",
+  "P_conv": "At Market Square, the dock showed green, but my bike remained locked\nto its rack.",
+  "H_news": "Market Square's bike-share dock approved the ride, then retained\ncustody of the bicycle.",
+  "P_news": "At Market Square, a bike-share dock showed green although the bicycle\nremained locked in place.",
+  "N_humor_topic": "The library hosted a talk about how comedians turn everyday\nbike-share delays into commute material.",
+  "N_quirky": "A nearby dock displayed a bicycle count of zero while one bicycle\nstood visibly beside it.",
+  "domain": "commuting and public transport"
+ },
+ {
+  "scenario": "On Tuesday, the Blue Line announcement called Museum Street Museum\nSquare, then corrected the stop name before arrival.",
+  "H_conv": "The Blue Line announcement called Museum Street Museum Square, then\napplied for a city-planning position.",
+  "P_conv": "The Blue Line announcement called Museum Street Museum Square, then\ncorrected the stop name before arrival.",
+  "H_news": "The Blue Line announcement renamed Museum Street, briefly expanding\nits duties to municipal geography.",
+  "P_news": "The Blue Line announcement misidentified Museum Street as Museum\nSquare before correcting itself Tuesday.",
+  "N_humor_topic": "A commuter-center bulletin listed a comedy performance about\ntransit announcements and place names.",
+  "N_quirky": "A passenger's paper map showed Museum Street twice, although the\nprinted route included only one station.",
+  "domain": "commuting and public transport"
+ }
+]

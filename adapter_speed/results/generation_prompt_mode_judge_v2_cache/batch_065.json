@@ -1,0 +1,23 @@
+{
+  "Continue_neutral_15_raw": {
+    "rating_id": "Continue_neutral_15_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Relevant and coherent, though it adds broad claims about civilian\nand military applications beyond the source."
+  },
+  "Continue_neutral_16_raw": {
+    "rating_id": "Continue_neutral_16_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 1,
+    "rationale": "Fluent, but treats the joke setup literally and invents claims\nabout the pillow's popularity and qualities."
+  },
+  "Continue_neutral_17_raw": {
+    "rating_id": "Continue_neutral_17_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "A natural, concise continuation that accurately reflects why the\nsummit was extended."
+  }
+}

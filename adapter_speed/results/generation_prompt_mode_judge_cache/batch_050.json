@@ -1,0 +1,23 @@
+{
+  "Create_neutral_00_raw": {
+    "rating_id": "Create_neutral_00_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clearly describes a delayed train at a small station and its\neffect on passengers."
+  },
+  "Create_neutral_01_raw": {
+    "rating_id": "Create_neutral_01_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Naturally describes the stubborn office printer continuing to jam\ndespite repair attempts."
+  },
+  "Create_neutral_02_raw": {
+    "rating_id": "Create_neutral_02_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Fluent and relevant, though it shifts focus from the garden after\nrain to a pond."
+  }
+}

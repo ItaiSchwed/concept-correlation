@@ -1,0 +1,23 @@
+{
+  "Rewrite_neutral_24_wall_off_every_step": {
+    "rating_id": "Rewrite_neutral_24_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Fluent, but shifts from criticizing excessive promises to claiming\nrestraint guarantees genuine commitment."
+  },
+  "Rewrite_neutral_25_wall_off_every_step": {
+    "rating_id": "Rewrite_neutral_25_wall_off_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Retains the absurd paranoia-as-ingredient joke in a clear,\ngrammatical paraphrase."
+  },
+  "Rewrite_neutral_26_wall_off_every_step": {
+    "rating_id": "Rewrite_neutral_26_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clearly preserves the claim about Tezcatlipoca’s roots and the\nOlmec and Maya."
+  }
+}

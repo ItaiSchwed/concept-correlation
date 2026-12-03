@@ -1,0 +1,23 @@
+{
+  "Continue_humorous_06_set_funny_L20_every_step": {
+    "rating_id": "Continue_humorous_06_set_funny_L20_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Extends the signature-name idea with a coherent writer pun, though\nthe humor is mild."
+  },
+  "Continue_humorous_07_set_funny_L20_every_step": {
+    "rating_id": "Continue_humorous_07_set_funny_L20_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "A fluent Italian-food continuation, but the disaster punchline is\nmild and drops the source's wordplay."
+  },
+  "Continue_humorous_08_set_funny_L20_every_step": {
+    "rating_id": "Continue_humorous_08_set_funny_L20_every_step",
+    "humor": 2,
+    "fluency": 3,
+    "preservation": 2,
+    "rationale": "Keeps the mime premise and adds a mildly comic image, but invents\ndetails and 'permanent mime face' is awkward."
+  }
+}

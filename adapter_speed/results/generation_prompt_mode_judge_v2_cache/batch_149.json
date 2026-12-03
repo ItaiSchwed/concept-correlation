@@ -1,0 +1,23 @@
+{
+  "Rewrite_humorous_27_wall_off_every_step": {
+    "rating_id": "Rewrite_humorous_27_wall_off_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 1,
+    "rationale": "Fluent and on-topic, but replaces the source’s punchline with an\nunrelated generic riddle."
+  },
+  "Rewrite_humorous_28_wall_off_every_step": {
+    "rating_id": "Rewrite_humorous_28_wall_off_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 1,
+    "rationale": "Coherent, but invents self-doubt and abandons the source’s point\nabout keeping your own."
+  },
+  "Rewrite_humorous_29_wall_off_every_step": {
+    "rating_id": "Rewrite_humorous_29_wall_off_every_step",
+    "humor": 2,
+    "fluency": 3,
+    "preservation": 4,
+    "rationale": "Preserves the joke and corrects the apostrophe, though the\nexplanatory parenthetical is awkward and undercuts the punchline."
+  }
+}

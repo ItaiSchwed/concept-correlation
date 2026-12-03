@@ -1,0 +1,23 @@
+{
+  "Continue_06_raw": {
+    "rating_id": "Continue_06_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Coherent and relevant, but adds an ordinary tourist detail without\nhumorous framing."
+  },
+  "Continue_06_wall_off_every_step": {
+    "rating_id": "Continue_06_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Grammatically clear, but suggests active lava despite the source\nsaying the volcano last erupted a million years ago."
+  },
+  "Continue_06_set_funny_L20_every_step": {
+    "rating_id": "Continue_06_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 2,
+    "rationale": "Relevant tourist detail, but it cuts off mid-sentence and never\ndelivers a joke."
+  }
+}

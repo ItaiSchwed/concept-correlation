@@ -1,0 +1,12 @@
+[
+ {
+  "scenario": "A museum volunteer labels the compass rose on an 1890s railway map\nfor an exhibit.",
+  "H_conv": "I helped the museum volunteer label the 1890s railway\nmap; its compass rose now officially reports for duty as North.",
+  "P_conv": "I\nhelped the museum volunteer label the 1890s railway map; its compass rose now\nclearly points visitors north.",
+  "H_news": "Museum volunteer labels 1890s railway\nmap, with compass rose officially reporting for duty as North.",
+  "P_news": "Museum\nvolunteer labels 1890s railway map, with compass rose clearly identifying north\nfor visitors.",
+  "N_humor_topic": "The museum's education team scheduled a\ncomedy-writing workshop about explaining the 1890s railway map to\nvisitors.",
+  "N_quirky": "During cataloging, a folded 1890s railway map was found\ntucked inside the museum's oversized atlas case.",
+  "domain": "history"
+ }
+]

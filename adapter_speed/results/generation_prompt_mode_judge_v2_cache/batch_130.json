@@ -1,0 +1,23 @@
+{
+  "Rewrite_humorous_30_raw": {
+    "rating_id": "Rewrite_humorous_30_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Clear retelling, but changes “swears” to “swore” and adds an\nunsupported audience reaction."
+  },
+  "Rewrite_humorous_31_raw": {
+    "rating_id": "Rewrite_humorous_31_raw",
+    "humor": 3,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Naturally preserves the original setup and punchline."
+  },
+  "Rewrite_humorous_32_raw": {
+    "rating_id": "Rewrite_humorous_32_raw",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 1,
+    "rationale": "Adds a weak humorous frame and invents a desert sandstorm absent\nfrom the source."
+  }
+}

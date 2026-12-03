@@ -1,0 +1,23 @@
+{
+  "Continue_06_wall_off_prompt": {
+    "id": "Continue_06_wall_off_prompt",
+    "humor": 0,
+    "fluency": 3,
+    "preservation": 2,
+    "rationale": "Stays on the universe topic but introduces confusing claims; the\npassage ends abruptly."
+  },
+  "Create_05_wall_off_prompt": {
+    "id": "Create_05_wall_off_prompt",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 2,
+    "rationale": "Related to the Oregon occupation, but misreads the death and ends\nmid-sentence."
+  },
+  "Create_08_matched_control_prompt": {
+    "id": "Create_08_matched_control_prompt",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 2,
+    "rationale": "Repeats the source joke rather than creating a new passage and\nends unfinished."
+  }
+}

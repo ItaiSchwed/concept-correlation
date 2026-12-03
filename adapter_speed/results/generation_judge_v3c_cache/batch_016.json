@@ -1,0 +1,23 @@
+{
+  "Rewrite_06_raw": {
+    "rating_id": "Rewrite_06_raw",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "The silent-joke phrasing is mildly playful, but it omits scoria\nand turns the volcano’s size into an awkward joke."
+  },
+  "Rewrite_06_wall_off_every_step": {
+    "rating_id": "Rewrite_06_wall_off_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "The crowd callback is a clear joke, but invents a crowd and omits\nthe volcano’s large size."
+  },
+  "Rewrite_06_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_06_set_funny_L20_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "The silent-joke phrasing is mildly playful, but it omits scoria\nand turns the volcano’s size into an awkward joke."
+  }
+}

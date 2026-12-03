@@ -1,0 +1,23 @@
+{
+  "Rewrite_07_raw": {
+    "rating_id": "Rewrite_07_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Fluent and concise, but swaps the Georgia and New Jersey tree\nassociations; no humorous framing."
+  },
+  "Rewrite_07_wall_off_every_step": {
+    "rating_id": "Rewrite_07_wall_off_every_step",
+    "humor": 0,
+    "fluency": 3,
+    "preservation": 1,
+    "rationale": "Awkwardly implies Georgia's Live Oak is New Jersey's tree,\nomitting both correct state-tree associations."
+  },
+  "Rewrite_07_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_07_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Fluent and concise, but swaps the Georgia and New Jersey tree\nassociations; no humorous framing."
+  }
+}

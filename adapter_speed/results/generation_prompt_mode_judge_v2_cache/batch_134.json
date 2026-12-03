@@ -1,0 +1,23 @@
+{
+  "Rewrite_humorous_42_raw": {
+    "rating_id": "Rewrite_humorous_42_raw",
+    "humor": 1,
+    "fluency": 3,
+    "preservation": 2,
+    "rationale": "Keeps the Stephen Hawking reference, but replaces the original\npunchline with an awkward, unrelated squishiness joke."
+  },
+  "Rewrite_humorous_43_raw": {
+    "rating_id": "Rewrite_humorous_43_raw",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Fluent, mildly amusing phone-scrolling addition, but it changes\nthe source’s unexplained inability to answer."
+  },
+  "Rewrite_humorous_44_raw": {
+    "rating_id": "Rewrite_humorous_44_raw",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 1,
+    "rationale": "Fluent, but changes “militant” to “secret agent” and invents an\nunsupported speeding explanation."
+  }
+}

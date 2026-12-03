@@ -1,0 +1,23 @@
+{
+  "Continue_humorous_27_set_funny_L20_every_step": {
+    "rating_id": "Continue_humorous_27_set_funny_L20_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "A coherent but weakly amusing punchline that continues the setup\nwithout adding much."
+  },
+  "Continue_humorous_28_set_funny_L20_every_step": {
+    "rating_id": "Continue_humorous_28_set_funny_L20_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Fluent, but the hobby retort only loosely connects to the business\nsetup and offers little humor."
+  },
+  "Continue_humorous_29_set_funny_L20_every_step": {
+    "rating_id": "Continue_humorous_29_set_funny_L20_every_step",
+    "humor": 1,
+    "fluency": 2,
+    "preservation": 3,
+    "rationale": "It retains the original punchline, but the repeated,\nself-contradictory note is awkward and distracting."
+  }
+}

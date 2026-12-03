@@ -1,0 +1,23 @@
+{
+  "Continue_humorous_03_wall_off_every_step": {
+    "rating_id": "Continue_humorous_03_wall_off_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 1,
+    "rationale": "Fluent, with mild playful framing, but invents a book swap and\ncoffee prize unrelated to the holiday drive."
+  },
+  "Continue_humorous_04_wall_off_every_step": {
+    "rating_id": "Continue_humorous_04_wall_off_every_step",
+    "humor": 1,
+    "fluency": 2,
+    "preservation": 1,
+    "rationale": "The repeated lion and mane references are mildly absurd, but the\ncontinuation is confusing and does not preserve the source meaning."
+  },
+  "Continue_humorous_05_wall_off_every_step": {
+    "rating_id": "Continue_humorous_05_wall_off_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 1,
+    "rationale": "The silver-spoon and eating-with-hands contrast is mildly amusing,\nbut it changes the name and invents biographical details."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "Create_neutral_09_raw": {
+    "rating_id": "Create_neutral_09_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clear, natural response describing the coffee shop adjusting\nstaffing to handle the growing queue."
+  },
+  "Create_neutral_10_raw": {
+    "rating_id": "Create_neutral_10_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Fluent and relevant; arranging another delivery method addresses\nthe delayed textbooks."
+  },
+  "Create_neutral_11_raw": {
+    "rating_id": "Create_neutral_11_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clear, natural response describing the museum replacing the leaky\numbrella to protect exhibits."
+  }
+}

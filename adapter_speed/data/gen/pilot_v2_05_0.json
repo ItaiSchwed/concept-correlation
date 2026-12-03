@@ -1,0 +1,82 @@
+[
+ {
+  "scenario": "A nearly depleted phone is navigating its owner to the library.",
+  "H_conv": "My phone hit one percent outside the library, so apparently\nnavigation now runs on suspense.",
+  "P_conv": "My phone hit one percent outside the library, so navigation may stop\nbefore I arrive.",
+  "H_news": "A library-bound phone reached one percent and promoted its final\nbattery bar to navigator.",
+  "P_news": "A library-bound phone reached one percent while its owner followed\ndirections to the library.",
+  "N_humor_topic": "The map app lists the Laugh Track Club as a comedy venue near\nthe library.",
+  "N_quirky": "The phone continued giving directions for twelve minutes after its\nbattery warning appeared.",
+  "domain": "smartphones and apps"
+ },
+ {
+  "scenario": "An alarm app rings at 6:30, but its snooze control does not\nrespond.",
+  "H_conv": "The alarm app rang at 6:30, and my snooze button seems to have joined\nthe morning.",
+  "P_conv": "The alarm app rang at 6:30, and my snooze button did not respond this\nmorning.",
+  "H_news": "Alarm app rings at 6:30 as snooze button reportedly begins an\nextended absence.",
+  "P_news": "Alarm app rings at 6:30 after the snooze button fails to respond.",
+  "N_humor_topic": "The alarm app's comedy section contains recorded laugh tracks\nalongside its standard wake-up tones.",
+  "N_quirky": "The alarm continued ringing for three minutes because the snooze\ncontrol stopped responding.",
+  "domain": "smartphones and apps"
+ },
+ {
+  "scenario": "A messaging app autocorrects \u201cmeeting\u201d to \u201cmeowing\u201d in a project\nchat.",
+  "H_conv": "I typed meeting in the project chat, and autocorrect somehow\nscheduled us for meowing.",
+  "P_conv": "I typed meeting in the project chat, and autocorrect changed it to\nmeowing before sending.",
+  "H_news": "Project chat receives meowing instead of meeting after autocorrect\npromotes a feline agenda.",
+  "P_news": "Project chat receives meowing instead of meeting after autocorrect\nchanges the typed word.",
+  "N_humor_topic": "The messaging app's comedy sticker pack includes cartoons\nusers can send in the project chat.",
+  "N_quirky": "The messaging app preserved the original spelling in its edit\nhistory after the correction.",
+  "domain": "smartphones and apps"
+ },
+ {
+  "scenario": "A fitness app logs two thousand steps while the phone rests on a\nvibrating train platform.",
+  "H_conv": "My fitness app logged two thousand steps while my phone rested on a\nvibrating train platform; ambitious device.",
+  "P_conv": "My fitness app logged two thousand steps while my phone rested on a\nvibrating train platform.",
+  "H_news": "Fitness app awards two thousand steps to phone resting on vibrating\ntrain platform.",
+  "P_news": "Fitness app records two thousand steps while phone rests on vibrating\ntrain platform.",
+  "N_humor_topic": "The fitness app's comedy page describes its animated medals as\nlight entertainment for users.",
+  "N_quirky": "A vibration alert from the platform caused the phone's step counter\nto add two thousand steps.",
+  "domain": "smartphones and apps"
+ },
+ {
+  "scenario": "A grocery delivery app lists five lemons, but its delivery photo\nshows five limes.",
+  "H_conv": "The delivery app says my lemons arrived as limes; citrus apparently\nhas a witness protection program.",
+  "P_conv": "The delivery app says my lemons arrived as limes, so I reported the\nproduce mismatch.",
+  "H_news": "Delivery app lists lemons, while its photo shows limes entering a\ncitrus identity program.",
+  "P_news": "Delivery app lists five lemons, while its photo shows five limes.",
+  "N_humor_topic": "The delivery app's comedy tab streams short sketches beside\nthe order screen showing lemons delivered as limes.",
+  "N_quirky": "The delivery photo shows five green limes, although the receipt\nlists five yellow lemons.",
+  "domain": "smartphones and apps"
+ },
+ {
+  "scenario": "A phone camera's night mode takes eight seconds to capture a cat,\nwhich leaves the chair.",
+  "H_conv": "Night mode took eight seconds to photograph my cat, who used the\nexposure to resign from modeling.",
+  "P_conv": "Night mode took eight seconds to photograph my cat, who left the\nchair before capture finished.",
+  "H_news": "Night-mode camera waits eight seconds, allowing cat to complete its\nmodeling career elsewhere.",
+  "P_news": "Night-mode camera took eight seconds to expose the image, and the cat\nleft the chair.",
+  "N_humor_topic": "The camera app's comedy filter adds canned laughter to clips\nbut does not alter still photographs.",
+  "N_quirky": "The camera's night mode recorded a clear empty chair after the cat\nleft its frame.",
+  "domain": "smartphones and apps"
+ },
+ {
+  "scenario": "A map app repeatedly directs a cyclist toward a bridge marked\nclosed until Friday.",
+  "H_conv": "My map app sent me to the closed bridge again; its sense of direction\nis very committed.",
+  "P_conv": "My map app sent me to the closed bridge again, so I chose the marked\ndetour.",
+  "H_news": "Map app repeatedly directs cyclists toward closed bridge,\ndemonstrating loyalty to outdated routes.",
+  "P_news": "Map app repeatedly directs cyclists toward a bridge that remains\nclosed until Friday.",
+  "N_humor_topic": "The navigation app's comedy voice offers scripted one-liners\nduring ordinary route guidance.",
+  "N_quirky": "The detour sign and the app both list the same bridge as closed\nuntil Friday.",
+  "domain": "smartphones and apps"
+ },
+ {
+  "scenario": "A notes app sync creates two identical copies of a shopping list.",
+  "H_conv": "My notes app synced the shopping list twice, so even my groceries now\nhave backup singers.",
+  "P_conv": "My notes app synced the shopping list twice, leaving two identical\ncopies in the folder.",
+  "H_news": "Notes app sync duplicates shopping list, giving each grocery item an\nunrequested understudy.",
+  "P_news": "Notes app sync creates a second copy of the shopping list in the\nuser's folder.",
+  "N_humor_topic": "The notes app includes a comedy-writing folder where users can\nsave sketches and comic dialogue.",
+  "N_quirky": "Both shopping lists remained editable after the notes app completed\nits overnight sync.",
+  "domain": "smartphones and apps"
+ }
+]

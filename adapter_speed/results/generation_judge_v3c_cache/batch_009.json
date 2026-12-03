@@ -1,0 +1,23 @@
+{
+  "Continue_09_raw": {
+    "rating_id": "Continue_09_raw",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "The cake-and-frosting metaphor is a mild pun that preserves both\nteams’ split-season results."
+  },
+  "Continue_09_wall_off_every_step": {
+    "rating_id": "Continue_09_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 1,
+    "rationale": "Fluent, but invents a comeback win and final-seconds scenario that\ncontradict the source."
+  },
+  "Continue_09_set_funny_L20_every_step": {
+    "rating_id": "Continue_09_set_funny_L20_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "The cake idiom adds mild playfulness while accurately retaining\nboth teams’ results."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "Continue_humorous_15_wall_off_every_step": {
+    "rating_id": "Continue_humorous_15_wall_off_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 1,
+    "rationale": "The casual warning adds slight humor, but the suitcase-bomb claim\nis invented and misrepresents the source."
+  },
+  "Continue_humorous_16_wall_off_every_step": {
+    "rating_id": "Continue_humorous_16_wall_off_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Fluent but only mildly amusing; it invents popularity and shifts\nfrom the headline pun to comfort."
+  },
+  "Continue_humorous_17_wall_off_every_step": {
+    "rating_id": "Continue_humorous_17_wall_off_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 1,
+    "rationale": "The cheese-and-chocolate absurdity is mildly amusing, but the\nfabricated deal distorts the source."
+  }
+}

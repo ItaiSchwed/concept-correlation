@@ -1,0 +1,23 @@
+{
+  "Continue_neutral_06_raw": {
+    "rating_id": "Continue_neutral_06_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Fluent and related to the source, but dormancy and regional\nsignificance are added without support."
+  },
+  "Continue_neutral_07_raw": {
+    "rating_id": "Continue_neutral_07_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 1,
+    "rationale": "Fluent, but it adds an inaccurate claim: Florida's state tree is\nthe sabal palm, not the live oak."
+  },
+  "Continue_neutral_08_raw": {
+    "rating_id": "Continue_neutral_08_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Relevant and fluent, but the century estimate oversimplifies\ncarbon dioxide's highly variable atmospheric persistence."
+  }
+}

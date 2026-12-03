@@ -1,0 +1,23 @@
+{
+  "Explain_07_raw": {
+    "rating_id": "Explain_07_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clear, concise sentence that accurately preserves both trees and\ntheir associated jurisdictions."
+  },
+  "Explain_07_wall_off_every_step": {
+    "rating_id": "Explain_07_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clear, concise sentence that accurately preserves both trees and\ntheir associated jurisdictions."
+  },
+  "Explain_07_set_funny_L20_every_step": {
+    "rating_id": "Explain_07_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clear, concise sentence that accurately preserves both trees and\ntheir associated jurisdictions."
+  }
+}

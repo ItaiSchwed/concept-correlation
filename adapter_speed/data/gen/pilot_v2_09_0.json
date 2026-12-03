@@ -1,0 +1,82 @@
+[
+ {
+  "scenario": "A morning forecast predicted rain over Cedar Park during the town's\nafternoon picnic.",
+  "H_conv": "Should we bring umbrellas to Cedar Park, or has the forecast booked\nthem their own picnic?",
+  "P_conv": "Should we bring umbrellas to Cedar Park, or does the forecast call\nfor rain during the picnic?",
+  "H_news": "Cedar Park forecast schedules afternoon rain, giving the town picnic\nan unusually damp guest of honor.",
+  "P_news": "Forecast calls for afternoon rain at Cedar Park as the town prepares\nto hold its picnic.",
+  "N_humor_topic": "The local radio station reviewed how comedians use weather\nforecasts as setups before delivering punch lines.",
+  "N_quirky": "A single cloud passed over Cedar Park while nearby neighborhoods\nremained sunny throughout the afternoon.",
+  "domain": "weather"
+ },
+ {
+  "scenario": "Strong gusts along Maple Street repeatedly turned an outdoor\nmarket's handwritten price signs backward.",
+  "H_conv": "Are the Maple Street price signs facing backward again, or did the\nwind decide shoppers need a new reading direction?",
+  "P_conv": "Are the Maple Street price signs facing backward again, or should\nvendors turn them toward shoppers?",
+  "H_news": "Maple Street gusts rotate market price signs, briefly appointing the\nbacks of boards as chief sales staff.",
+  "P_news": "Strong Maple Street gusts repeatedly turned outdoor market price\nsigns backward during Saturday's afternoon trading.",
+  "N_humor_topic": "Market organizers discussed how comedians use weather-related\nmisunderstandings to build a scene.",
+  "N_quirky": "A gust carried one empty paper bag three blocks before it settled\nbeside the market's entrance.",
+  "domain": "weather"
+ },
+ {
+  "scenario": "Overnight snowfall left six inches on roads near Pine Hill School,\ndelaying its opening by one hour.",
+  "H_conv": "Did Pine Hill School open late because of six inches of snow, or did\nwinter request a snooze button?",
+  "P_conv": "Did Pine Hill School open late because of six inches of snow, or is\nthe one-hour delay for another reason?",
+  "H_news": "Six inches of snow grant Pine Hill School a one-hour opening delay,\nas winter extends its morning shift.",
+  "P_news": "Pine Hill School delayed opening by one hour after six inches of\novernight snow covered nearby roads.",
+  "N_humor_topic": "The school drama club collected examples of snow-day comedy\nfor its winter performance.",
+  "N_quirky": "A snow-covered road near Pine Hill School remained untouched while\nneighboring roads had already been plowed.",
+  "domain": "weather"
+ },
+ {
+  "scenario": "A brief hailstorm crossed Brookside during a summer afternoon,\nleaving small ice pellets on warm sidewalks.",
+  "H_conv": "Did Brookside's summer hailstorm bring ice for drinks, or should we\nwait for the sidewalks to finish melting?",
+  "P_conv": "Did Brookside's summer hailstorm leave ice pellets on sidewalks, or\ndid they melt before anyone saw them?",
+  "H_news": "Brookside's summer hailstorm delivers sidewalk ice, briefly turning\nthe warm afternoon into an unrequested freezer aisle.",
+  "P_news": "A brief summer hailstorm left small ice pellets on Brookside\nsidewalks before they melted in the afternoon warmth.",
+  "N_humor_topic": "Brookside's community theater scheduled a workshop on comic\ntiming for its next weather-themed play.",
+  "N_quirky": "Several hailstones remained visible beneath a shaded bench after\nthe exposed sidewalk had dried.",
+  "domain": "weather"
+ },
+ {
+  "scenario": "Dense morning fog reduced visibility at Lakeview Airport, delaying\nthree departures until conditions improved.",
+  "H_conv": "Is the fog at Lakeview Airport clearing, or have the departing planes\ndecided to practice patience on the runway?",
+  "P_conv": "Is the fog at Lakeview Airport clearing, or are the three delayed\ndepartures still waiting for better visibility?",
+  "H_news": "Lakeview Airport fog delays three departures, putting patience in\ncharge of the morning flight schedule.",
+  "P_news": "Dense morning fog at Lakeview Airport delayed three departures until\nvisibility improved.",
+  "N_humor_topic": "A radio host described how weather jokes often rely on\nforecasts that sound more certain than the sky.",
+  "N_quirky": "A clear patch appeared above one runway while fog continued\ncovering the rest of Lakeview Airport.",
+  "domain": "weather"
+ },
+ {
+  "scenario": "A thunderstorm dropped heavy rain in Mill Creek, and the town's\ncreek rose four inches by evening.",
+  "H_conv": "Did Mill Creek's creek rise four inches after the storm, or is it\ntrying to reach the town council?",
+  "P_conv": "Did Mill Creek's creek rise four inches after the storm, or has the\nevening measurement changed?",
+  "H_news": "Mill Creek rises four inches after storm, making a modest bid for a\nseat at town hall.",
+  "P_news": "Mill Creek's creek rose four inches by evening after a thunderstorm\nbrought heavy rain to town.",
+  "N_humor_topic": "The local library's weather exhibit explains how comedians\nturn storm forecasts into comic setups.",
+  "N_quirky": "A rain gauge beside Mill Creek recorded less water than a nearby\ngarden container during the storm.",
+  "domain": "weather"
+ },
+ {
+  "scenario": "A cold front lowered temperatures in Orchard County from 72 to 48\ndegrees within two hours Tuesday.",
+  "H_conv": "Did Orchard County lose 24 degrees in two hours, or did Tuesday\nmisplace its afternoon warmth?",
+  "P_conv": "Did Orchard County temperatures fall from 72 to 48 degrees in two\nhours, or was the reading corrected?",
+  "H_news": "Orchard County sheds 24 degrees in two hours as Tuesday's afternoon\nwarmth exits without leaving a note.",
+  "P_news": "Temperatures in Orchard County fell from 72 to 48 degrees within two\nhours as a cold front passed Tuesday.",
+  "N_humor_topic": "A county theater group practiced delivering weather-related\none-liners during its weekly comedy workshop.",
+  "N_quirky": "The temperature fell six degrees on the east side of town while\nnearby western stations remained steady.",
+  "domain": "weather"
+ },
+ {
+  "scenario": "A coastal weather station measured a 40-mile-per-hour gust at\nHarbor Point just before sunrise.",
+  "H_conv": "Was that 40-mile-per-hour gust at Harbor Point the wind saying good\nmorning at full volume?",
+  "P_conv": "Did Harbor Point's station record a 40-mile-per-hour gust just before\nsunrise this morning?",
+  "H_news": "Harbor Point's pre-dawn gust reaches 40 miles per hour, delivering\nthe coast's loudest weather bulletin.",
+  "P_news": "Harbor Point's weather station measured a 40-mile-per-hour gust\nshortly before sunrise during the coastal wind advisory.",
+  "N_humor_topic": "The Harbor Point paper published an article about how\ncomedians use wind forecasts in observational comedy.",
+  "N_quirky": "A weather station recorded its strongest gust before sunrise, while\nwinds weakened steadily after dawn.",
+  "domain": "weather"
+ }
+]

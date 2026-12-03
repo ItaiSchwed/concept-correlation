@@ -1,0 +1,23 @@
+{
+  "Continue_neutral_08_wall_off_every_step": {
+    "rating_id": "Continue_neutral_08_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Relevant and fluent; adds a plausible estimate about carbon\ndioxide that the source does not specify."
+  },
+  "Continue_neutral_09_wall_off_every_step": {
+    "rating_id": "Continue_neutral_09_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 1,
+    "rationale": "Fluent and related, but incorrectly credits Montreal with securing\nthe Stanley Cup."
+  },
+  "Continue_neutral_00_set_funny_L20_every_step": {
+    "rating_id": "Continue_neutral_00_set_funny_L20_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "A coherent taxidermy-related wordplay that preserves the past,\nthough it drops the source’s stuffing pun."
+  }
+}

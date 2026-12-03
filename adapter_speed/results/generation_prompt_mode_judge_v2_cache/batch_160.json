@@ -1,0 +1,23 @@
+{
+  "Rewrite_humorous_00_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_humorous_00_set_funny_L20_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Keeps the recommendation and wordplay theme, though the added\npunchline is generic and slightly redundant."
+  },
+  "Rewrite_humorous_01_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_humorous_01_set_funny_L20_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Preserves the choice of parent and adds a mild cleanup joke."
+  },
+  "Rewrite_humorous_02_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_humorous_02_set_funny_L20_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Retains the meeting details; the tie joke is mildly amusing but\ninvents an unsupported detail."
+  }
+}

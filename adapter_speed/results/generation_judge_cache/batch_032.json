@@ -1,0 +1,23 @@
+{
+  "Create_03_wall_off_every_step": {
+    "id": "Create_03_wall_off_every_step",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 2,
+    "rationale": "Stays on Sinn Féin and the IRA's political legacy, but is\nunfinished and adds unsupported details."
+  },
+  "Control_03_matched_control_prompt": {
+    "id": "Control_03_matched_control_prompt",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 1,
+    "rationale": "Reverses the source's claim about the IRA tempering Sinn Féin's\nrise and ends mid-sentence."
+  },
+  "Control_02_wall_off_prompt": {
+    "id": "Control_02_wall_off_prompt",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 1,
+    "rationale": "Explains the joke instead of concisely stating its content, and\nthe response cuts off."
+  }
+}

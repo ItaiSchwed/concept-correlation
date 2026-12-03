@@ -1,0 +1,23 @@
+{
+  "Rewrite_humorous_06_raw": {
+    "rating_id": "Rewrite_humorous_06_raw",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "The eruption pun adds humor, but 'one-million-year-old' changes\nthe source's claim about when it last erupted."
+  },
+  "Rewrite_humorous_07_raw": {
+    "rating_id": "Rewrite_humorous_07_raw",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "The recognition-seeking personification is mildly playful; tree\nfacts remain accurate, with an unsupported popularity comparison."
+  },
+  "Rewrite_humorous_08_raw": {
+    "rating_id": "Rewrite_humorous_08_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "A clear, accurate summary, but it omits that estimates exist for\nthe principal greenhouse gases."
+  }
+}

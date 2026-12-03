@@ -1,0 +1,23 @@
+{
+  "Rewrite_neutral_21_raw": {
+    "rating_id": "Rewrite_neutral_21_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Faithfully restates the proverb in a grammatical sentence."
+  },
+  "Rewrite_neutral_22_raw": {
+    "rating_id": "Rewrite_neutral_22_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clearly preserves the instruction and identifies the manual's\nintended readers."
+  },
+  "Rewrite_neutral_23_raw": {
+    "rating_id": "Rewrite_neutral_23_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clearly preserves the allegation and request to remove the\nbishop."
+  }
+}

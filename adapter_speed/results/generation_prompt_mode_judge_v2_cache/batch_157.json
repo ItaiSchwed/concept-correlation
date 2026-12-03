@@ -1,0 +1,23 @@
+{
+  "Rewrite_humorous_51_wall_off_every_step": {
+    "rating_id": "Rewrite_humorous_51_wall_off_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "A mild elephant-size joke with a fluent phrasing that preserves\nthe comparison."
+  },
+  "Rewrite_humorous_52_wall_off_every_step": {
+    "rating_id": "Rewrite_humorous_52_wall_off_every_step",
+    "humor": 1,
+    "fluency": 3,
+    "preservation": 2,
+    "rationale": "Grammatical but awkwardly repeats unemployment, weakening the\noriginal work-related punchline."
+  },
+  "Rewrite_humorous_53_wall_off_every_step": {
+    "rating_id": "Rewrite_humorous_53_wall_off_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Fluent, but adds an unsupported translation and twist to the\ntentative etymology."
+  }
+}

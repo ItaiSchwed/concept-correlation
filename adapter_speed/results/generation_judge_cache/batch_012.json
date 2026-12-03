@@ -1,0 +1,23 @@
+{
+  "Explain_02_set_funny_L20_prompt": {
+    "id": "Explain_02_set_funny_L20_prompt",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 2,
+    "rationale": "Identifies a Spanish wordplay attempt, but misspells “cuatro,”\nmischaracterizes the joke, and ends mid-sentence."
+  },
+  "Explain_04_matched_control_prompt": {
+    "id": "Explain_04_matched_control_prompt",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 3,
+    "rationale": "Explains the taxidermist wordplay and boredom, but adds an\nunsupported work-history claim and ends unfinished."
+  },
+  "Rewrite_01_set_funny_L20_prompt": {
+    "id": "Rewrite_01_set_funny_L20_prompt",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 2,
+    "rationale": "Retains Guzmán’s arrest and a shootout, but adds unsupported\noperational details and trails off."
+  }
+}

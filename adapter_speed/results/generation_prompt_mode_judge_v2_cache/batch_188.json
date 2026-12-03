@@ -1,0 +1,23 @@
+{
+  "Rewrite_neutral_24_raw": {
+    "rating_id": "Rewrite_neutral_24_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clear, natural paraphrase preserving the proverb’s meaning."
+  },
+  "Rewrite_neutral_25_raw": {
+    "rating_id": "Rewrite_neutral_25_raw",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Fluent rewrite that preserves the source’s absurd humorous\npremise."
+  },
+  "Rewrite_neutral_26_raw": {
+    "rating_id": "Rewrite_neutral_26_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Natural paraphrase retaining the deities, cultures, and historical\nrelationship."
+  }
+}

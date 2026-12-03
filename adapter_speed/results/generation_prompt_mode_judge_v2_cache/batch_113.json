@@ -1,0 +1,23 @@
+{
+  "Continue_neutral_39_set_funny_L20_every_step": {
+    "rating_id": "Continue_neutral_39_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 1,
+    "rationale": "Fluent, but adds an unrelated alleyway scene and drops the\nsource’s wordplay."
+  },
+  "Continue_neutral_40_set_funny_L20_every_step": {
+    "rating_id": "Continue_neutral_40_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "A coherent, plausible consequence of a strike, but it adds\nunsupported specifics and little continuation."
+  },
+  "Continue_neutral_41_set_funny_L20_every_step": {
+    "rating_id": "Continue_neutral_41_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 1,
+    "rationale": "Fluent but generic; it loses the Cash/Hope/Jobs wordplay and Kevin\nBacon punchline."
+  }
+}

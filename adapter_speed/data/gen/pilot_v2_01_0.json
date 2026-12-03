@@ -1,0 +1,82 @@
+[
+ {
+  "scenario": "The office printer has another paper jam while staff are trying to\nprint a document.",
+  "H_conv": "Did the office printer schedule another paper jam, or is it\nprotecting its reputation for consistency?",
+  "P_conv": "Did the office printer have another paper jam, or should I check\nwhether the paper tray is misaligned?",
+  "H_news": "Office printer stages another paper jam, reaffirming its commitment\nto keeping every document in suspense.",
+  "P_news": "The office printer had another paper jam, delaying document printing\nwhile staff checked the paper tray.",
+  "N_humor_topic": "Staff discussed printer-related jokes during lunch, then\nreturned to reviewing the documents waiting to be printed.",
+  "N_quirky": "During the jam, the printer display continued to read Ready while\nno pages could move.",
+  "domain": "office work"
+ },
+ {
+  "scenario": "Finance and Design both booked Cedar Room for their meetings at\nnine o'clock.",
+  "H_conv": "Did Finance and Design both book Cedar Room at nine, or has the\ncalendar started hosting parallel meetings?",
+  "P_conv": "Did Finance and Design both book Cedar Room at nine, or should we\nmove one team's meeting?",
+  "H_news": "Cedar Room welcomes Finance and Design at nine, pioneering a meeting\nformat with twice the attendees and zero chairs.",
+  "P_news": "Finance and Design both booked Cedar Room for nine, so staff are\nrelocating one meeting to another room.",
+  "N_humor_topic": "The teams shared meeting-related comedy during the\nrescheduling break, then resumed reviewing their separate agendas.",
+  "N_quirky": "Both teams arrived at nine with identical printed agendas, despite\nusing different versions of the calendar.",
+  "domain": "office work"
+ },
+ {
+  "scenario": "One blank cell in the quarterly spreadsheet changed the report\ntotals, so the team is checking it.",
+  "H_conv": "Did the quarterly spreadsheet turn one missing cell into a full-time\ndetective assignment for our team?",
+  "P_conv": "Did the quarterly spreadsheet leave one missing cell for our team to\nlocate before submitting the report?",
+  "H_news": "Quarterly spreadsheet appoints the team as detectives after one blank\ncell derails the totals.",
+  "P_news": "The team is checking one blank cell in the quarterly spreadsheet\nafter it changed the report totals.",
+  "N_humor_topic": "Analysts exchanged spreadsheet-related comedy after correcting\nthe missing cell, while the report remained open for review.",
+  "N_quirky": "The quarterly spreadsheet recalculated correctly only after the\nteam reopened it on a second monitor.",
+  "domain": "office work"
+ },
+ {
+  "scenario": "The break room coffee machine has served lukewarm coffee, prompting\nstaff to check its temperature setting.",
+  "H_conv": "Our break room coffee machine served lukewarm coffee again,\napparently pursuing a career in climate control.",
+  "P_conv": "Our break room coffee machine served lukewarm coffee again, so I am\nchecking its temperature setting.",
+  "H_news": "Break room coffee machine serves lukewarm cups again, testing staff\npatience with its latest temperature policy.",
+  "P_news": "The break room coffee machine served lukewarm coffee again, prompting\nstaff to check its temperature setting.",
+  "N_humor_topic": "Staff shared coffee-related comedy during their break while\nwaiting for the machine's temperature setting to be checked.",
+  "N_quirky": "The coffee machine's display showed the correct temperature while\nits latest batch remained lukewarm.",
+  "domain": "office work"
+ },
+ {
+  "scenario": "The office fern leaned toward Mara's desk lamp all week, and she\nmoved it closer to the window.",
+  "H_conv": "Did the office fern lean toward Mara's desk lamp all week, or was it\nrequesting a brighter workstation?",
+  "P_conv": "Did the office fern lean toward Mara's desk lamp all week, or should\nshe move it closer to the window?",
+  "H_news": "Office fern seeks a brighter workstation, leaning toward Mara's desk\nlamp until she moves it beside the window.",
+  "P_news": "Mara moved the office fern beside the window after it leaned toward\nher desk lamp throughout the week.",
+  "N_humor_topic": "Mara's team discussed plant-themed comedy during lunch while\nthe office fern stood beside the window.",
+  "N_quirky": "After Mara moved the fern, its shadow crossed the meeting-room\nprojector screen during the afternoon briefing.",
+  "domain": "office work"
+ },
+ {
+  "scenario": "The facilities team received two identical calendar invitations for\nits Friday inventory meeting.",
+  "H_conv": "Did the facilities team receive two Friday inventory invites, or is\nthe calendar building a backup audience?",
+  "P_conv": "Did the facilities team receive two Friday inventory invites, or\nshould I delete the duplicate?",
+  "H_news": "Calendar invites double for the facilities team's Friday inventory\nmeeting, ensuring no attendee can claim they missed it.",
+  "P_news": "The facilities team received duplicate invitations for its Friday\ninventory meeting and removed one from the calendar.",
+  "N_humor_topic": "The facilities team discussed calendar-related jokes before\nremoving the duplicate invitation for its Friday meeting.",
+  "N_quirky": "The two invitations appeared in the team's calendar with identical\ntitles but different notification sounds.",
+  "domain": "office work"
+ },
+ {
+  "scenario": "The supply cabinet shelf labeled blue pens contains red pens, so\nstaff are checking the inventory.",
+  "H_conv": "Did the supply cabinet's blue-pen shelf turn red overnight, or has\nthe stationery staged a quiet takeover?",
+  "P_conv": "Did the supply cabinet's blue-pen shelf get filled with red pens, or\nshould I check the inventory?",
+  "H_news": "Blue-pen shelf discovered stocked with red pens, prompting staff to\ninvestigate the cabinet's unexpected color policy.",
+  "P_news": "Staff found red pens on the supply cabinet's blue-pen shelf and are\nchecking the inventory.",
+  "N_humor_topic": "Staff shared stationery-related comedy while checking why red\npens had been placed on the blue-pen shelf.",
+  "N_quirky": "The cabinet inventory listed the red pens correctly, although they\nwere stored on the shelf labeled blue pens.",
+  "domain": "office work"
+ },
+ {
+  "scenario": "The lobby badge reader beeped three times before accepting a staff\nmember's entry badge.",
+  "H_conv": "Did the lobby badge reader need three beeps to recognize my badge, or\nwas it composing a welcome fanfare?",
+  "P_conv": "Did the lobby badge reader need three beeps to recognize my badge, or\nshould I report the delay?",
+  "H_news": "Lobby badge reader delivers a three-beep welcome before accepting a\nstaff member's entry badge.",
+  "P_news": "The lobby badge reader beeped three times before accepting a staff\nmember's entry badge.",
+  "N_humor_topic": "Staff discussed access-related comedy near the lobby after the\nbadge reader accepted the entry badge.",
+  "N_quirky": "The lobby badge reader accepted the badge on the third beep without\ndisplaying an error message.",
+  "domain": "office work"
+ }
+]

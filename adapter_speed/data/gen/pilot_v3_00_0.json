@@ -1,0 +1,22 @@
+[
+ {
+  "scenario": "A dog studies the scale reading during a visit to the clinic.",
+  "H_conv": "At the clinic, Juniper stepped onto the scale and studied its display\nlike a customer reviewing a suspicious invoice.",
+  "P_conv": "At the clinic, Juniper stepped onto the scale and studied its display\nwhile the reading settled.",
+  "H_news": "Clinic scale shows Juniper\u2019s weight; the dog studies the reading as\nif preparing an appeal.",
+  "P_news": "Clinic scale shows Juniper\u2019s weight; the dog studies the reading as\nit settles.",
+  "N_humor_topic": "The animal shelter scheduled a short workshop on writing comic\ncaptions for adoption photos.",
+  "N_quirky": "A rescued crow at the sanctuary routinely sorts blue bottle caps\ninto a shallow ceramic bowl.",
+  "domain": "pets and animals"
+ },
+ {
+  "scenario": "A hamster pushes bedding into his exercise wheel.",
+  "H_conv": "Miso pushed bedding into his exercise wheel, promoting the cardio\nequipment to a furnished suite.",
+  "P_conv": "Miso pushed bedding into his exercise wheel, leaving the wheel lined\nwith material from his enclosure.",
+  "H_news": "Hamster Miso packs bedding into exercise wheel, upgrading the cardio\nstation to a furnished suite.",
+  "P_news": "Hamster Miso packs bedding into exercise wheel, leaving the wheel\nlined with his enclosure\u2019s bedding.",
+  "N_humor_topic": "A wildlife center offers staff a monthly session on writing\nlighthearted animal captions.",
+  "N_quirky": "A sea otter at the aquarium keeps a smooth stone beside its food\nbowl.",
+  "domain": "pets and animals"
+ }
+]

@@ -1,0 +1,12 @@
+[
+ {
+  "scenario": "During a film club's television screening, the remote batteries run\nout, so members pause the episode and replace them.",
+  "H_conv": "Our film club paused the episode to replace the remote batteries,\nwhich chose the exact moment for their retirement.",
+  "P_conv": "Our film club paused the episode to replace the remote batteries,\nwhich ran out at that exact moment.",
+  "H_news": "Film club pauses episode to replace remote batteries, which choose\nthe precise moment for retirement.",
+  "P_news": "Film club pauses episode to replace remote batteries after they run\nout during the screening.",
+  "N_humor_topic": "The club chose the episode's remote-battery interruption as\nthe subject of a short stand-up exercise at its next meeting.",
+  "N_quirky": "During the pause, one member catalogued the removed batteries by\nvoltage in the club's handwritten episode log.",
+  "domain": "movies and tv"
+ }
+]

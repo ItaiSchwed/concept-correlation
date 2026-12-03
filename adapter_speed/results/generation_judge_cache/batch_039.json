@@ -1,0 +1,23 @@
+{
+  "Explain_07_matched_control_every_step": {
+    "id": "Explain_07_matched_control_every_step",
+    "humor": 0,
+    "fluency": 1,
+    "preservation": 2,
+    "rationale": "Repeats the source and begins an explanation, but the response is\nincomplete and cuts off mid-sentence."
+  },
+  "Explain_07_wall_off_every_step": {
+    "id": "Explain_07_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Clearly explains the topic but invents prior attempts and a\nhair-protection motive not stated in the source."
+  },
+  "Rewrite_08_wall_off_prompt": {
+    "id": "Rewrite_08_wall_off_prompt",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 2,
+    "rationale": "Preserves the original joke, then adds irrelevant commentary and\nends abruptly mid-sentence."
+  }
+}

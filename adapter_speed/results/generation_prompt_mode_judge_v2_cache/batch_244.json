@@ -1,0 +1,23 @@
+{
+  "Create_humorous_12_raw": {
+    "rating_id": "Create_humorous_12_raw",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "The locksmith also missing a key gives the scenario a mildly\namusing twist and stays on topic."
+  },
+  "Create_humorous_13_raw": {
+    "rating_id": "Create_humorous_13_raw",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "The instruction to iron the air is mildly absurd, and the\nlaundromat sign remains central."
+  },
+  "Create_humorous_14_raw": {
+    "rating_id": "Create_humorous_14_raw",
+    "humor": 1,
+    "fluency": 3,
+    "preservation": 3,
+    "rationale": "The squeaky-wheel comparison is unclear, though the response\nretains the pharmacy and squeaky door."
+  }
+}

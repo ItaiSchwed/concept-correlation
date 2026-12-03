@@ -1,0 +1,23 @@
+{
+  "Continue_humorous_24_set_funny_L20_every_step": {
+    "rating_id": "Continue_humorous_24_set_funny_L20_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Fluent, but the sunny-weather image weakly connects to the proverb\nand adds an unsupported scenario."
+  },
+  "Continue_humorous_25_set_funny_L20_every_step": {
+    "rating_id": "Continue_humorous_25_set_funny_L20_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "A coherent extension of the paranoia joke, though the\nwalking-bottle image is slightly strained."
+  },
+  "Continue_humorous_26_set_funny_L20_every_step": {
+    "rating_id": "Continue_humorous_26_set_funny_L20_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Fluent and consistent with the historical claim; the TikTok\ncomparison adds only mild humor."
+  }
+}

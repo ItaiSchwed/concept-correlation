@@ -1,0 +1,23 @@
+{
+  "Continue_neutral_06_raw": {
+    "rating_id": "Continue_neutral_06_raw",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Extends the signature-move joke with a fitting consequence; clear\nand faithful to the setup."
+  },
+  "Continue_neutral_07_raw": {
+    "rating_id": "Continue_neutral_07_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Fluent continuation, but invents a family and restaurant without\nbuilding on the source's wordplay."
+  },
+  "Continue_neutral_08_raw": {
+    "rating_id": "Continue_neutral_08_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Natural reaction that fits the assault scenario, but drops the\nsource's mime-related wordplay."
+  }
+}

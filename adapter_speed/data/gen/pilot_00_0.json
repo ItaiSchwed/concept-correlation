@@ -1,0 +1,62 @@
+[
+ {
+  "scenario": "Miso takes the sunny living-room windowsill while the family dog\nrests nearby.",
+  "H_conv": "Did Miso claim the sunny windowsill, or has the sun finally hired a\nvery small landlord?",
+  "P_conv": "Did Miso take the sunny windowsill while the dog was resting beside\nthe living-room window?",
+  "H_news": "Miso occupies the sunny windowsill, granting the resting dog\ntemporary tenant status.",
+  "P_news": "Miso takes the sunny windowsill while the dog rests beside the\nliving-room window.",
+  "N_humor_topic": "Miso's neighborhood newsletter lists comedy shows about\nhousehold pets and their routines.",
+  "N_quirky": "The dog waited beside the empty windowsill for several minutes\nafter Miso left it.",
+  "domain": "pets and animals"
+ },
+ {
+  "scenario": "Pico the parrot repeats the microwave's breakfast beep during the\nfamily's morning routine.",
+  "H_conv": "I asked Pico to say good morning, and he gave the microwave's\nbreakfast-is-ready impression again.",
+  "P_conv": "I asked Pico to say good morning, and he repeated the microwave's\nbreakfast-ready beep again.",
+  "H_news": "Parrot Pico takes over morning announcements, delivering the\nmicrowave's breakfast beep to the kitchen.",
+  "P_news": "Parrot Pico repeats the microwave's breakfast beep during the\nfamily's morning routine.",
+  "N_humor_topic": "Pico's keeper keeps a plain list of comedy programs about\nparrots mimicking household sounds.",
+  "N_quirky": "Pico repeated the microwave beep once after the appliance had been\nunplugged.",
+  "domain": "pets and animals"
+ },
+ {
+  "scenario": "Juniper carries one slipper from the hallway into the garden while\nthe owner watches.",
+  "H_conv": "Did Juniper deliver one slipper to the garden, or is the flower bed\nopening a shoe shop?",
+  "P_conv": "Did Juniper carry one slipper from the hallway into the garden while\nyou watched?",
+  "H_news": "Juniper delivers one slipper to the garden, expanding the flower\nbed's footwear department.",
+  "P_news": "Juniper carries one slipper from the hallway into the garden.",
+  "N_humor_topic": "Juniper's training club shares a recorded comedy routine about\ndogs and household objects.",
+  "N_quirky": "Juniper placed the matching slipper beside the garden gate without\ndisturbing the soil.",
+  "domain": "pets and animals"
+ },
+ {
+  "scenario": "Clover the rabbit drops a carrot into the water bowl beside her\nhutch.",
+  "H_conv": "Did Clover drop her carrot into the water bowl, or is lunch getting a\nproper soak before service?",
+  "P_conv": "Did Clover drop her carrot into the water bowl while eating beside\nthe hutch?",
+  "H_news": "Clover places carrot in the water bowl, opening an afternoon produce\nspa beside the hutch.",
+  "P_news": "Clover drops a carrot into the water bowl beside her hutch during her\nafternoon meal.",
+  "N_humor_topic": "Clover's care guide lists comedy videos about rabbits and\ntheir daily routines.",
+  "N_quirky": "Clover nudged the empty water bowl into the corner before her\ncaretaker refilled it.",
+  "domain": "pets and animals"
+ },
+ {
+  "scenario": "Nori the hamster hides sunflower seeds inside an empty teacup\nbeside the cage.",
+  "H_conv": "Did Nori hide sunflower seeds in the teacup, or has the cage acquired\na very small pantry?",
+  "P_conv": "Did Nori put sunflower seeds inside the empty teacup beside the cage\novernight?",
+  "H_news": "Hamster Nori stores sunflower seeds in an empty teacup, opening a\ntiny pantry beside the cage.",
+  "P_news": "Hamster Nori stores sunflower seeds in an empty teacup beside the\ncage.",
+  "N_humor_topic": "Nori's care club circulates articles about comedy sketches\nfeaturing pet hamsters.",
+  "N_quirky": "Nori moved bedding from one corner of the cage to the opposite\ncorner overnight.",
+  "domain": "pets and animals"
+ },
+ {
+  "scenario": "Maple the goat climbs onto a feed bucket to reach leaves hanging\nabove the stall.",
+  "H_conv": "Maple climbed onto the feed bucket, apparently applying for a higher\nposition in the hay department.",
+  "P_conv": "Maple climbed onto the feed bucket to reach the leaves hanging above\nthe stall.",
+  "H_news": "Goat Maple mounts a feed bucket, seeking promotion to the upper\nbranches of the stall.",
+  "P_news": "Goat Maple stands on a feed bucket to reach leaves hanging above the\nstall.",
+  "N_humor_topic": "Maple's farm exhibit includes a plain description of comedy\nacts featuring goats.",
+  "N_quirky": "Maple arranged fallen leaves in two separate corners of the stall.",
+  "domain": "pets and animals"
+ }
+]

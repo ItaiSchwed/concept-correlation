@@ -1,0 +1,23 @@
+{
+  "Create_humorous_06_raw": {
+    "rating_id": "Create_humorous_06_raw",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "The eggnog mishap and being the only one laughing add a mildly\namusing twist; the response is fluent and on topic."
+  },
+  "Create_humorous_07_raw": {
+    "rating_id": "Create_humorous_07_raw",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "The battery’s grumpy-old-man voice is mildly amusing and fits the\nlong-trip topic; the response is clear and coherent."
+  },
+  "Create_humorous_08_raw": {
+    "rating_id": "Create_humorous_08_raw",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "The dog’s discovery of the treats adds a light comic twist; the\nresponse is fluent and relevant."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "Rewrite_02_wall_off_prompt": {
+    "id": "Rewrite_02_wall_off_prompt",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 1,
+    "rationale": "Explains the joke instead of rewriting it, and the explanation is\ncut off mid-sentence."
+  },
+  "Control_05_matched_control_prompt": {
+    "id": "Control_05_matched_control_prompt",
+    "humor": 0,
+    "fluency": 1,
+    "preservation": 3,
+    "rationale": "States the event accurately, but adds clutter and ends with an\nincomplete rationale."
+  },
+  "Explain_01_matched_control_prompt": {
+    "id": "Explain_01_matched_control_prompt",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Clearly explains the event, but adds unsupported claims about its\nsignificance and possible casualties."
+  }
+}

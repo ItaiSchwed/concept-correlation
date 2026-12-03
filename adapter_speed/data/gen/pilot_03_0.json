@@ -1,0 +1,62 @@
+[
+ {
+  "scenario": "A sourdough starter rises overnight until it reaches the top shelf\nbeside the flour.",
+  "H_conv": "Did the starter reach the top shelf, or is it filing for a kitchen\npromotion?",
+  "P_conv": "Did the starter reach the top shelf, or should I move it back beside\nthe flour?",
+  "H_news": "Sourdough starter reaches top shelf overnight and petitions kitchen\nmanagement for a promotion.",
+  "P_news": "Sourdough starter rises overnight and reaches the top shelf beside\nthe flour.",
+  "N_humor_topic": "The bakery hosts a monthly class on writing jokes about bread\nand pastry.",
+  "N_quirky": "A baker found a small sprig of rosemary growing beside the kitchen\nsink.",
+  "domain": "cooking and food"
+ },
+ {
+  "scenario": "A loose salt shaker lid lets too much salt fall into a bowl of\nsoup.",
+  "H_conv": "My soup requested seasoning, and that salt shaker heard an invitation\nto flood the bowl.",
+  "P_conv": "My soup needed seasoning, and that salt shaker dropped too much into\nthe bowl.",
+  "H_news": "Loose shaker lid floods soup after salt receives an unusually broad\ninvitation.",
+  "P_news": "A loose salt shaker lid drops excess salt into a bowl of soup.",
+  "N_humor_topic": "A community cooking class studies how comedians build jokes\naround recipes and kitchen mishaps.",
+  "N_quirky": "The soup kitchen received a delivery of purple carrots from a local\nfarm.",
+  "domain": "cooking and food"
+ },
+ {
+  "scenario": "Pancake batter spreads unevenly across a pan, leaving the cooked\npancake an irregular shape.",
+  "H_conv": "Did the pancake turn out round, or is it auditioning to become a map\nof Michigan?",
+  "P_conv": "Did the pancake turn out round, or did the batter spread unevenly\nacross the pan?",
+  "H_news": "Pancake's uneven spread leads breakfast officials to recognize a new\nMichigan map.",
+  "P_news": "A pancake spreads unevenly across the pan, forming an irregular shape\nduring breakfast.",
+  "N_humor_topic": "The restaurant's cooking demonstrations include a session\nabout jokes in food advertising.",
+  "N_quirky": "A pancake landed intact on a plate after flipping twice in the\npan.",
+  "domain": "cooking and food"
+ },
+ {
+  "scenario": "A rice cooker clicks off after its batch of rice finishes cooking\nfor dinner.",
+  "H_conv": "The rice cooker clicked off, apparently convinced dinner had reached\nits final form.",
+  "P_conv": "The rice cooker clicked off after its batch of rice finished cooking\nfor dinner.",
+  "H_news": "Rice cooker certifies its completed batch as dinner's final form.",
+  "P_news": "Rice cooker switches off after completing its batch of rice for\ndinner.",
+  "N_humor_topic": "The food festival schedules a panel on writing comedy about\ncooking and dining.",
+  "N_quirky": "A restaurant served its rice in small bowls shaped like green\npears.",
+  "domain": "cooking and food"
+ },
+ {
+  "scenario": "An apple pie returns to the oven because its center remains\nunderbaked and needs five minutes.",
+  "H_conv": "Does the apple pie need five more minutes, or is the oven building\nsuspense?",
+  "P_conv": "Does the apple pie need five more minutes, or should I check its\ncenter again?",
+  "H_news": "Apple pie returns to the oven as its underbaked center requests an\nencore.",
+  "P_news": "Apple pie returns to the oven for five more minutes because its\ncenter remains underbaked.",
+  "N_humor_topic": "A culinary school offers a lecture on how food comedians use\ntiming in their routines.",
+  "N_quirky": "The bakery's apple delivery included several unusually small but\nfully ripe apples.",
+  "domain": "cooking and food"
+ },
+ {
+  "scenario": "A cook heaps flour above a measuring cup's rim, then scrapes the\nexcess back into the canister.",
+  "H_conv": "Did I level the flour, or is this measuring cup campaigning for an\noversized portion?",
+  "P_conv": "Did I level the flour, or should I scrape the excess back into the\ncanister?",
+  "H_news": "Heaped measuring cup campaigns for oversized flour portions in a home\nkitchen.",
+  "P_news": "A cook scrapes excess flour from a heaped measuring cup back into the\ncanister.",
+  "N_humor_topic": "The market's cooking stage features a talk about jokes\ninspired by familiar ingredients.",
+  "N_quirky": "A grocer arranged a display of tomatoes according to their\ndifferent shades of yellow.",
+  "domain": "cooking and food"
+ }
+]

@@ -1,0 +1,72 @@
+{
+  "metadata": {
+    "n_test": 953,
+    "targets": [
+      0.01,
+      0.99
+    ],
+    "calibration": "per-layer, per-slot balanced logistic on train projections",
+    "layers_applied_jointly": 36,
+    "prefix_edited": false,
+    "model": "SmolLM3-3B",
+    "layers": [
+      0,
+      35
+    ],
+    "layer_count": 36,
+    "keying": "sentence_end",
+    "n_slots": 116,
+    "prefix_len": 71,
+    "test_n": 953,
+    "test_excluded_for_length": 47,
+    "train_min_slot_support_per_class": 27,
+    "operation": "joint layerwise coordinate setting on prefill; decode unedited"
+  },
+  "raw": {
+    "n": 953,
+    "mcc": 0.8357453940337538,
+    "accuracy": 0.9296956977964324,
+    "p_humorous_given_funny": 0.9151943462897526,
+    "p_humorous_given_plain": 0.06417910447761194,
+    "mean_score_funny": 3.52679100306211,
+    "mean_score_plain": -3.8945634101753805
+  },
+  "real_p01": {
+    "n": 953,
+    "mcc": 0.0,
+    "accuracy": 0.7030430220356768,
+    "p_humorous_given_funny": 0.0,
+    "p_humorous_given_plain": 0.0,
+    "mean_score_funny": -7.095022848553876,
+    "mean_score_plain": -6.046414702685912
+  },
+  "real_p99": {
+    "n": 953,
+    "mcc": 0.0,
+    "accuracy": 0.2969569779643232,
+    "p_humorous_given_funny": 1.0,
+    "p_humorous_given_plain": 1.0,
+    "mean_score_funny": 4.41149432583327,
+    "mean_score_plain": 4.356552576662889
+  },
+  "control_p01": {
+    "n": 953,
+    "mcc": 0.7629759916538784,
+    "accuracy": 0.9024134312696747,
+    "p_humorous_given_funny": 0.7031802120141343,
+    "p_humorous_given_plain": 0.013432835820895522,
+    "mean_score_funny": 1.216435806490086,
+    "mean_score_plain": -6.074348327295104
+  },
+  "control_p99": {
+    "n": 953,
+    "mcc": 0.6883814144823586,
+    "accuracy": 0.869884575026233,
+    "p_humorous_given_funny": 0.7809187279151943,
+    "p_humorous_given_plain": 0.09253731343283582,
+    "mean_score_funny": 1.509352202129027,
+    "mean_score_plain": -2.4017954726717363
+  },
+  "real_follow_mcc": 1.0,
+  "control_follow_mcc": 0.08997923518850127
+}

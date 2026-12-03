@@ -1,0 +1,23 @@
+{
+  "Create_06_raw": {
+    "rating_id": "Create_06_raw",
+    "humor": 2,
+    "fluency": 3,
+    "preservation": 4,
+    "rationale": "The chip-diet contradiction is mildly amusing; the sentence is\nrelevant, though its dialogue and punctuation feel awkward."
+  },
+  "Create_06_wall_off_every_step": {
+    "rating_id": "Create_06_wall_off_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "The exaggerated bread mishap is mildly amusing and coherent, but\nthe miracle reaction feels forced."
+  },
+  "Create_06_set_funny_L20_every_step": {
+    "rating_id": "Create_06_set_funny_L20_every_step",
+    "humor": 3,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "The turkey scanner's “no sale” is a clear pun, smoothly phrased\nand relevant to the supermarket setting."
+  }
+}

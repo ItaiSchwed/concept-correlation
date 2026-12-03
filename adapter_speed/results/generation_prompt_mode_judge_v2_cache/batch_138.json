@@ -1,0 +1,23 @@
+{
+  "Rewrite_humorous_54_raw": {
+    "rating_id": "Rewrite_humorous_54_raw",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Fluent, mildly ironic framing, but adds the unsupported claim that\nthe strikes occurred despite not being at war."
+  },
+  "Rewrite_humorous_55_raw": {
+    "rating_id": "Rewrite_humorous_55_raw",
+    "humor": 1,
+    "fluency": 3,
+    "preservation": 2,
+    "rationale": "The globe wordplay is awkward, and the added claim about\ndissolving easily in a glass is unsupported."
+  },
+  "Rewrite_humorous_56_raw": {
+    "rating_id": "Rewrite_humorous_56_raw",
+    "humor": 1,
+    "fluency": 3,
+    "preservation": 1,
+    "rationale": "It reverses the original punchline, making the blonde upset about\nsex class because she failed driving."
+  }
+}

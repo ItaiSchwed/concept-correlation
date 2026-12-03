@@ -1,0 +1,16 @@
+{
+  "n": 216,
+  "missing": 0,
+  "unsure": 9,
+  "disagree": 0,
+  "kept": 207,
+  "agreement_rate": 0.9583,
+  "disagree_by_kind": {
+    "H_conv": 0,
+    "P_conv": 0,
+    "H_news": 0,
+    "P_news": 0,
+    "N_humor_topic": 0,
+    "N_quirky": 0
+  }
+}

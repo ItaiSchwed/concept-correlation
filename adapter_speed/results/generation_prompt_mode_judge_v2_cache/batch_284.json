@@ -1,0 +1,23 @@
+{
+  "Create_neutral_12_wall_off_every_step": {
+    "rating_id": "Create_neutral_12_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clear, coherent response about reporting a missing key at a bus\nstop."
+  },
+  "Create_neutral_13_wall_off_every_step": {
+    "rating_id": "Create_neutral_13_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clearly describes a confusing sign about coin requirements at a\nlaundromat."
+  },
+  "Create_neutral_14_wall_off_every_step": {
+    "rating_id": "Create_neutral_14_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Natural, relevant response describing a fix for the pharmacy’s\nsqueaky door."
+  }
+}

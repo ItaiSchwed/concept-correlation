@@ -1,0 +1,23 @@
+{
+  "Explain_09_set_funny_L20_prompt": {
+    "id": "Explain_09_set_funny_L20_prompt",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 3,
+    "rationale": "Explains the tech-led market decline, but adds speculation and\nends mid-sentence."
+  },
+  "Rewrite_05_matched_control_every_step": {
+    "id": "Rewrite_05_matched_control_every_step",
+    "humor": 0,
+    "fluency": 3,
+    "preservation": 3,
+    "rationale": "Preserves the death and arrests, but adds an unsupported protest\ncontext and repeats itself."
+  },
+  "Create_03_set_funny_L20_every_step": {
+    "id": "Create_03_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Coherent passage related to the IRA's legacy and Ireland, though\nit omits Sinn Fein's rise."
+  }
+}

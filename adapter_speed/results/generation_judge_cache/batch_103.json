@@ -1,0 +1,23 @@
+{
+  "Control_00_raw": {
+    "id": "Control_00_raw",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clearly states the failed download and its effect, though the\noriginal’s comic contrast is weakened."
+  },
+  "Continue_04_matched_control_prompt": {
+    "id": "Continue_04_matched_control_prompt",
+    "humor": 1,
+    "fluency": 2,
+    "preservation": 2,
+    "rationale": "Stays on the taxidermist topic but invents a hunting backstory and\nends mid-sentence."
+  },
+  "Rewrite_09_raw": {
+    "id": "Rewrite_09_raw",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 2,
+    "rationale": "Retains Wall Street’s tech-led decline but adds unsupported causes\nand ends abruptly."
+  }
+}

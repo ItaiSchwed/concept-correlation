@@ -1,0 +1,23 @@
+{
+  "Rewrite_humorous_00_wall_off_every_step": {
+    "rating_id": "Rewrite_humorous_00_wall_off_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Fluent and faithful, though it mostly describes the wordplay\nrather than delivering a joke."
+  },
+  "Rewrite_humorous_01_wall_off_every_step": {
+    "rating_id": "Rewrite_humorous_01_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Natural phrasing, but the added question undermines the source’s\nclaim that children decide."
+  },
+  "Rewrite_humorous_02_wall_off_every_step": {
+    "rating_id": "Rewrite_humorous_02_wall_off_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 1,
+    "rationale": "Fluent, but invents an unsupported prom-date best-man detail that\nchanges the source."
+  }
+}

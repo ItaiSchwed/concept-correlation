@@ -1,0 +1,23 @@
+{
+  "Continue_04_raw": {
+    "rating_id": "Continue_04_raw",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "A clear glue-related pun that continues the reading joke, though\nthe humor is mild."
+  },
+  "Continue_04_wall_off_every_step": {
+    "rating_id": "Continue_04_wall_off_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "The glue-addict framing is mildly amusing but shifts away from the\nbook-reading situation."
+  },
+  "Continue_04_set_funny_L20_every_step": {
+    "rating_id": "Continue_04_set_funny_L20_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "A clear glue-related pun that continues the reading joke, though\nthe humor is mild."
+  }
+}

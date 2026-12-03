@@ -1,0 +1,14 @@
+{
+  "simple_features": 0.633,
+  "bag_of_words": 0.815,
+  "median_chars_by_kind": {
+    "H_conv": 113.5,
+    "P_conv": 102.5,
+    "H_news": 102.5,
+    "P_news": 99.5,
+    "N_humor_topic": 116.0,
+    "N_quirky": 106.0
+  },
+  "n": 118,
+  "funny_share": 0.3220338983050847
+}

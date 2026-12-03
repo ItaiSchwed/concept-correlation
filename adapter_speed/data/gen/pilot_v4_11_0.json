@@ -1,0 +1,12 @@
+[
+ {
+  "scenario": "A Route 8 bus arrives twelve minutes late, causing a rider to miss\na transfer.",
+  "H_conv": "Route 8 arrived twelve minutes late, so I missed my transfer; my\nschedule remained punctual only on paper.",
+  "P_conv": "Route 8 arrived twelve minutes late, so I missed my transfer; my\nschedule showed the connection time on paper.",
+  "H_news": "Route 8 arrives twelve minutes late, leaving rider's transfer plan\npunctual only on paper.",
+  "P_news": "Route 8 arrives twelve minutes late, leaving rider's transfer plan\nunusable after the missed connection.",
+  "N_humor_topic": "A transit newsletter editor drafted a comedy segment about the\nRoute 8 delay and the rider's missed transfer.",
+  "N_quirky": "During the Route 8 delay, a passenger placed a small knitted cover\nover the station's timetable display.",
+  "domain": "commuting and public transport"
+ }
+]

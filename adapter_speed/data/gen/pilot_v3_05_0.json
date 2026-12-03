@@ -1,0 +1,22 @@
+[
+ {
+  "scenario": "Mira's calendar app schedules a charging reminder, but her phone's\nbattery dies before the reminder arrives.",
+  "H_conv": "Mira's calendar app scheduled a reminder to charge her phone, but the\nbattery died before its scheduled rescue could arrive.",
+  "P_conv": "Mira's calendar app scheduled a reminder to charge her phone, but the\nbattery died before the scheduled reminder could arrive.",
+  "H_news": "Mira's calendar app schedules a charging reminder; her phone's\nbattery dies before the reminder's rescue arrives.",
+  "P_news": "Mira's calendar app schedules a charging reminder; her phone's\nbattery dies before the reminder appears.",
+  "N_humor_topic": "Mira's library app includes recorded lectures about the\nhistory of stage comedy.",
+  "N_quirky": "A weather app displayed a frost warning for a greenhouse inside a\nheated research building.",
+  "domain": "smartphones and apps"
+ },
+ {
+  "scenario": "Ravi's meditation app sends a breathing reminder during his quiet\nsession.",
+  "H_conv": "Ravi's meditation app sent its breathing reminder during his quiet\nsession, giving silence a brief administrative update.",
+  "P_conv": "Ravi's meditation app sent its breathing reminder during his quiet\nsession, displaying a brief notification during the practice.",
+  "H_news": "Ravi's meditation app sends a breathing reminder mid-session, giving\nsilence an administrative update.",
+  "P_news": "Ravi's meditation app sends a breathing reminder mid-session,\ndisplaying a notification during his quiet practice.",
+  "N_humor_topic": "Ravi's community center scheduled a workshop on comic timing\nfor residents interested in stand-up performance.",
+  "N_quirky": "A transit app displayed a ferry route for a town whose river had\nfrozen solid that morning.",
+  "domain": "smartphones and apps"
+ }
+]

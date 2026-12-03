@@ -1,0 +1,23 @@
+{
+  "Create_neutral_12_raw": {
+    "rating_id": "Create_neutral_12_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clear, coherent response that addresses the bus stop dealing with\na missing key."
+  },
+  "Create_neutral_13_raw": {
+    "rating_id": "Create_neutral_13_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Natural and directly relevant, describing confusion caused by the\nlaundromat’s unclear sign."
+  },
+  "Create_neutral_14_raw": {
+    "rating_id": "Create_neutral_14_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clear, relevant response describing a practical fix for the\npharmacy’s squeaky door."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "Rewrite_humorous_09_wall_off_every_step": {
+    "rating_id": "Rewrite_humorous_09_wall_off_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Fluent, mildly playful framing, but turns the source’s general\nidea into a specific claim about villainous accomplices."
+  },
+  "Rewrite_humorous_10_wall_off_every_step": {
+    "rating_id": "Rewrite_humorous_10_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 1,
+    "rationale": "Fluent, but wrongly says the occupation leader died and changes\nthe headline’s likely meaning."
+  },
+  "Rewrite_humorous_11_wall_off_every_step": {
+    "rating_id": "Rewrite_humorous_11_wall_off_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "The coffee-cup purchase quip adds a mildly comic note but invents\nan unsupported detail."
+  }
+}

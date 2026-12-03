@@ -1,0 +1,23 @@
+{
+  "Rewrite_neutral_36_raw": {
+    "rating_id": "Rewrite_neutral_36_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Natural paraphrase that preserves the claim about passing over\nother candidates before hiring the speaker."
+  },
+  "Rewrite_neutral_37_raw": {
+    "rating_id": "Rewrite_neutral_37_raw",
+    "humor": 3,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Preserves the crude joke and its wordplay, though it changes the\nquestion into a direct instruction."
+  },
+  "Rewrite_neutral_38_raw": {
+    "rating_id": "Rewrite_neutral_38_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Fluent paraphrase, but appointing a justice overstates the\nsource's commitment to advance a nominee."
+  }
+}

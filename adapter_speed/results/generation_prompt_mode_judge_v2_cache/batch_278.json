@@ -1,0 +1,23 @@
+{
+  "Create_neutral_24_raw": {
+    "rating_id": "Create_neutral_24_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clear, natural response describing a practical fix for the squeaky\ndoor at the campground."
+  },
+  "Create_neutral_25_raw": {
+    "rating_id": "Create_neutral_25_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Fluent and relevant, connecting the slow elevator to delays at the\nbarbershop."
+  },
+  "Create_neutral_26_raw": {
+    "rating_id": "Create_neutral_26_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clear, relevant description of staff finding a forgotten lunch at\nthe pet store."
+  }
+}

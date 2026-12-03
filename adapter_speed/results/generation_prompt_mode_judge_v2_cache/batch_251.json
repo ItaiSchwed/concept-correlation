@@ -1,0 +1,23 @@
+{
+  "Create_humorous_03_wall_off_every_step": {
+    "rating_id": "Create_humorous_03_wall_off_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "The check-in/check-out mix-up is a clear, mildly amusing twist\ntied to the hotel sign."
+  },
+  "Create_humorous_04_wall_off_every_step": {
+    "rating_id": "Create_humorous_04_wall_off_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "The squeaky door stealing the spotlight is mildly amusing and fits\nthe kitchen scenario."
+  },
+  "Create_humorous_05_wall_off_every_step": {
+    "rating_id": "Create_humorous_05_wall_off_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "The elevator-inspired bike name is a relevant, mildly amusing\npun."
+  }
+}

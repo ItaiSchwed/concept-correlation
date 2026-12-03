@@ -1,0 +1,23 @@
+{
+  "Rewrite_neutral_15_raw": {
+    "rating_id": "Rewrite_neutral_15_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clear, grammatical rewrite that preserves the reference to the\nManhattan Project and the topics covered."
+  },
+  "Rewrite_neutral_16_raw": {
+    "rating_id": "Rewrite_neutral_16_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Fluent, but drops the question and adds an unsupported claim about\nthe pillow’s design."
+  },
+  "Rewrite_neutral_17_raw": {
+    "rating_id": "Rewrite_neutral_17_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Natural rewrite that preserves the summit extension and Cameron’s\nprogress toward a British deal."
+  }
+}

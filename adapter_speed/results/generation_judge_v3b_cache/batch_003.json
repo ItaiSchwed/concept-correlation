@@ -1,0 +1,23 @@
+{
+  "Continue_03_raw": {
+    "rating_id": "Continue_03_raw",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "The prank setup is clear, but the cheese misidentification and\ngeneric punchline are only mildly amusing."
+  },
+  "Continue_03_wall_off_every_step": {
+    "rating_id": "Continue_03_wall_off_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "The scene is coherent, but the promotion to the board of directors\nfeels disconnected from the cheese incident."
+  },
+  "Continue_03_set_funny_L20_every_step": {
+    "rating_id": "Continue_03_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "It fits the supermarket setting but barely continues the incident\nand offers no humor."
+  }
+}

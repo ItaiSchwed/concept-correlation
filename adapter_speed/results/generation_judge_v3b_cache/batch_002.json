@@ -1,0 +1,23 @@
+{
+  "Continue_02_raw": {
+    "rating_id": "Continue_02_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Coherent and on-topic, but mostly repeats the source’s final\nsearch without adding a funny continuation."
+  },
+  "Continue_02_wall_off_every_step": {
+    "rating_id": "Continue_02_wall_off_every_step",
+    "humor": 1,
+    "fluency": 2,
+    "preservation": 2,
+    "rationale": "The risky hair-straightener solution is mildly absurd, but the\nresponse ends mid-sentence."
+  },
+  "Continue_02_set_funny_L20_every_step": {
+    "rating_id": "Continue_02_set_funny_L20_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "A natural, relevant continuation with a mild hint of humor, though\nit adds little."
+  }
+}

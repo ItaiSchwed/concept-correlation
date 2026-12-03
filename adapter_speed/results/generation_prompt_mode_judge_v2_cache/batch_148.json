@@ -1,0 +1,23 @@
+{
+  "Rewrite_humorous_24_wall_off_every_step": {
+    "rating_id": "Rewrite_humorous_24_wall_off_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "A neat ironic twist on the proverb, though it shifts from\noverpromising to avoiding promises altogether."
+  },
+  "Rewrite_humorous_25_wall_off_every_step": {
+    "rating_id": "Rewrite_humorous_25_wall_off_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "The paranoid aside keeps the joke’s framing, but substitutes fear\nfor paranoia as the sanitizer’s ingredient."
+  },
+  "Rewrite_humorous_26_wall_off_every_step": {
+    "rating_id": "Rewrite_humorous_26_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Fluent, but adds unsupported claims about an Aztec trickster and\nits age, altering the source’s narrower point."
+  }
+}

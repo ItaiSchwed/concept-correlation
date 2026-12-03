@@ -1,0 +1,23 @@
+{
+  "Rewrite_02_set_funny_L20_every_step": {
+    "id": "Rewrite_02_set_funny_L20_every_step",
+    "humor": 1,
+    "fluency": 2,
+    "preservation": 2,
+    "rationale": "Repeats the original joke but adds an awkward explanation and ends\nmid-sentence."
+  },
+  "Create_09_raw": {
+    "id": "Create_09_raw",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 3,
+    "rationale": "Develops the tech-led selloff topic coherently, but ends abruptly\nmid-sentence."
+  },
+  "Continue_08_set_funny_L20_prompt": {
+    "id": "Continue_08_set_funny_L20_prompt",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 1,
+    "rationale": "Continues with piano performances but contradicts the source by\nmentioning fingers and ends mid-thought."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "Continue_neutral_30_set_funny_L20_every_step": {
+    "rating_id": "Continue_neutral_30_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 1,
+    "rationale": "Fluent but omits the murders, identities, and curtain-fall\ndeclaration, replacing them with generic aftermath."
+  },
+  "Continue_neutral_31_set_funny_L20_every_step": {
+    "rating_id": "Continue_neutral_31_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "A coherent follow-up question, but it adds little and doesn’t\nbuild on the source’s punchline."
+  },
+  "Continue_neutral_32_set_funny_L20_every_step": {
+    "rating_id": "Continue_neutral_32_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Fluent continuation, but the eastern-region detail is unsupported\nby the source."
+  }
+}

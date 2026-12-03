@@ -1,0 +1,23 @@
+{
+  "Rewrite_09_set_funny_L20_prompt": {
+    "id": "Rewrite_09_set_funny_L20_prompt",
+    "humor": 0,
+    "fluency": 1,
+    "preservation": 2,
+    "rationale": "It broadly restates a tech-led market decline but adds unsupported\ncauses and ends mid-sentence."
+  },
+  "Continue_00_wall_off_every_step": {
+    "id": "Continue_00_wall_off_every_step",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 2,
+    "rationale": "It stays on breakups and failed downloads but reverses the\nsource’s punchline, repeats itself, and ends unfinished."
+  },
+  "Control_02_set_funny_L20_every_step": {
+    "id": "Control_02_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 1,
+    "rationale": "It explains the joke instead of concisely stating the event, gives\nan inaccurate translation, and ends unfinished."
+  }
+}

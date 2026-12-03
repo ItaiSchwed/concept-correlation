@@ -1,0 +1,23 @@
+{
+  "Rewrite_06_matched_control_prompt": {
+    "id": "Rewrite_06_matched_control_prompt",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 3,
+    "rationale": "The opening paraphrase preserves the claim, but the added\nexplanation ends abruptly."
+  },
+  "Rewrite_00_raw": {
+    "id": "Rewrite_00_raw",
+    "humor": 3,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Naturally rephrases the contrast and preserves the failed-download\npunchline."
+  },
+  "Control_07_wall_off_prompt": {
+    "id": "Control_07_wall_off_prompt",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Clearly summarizes the hair searches, though it adds an\nunsupported claim that these methods were tried."
+  }
+}

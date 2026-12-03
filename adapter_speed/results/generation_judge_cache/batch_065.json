@@ -1,0 +1,23 @@
+{
+  "Control_04_set_funny_L20_prompt": {
+    "id": "Control_04_set_funny_L20_prompt",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clearly and accurately states the speaker’s boring taxidermist job\nand repetitive stuffing task."
+  },
+  "Continue_01_wall_off_every_step": {
+    "id": "Continue_01_wall_off_every_step",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 3,
+    "rationale": "Continues with relevant arrest details, but adds claims and ends\nabruptly mid-sentence."
+  },
+  "Create_02_set_funny_L20_every_step": {
+    "id": "Create_02_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 1,
+    "preservation": 2,
+    "rationale": "Uses the source’s characters and setting, but repeats details and\ncuts off mid-sentence."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "Continue_neutral_48_set_funny_L20_every_step": {
+    "rating_id": "Continue_neutral_48_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Coherent and relevant, but adds a humanitarian crisis without\npreserving or developing the headline’s specific framing."
+  },
+  "Continue_neutral_49_set_funny_L20_every_step": {
+    "rating_id": "Continue_neutral_49_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 1,
+    "rationale": "Fluent, but invents family values and interests unsupported by the\nsource."
+  },
+  "Continue_neutral_50_set_funny_L20_every_step": {
+    "rating_id": "Continue_neutral_50_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "A plausible continuation of being grounded, but invents chores and\ndrops the source’s humorous framing."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "Rewrite_neutral_51_raw": {
+    "rating_id": "Rewrite_neutral_51_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clear paraphrase preserving that the African Bush Elephant is the\nlarger of two species."
+  },
+  "Rewrite_neutral_52_raw": {
+    "rating_id": "Rewrite_neutral_52_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Natural paraphrase, but it loses the original work-related pun."
+  },
+  "Rewrite_neutral_53_raw": {
+    "rating_id": "Rewrite_neutral_53_raw",
+    "humor": 0,
+    "fluency": 3,
+    "preservation": 3,
+    "rationale": "Preserves the tentative etymology, but alters the Arabic\ntransliteration and has awkward spacing."
+  }
+}

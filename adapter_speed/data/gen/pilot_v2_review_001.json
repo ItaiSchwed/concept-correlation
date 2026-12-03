@@ -1,0 +1,74 @@
+{
+  "pilot_v2_00_0_2_H_conv": {
+    "id": "pilot_v2_00_0_2_H_conv",
+    "humorous": true,
+    "unsure": false,
+    "register": "conver\nsational"
+  },
+  "pilot_v2_00_0_2_P_conv": {
+    "id": "pilot_v2_00_0_2_P_conv",
+    "humorous": false,
+    "unsure": false,
+    "register": "conve\nrsational"
+  },
+  "pilot_v2_00_0_2_H_news": {
+    "id": "pilot_v2_00_0_2_H_news",
+    "humorous": true,
+    "unsure": false,
+    "register": "news"
+  },
+  "pilot_v2_00_0_2_P_news": {
+    "id": "pilot_v2_00_0_2_P_news",
+    "humorous": false,
+    "unsure": false,
+    "register": "news"
+  },
+  "pilot_v2_00_0_2_N_humor_topic": {
+    "id": "pilot_v2_00_0_2_N_humor_topic",
+    "humorous": false,
+    "unsure": false,
+    "register": "conversational"
+  },
+  "pilot_v2_00_0_2_N_quirky": {
+    "id": "pilot_v2_00_0_2_N_quirky",
+    "humorous": false,
+    "unsure": false,
+    "register": "con\nversational"
+  },
+  "pilot_v2_00_0_3_H_conv": {
+    "id": "pilot_v2_00_0_3_H_conv",
+    "humorous": true,
+    "unsure": false,
+    "register": "conver\nsational"
+  },
+  "pilot_v2_00_0_3_P_conv": {
+    "id": "pilot_v2_00_0_3_P_conv",
+    "humorous": false,
+    "unsure": false,
+    "register": "conve\nrsational"
+  },
+  "pilot_v2_00_0_3_H_news": {
+    "id": "pilot_v2_00_0_3_H_news",
+    "humorous": true,
+    "unsure": false,
+    "register": "news"
+  },
+  "pilot_v2_00_0_3_P_news": {
+    "id": "pilot_v2_00_0_3_P_news",
+    "humorous": false,
+    "unsure": false,
+    "register": "news"
+  },
+  "pilot_v2_00_0_3_N_humor_topic": {
+    "id": "pilot_v2_00_0_3_N_humor_topic",
+    "humorous": false,
+    "unsure": false,
+    "register": "news"
+  },
+  "pilot_v2_00_0_3_N_quirky": {
+    "id": "pilot_v2_00_0_3_N_quirky",
+    "humorous": false,
+    "unsure": false,
+    "register": "new\ns"
+  }
+}

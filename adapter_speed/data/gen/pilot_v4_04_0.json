@@ -1,0 +1,12 @@
+[
+ {
+  "scenario": "An airport walkway stops while a traveler is carrying a suitcase\ntoward the gate.",
+  "H_conv": "The airport walkway stopped, so I carried my suitcase past it as if\nit had earned a rest.",
+  "P_conv": "The airport walkway stopped, so I carried my suitcase past it while\nwalking toward my gate.",
+  "H_news": "An airport walkway stopped, and a traveler carried a suitcase past it\nas the machine took an unscheduled rest.",
+  "P_news": "An airport walkway stopped, and a traveler carried a suitcase past it\nwhile continuing toward the gate.",
+  "N_humor_topic": "A travel columnist drafted a comedy segment about the stopped\nairport walkway while waiting near the gate.",
+  "N_quirky": "Airport staff placed a temporary detour sign beside the stopped\nwalkway, directing passengers onto the tiled corridor.",
+  "domain": "travel and airports"
+ }
+]

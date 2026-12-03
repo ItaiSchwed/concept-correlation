@@ -1,0 +1,23 @@
+{
+  "Create_humorous_21_raw": {
+    "rating_id": "Create_humorous_21_raw",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "The umbrella-to-faucet connection adds mild wordplay and stays on\nthe hardware-store topic."
+  },
+  "Create_humorous_22_raw": {
+    "rating_id": "Create_humorous_22_raw",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Personifying the missing key creates a mildly amusing image while\nretaining the waiting-room setting."
+  },
+  "Create_humorous_23_raw": {
+    "rating_id": "Create_humorous_23_raw",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "The sign is coherent and relevant, though its arbitrary\ndistinction is only mildly amusing."
+  }
+}

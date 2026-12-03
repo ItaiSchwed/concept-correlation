@@ -1,0 +1,23 @@
+{
+  "Continue_humorous_33_wall_off_every_step": {
+    "rating_id": "Continue_humorous_33_wall_off_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "The fish-tank image extends the Sea World joke, though it shifts\nthe premise toward raising the children."
+  },
+  "Continue_humorous_34_wall_off_every_step": {
+    "rating_id": "Continue_humorous_34_wall_off_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Fluent wordplay that echoes the original, but the added confusion\nis only mildly amusing."
+  },
+  "Continue_humorous_35_wall_off_every_step": {
+    "rating_id": "Continue_humorous_35_wall_off_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "The Red Wheelbarrow reference is coherent, but it drops the\ncar-wheels joke and adds an unrelated strategy claim."
+  }
+}

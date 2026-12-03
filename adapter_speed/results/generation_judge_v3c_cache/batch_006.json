@@ -1,0 +1,23 @@
+{
+  "Continue_06_raw": {
+    "rating_id": "Continue_06_raw",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "The 'blew its top' idiom adds a mild volcano-related joke while\npreserving the eruption timeline."
+  },
+  "Continue_06_wall_off_every_step": {
+    "rating_id": "Continue_06_wall_off_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "The volcano's anticipated 'big show' is mild personification, and\nthe original situation remains clear."
+  },
+  "Continue_06_set_funny_L20_every_step": {
+    "rating_id": "Continue_06_set_funny_L20_every_step",
+    "humor": 1,
+    "fluency": 3,
+    "preservation": 4,
+    "rationale": "The sleeping-volcano idea is mildly playful but repetitive, with\nno change to the source's meaning."
+  }
+}

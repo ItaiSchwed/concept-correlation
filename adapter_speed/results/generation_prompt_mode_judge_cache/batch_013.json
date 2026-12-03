@@ -1,0 +1,23 @@
+{
+  "Continue_neutral_09_raw": {
+    "rating_id": "Continue_neutral_09_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 1,
+    "rationale": "Fluent but incorrectly claims Toronto won the overall Stanley Cup\nchampionship."
+  },
+  "Continue_neutral_00_wall_off_every_step": {
+    "rating_id": "Continue_neutral_00_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Fluent and taxidermy-related, but drops the source’s stuffing\npun."
+  },
+  "Continue_neutral_01_wall_off_every_step": {
+    "rating_id": "Continue_neutral_01_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 1,
+    "rationale": "Fluent, but reverses the source’s comparison between a failed\ndownload and a breakup."
+  }
+}

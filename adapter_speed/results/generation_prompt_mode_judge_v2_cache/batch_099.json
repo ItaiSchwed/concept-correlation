@@ -1,0 +1,23 @@
+{
+  "Continue_neutral_57_wall_off_every_step": {
+    "rating_id": "Continue_neutral_57_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Coherent and related to marriage, but drops the original\nword/sentence pun and adds a generic commitment claim."
+  },
+  "Continue_neutral_58_wall_off_every_step": {
+    "rating_id": "Continue_neutral_58_wall_off_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Fluent continuation that retains Comic Sans and the rejection,\nthough the added appreciation angle weakens the joke."
+  },
+  "Continue_neutral_59_wall_off_every_step": {
+    "rating_id": "Continue_neutral_59_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Related to avoiding injury, but replaces the cheese-grater pun\nwith an unsupported claim about grinders."
+  }
+}

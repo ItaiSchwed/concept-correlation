@@ -1,0 +1,23 @@
+{
+  "Rewrite_neutral_09_raw": {
+    "rating_id": "Rewrite_neutral_09_raw",
+    "humor": 0,
+    "fluency": 3,
+    "preservation": 4,
+    "rationale": "Preserves the stated results, though “All dates in 1918 Montreal”\nis awkward and unclear."
+  },
+  "Rewrite_neutral_00_wall_off_every_step": {
+    "rating_id": "Rewrite_neutral_00_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clear and faithful, but the original stuffing double meaning is\nless amusing here."
+  },
+  "Rewrite_neutral_01_wall_off_every_step": {
+    "rating_id": "Rewrite_neutral_01_wall_off_every_step",
+    "humor": 1,
+    "fluency": 3,
+    "preservation": 3,
+    "rationale": "Keeps the comparison, but “99% intensity” is unnatural and weakens\nthe punchline."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "Rewrite_neutral_48_raw": {
+    "rating_id": "Rewrite_neutral_48_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clear, natural rewrite that preserves the limited hope and\nRussia’s intensified attacks on Syrian rebels."
+  },
+  "Rewrite_neutral_49_raw": {
+    "rating_id": "Rewrite_neutral_49_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Corrects the spacing and punctuation while preserving the\nbirthplace exactly."
+  },
+  "Rewrite_neutral_50_raw": {
+    "rating_id": "Rewrite_neutral_50_raw",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Natural rewrite preserves the darkly comic confession and the\nmother’s punishment."
+  }
+}

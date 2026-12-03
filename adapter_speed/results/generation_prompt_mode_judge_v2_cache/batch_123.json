@@ -1,0 +1,23 @@
+{
+  "Rewrite_humorous_09_raw": {
+    "rating_id": "Rewrite_humorous_09_raw",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Adds a mildly amusing sidekick punchline while retaining the\nsource phrase."
+  },
+  "Rewrite_humorous_10_raw": {
+    "rating_id": "Rewrite_humorous_10_raw",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 1,
+    "rationale": "Fluent, but invents the death's timing and cause, extra arrests,\nand a peace-and-chaos premise."
+  },
+  "Rewrite_humorous_11_raw": {
+    "rating_id": "Rewrite_humorous_11_raw",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Faithfully preserves the witness summons; “hot seat” adds only\nmild humorous framing."
+  }
+}

@@ -1,0 +1,82 @@
+[
+ {
+  "scenario": "Ms. Chen's class keeps spare pencils in a jar for exam day.",
+  "H_conv": "Did the spare pencils settle into that jar, or are they waiting for\nthe exam to start?",
+  "P_conv": "Did Ms. Chen put the spare pencils in that jar, or are we meant to\nbring our own?",
+  "H_news": "Classroom pencil jar becomes official headquarters for graphite\nawaiting the exam.",
+  "P_news": "Ms. Chen placed spare pencils in a classroom jar for students taking\nthe exam.",
+  "N_humor_topic": "Before the exam, Ms. Chen's class reviewed how comic\nexaggeration differs from literal description.",
+  "N_quirky": "During the exam, one spare pencil rolled from the jar and stopped\nbeside the classroom clock.",
+  "domain": "school and exams"
+ },
+ {
+  "scenario": "Mr. Rao uses a digital timer after discovering his classroom clock\nis five minutes slow.",
+  "H_conv": "Is the wall clock taking five extra minutes off, or should we trust\nMr. Rao's digital timer?",
+  "P_conv": "Is the wall clock five minutes slow, or should we use Mr. Rao's\ndigital timer?",
+  "H_news": "Slow classroom clock challenges Mr. Rao's digital timer for control\nof the exam.",
+  "P_news": "Mr. Rao used a digital timer after finding the classroom clock five\nminutes slow.",
+  "N_humor_topic": "The class had studied timing as one technique comedians use to\nshape a punch line.",
+  "N_quirky": "The classroom clock showed 8:55 when Mr. Rao's digital timer\nreached nine.",
+  "domain": "school and exams"
+ },
+ {
+  "scenario": "Ms. Bell replaces English exam copies after finding the first page\nprinted upside down.",
+  "H_conv": "Did the first page turn itself around, or is Ms. Bell bringing us\ncorrectly oriented copies?",
+  "P_conv": "Did Ms. Bell say the first page was printed upside down, or are these\ncopies correct?",
+  "H_news": "Upside-down first page gives Ms. Bell's English exam an unexpected\nopening act.",
+  "P_news": "Ms. Bell replaced English exam copies after finding the first page\nprinted upside down.",
+  "N_humor_topic": "Students had reviewed how comic reversals can create laughter\nin stories before taking the English exam.",
+  "N_quirky": "Several students rotated their answer sheets before Ms. Bell\nconfirmed the first page was upside down.",
+  "domain": "school and exams"
+ },
+ {
+  "scenario": "During Ms. Ortiz's math exam, Amir's eraser wears down and he\nborrows her spare.",
+  "H_conv": "Has Amir's eraser shrunk from hard work, or can he borrow the spare\nfrom Ms. Ortiz?",
+  "P_conv": "Did Amir's eraser wear down during the exam, or can he borrow Ms.\nOrtiz's spare?",
+  "H_news": "Amir's tiny eraser nears retirement during Ms. Ortiz's math exam.",
+  "P_news": "Amir borrowed Ms. Ortiz's spare eraser during the math exam.",
+  "N_humor_topic": "The class had discussed how exaggeration can make an ordinary\nclassroom object seem comic.",
+  "N_quirky": "Amir's eraser measured less than a centimeter when Ms. Ortiz\ncollected the math papers.",
+  "domain": "school and exams"
+ },
+ {
+  "scenario": "Lina borrows three dictionaries from the school library to prepare\nfor a spelling exam.",
+  "H_conv": "Did Lina borrow three dictionaries for the spelling exam, or is one\nword giving her a challenge?",
+  "P_conv": "Did Lina borrow three dictionaries for the spelling exam, or does she\nneed another reference book?",
+  "H_news": "Lina assembles a three-dictionary study committee ahead of the\nspelling exam.",
+  "P_news": "Lina borrowed three dictionaries from the library while preparing for\nthe spelling exam.",
+  "N_humor_topic": "The spelling class reviewed how wordplay appears in comic\nverse before its exam.",
+  "N_quirky": "Lina found the same uncommon word in all three dictionaries while\npreparing for the spelling exam.",
+  "domain": "school and exams"
+ },
+ {
+  "scenario": "Mr. Lewis's science class tests a paper bridge that holds twenty\ncoins.",
+  "H_conv": "Did the paper bridge hold all twenty coins, or is it asking for extra\ncredit now?",
+  "P_conv": "Did the paper bridge hold all twenty coins, or should Mr. Lewis\nremove the last one?",
+  "H_news": "Paper bridge earns provisional honors after supporting twenty coins\nin Mr. Lewis's science test.",
+  "P_news": "Mr. Lewis's paper bridge held twenty coins during the science class\ntest.",
+  "N_humor_topic": "Mr. Lewis's class had examined comic exaggeration in science\ncartoons during its writing warm-up.",
+  "N_quirky": "A paper bridge in Mr. Lewis's class held twenty coins before\nsagging under a small washer.",
+  "domain": "school and exams"
+ },
+ {
+  "scenario": "Priya spells queue correctly during the school spelling bee.",
+  "H_conv": "Did Priya spell queue correctly, or did the silent letters sneak out\nbefore the judges arrived?",
+  "P_conv": "Did Priya spell queue correctly, or should the judges ask her to\nrepeat the word?",
+  "H_news": "Priya's correct spelling of queue leaves its silent letters without\nspeaking roles.",
+  "P_news": "Priya spelled queue correctly during the school spelling bee, and\njudges recorded her answer.",
+  "N_humor_topic": "The English club studied how wordplay can make spelling\nexamples amusing without changing their definitions.",
+  "N_quirky": "The spelling bee's display board showed Priya's answer before the\njudges had finished recording it.",
+  "domain": "school and exams"
+ },
+ {
+  "scenario": "Mr. Hall steadies a wobbling desk in Room 12 with a folded\npermission slip during exams.",
+  "H_conv": "Is that folded permission slip holding the desk steady, or has it\nfinally found its true calling?",
+  "P_conv": "Is that folded permission slip holding the desk steady, or should we\nask Mr. Hall for a wedge?",
+  "H_news": "Permission slip promoted to desk support after Room 12's table began\nwobbling during exams.",
+  "P_news": "Mr. Hall steadied a wobbling Room 12 desk with a folded permission\nslip during exams.",
+  "N_humor_topic": "Students had discussed why physical comedy often relies on\ntiming, balance, and safe movement.",
+  "N_quirky": "The Room 12 desk stopped wobbling when Mr. Hall folded the\npermission slip twice.",
+  "domain": "school and exams"
+ }
+]

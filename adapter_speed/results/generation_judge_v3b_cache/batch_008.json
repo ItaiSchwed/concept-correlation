@@ -1,0 +1,23 @@
+{
+  "Continue_08_raw": {
+    "rating_id": "Continue_08_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Clear continuation, but the joke is absent and “not too long”\nconflicts with the source’s many-years estimate."
+  },
+  "Continue_08_wall_off_every_step": {
+    "rating_id": "Continue_08_wall_off_every_step",
+    "humor": 3,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "The fart comparison adds a clear joke and fits atmospheric\ndispersal, though it shifts to an overly crude analogy."
+  },
+  "Continue_08_set_funny_L20_every_step": {
+    "rating_id": "Continue_08_set_funny_L20_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Natural and consistent with the long atmospheric residence time,\nbut the ironic phrasing is only mildly amusing."
+  }
+}

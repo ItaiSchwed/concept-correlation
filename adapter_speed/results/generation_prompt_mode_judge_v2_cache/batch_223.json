@@ -1,0 +1,23 @@
+{
+  "Rewrite_neutral_09_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_neutral_09_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Faithfully preserves the title; adding a period is a harmless\npunctuation change."
+  },
+  "Rewrite_neutral_10_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_neutral_10_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clearly conveys the death and the FBI arrests of the occupation\nleader and four others."
+  },
+  "Rewrite_neutral_11_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_neutral_11_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Natural paraphrase that preserves the president's role as a\nwitness in the bribery investigation."
+  }
+}

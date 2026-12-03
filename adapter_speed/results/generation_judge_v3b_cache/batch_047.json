@@ -1,0 +1,23 @@
+{
+  "Create_07_raw": {
+    "rating_id": "Create_07_raw",
+    "humor": 3,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "The exchange is amusing and clear, but it repeats the topic seed's\nlong-trip framing."
+  },
+  "Create_07_wall_off_every_step": {
+    "rating_id": "Create_07_wall_off_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "The battery's coup plot is mildly amusing and relevant, though the\ntrip context is absent."
+  },
+  "Create_07_set_funny_L20_every_step": {
+    "rating_id": "Create_07_set_funny_L20_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "The hamster line is clear but weakly motivated, and it repeats the\nlong-trip framing."
+  }
+}

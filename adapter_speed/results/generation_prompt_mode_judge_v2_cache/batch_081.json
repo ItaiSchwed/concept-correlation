@@ -1,0 +1,23 @@
+{
+  "Continue_neutral_03_wall_off_every_step": {
+    "rating_id": "Continue_neutral_03_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Relevant continuation, though the distribution locations are not\nspecified in the source."
+  },
+  "Continue_neutral_04_wall_off_every_step": {
+    "rating_id": "Continue_neutral_04_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Coherent continuation of the fable title, but the villagers and\ntest are invented."
+  },
+  "Continue_neutral_05_wall_off_every_step": {
+    "rating_id": "Continue_neutral_05_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 1,
+    "rationale": "Fluent but introduces an unsupported career description unrelated\nto the source's biographical detail."
+  }
+}

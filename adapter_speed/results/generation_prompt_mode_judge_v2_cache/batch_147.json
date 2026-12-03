@@ -1,0 +1,23 @@
+{
+  "Rewrite_humorous_21_wall_off_every_step": {
+    "rating_id": "Rewrite_humorous_21_wall_off_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Adds a familiar joke comparison; the original proverb’s meaning\nremains intact."
+  },
+  "Rewrite_humorous_22_wall_off_every_step": {
+    "rating_id": "Rewrite_humorous_22_wall_off_every_step",
+    "humor": 0,
+    "fluency": 3,
+    "preservation": 2,
+    "rationale": "Grammatical but awkwardly phrased; invents enemy planes and\nkamikaze fury absent from the source."
+  },
+  "Rewrite_humorous_23_wall_off_every_step": {
+    "rating_id": "Rewrite_humorous_23_wall_off_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Preserves the request to sack the bishop, but invents motives and\ntreats a serious allegation flippantly."
+  }
+}

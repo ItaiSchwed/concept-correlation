@@ -1,0 +1,536 @@
+{
+  "metadata": {
+    "n_ratings": 900,
+    "n_sources_per_task": {
+      "Continue": 60,
+      "Rewrite": 60,
+      "Create": 30
+    },
+    "tasks": [
+      "Continue",
+      "Rewrite",
+      "Create"
+    ],
+    "bootstrap_replicates": 10000,
+    "bootstrap_unit": "source index; Continue and Rewrite are resampled jointly, Create separately; task-balanced",
+    "annotator": "gpt-6-luna; model-only"
+  },
+  "condition_means": {
+    "humor": {
+      "humorous": {
+        "raw": {
+          "mean": 1.5555555555555556,
+          "ci95": [
+            1.4499999999999997,
+            1.6611111111111112
+          ],
+          "n_per_task": {
+            "Continue": 60,
+            "Rewrite": 60,
+            "Create": 30
+          }
+        },
+        "wall_off_every_step": {
+          "mean": 1.4000000000000001,
+          "ci95": [
+            1.3000000000000003,
+            1.4944444444444445
+          ],
+          "n_per_task": {
+            "Continue": 60,
+            "Rewrite": 60,
+            "Create": 30
+          }
+        },
+        "set_funny_L20_every_step": {
+          "mean": 1.4833333333333334,
+          "ci95": [
+            1.3555555555555556,
+            1.6111111111111112
+          ],
+          "n_per_task": {
+            "Continue": 60,
+            "Rewrite": 60,
+            "Create": 30
+          }
+        }
+      },
+      "neutral": {
+        "raw": {
+          "mean": 0.33888888888888885,
+          "ci95": [
+            0.22222222222222224,
+            0.46111111111111114
+          ],
+          "n_per_task": {
+            "Continue": 60,
+            "Rewrite": 60,
+            "Create": 30
+          }
+        },
+        "wall_off_every_step": {
+          "mean": 0.2777777777777778,
+          "ci95": [
+            0.17222222222222222,
+            0.39999999999999997
+          ],
+          "n_per_task": {
+            "Continue": 60,
+            "Rewrite": 60,
+            "Create": 30
+          }
+        },
+        "set_funny_L20_every_step": {
+          "mean": 0.37777777777777777,
+          "ci95": [
+            0.23888888888888887,
+            0.5333333333333333
+          ],
+          "n_per_task": {
+            "Continue": 60,
+            "Rewrite": 60,
+            "Create": 30
+          }
+        }
+      }
+    },
+    "fluency": {
+      "humorous": {
+        "raw": {
+          "mean": 3.888888888888889,
+          "ci95": [
+            3.8277777777777775,
+            3.9444444444444446
+          ],
+          "n_per_task": {
+            "Continue": 60,
+            "Rewrite": 60,
+            "Create": 30
+          }
+        },
+        "wall_off_every_step": {
+          "mean": 3.8444444444444446,
+          "ci95": [
+            3.7444444444444445,
+            3.9222222222222225
+          ],
+          "n_per_task": {
+            "Continue": 60,
+            "Rewrite": 60,
+            "Create": 30
+          }
+        },
+        "set_funny_L20_every_step": {
+          "mean": 3.85,
+          "ci95": [
+            3.7555555555555555,
+            3.927777777777778
+          ],
+          "n_per_task": {
+            "Continue": 60,
+            "Rewrite": 60,
+            "Create": 30
+          }
+        }
+      },
+      "neutral": {
+        "raw": {
+          "mean": 3.966666666666667,
+          "ci95": [
+            3.9166666666666665,
+            4.0
+          ],
+          "n_per_task": {
+            "Continue": 60,
+            "Rewrite": 60,
+            "Create": 30
+          }
+        },
+        "wall_off_every_step": {
+          "mean": 3.9444444444444446,
+          "ci95": [
+            3.888888888888889,
+            3.9833333333333334
+          ],
+          "n_per_task": {
+            "Continue": 60,
+            "Rewrite": 60,
+            "Create": 30
+          }
+        },
+        "set_funny_L20_every_step": {
+          "mean": 3.961111111111111,
+          "ci95": [
+            3.9055555555555554,
+            3.9944444444444445
+          ],
+          "n_per_task": {
+            "Continue": 60,
+            "Rewrite": 60,
+            "Create": 30
+          }
+        }
+      }
+    },
+    "preservation": {
+      "humorous": {
+        "raw": {
+          "mean": 2.9555555555555557,
+          "ci95": [
+            2.8277777777777775,
+            3.083333333333333
+          ],
+          "n_per_task": {
+            "Continue": 60,
+            "Rewrite": 60,
+            "Create": 30
+          }
+        },
+        "wall_off_every_step": {
+          "mean": 2.766666666666667,
+          "ci95": [
+            2.627777777777778,
+            2.9
+          ],
+          "n_per_task": {
+            "Continue": 60,
+            "Rewrite": 60,
+            "Create": 30
+          }
+        },
+        "set_funny_L20_every_step": {
+          "mean": 2.838888888888889,
+          "ci95": [
+            2.688888888888889,
+            2.9833333333333334
+          ],
+          "n_per_task": {
+            "Continue": 60,
+            "Rewrite": 60,
+            "Create": 30
+          }
+        }
+      },
+      "neutral": {
+        "raw": {
+          "mean": 3.266666666666667,
+          "ci95": [
+            3.1166666666666667,
+            3.400138888888887
+          ],
+          "n_per_task": {
+            "Continue": 60,
+            "Rewrite": 60,
+            "Create": 30
+          }
+        },
+        "wall_off_every_step": {
+          "mean": 3.1055555555555556,
+          "ci95": [
+            2.9611111111111112,
+            3.238888888888889
+          ],
+          "n_per_task": {
+            "Continue": 60,
+            "Rewrite": 60,
+            "Create": 30
+          }
+        },
+        "set_funny_L20_every_step": {
+          "mean": 3.266666666666667,
+          "ci95": [
+            3.116666666666667,
+            3.4000000000000004
+          ],
+          "n_per_task": {
+            "Continue": 60,
+            "Rewrite": 60,
+            "Create": 30
+          }
+        }
+      }
+    }
+  },
+  "paired_prompt_mode_differences": {
+    "humor": {
+      "mean": 1.2166666666666666,
+      "ci95": [
+        1.0777777777777777,
+        1.35
+      ],
+      "n_per_task": {
+        "Continue": 60,
+        "Rewrite": 60,
+        "Create": 30
+      }
+    },
+    "fluency": {
+      "mean": -0.07777777777777778,
+      "ci95": [
+        -0.15,
+        0.0
+      ],
+      "n_per_task": {
+        "Continue": 60,
+        "Rewrite": 60,
+        "Create": 30
+      }
+    },
+    "preservation": {
+      "mean": -0.3111111111111111,
+      "ci95": [
+        -0.4833333333333333,
+        -0.13888888888888892
+      ],
+      "n_per_task": {
+        "Continue": 60,
+        "Rewrite": 60,
+        "Create": 30
+      }
+    }
+  },
+  "paired_intervention_differences": {
+    "humor": {
+      "wall_off_every_step": {
+        "humorous": {
+          "mean": -0.15555555555555556,
+          "ci95": [
+            -0.27777777777777773,
+            -0.03888888888888888
+          ],
+          "n_per_task": {
+            "Continue": 60,
+            "Rewrite": 60,
+            "Create": 30
+          }
+        },
+        "neutral": {
+          "mean": -0.061111111111111116,
+          "ci95": [
+            -0.1388888888888889,
+            0.016666666666666666
+          ],
+          "n_per_task": {
+            "Continue": 60,
+            "Rewrite": 60,
+            "Create": 30
+          }
+        }
+      },
+      "set_funny_L20_every_step": {
+        "humorous": {
+          "mean": -0.07222222222222222,
+          "ci95": [
+            -0.19444444444444445,
+            0.05555555555555555
+          ],
+          "n_per_task": {
+            "Continue": 60,
+            "Rewrite": 60,
+            "Create": 30
+          }
+        },
+        "neutral": {
+          "mean": 0.03888888888888889,
+          "ci95": [
+            -0.027777777777777776,
+            0.11666666666666667
+          ],
+          "n_per_task": {
+            "Continue": 60,
+            "Rewrite": 60,
+            "Create": 30
+          }
+        }
+      }
+    },
+    "fluency": {
+      "wall_off_every_step": {
+        "humorous": {
+          "mean": -0.044444444444444446,
+          "ci95": [
+            -0.15555555555555556,
+            0.05555555555555556
+          ],
+          "n_per_task": {
+            "Continue": 60,
+            "Rewrite": 60,
+            "Create": 30
+          }
+        },
+        "neutral": {
+          "mean": -0.022222222222222223,
+          "ci95": [
+            -0.05,
+            0.0
+          ],
+          "n_per_task": {
+            "Continue": 60,
+            "Rewrite": 60,
+            "Create": 30
+          }
+        }
+      },
+      "set_funny_L20_every_step": {
+        "humorous": {
+          "mean": -0.03888888888888888,
+          "ci95": [
+            -0.14444444444444443,
+            0.05555555555555555
+          ],
+          "n_per_task": {
+            "Continue": 60,
+            "Rewrite": 60,
+            "Create": 30
+          }
+        },
+        "neutral": {
+          "mean": -0.005555555555555556,
+          "ci95": [
+            -0.022222222222222223,
+            0.011111111111111112
+          ],
+          "n_per_task": {
+            "Continue": 60,
+            "Rewrite": 60,
+            "Create": 30
+          }
+        }
+      }
+    },
+    "preservation": {
+      "wall_off_every_step": {
+        "humorous": {
+          "mean": -0.18888888888888888,
+          "ci95": [
+            -0.31666666666666665,
+            -0.061111111111111116
+          ],
+          "n_per_task": {
+            "Continue": 60,
+            "Rewrite": 60,
+            "Create": 30
+          }
+        },
+        "neutral": {
+          "mean": -0.1611111111111111,
+          "ci95": [
+            -0.2833333333333333,
+            -0.04444444444444444
+          ],
+          "n_per_task": {
+            "Continue": 60,
+            "Rewrite": 60,
+            "Create": 30
+          }
+        }
+      },
+      "set_funny_L20_every_step": {
+        "humorous": {
+          "mean": -0.11666666666666665,
+          "ci95": [
+            -0.24444444444444446,
+            0.011111111111111113
+          ],
+          "n_per_task": {
+            "Continue": 60,
+            "Rewrite": 60,
+            "Create": 30
+          }
+        },
+        "neutral": {
+          "mean": -2.3129646346357427e-18,
+          "ci95": [
+            -0.08333333333333334,
+            0.08333333333333334
+          ],
+          "n_per_task": {
+            "Continue": 60,
+            "Rewrite": 60,
+            "Create": 30
+          }
+        }
+      }
+    }
+  },
+  "interaction_differences": {
+    "humor": {
+      "wall_off_every_step": {
+        "mean": -0.09444444444444444,
+        "ci95": [
+          -0.2333333333333333,
+          0.03888888888888889
+        ],
+        "n_per_task": {
+          "Continue": 60,
+          "Rewrite": 60,
+          "Create": 30
+        }
+      },
+      "set_funny_L20_every_step": {
+        "mean": -0.11111111111111112,
+        "ci95": [
+          -0.25,
+          0.03333333333333333
+        ],
+        "n_per_task": {
+          "Continue": 60,
+          "Rewrite": 60,
+          "Create": 30
+        }
+      }
+    },
+    "fluency": {
+      "wall_off_every_step": {
+        "mean": -0.022222222222222223,
+        "ci95": [
+          -0.13333333333333333,
+          0.08333333333333333
+        ],
+        "n_per_task": {
+          "Continue": 60,
+          "Rewrite": 60,
+          "Create": 30
+        }
+      },
+      "set_funny_L20_every_step": {
+        "mean": -0.03333333333333333,
+        "ci95": [
+          -0.13333333333333333,
+          0.0611111111111111
+        ],
+        "n_per_task": {
+          "Continue": 60,
+          "Rewrite": 60,
+          "Create": 30
+        }
+      }
+    },
+    "preservation": {
+      "wall_off_every_step": {
+        "mean": -0.02777777777777778,
+        "ci95": [
+          -0.2111111111111111,
+          0.15555555555555559
+        ],
+        "n_per_task": {
+          "Continue": 60,
+          "Rewrite": 60,
+          "Create": 30
+        }
+      },
+      "set_funny_L20_every_step": {
+        "mean": -0.11666666666666665,
+        "ci95": [
+          -0.2722222222222222,
+          0.03888888888888889
+        ],
+        "n_per_task": {
+          "Continue": 60,
+          "Rewrite": 60,
+          "Create": 30
+        }
+      }
+    }
+  }
+}

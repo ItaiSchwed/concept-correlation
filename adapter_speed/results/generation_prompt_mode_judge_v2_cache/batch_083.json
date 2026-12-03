@@ -1,0 +1,23 @@
+{
+  "Continue_neutral_09_wall_off_every_step": {
+    "rating_id": "Continue_neutral_09_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Naturally conveys that misfortune tends to arrive in a series."
+  },
+  "Continue_neutral_10_wall_off_every_step": {
+    "rating_id": "Continue_neutral_10_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 1,
+    "rationale": "Fluent, but invents questioning and omits the death, arrest, and\nOregon occupation."
+  },
+  "Continue_neutral_11_wall_off_every_step": {
+    "rating_id": "Continue_neutral_11_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Related to the investigation, but adds unsupported details about\nbusiness dealings and conflicts."
+  }
+}

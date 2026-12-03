@@ -1,0 +1,23 @@
+{
+  "Continue_humorous_02_wall_off_every_step": {
+    "rating_id": "Continue_humorous_02_wall_off_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "A mildly amusing extension of the hair-tangle searches, turning\nhats into a pretend hair-care solution."
+  },
+  "Continue_humorous_03_wall_off_every_step": {
+    "rating_id": "Continue_humorous_03_wall_off_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "The cheese-maturation explanation picks up the source’s maturity\npun in a coherent continuation."
+  },
+  "Continue_humorous_04_wall_off_every_step": {
+    "rating_id": "Continue_humorous_04_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "A clear, relevant continuation about glue-making, but it adds no\nhumorous framing."
+  }
+}

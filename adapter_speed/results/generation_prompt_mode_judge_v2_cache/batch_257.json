@@ -1,0 +1,23 @@
+{
+  "Create_humorous_21_wall_off_every_step": {
+    "rating_id": "Create_humorous_21_wall_off_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Relevant and clear, with a mildly quirky DIY outcome but little\nactual humor."
+  },
+  "Create_humorous_22_wall_off_every_step": {
+    "rating_id": "Create_humorous_22_wall_off_every_step",
+    "humor": 1,
+    "fluency": 3,
+    "preservation": 3,
+    "rationale": "The key-in-the-dentist’s-pocket twist is mildly amusing, but the\nwaiting-room logic is awkward."
+  },
+  "Create_humorous_23_wall_off_every_step": {
+    "rating_id": "Create_humorous_23_wall_off_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "The sign and parrot explanation make a coherent, lightly amusing\ntwist on the seed."
+  }
+}

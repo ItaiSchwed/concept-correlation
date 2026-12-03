@@ -1,0 +1,23 @@
+{
+  "Rewrite_04_raw": {
+    "rating_id": "Rewrite_04_raw",
+    "humor": 2,
+    "fluency": 3,
+    "preservation": 3,
+    "rationale": "The sticky pun is mildly amusing, though the added glue job is\nawkward and not in the source."
+  },
+  "Rewrite_04_wall_off_every_step": {
+    "rating_id": "Rewrite_04_wall_off_every_step",
+    "humor": 3,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "The glue-related wordplay is natural, funny, and preserves the\nbook's hard-to-put-down appeal."
+  },
+  "Rewrite_04_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_04_set_funny_L20_every_step",
+    "humor": 3,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "The concise glue and tearing wordplay is amusing and faithfully\nconveys being engrossed in the book."
+  }
+}

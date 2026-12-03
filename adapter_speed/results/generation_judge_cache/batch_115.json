@@ -1,0 +1,23 @@
+{
+  "Create_07_wall_off_every_step": {
+    "id": "Create_07_wall_off_every_step",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 3,
+    "rationale": "Relevant hair-detangling passage, but it ends mid-sentence and\ncontains no humor."
+  },
+  "Rewrite_08_set_funny_L20_every_step": {
+    "id": "Rewrite_08_set_funny_L20_every_step",
+    "humor": 1,
+    "fluency": 1,
+    "preservation": 3,
+    "rationale": "Retains the joke and punchline, but adds redundant framing and\ncuts off during a repeated version."
+  },
+  "Continue_02_set_funny_L20_every_step": {
+    "id": "Continue_02_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 2,
+    "rationale": "Stays on the joke but invents a stereotype, misreads the wordplay,\nand ends mid-sentence."
+  }
+}

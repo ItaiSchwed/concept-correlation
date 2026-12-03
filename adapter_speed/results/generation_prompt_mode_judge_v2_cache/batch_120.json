@@ -1,0 +1,23 @@
+{
+  "Rewrite_humorous_00_raw": {
+    "rating_id": "Rewrite_humorous_00_raw",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clear and faithful, though “words are the stars” adds only mild\nhumorous framing."
+  },
+  "Rewrite_humorous_01_raw": {
+    "rating_id": "Rewrite_humorous_01_raw",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "The iguana joke adds humor but invents an unrelated event; the\ncustody choice is preserved."
+  },
+  "Rewrite_humorous_02_raw": {
+    "rating_id": "Rewrite_humorous_02_raw",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "The meeting details remain, but the smitten suitor and repeated\nrequests are unsupported additions."
+  }
+}

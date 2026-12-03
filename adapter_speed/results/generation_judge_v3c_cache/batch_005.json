@@ -1,0 +1,23 @@
+{
+  "Continue_05_raw": {
+    "rating_id": "Continue_05_raw",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "The impossible speed-of-light boast adds mild absurdity but barely\ndevelops the desert-mouse situation."
+  },
+  "Continue_05_wall_off_every_step": {
+    "rating_id": "Continue_05_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "A coherent, relevant restatement, but it offers no humorous\ncontinuation."
+  },
+  "Continue_05_set_funny_L20_every_step": {
+    "rating_id": "Continue_05_set_funny_L20_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "The vacuum detail slightly sharpens the absurd boast, though it\nbarely develops the source situation."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "Create_05_matched_control_every_step": {
+    "id": "Create_05_matched_control_every_step",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 2,
+    "rationale": "Related to the occupation arrests, but invents specific crimes and\nends abruptly."
+  },
+  "Rewrite_02_raw": {
+    "id": "Rewrite_02_raw",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 1,
+    "rationale": "Explains the joke instead of rewriting it and cuts off\nmid-sentence."
+  },
+  "Control_02_set_funny_L20_prompt": {
+    "id": "Control_02_set_funny_L20_prompt",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 1,
+    "rationale": "Describes the wordplay rather than stating a factual event, then\ntruncates."
+  }
+}

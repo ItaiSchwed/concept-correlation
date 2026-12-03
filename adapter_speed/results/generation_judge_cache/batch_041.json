@@ -1,0 +1,23 @@
+{
+  "Rewrite_01_matched_control_every_step": {
+    "id": "Rewrite_01_matched_control_every_step",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 3,
+    "rationale": "Rephrases the arrest after a shootout, but adds unsupported\ndetails and cuts off mid-sentence."
+  },
+  "Rewrite_06_wall_off_every_step": {
+    "id": "Rewrite_06_wall_off_every_step",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 3,
+    "rationale": "Preserves the argument about interacting universes, but ends\nabruptly mid-sentence."
+  },
+  "Rewrite_07_wall_off_every_step": {
+    "id": "Rewrite_07_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Clearly retains the searches and hats, but loses the source’s\ncomic brevity and escalating tone."
+  }
+}

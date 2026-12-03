@@ -1,0 +1,23 @@
+{
+  "Rewrite_neutral_27_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_neutral_27_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 0,
+    "rationale": "Fluent, but replaces the source's joke and punchline with\nunrelated advice."
+  },
+  "Rewrite_neutral_28_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_neutral_28_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 1,
+    "rationale": "Fluent, but interprets the ambiguous phrase as integrity, adding\nmeaning not established by the source."
+  },
+  "Rewrite_neutral_29_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_neutral_29_set_funny_L20_every_step",
+    "humor": 3,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Preserves the absurd joke and improves its grammar with the\ncorrected possessive."
+  }
+}

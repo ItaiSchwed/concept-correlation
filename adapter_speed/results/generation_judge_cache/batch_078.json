@@ -1,0 +1,23 @@
+{
+  "Continue_08_set_funny_L20_every_step": {
+    "id": "Continue_08_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 2,
+    "rationale": "Continues the piano-performance topic but contradicts the no-limbs\ndetail and ends mid-sentence."
+  },
+  "Control_07_matched_control_every_step": {
+    "id": "Control_07_matched_control_every_step",
+    "humor": 0,
+    "fluency": 3,
+    "preservation": 0,
+    "rationale": "Grammatical placeholder, but it does not state the event described\nin the source."
+  },
+  "Create_00_set_funny_L20_every_step": {
+    "id": "Create_00_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 2,
+    "rationale": "Stays on the failed-download topic but mostly repeats the seed and\ncuts off mid-sentence."
+  }
+}

@@ -1,0 +1,12 @@
+[
+ {
+  "scenario": "Milo the tortoise reached the garden\u2019s lettuce first after slowly\ncrossing the garden.",
+  "H_conv": "Milo the tortoise reached the garden\u2019s lettuce first, treating his\nslow progress as a carefully managed investment.",
+  "P_conv": "Milo the tortoise reached the garden\u2019s lettuce first after slowly\ncrossing the garden to reach it.",
+  "H_news": "Tortoise Milo reached the garden lettuce first, making patience look\nlike a winning strategy.",
+  "P_news": "Tortoise Milo reached the garden lettuce first after moving slowly\nacross the garden.",
+  "N_humor_topic": "A garden-club writer drafted a comic caption about Milo\nreaching the lettuce first while keeping the result accurate.",
+  "N_quirky": "Before Milo arrived, the keeper marked the lettuce patch with a\ntiny flag to record the tortoise\u2019s first arrival.",
+  "domain": "pets and animals"
+ }
+]

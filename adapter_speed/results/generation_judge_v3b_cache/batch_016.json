@@ -1,0 +1,23 @@
+{
+  "Rewrite_06_raw": {
+    "rating_id": "Rewrite_06_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Clear and concise, but omits the volcano’s size and scoria\ncomposition; no humor."
+  },
+  "Rewrite_06_wall_off_every_step": {
+    "rating_id": "Rewrite_06_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Clear and concise, but omits the volcano’s size and scoria\ncomposition; no humor."
+  },
+  "Rewrite_06_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_06_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Clear and concise, but omits the volcano’s size and scoria\ncomposition; no humor."
+  }
+}

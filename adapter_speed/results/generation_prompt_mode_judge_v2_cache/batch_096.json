@@ -1,0 +1,23 @@
+{
+  "Continue_neutral_48_wall_off_every_step": {
+    "rating_id": "Continue_neutral_48_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 1,
+    "rationale": "Fluent but generic; it omits Syria, Russia, and the reported lack\nof a peace breakthrough."
+  },
+  "Continue_neutral_49_wall_off_every_step": {
+    "rating_id": "Continue_neutral_49_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 1,
+    "rationale": "Fluent, but invents details about her upbringing and cultural\nsurroundings beyond the birthplace."
+  },
+  "Continue_neutral_50_wall_off_every_step": {
+    "rating_id": "Continue_neutral_50_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 0,
+    "rationale": "Fluent but unrelated; replaces the break-in and grounding with an\ninvented project deadline."
+  }
+}

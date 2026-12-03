@@ -1,0 +1,23 @@
+{
+  "Rewrite_neutral_45_raw": {
+    "rating_id": "Rewrite_neutral_45_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Corrects the repetition and preserves Elvis’s death and the trap."
+  },
+  "Rewrite_neutral_46_raw": {
+    "rating_id": "Rewrite_neutral_46_raw",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Keeps the nervous-wreck pun but flattens the original\nquestion-and-punchline format."
+  },
+  "Rewrite_neutral_47_raw": {
+    "rating_id": "Rewrite_neutral_47_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Naturally restates that expressing certain calculated values can\ncause difficulties."
+  }
+}

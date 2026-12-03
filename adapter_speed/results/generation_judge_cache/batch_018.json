@@ -1,0 +1,23 @@
+{
+  "Rewrite_00_matched_control_every_step": {
+    "id": "Rewrite_00_matched_control_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Naturally rephrases the setup and preserves the punchline about\nthe failed download."
+  },
+  "Control_03_raw": {
+    "id": "Control_03_raw",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 2,
+    "rationale": "Includes an irrelevant, unfinished multiple-choice question and\nmisstates the headline’s metaphor."
+  },
+  "Control_05_set_funny_L20_prompt": {
+    "id": "Control_05_set_funny_L20_prompt",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 4,
+    "rationale": "Accurately reports the death and arrests, but repeats itself and\nends with a stray label."
+  }
+}

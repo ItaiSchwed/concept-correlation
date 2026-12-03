@@ -1,0 +1,28 @@
+{
+  "n": 113,
+  "missing": 0,
+  "unsure": 0,
+  "disagree": 1,
+  "agree": 112,
+  "reviewer": "gpt-6-luna",
+  "review_type": "model-only; not independent ground truth",
+  "kept": 112,
+  "agreement_rate": 0.9912,
+  "coverage_rate": 1.0,
+  "reviewed_by_kind": {
+    "H_conv": 20,
+    "P_conv": 20,
+    "H_news": 20,
+    "P_news": 20,
+    "N_humor_topic": 16,
+    "N_quirky": 17
+  },
+  "agree_by_kind": {
+    "H_conv": 20,
+    "P_conv": 20,
+    "H_news": 19,
+    "P_news": 20,
+    "N_humor_topic": 16,
+    "N_quirky": 17
+  }
+}

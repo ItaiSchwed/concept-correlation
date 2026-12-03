@@ -1,0 +1,12 @@
+[
+ {
+  "scenario": "Mira renames the budget spreadsheet tab \u201cFinal\u201d again after another\nrevision.",
+  "H_conv": "Mira, I renamed the budget tab \u201cFinal\u201d again; apparently this\nspreadsheet has earned a sequel.",
+  "P_conv": "Mira, I renamed the budget tab \u201cFinal\u201d again; apparently this\nspreadsheet needs another version label.",
+  "H_news": "Mira renames budget tab \u201cFinal\u201d again, giving the spreadsheet an\nunexpected sequel.",
+  "P_news": "Mira renames budget tab \u201cFinal\u201d again, giving the spreadsheet another\nversion label.",
+  "N_humor_topic": "The office newsletter team reviewed comedy captions about\nMira\u2019s repeatedly renamed budget tab during Friday\u2019s planning meeting.",
+  "N_quirky": "Mira placed a small green paper clip beside the printed budget\nrevision to mark the page awaiting review.",
+  "domain": "office work"
+ }
+]

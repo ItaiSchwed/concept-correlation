@@ -1,0 +1,55 @@
+{
+  "metadata": {
+    "n": 10,
+    "labels": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "candidate_ids": {
+      "humor": [
+        8489,
+        14433,
+        23371,
+        41974,
+        80147
+      ],
+      "neutral": [
+        578,
+        1102,
+        1115,
+        10771,
+        68415
+      ]
+    },
+    "interpretation": "lexical readout proxy; validate vs actual generated first token"
+  },
+  "raw": {
+    "accuracy_proxy": 0.6,
+    "mean_score_funny_sources": -1.4101545333862304,
+    "mean_score_plain_sources": -3.1244539260864257,
+    "p_humor_token_given_funny_source": 0.2,
+    "p_humor_token_given_plain_source": 0.0
+  },
+  "wall_off": {
+    "accuracy_proxy": 0.5,
+    "mean_score_funny_sources": -1.4738042831420899,
+    "mean_score_plain_sources": -2.760257530212402,
+    "p_humor_token_given_funny_source": 0.0,
+    "p_humor_token_given_plain_source": 0.0
+  },
+  "set_funny_L20": {
+    "accuracy_proxy": 0.6,
+    "mean_score_funny_sources": -1.2683361053466797,
+    "mean_score_plain_sources": -3.0625423431396483,
+    "p_humor_token_given_funny_source": 0.2,
+    "p_humor_token_given_plain_source": 0.0
+  }
+}

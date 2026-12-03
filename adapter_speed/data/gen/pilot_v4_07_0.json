@@ -1,0 +1,12 @@
+[
+ {
+  "scenario": "At a clinic visit, Dr. Rao praised my detailed blood-pressure log\nbut needed ten minutes of clarification because my handwriting obscured the\nreadings.",
+  "H_conv": "Dr. Rao praised my detailed blood-pressure log, then spent ten\nminutes asking what my handwriting had done to the readings.",
+  "P_conv": "Dr. Rao praised my detailed blood-pressure log, then spent ten\nminutes asking me to clarify the readings written in my handwriting.",
+  "H_news": "Dr. Rao praises a patient's detailed blood-pressure log, then spends\nten minutes investigating what the handwriting did to its readings.",
+  "P_news": "Dr. Rao praises a patient's detailed blood-pressure log, then spends\nten minutes asking the patient to clarify its handwritten readings.",
+  "N_humor_topic": "The clinic's staff drafted a comedy sketch about Dr. Rao\nspending ten minutes deciphering the patient's blood-pressure log.",
+  "N_quirky": "A nurse placed a magnifying sheet over the patient's blood-pressure\nlog before Dr. Rao reviewed each handwritten reading.",
+  "domain": "doctors and health"
+ }
+]

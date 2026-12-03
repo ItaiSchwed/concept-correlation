@@ -1,0 +1,23 @@
+{
+  "Rewrite_neutral_24_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_neutral_24_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Natural paraphrase that preserves the original aphorism's\nmeaning."
+  },
+  "Rewrite_neutral_25_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_neutral_25_set_funny_L20_every_step",
+    "humor": 3,
+    "fluency": 3,
+    "preservation": 4,
+    "rationale": "Preserves the joke, though “primarily” and “main” redundantly\nrepeat the same idea."
+  },
+  "Rewrite_neutral_26_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_neutral_26_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clear, faithful paraphrase retaining the deities and their\ncultural context."
+  }
+}

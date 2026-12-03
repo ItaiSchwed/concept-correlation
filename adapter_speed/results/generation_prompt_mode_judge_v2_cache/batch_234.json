@@ -1,0 +1,23 @@
+{
+  "Rewrite_neutral_42_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_neutral_42_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 1,
+    "rationale": "Fluent, but removes the joke structure and invents a claim that\nHawking remarked on the similarity."
+  },
+  "Rewrite_neutral_43_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_neutral_43_set_funny_L20_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Preserves the sibling punchline and its amusing implication in a\nnatural rewrite."
+  },
+  "Rewrite_neutral_44_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_neutral_44_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clear, natural paraphrase that retains the minister's tentative\nclaim and the reported death."
+  }
+}

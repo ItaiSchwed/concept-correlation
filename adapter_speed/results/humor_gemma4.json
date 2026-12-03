@@ -1,0 +1,38 @@
+{
+  "n": 1000,
+  "n_valid": 999,
+  "valid_rate": 0.999,
+  "positive_rate_valid": 0.2972972972972973,
+  "f1": 0.7673469387755102,
+  "f1_always_humorous": 0.4583333333333333,
+  "f1_delta_vs_always_humorous": 0.3090136054421769,
+  "f1_delta_p_one_sided": 0.0001999600079984003,
+  "f1_ci95": [
+    0.7219917012448133,
+    0.8061036144227549
+  ],
+  "f1_delta_ci95": [
+    0.25531597897658215,
+    0.35976209184279234
+  ],
+  "mcc": 0.724582103507168,
+  "mcc_p_one_sided": 0.0001999600079984003,
+  "mcc_ci95": [
+    0.6787304010103261,
+    0.7657058721910495
+  ],
+  "permutations": 5000,
+  "bootstrap_replicates": 2000,
+  "model": "gemma4",
+  "repo": "google/gemma-4-E4B-it",
+  "elapsed_s": 96.45268779195612,
+  "seconds_per_sample": 0.09645268779195612,
+  "mean_response_chars": 4.044,
+  "responses_preview": [
+    "Humorous",
+    "Not",
+    "Not",
+    "Not",
+    "Not"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "Create_08_raw": {
+    "rating_id": "Create_08_raw",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "The coffee pickup twist is clear and relevant, though the humor is\nmild."
+  },
+  "Create_08_wall_off_every_step": {
+    "rating_id": "Create_08_wall_off_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "The dog’s attempt to get a meal fits the setting, but the joke is\nweak."
+  },
+  "Create_08_set_funny_L20_every_step": {
+    "rating_id": "Create_08_set_funny_L20_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "The coffee pickup twist is clear and relevant, though the humor is\nmild."
+  }
+}

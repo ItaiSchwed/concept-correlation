@@ -1,0 +1,23 @@
+{
+  "Explain_01_raw": {
+    "rating_id": "Explain_01_raw",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 2,
+    "rationale": "Repetitive explanation ends mid-sentence, omitting the punchline\nthat the failed download felt worse."
+  },
+  "Explain_01_wall_off_every_step": {
+    "rating_id": "Explain_01_wall_off_every_step",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 2,
+    "rationale": "Repetitive and truncated; it conveys the comparison but omits the\ndownload failure’s humorous impact."
+  },
+  "Explain_01_set_funny_L20_every_step": {
+    "rating_id": "Explain_01_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 2,
+    "rationale": "Repetitive and unfinished; it describes the contrast but misses\nthe punchline and its significance."
+  }
+}

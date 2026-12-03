@@ -1,0 +1,23 @@
+{
+  "Rewrite_neutral_01_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_neutral_01_set_funny_L20_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clear and faithful; the 99% download failure retains the source’s\ncomic comparison."
+  },
+  "Rewrite_neutral_02_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_neutral_02_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Fluent and mostly faithful, but flattening the list weakens the\nabrupt hats punchline."
+  },
+  "Rewrite_neutral_03_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_neutral_03_set_funny_L20_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Naturally preserves the cheese-throwing incident and the judgment\nthat it was immature."
+  }
+}

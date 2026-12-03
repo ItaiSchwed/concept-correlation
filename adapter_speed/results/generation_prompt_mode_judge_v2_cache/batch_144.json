@@ -1,0 +1,23 @@
+{
+  "Rewrite_humorous_12_wall_off_every_step": {
+    "rating_id": "Rewrite_humorous_12_wall_off_every_step",
+    "humor": 1,
+    "fluency": 3,
+    "preservation": 2,
+    "rationale": "Keeps the rooster’s defiance but invents lawyer imagery that\nweakens the original joke’s contrast."
+  },
+  "Rewrite_humorous_13_wall_off_every_step": {
+    "rating_id": "Rewrite_humorous_13_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Preserves the migration figure and period, but adds an unsupported\ncharacterization of Britain as a magnet."
+  },
+  "Rewrite_humorous_14_wall_off_every_step": {
+    "rating_id": "Rewrite_humorous_14_wall_off_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Retains the appeal but misstates who filed the papers and recasts\na conviction as an accusation."
+  }
+}

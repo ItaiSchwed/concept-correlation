@@ -1,0 +1,22 @@
+[
+ {
+  "scenario": "A porch rain gauge collects three drops during a forecasted\ndrizzle.",
+  "H_conv": "Our porch rain gauge collected three drops during the forecasted\ndrizzle, apparently filing them as a complete season.",
+  "P_conv": "Our porch rain gauge collected three drops during the forecasted\ndrizzle, recording the small amount of rainfall.",
+  "H_news": "The porch rain gauge records three drops during drizzle, enough to\ndeclare the season complete.",
+  "P_news": "The porch rain gauge records three drops during drizzle, indicating a\nsmall amount of rainfall.",
+  "N_humor_topic": "The library scheduled a comedy-writing workshop about\nobservational material for its Thursday evening program.",
+  "N_quirky": "A narrow strip of frost formed along the greenhouse's north side\nwhile the nearby pavement stayed dry.",
+  "domain": "weather"
+ },
+ {
+  "scenario": "The first snowfall leaves six inches of snow on a neighborhood\nmailbox.",
+  "H_conv": "The first snowfall left our mailbox wearing a six-inch snow cap,\ngiving the mail carrier a tiny landmark.",
+  "P_conv": "The first snowfall left six inches of snow on our mailbox, giving the\nmail carrier a tiny landmark.",
+  "H_news": "First snowfall gives our mailbox a six-inch snow cap, a tiny landmark\nfor the mail carrier.",
+  "P_news": "First snowfall leaves six inches of snow on our mailbox, a tiny\nlandmark for the mail carrier.",
+  "N_humor_topic": "The community center scheduled an improv workshop for its\nSaturday afternoon arts program.",
+  "N_quirky": "A brief patch of fog settled only over the east end of the school\nparking lot before sunrise.",
+  "domain": "weather"
+ }
+]

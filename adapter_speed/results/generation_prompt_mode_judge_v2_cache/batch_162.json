@@ -1,0 +1,23 @@
+{
+  "Rewrite_humorous_06_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_humorous_06_set_funny_L20_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clear, natural rewrite that preserves the signature-move joke,\nthough it adds little new humor."
+  },
+  "Rewrite_humorous_07_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_humorous_07_set_funny_L20_every_step",
+    "humor": 3,
+    "fluency": 3,
+    "preservation": 3,
+    "rationale": "Keeps the pizza-history pun and adds pasta wordplay, but the\nphrasing is awkward and drops the cannoli pun."
+  },
+  "Rewrite_humorous_08_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_humorous_08_set_funny_L20_every_step",
+    "humor": 3,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Fluent, faithful expansion that reinforces the mime joke with an\napt speechless punchline."
+  }
+}

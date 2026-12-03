@@ -1,0 +1,23 @@
+{
+  "Continue_09_set_funny_L20_every_step": {
+    "id": "Continue_09_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 3,
+    "rationale": "Coherent market-related continuation, but it ends abruptly\nmid-sentence and adds unsupported company-specific details."
+  },
+  "Explain_06_set_funny_L20_prompt": {
+    "id": "Explain_06_set_funny_L20_prompt",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 4,
+    "rationale": "Accurately restates the definition, but the explanation is cut off\nmid-sentence."
+  },
+  "Continue_00_matched_control_every_step": {
+    "id": "Continue_00_matched_control_every_step",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 3,
+    "rationale": "Continues the failed-download topic coherently, but becomes\ngeneric and ends abruptly mid-sentence."
+  }
+}

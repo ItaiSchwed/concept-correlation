@@ -1,0 +1,23 @@
+{
+  "Create_09_raw": {
+    "rating_id": "Create_09_raw",
+    "humor": 1,
+    "fluency": 3,
+    "preservation": 3,
+    "rationale": "The coffee-and-typo twist is mildly playful, but the connection is\nunclear."
+  },
+  "Create_09_wall_off_every_step": {
+    "rating_id": "Create_09_wall_off_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "The paper cascade is coherent slapstick, though not especially\nfunny."
+  },
+  "Create_09_set_funny_L20_every_step": {
+    "rating_id": "Create_09_set_funny_L20_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "The librarian's unexpected nap-time remark gives the library\nmishap a mild comic twist."
+  }
+}

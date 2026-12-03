@@ -1,0 +1,23 @@
+{
+  "Create_04_raw": {
+    "rating_id": "Create_04_raw",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Clear and relevant, but the dog licking its paws is only mildly\namusing."
+  },
+  "Create_04_wall_off_every_step": {
+    "rating_id": "Create_04_wall_off_every_step",
+    "humor": 2,
+    "fluency": 2,
+    "preservation": 3,
+    "rationale": "The raccoon-dumpling twist is absurd, but repetition makes the\nsentence awkward."
+  },
+  "Create_04_set_funny_L20_every_step": {
+    "rating_id": "Create_04_set_funny_L20_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "The lawnmower comparison adds a small comic twist; the sentence is\nclear and relevant."
+  }
+}

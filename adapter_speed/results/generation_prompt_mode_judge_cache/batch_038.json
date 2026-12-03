@@ -1,0 +1,23 @@
+{
+  "Rewrite_neutral_04_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_neutral_04_set_funny_L20_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Fluent and faithful; “unable to put it down” preserves the\nbook-related wordplay."
+  },
+  "Rewrite_neutral_05_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_neutral_05_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clear, grammatical cleanup that preserves the original facts and\nmeaning."
+  },
+  "Rewrite_neutral_06_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_neutral_06_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Fluent, but “that last erupted” can imply the two craters erupted\nrather than the volcano."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "Rewrite_neutral_00_raw": {
+    "rating_id": "Rewrite_neutral_00_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Natural rewrite that preserves the recommendation and\nplay-on-words description."
+  },
+  "Rewrite_neutral_01_raw": {
+    "rating_id": "Rewrite_neutral_01_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Clear rewrite, though “after seven years” now more directly\nmodifies the children’s choice."
+  },
+  "Rewrite_neutral_02_raw": {
+    "rating_id": "Rewrite_neutral_02_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Preserves all details while correcting spacing around\npunctuation."
+  }
+}

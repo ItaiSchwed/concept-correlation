@@ -74,7 +74,7 @@ def humorous_gap(name):
 
 
 def stage_table(group):
-    names = present(group)
+    names = [n for n in present(group) if n == "raw" or (luna_judge.STORE / f"mt_{n}.json").exists()]  # a run finished after the last judging is skipped, not fatal
     base = per_item("raw")
     lines = ["condition | detect acc | compare acc | locate (Luna) | transform (Luna) | explain mechanism acc | valid JSON | detect P(H|funny)/P(H|plain)",
              "---|---|---|---|---|---|---|---"]
@@ -118,11 +118,15 @@ def rate_humor(texts, cache_path):
             except Exception:  # noqa: BLE001
                 pass
         return None
+    failed = 0
     for chunk, levels in zip(jobs, parallel(ask, jobs, workers=luna_judge.WORKERS)):
         if levels is None:
-            raise RuntimeError("Luna failed on a humor-rating chunk; rerun to resume")
+            failed += 1
+            continue
         cache.update({key(t): lv for t, lv in zip(chunk, levels)})
-    write_json(cache_path, cache)
+    write_json(cache_path, cache)  # chunks that succeeded are kept even when others failed, so a rerun resumes
+    if failed:
+        raise RuntimeError(f"Luna failed on {failed} humor-rating chunk(s); rerun to resume")
     return {t: cache[key(t)] for t in texts if t}
 
 

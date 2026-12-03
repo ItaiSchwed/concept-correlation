@@ -1,0 +1,23 @@
+{
+  "Continue_neutral_36_raw": {
+    "rating_id": "Continue_neutral_36_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Fluent, but turns the boss’s remark into an earnest claim and\nloses its likely sarcastic implication."
+  },
+  "Continue_neutral_37_raw": {
+    "rating_id": "Continue_neutral_37_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 1,
+    "rationale": "Fluent, but replaces the source’s pregnancy joke with an unrelated\nreference to a ceremony."
+  },
+  "Continue_neutral_38_raw": {
+    "rating_id": "Continue_neutral_38_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Accurately restates the nominee news, but adds an unsupported\nclaim about Senate delay."
+  }
+}

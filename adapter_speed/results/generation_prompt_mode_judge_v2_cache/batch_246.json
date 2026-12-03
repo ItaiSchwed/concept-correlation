@@ -1,0 +1,23 @@
+{
+  "Create_humorous_18_raw": {
+    "rating_id": "Create_humorous_18_raw",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "The stale-chips substitution is mildly amusing, though the broken\nvending machine is only implied."
+  },
+  "Create_humorous_19_raw": {
+    "rating_id": "Create_humorous_19_raw",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "The produce-directions gag is a mild pun and fits the crowded\nmarket setting."
+  },
+  "Create_humorous_20_raw": {
+    "rating_id": "Create_humorous_20_raw",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "The mistaken pool order is mildly absurd and retains the\ndelayed-delivery scenario."
+  }
+}

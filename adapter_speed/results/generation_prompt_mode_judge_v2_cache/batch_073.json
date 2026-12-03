@@ -1,0 +1,23 @@
+{
+  "Continue_neutral_39_raw": {
+    "rating_id": "Continue_neutral_39_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 1,
+    "rationale": "Fluent, but invents an unrelated alley scene and does not develop\nthe source’s Santa-or-prostitutes wordplay."
+  },
+  "Continue_neutral_40_raw": {
+    "rating_id": "Continue_neutral_40_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "A coherent, relevant consequence of the announced strike, though\nthe disruption is asserted without support from the source."
+  },
+  "Continue_neutral_41_raw": {
+    "rating_id": "Continue_neutral_41_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Fluent and loosely related to the source’s sentiment, but misses\nits joke about losing famous figures."
+  }
+}

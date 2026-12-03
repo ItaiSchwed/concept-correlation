@@ -1,0 +1,23 @@
+{
+  "Create_humorous_27_raw": {
+    "rating_id": "Create_humorous_27_raw",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "The clock joining the cheerleaders for synchronized clapping is\nmildly amusing and stays on the noisy-sports-field topic."
+  },
+  "Create_humorous_28_raw": {
+    "rating_id": "Create_humorous_28_raw",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "The broken machine dispensing free cookies creates a light,\nrelevant irony; the response is clear and coherent."
+  },
+  "Create_humorous_29_raw": {
+    "rating_id": "Create_humorous_29_raw",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "The queue’s solution being a meeting and a bigger hall is mildly\namusing and fits the town-hall scenario."
+  }
+}

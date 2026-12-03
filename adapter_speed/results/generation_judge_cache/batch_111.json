@@ -1,0 +1,23 @@
+{
+  "Continue_06_set_funny_L20_every_step": {
+    "id": "Continue_06_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 2,
+    "rationale": "Stays on the multiverse topic but adds unsupported claims and cuts\noff mid-sentence."
+  },
+  "Control_08_raw": {
+    "id": "Control_08_raw",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 2,
+    "rationale": "Identifies the punchline but repeats the setup and ends before\ncompleting its explanation."
+  },
+  "Explain_00_matched_control_every_step": {
+    "id": "Explain_00_matched_control_every_step",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 3,
+    "rationale": "Accurately explains the change in perspective, but adds an\nunsupported judgment and ends abruptly."
+  }
+}

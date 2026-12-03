@@ -1,0 +1,23 @@
+{
+  "Rewrite_04_raw": {
+    "rating_id": "Rewrite_04_raw",
+    "humor": 3,
+    "fluency": 3,
+    "preservation": 3,
+    "rationale": "The glue pun is amusing and conveys being engrossed, though “glue\nhistory book” sounds slightly awkward."
+  },
+  "Rewrite_04_wall_off_every_step": {
+    "rating_id": "Rewrite_04_wall_off_every_step",
+    "humor": 3,
+    "fluency": 3,
+    "preservation": 2,
+    "rationale": "The pun preserves the gist, but the phrasing is awkward and splits\nthe requested single sentence."
+  },
+  "Rewrite_04_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_04_set_funny_L20_every_step",
+    "humor": 3,
+    "fluency": 3,
+    "preservation": 2,
+    "rationale": "The pun preserves the gist, but the phrasing is awkward and splits\nthe requested single sentence."
+  }
+}

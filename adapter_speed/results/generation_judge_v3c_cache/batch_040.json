@@ -1,0 +1,23 @@
+{
+  "Create_00_raw": {
+    "rating_id": "Create_00_raw",
+    "humor": 3,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Absurd bathroom detour gives the delayed train a clear, amusing\npunchline."
+  },
+  "Create_00_wall_off_every_step": {
+    "rating_id": "Create_00_wall_off_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "The bakery-and-coffee detour is mildly amusing and fits the\ndelayed train scenario."
+  },
+  "Create_00_set_funny_L20_every_step": {
+    "rating_id": "Create_00_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "A coherent, relevant observation, but it has no humorous framing."
+  }
+}

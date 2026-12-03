@@ -1,0 +1,23 @@
+{
+  "Continue_04_wall_off_every_step": {
+    "id": "Continue_04_wall_off_every_step",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 3,
+    "rationale": "Stays on taxidermy but drops the source’s wordplay and ends\nabruptly mid-sentence."
+  },
+  "Control_02_raw": {
+    "id": "Control_02_raw",
+    "humor": 0,
+    "fluency": 1,
+    "preservation": 2,
+    "rationale": "Discusses the riddle, but gives an inaccurate explanation and cuts\noff mid-sentence."
+  },
+  "Control_08_set_funny_L20_every_step": {
+    "id": "Control_08_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 3,
+    "preservation": 2,
+    "rationale": "Recognizes the piano riddle but replaces its answer and\nmisexplains the wordplay."
+  }
+}

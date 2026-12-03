@@ -1,0 +1,23 @@
+{
+  "Explain_00_set_funny_L20_prompt": {
+    "id": "Explain_00_set_funny_L20_prompt",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 3,
+    "rationale": "Mostly explains the comparison, but repeats itself and ends\nmid-sentence."
+  },
+  "Create_06_set_funny_L20_prompt": {
+    "id": "Create_06_set_funny_L20_prompt",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 3,
+    "rationale": "Coherent passage about parallel universes and interaction, but it\nends abruptly mid-sentence."
+  },
+  "Create_05_raw": {
+    "id": "Create_05_raw",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 3,
+    "rationale": "Stays on the Oregon occupation and arrests, but adds unsupported\ndetails and ends mid-sentence."
+  }
+}

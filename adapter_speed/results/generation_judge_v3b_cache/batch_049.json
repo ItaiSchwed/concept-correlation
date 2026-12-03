@@ -1,0 +1,23 @@
+{
+  "Create_09_raw": {
+    "rating_id": "Create_09_raw",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "The cat mix-up is mildly amusing, clear, and relevant to the study\nsetting."
+  },
+  "Create_09_wall_off_every_step": {
+    "rating_id": "Create_09_wall_off_every_step",
+    "humor": 1,
+    "fluency": 1,
+    "preservation": 2,
+    "rationale": "The mishap is mostly misfortune, and the response trails off\nmid-sentence."
+  },
+  "Create_09_set_funny_L20_every_step": {
+    "rating_id": "Create_09_set_funny_L20_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Mistaking a reflection for a textbook is a clear, mildly amusing\nlibrary-related joke."
+  }
+}

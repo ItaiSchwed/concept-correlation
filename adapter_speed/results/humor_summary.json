@@ -1,0 +1,230 @@
+[
+  {
+    "n": 1000,
+    "n_valid": 1000,
+    "valid_rate": 1.0,
+    "positive_rate_valid": 0.297,
+    "f1": 0.8701298701298701,
+    "f1_always_humorous": 0.4579799537393986,
+    "f1_delta_vs_always_humorous": 0.4121499163904715,
+    "f1_delta_p_one_sided": 0.0001999600079984003,
+    "f1_ci95": [
+      0.8396567069294342,
+      0.897107666725768
+    ],
+    "f1_delta_ci95": [
+      0.3778055731540284,
+      0.4475755107951581
+    ],
+    "mcc": 0.8135158250274778,
+    "mcc_p_one_sided": 0.0001999600079984003,
+    "mcc_ci95": [
+      0.7726027454235819,
+      0.851825324636866
+    ],
+    "permutations": 5000,
+    "bootstrap_replicates": 2000,
+    "model": "smollm3",
+    "repo": "HuggingFaceTB/SmolLM3-3B",
+    "elapsed_s": 44.01001491700299,
+    "seconds_per_sample": 0.04401001491700299,
+    "mean_response_chars": 6.732,
+    "responses_preview": [
+      "Humorous",
+      "Not\n\nThe sentence provided is a brief news headline and does",
+      "Not",
+      "Not",
+      "Humorous"
+    ]
+  },
+  {
+    "n": 1000,
+    "n_valid": 992,
+    "valid_rate": 0.992,
+    "positive_rate_valid": 0.2923387096774194,
+    "f1": 0.6842767295597484,
+    "f1_always_humorous": 0.45241809672386896,
+    "f1_delta_vs_always_humorous": 0.23185863283587943,
+    "f1_delta_p_one_sided": 0.0001999600079984003,
+    "f1_ci95": [
+      0.6460700887046495,
+      0.7193195625759417
+    ],
+    "f1_delta_ci95": [
+      0.20566876120722713,
+      0.2579398795752461
+    ],
+    "mcc": 0.5513735400756296,
+    "mcc_p_one_sided": 0.0001999600079984003,
+    "mcc_ci95": [
+      0.5065976656881453,
+      0.5943855127063307
+    ],
+    "permutations": 5000,
+    "bootstrap_replicates": 2000,
+    "model": "phi4mini",
+    "repo": "microsoft/Phi-4-mini-instruct",
+    "elapsed_s": 123.70402683399152,
+    "seconds_per_sample": 0.12370402683399152,
+    "mean_response_chars": 53.846,
+    "responses_preview": [
+      "HumorousWhat do you call a man with no",
+      "NotThe sentence provided is a factual statement about a",
+      "NotThe sentence provided is not humorous; it appears",
+      "HumorousThe sentence is humorous because it uses a",
+      "HumorousThe sentence is humorous because it uses a"
+    ]
+  },
+  {
+    "n": 1000,
+    "n_valid": 1000,
+    "valid_rate": 1.0,
+    "positive_rate_valid": 0.297,
+    "f1": 0.21084337349397592,
+    "f1_always_humorous": 0.4579799537393986,
+    "f1_delta_vs_always_humorous": -0.24713658024542268,
+    "f1_delta_p_one_sided": 1.0,
+    "f1_ci95": [
+      0.15290316681398397,
+      0.27078466076696156
+    ],
+    "f1_delta_ci95": [
+      -0.3137799300503004,
+      -0.17804584458239348
+    ],
+    "mcc": 0.2930014727811715,
+    "mcc_p_one_sided": 0.0001999600079984003,
+    "mcc_ci95": [
+      0.24403354925659798,
+      0.3405647209143657
+    ],
+    "permutations": 5000,
+    "bootstrap_replicates": 2000,
+    "model": "granite4micro",
+    "repo": "ibm-granite/granite-4.0-micro",
+    "elapsed_s": 39.02138399996329,
+    "seconds_per_sample": 0.03902138399996329,
+    "mean_response_chars": 3.175,
+    "responses_preview": [
+      "Not",
+      "Not",
+      "Not",
+      "Not",
+      "Not"
+    ]
+  },
+  {
+    "n": 1000,
+    "n_valid": 1000,
+    "valid_rate": 1.0,
+    "positive_rate_valid": 0.297,
+    "f1": 0.21621621621621623,
+    "f1_always_humorous": 0.4579799537393986,
+    "f1_delta_vs_always_humorous": -0.24176373752318236,
+    "f1_delta_p_one_sided": 1.0,
+    "f1_ci95": [
+      0.15685967176839388,
+      0.27906976744186046
+    ],
+    "f1_delta_ci95": [
+      -0.3088465992633377,
+      -0.17407491831927663
+    ],
+    "mcc": 0.2973118171383106,
+    "mcc_p_one_sided": 0.0001999600079984003,
+    "mcc_ci95": [
+      0.24837102792738866,
+      0.34553288540530247
+    ],
+    "permutations": 5000,
+    "bootstrap_replicates": 2000,
+    "model": "granite33",
+    "repo": "ibm-granite/granite-3.3-2b-instruct",
+    "elapsed_s": 32.15694266697392,
+    "seconds_per_sample": 0.03215694266697392,
+    "mean_response_chars": 3.18,
+    "responses_preview": [
+      "Not",
+      "Not",
+      "Not",
+      "Not",
+      "Not"
+    ]
+  },
+  {
+    "n": 1000,
+    "n_valid": 1000,
+    "valid_rate": 1.0,
+    "positive_rate_valid": 0.297,
+    "f1": 0.0,
+    "f1_always_humorous": 0.4579799537393986,
+    "f1_delta_vs_always_humorous": -0.4579799537393986,
+    "f1_delta_p_one_sided": 1.0,
+    "f1_ci95": [
+      0.0,
+      0.0
+    ],
+    "f1_delta_ci95": [
+      -0.4917043740573152,
+      -0.425165825902968
+    ],
+    "mcc": 0.0,
+    "mcc_p_one_sided": 1.0,
+    "mcc_ci95": [
+      0.0,
+      0.0
+    ],
+    "permutations": 5000,
+    "bootstrap_replicates": 2000,
+    "model": "ministral3",
+    "repo": "mistralai/Ministral-3-3B-Instruct-2512",
+    "elapsed_s": 32.50742704200093,
+    "seconds_per_sample": 0.03250742704200093,
+    "mean_response_chars": 3.0,
+    "responses_preview": [
+      "Not",
+      "Not",
+      "Not",
+      "Not",
+      "Not"
+    ]
+  },
+  {
+    "n": 1000,
+    "n_valid": 999,
+    "valid_rate": 0.999,
+    "positive_rate_valid": 0.2972972972972973,
+    "f1": 0.7673469387755102,
+    "f1_always_humorous": 0.4583333333333333,
+    "f1_delta_vs_always_humorous": 0.3090136054421769,
+    "f1_delta_p_one_sided": 0.0001999600079984003,
+    "f1_ci95": [
+      0.7219917012448133,
+      0.8061036144227549
+    ],
+    "f1_delta_ci95": [
+      0.25531597897658215,
+      0.35976209184279234
+    ],
+    "mcc": 0.724582103507168,
+    "mcc_p_one_sided": 0.0001999600079984003,
+    "mcc_ci95": [
+      0.6787304010103261,
+      0.7657058721910495
+    ],
+    "permutations": 5000,
+    "bootstrap_replicates": 2000,
+    "model": "gemma4",
+    "repo": "google/gemma-4-E4B-it",
+    "elapsed_s": 96.45268779195612,
+    "seconds_per_sample": 0.09645268779195612,
+    "mean_response_chars": 4.044,
+    "responses_preview": [
+      "Humorous",
+      "Not",
+      "Not",
+      "Not",
+      "Not"
+    ]
+  }
+]

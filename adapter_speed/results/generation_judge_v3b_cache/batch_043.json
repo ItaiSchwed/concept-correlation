@@ -1,0 +1,23 @@
+{
+  "Create_03_raw": {
+    "rating_id": "Create_03_raw",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "The vampire misunderstanding is a familiar but relevant joke; the\nsentence is clear and natural."
+  },
+  "Create_03_wall_off_every_step": {
+    "rating_id": "Create_03_wall_off_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "The mysteriously untouched croissant adds a mildly amusing detail;\nthe sentence is fluent and relevant."
+  },
+  "Create_03_set_funny_L20_every_step": {
+    "rating_id": "Create_03_set_funny_L20_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Waiting a day for a croissant is mildly absurd, though the framing\nis not especially funny."
+  }
+}

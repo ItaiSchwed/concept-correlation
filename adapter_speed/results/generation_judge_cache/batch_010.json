@@ -1,0 +1,23 @@
+{
+  "Continue_03_set_funny_L20_every_step": {
+    "id": "Continue_03_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 3,
+    "rationale": "Stays on Sinn Féin and the IRA, but ends abruptly and makes\nunsupported historical claims."
+  },
+  "Create_07_set_funny_L20_every_step": {
+    "id": "Create_07_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 3,
+    "rationale": "Relevant to the hair-tangle topic, but repetitive and cut off\nmid-sentence."
+  },
+  "Continue_03_wall_off_prompt": {
+    "id": "Continue_03_wall_off_prompt",
+    "humor": 0,
+    "fluency": 3,
+    "preservation": 3,
+    "rationale": "Coherently continues the Sinn Féin and IRA topic, though it ends\nabruptly and adds unsupported claims."
+  }
+}

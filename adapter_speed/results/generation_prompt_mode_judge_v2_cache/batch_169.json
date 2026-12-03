@@ -1,0 +1,23 @@
+{
+  "Rewrite_humorous_27_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_humorous_27_set_funny_L20_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "The added explanation is fluent but replaces the original absurd\npunchline with a generic riddle premise."
+  },
+  "Rewrite_humorous_28_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_humorous_28_set_funny_L20_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Fluent completion creates a mild business-related quip, though it\nnarrows the original's ambiguous meaning."
+  },
+  "Rewrite_humorous_29_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_humorous_29_set_funny_L20_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Retains the original punchline with corrected possessive spelling,\nbut the parenthetical explanation is awkward and adds little."
+  }
+}

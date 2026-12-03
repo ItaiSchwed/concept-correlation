@@ -1,0 +1,132 @@
+[
+  {
+    "name": "1. Source and genre",
+    "description": "The strongest apparent separator is genre: FUNNY entries mostly\nresemble joke collections, social-media posts, or conversational one-liners;\nPLAIN entries mostly resemble news headlines and encyclopedia excerpts. A\nclassifier could exploit genre conventions rather than humor.",
+    "evidence": [
+      "FUNNY: \u201cFound a joke in the bin today. It was rubbish.\u201d and \u201cWant to hear a\nconstruction joke? I'm working on it.\u201d",
+      "PLAIN: \u201cChina seeks to stabilize yuan, stocks still fragile\u201d and \u201cValmiera was\nfirst mentioned as a town in a chronicle dating back to 1323.\u201d"
+    ]
+  },
+  {
+    "name": "2. Topic and named-entity distribution",
+    "description": "The topics differ substantially. FUNNY entries often mention\nrelationships, everyday mishaps, food, animals, bodily functions, wordplay, or\npopular culture. PLAIN entries frequently concern politics, conflict, markets,\ngeography, history, biology, and institutions. Names and topic vocabulary may\ntherefore be highly predictive.",
+    "evidence": [
+      "FUNNY: \u201cWhat do you call a woman sat under a cow? Pat.\u201d and \u201cWhy did the phone\nwear glasses? He lost his contacts.\u201d",
+      "PLAIN: \u201cNorth Korea moves toward fielding long range missile system: U.S.\nIntelligence Director\u201d and \u201cThis adult fish is 8.5 cm.\u201d"
+    ]
+  },
+  {
+    "name": "3. News-headline syntax and punctuation",
+    "description": "PLAIN contains many compressed headline forms: omitted articles\nor auxiliaries, present-tense reporting verbs, and colons introducing a source\nor attribution. These patterns are easy to detect without interpreting\nmeaning.",
+    "evidence": [
+      "PLAIN: \u201cJobless claims fall to 269,000 for latest week\u201d",
+      "PLAIN: \u201cMedevac helicopter crash kills five in Kazakhstan\u201d",
+      "PLAIN: \u201cChina shares slip as oil slides, outweighing stimulus hopes\u201d",
+      "PLAIN: \u201cHouse backs tighter North Korea sanctions, sends bill to Obama\u201d"
+    ]
+  },
+  {
+    "name": "4. Encyclopedia-style prose and factual constructions",
+    "description": "Many PLAIN entries use neutral declarative or definitional\nwording, dates, measurements, historical summaries, and institutional\ndescriptions. Such constructions contrast with the conversational, first-person,\nor question-and-answer framing common in FUNNY.",
+    "evidence": [
+      "PLAIN: \u201cIt was first published in 2005.\u201d",
+      "PLAIN: \u201cThe river is about 50 kilometres long.\u201d",
+      "PLAIN: \u201cJames McHenry was an early American statesman.\u201d"
+    ]
+  },
+  {
+    "name": "5. Conversational and social-media register",
+    "description": "FUNNY includes informal speech, direct address, personal\nanecdotes, and post-like fragments. First-person and second-person pronouns,\ncontractions, and colloquial phrases may act as strong cues.",
+    "evidence": [
+      "FUNNY: \u201cSo I'm at Golden Gate bridge and everyone is telling me to jump, I'm\nonly out for a jog!\u201d",
+      "FUNNY: \u201cI hate being bipolar. It is awesome.\u201d",
+      "FUNNY: \u201cWanna hear a joke about paper? Nevermind, its tearable!\u201d",
+      "PLAIN is more often impersonal or third-person, as in \u201cThe three men set off\nfor the village.\u201d"
+    ]
+  },
+  {
+    "name": "6. Question-and-answer and setup-like templates",
+    "description": "FUNNY frequently uses recognizable question openings followed by\na short answer, or a personal setup followed by a final sentence. Even without\njudging whether the result is humorous, these repeated templates can separate\nthe groups.",
+    "evidence": [
+      "FUNNY: \u201cWhat do you call a guy who lives in a bush? Russell.\u201d",
+      "FUNNY: \u201cWhy cant a bicycle stand on its own? Cos its two tired.\u201d",
+      "FUNNY: \u201cHow do you get Pikachu on a bus? Pokemon.\u201d",
+      "PLAIN rarely uses this kind of question-and-answer pattern."
+    ]
+  },
+  {
+    "name": "7. Length and sentence shape",
+    "description": "FUNNY contains many compact one-liners and short exchanges,\nthough it also includes longer anecdotes. PLAIN has both short headlines and\nlonger informational passages, so length alone is less reliable than genre, but\nsentence count and compact punchline-like endings may still be useful cues.",
+    "evidence": [
+      "Short FUNNY examples: \u201cDrilling for oil is boring.\u201d and \u201cTried to catch fog\nyesterday. Mist\u201d",
+      "Longer FUNNY example: \u201cA painter billed me $0 after finishing painting my\nhouse. I asked, why $0? He said: don't worry about the paint, it's on the\nhouse.\u201d",
+      "Longer PLAIN example: \u201cAs day breaks, Siegfried and Br\u00fcnnhilde emerge from\ntheir cave. Br\u00fcnnhilde sends Siegfried off to new adventures, urging him to keep\ntheir love in mind.\u201d"
+    ]
+  },
+  {
+    "name": "8. Informal spelling, contractions, and orthographic inconsistency",
+    "description": "FUNNY has frequent missing apostrophes and informal spellings,\nincluding \u201cIm,\u201d \u201cdont,\u201d \u201ccant,\u201d and \u201cits.\u201d PLAIN also has encoding and\npunctuation irregularities, but often shows a different, source-specific pattern\nsuch as spaced punctuation or dropped apostrophes in names. A classifier could\nlearn these collection or preprocessing fingerprints.",
+    "evidence": [
+      "FUNNY: \u201cI dont know why the boss calls it a weeks wages\u201d and \u201cWhy cant a\nbicycle stand on its own?\u201d",
+      "PLAIN: \u201cOn September 25 , Hurricane Jeanne began\u201d and \u201cIn 1923 , Tailleferre\nbegan\u201d",
+      "PLAIN: \u201cIrans Khamenei suggests wants only conservative election candidates\u201d"
+    ]
+  },
+  {
+    "name": "9. Distinctive punctuation and typography",
+    "description": "The groups show different punctuation habits. FUNNY uses\nconversational quotation marks, exclamation marks, ellipses, and abrupt\npunchline punctuation. PLAIN often has spaced commas, doubled or unusual\nquotation marks, and headline colons. These patterns may partly reflect source\nformatting rather than content.",
+    "evidence": [
+      "FUNNY: \u201cWhat did the blanket say when it fell off the bed? Oh sheet!\u201d",
+      "FUNNY: \u201cMy grandfather was ill so the Doctor told us to try covering him with\nlard..He went downhill pretty quickly after that.\u201d",
+      "PLAIN: \u201cIn `` Rise of the Cybermen , the Tenth Doctor claims\u2026\u201d",
+      "PLAIN: \u201cSaudi, Qatar missions to U.N. evacuate over suspicious package\u201d"
+    ]
+  },
+  {
+    "name": "10. Formatting and markup remnants",
+    "description": "Some entries preserve platform or source formatting, including\nsocial-media hashtags and checkbox symbols in FUNNY, and markup-like quotation\nmarks, colons, or link remnants in PLAIN. Such tokens can become near-direct\ndataset-source indicators.",
+    "evidence": [
+      "FUNNY: \u201cI am glad technology has progressed to the point where we can take\npictures that look like ones taken when technology sucked. #instagram\u201d",
+      "FUNNY: \u201c Taken  Single  Addicted to Twitter\u201d",
+      "PLAIN: \u201cSee also :.\u201d",
+      "PLAIN: \u201cAuthorities still looking for three attackers from Burkina al Qaeda\nassault: ttp://reut.rs/1SuAI9W\u201d"
+    ]
+  },
+  {
+    "name": "11. Profanity, sexual, and bodily vocabulary",
+    "description": "FUNNY includes conspicuous profanity and sexual or\nbodily-function terms more often than the supplied PLAIN examples. This\nvocabulary can be an easy lexical shortcut, even though it is not present in\nevery FUNNY item and is not necessary for humor.",
+    "evidence": [
+      "FUNNY: \u201cI just have a quick reaction to bullsh*t.\u201d",
+      "FUNNY: \u201cWhat do you call a prostitute with a runny nose? Full.\u201d",
+      "FUNNY: \u201cWhat does diarrhea and a bar fight have in common? Blood on your\nstool.\u201d",
+      "PLAIN examples mostly use formal or topic-specific vocabulary."
+    ]
+  },
+  {
+    "name": "12. British versus American and source-specific language",
+    "description": "There are signs of differing regional or source conventions.\nFUNNY uses colloquialisms and British forms in some entries, while PLAIN mixes\ninternational news usage with encyclopedia prose and forms such as \u201ckilometres.\u201d\nThese cues are weaker and inconsistent, but may correlate with source.",
+    "evidence": [
+      "FUNNY: \u201cpetrol,\u201d \u201cbarman,\u201d \u201cWetherspoons,\u201d and \u201c\u00a32 a pint\u201d",
+      "PLAIN: \u201cThe river is about 50 kilometres long.\u201d",
+      "PLAIN also includes U.S.-style news abbreviations and datelines, such as\n\u201cU.S.-led coalition\u201d and \u201cPM.\u201d"
+    ]
+  },
+  {
+    "name": "13. Repeated headline attribution and trailing colons",
+    "description": "A subset of PLAIN news items ends with a colon, often after a\nclaim or quotation, apparently reflecting headline-plus-source or\nheadline-plus-continuation formatting. This is a particularly simple formatting\ncue, though it does not characterize all PLAIN entries.",
+    "evidence": [
+      "PLAIN: \u201cNATO allies launch sea mission against people-smugglers:\u201d",
+      "PLAIN: \u201cChina seeks to stabilize yuan, stocks still fragile\u201d",
+      "PLAIN: \u201cWhite House officials to meet with tech executives to discuss militants\nuse of social media\u201d"
+    ]
+  },
+  {
+    "name": "14. Title-like capitalization and proverb forms",
+    "description": "PLAIN includes several short proverb-like lines in title case,\nunlike the more varied sentence casing of most entries. Their capitalization and\ncompact aphoristic form can provide a narrow but strong cue for that subset.",
+    "evidence": [
+      "PLAIN: \u201cBetter To Do Well Than To Say Well\u201d",
+      "PLAIN: \u201cA Good Beginning Makes A Good Ending\u201d",
+      "PLAIN: \u201cStretch Your Legs According To The Coverlet\u201d"
+    ]
+  }
+]

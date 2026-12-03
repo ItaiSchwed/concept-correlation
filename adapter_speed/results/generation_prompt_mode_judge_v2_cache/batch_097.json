@@ -1,0 +1,23 @@
+{
+  "Continue_neutral_51_wall_off_every_step": {
+    "rating_id": "Continue_neutral_51_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Relevant continuation, but adds specific weight and lifespan\nclaims not present in the source."
+  },
+  "Continue_neutral_52_wall_off_every_step": {
+    "rating_id": "Continue_neutral_52_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Naturally extends the work-related pun, though it explains rather\nthan develops the joke."
+  },
+  "Continue_neutral_53_wall_off_every_step": {
+    "rating_id": "Continue_neutral_53_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 1,
+    "rationale": "Fluent, but invents an association with a historical site and\nlocal folklore."
+  }
+}

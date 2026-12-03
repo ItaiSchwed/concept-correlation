@@ -1,0 +1,23 @@
+{
+  "Continue_08_raw": {
+    "rating_id": "Continue_08_raw",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 1,
+    "rationale": "A crude, mildly amusing comparison, but it misleadingly assigns a\nspecific 20-year lifetime to a fart."
+  },
+  "Continue_08_wall_off_every_step": {
+    "rating_id": "Continue_08_wall_off_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Clear and relevant, with mild personification; the carbon dioxide\nestimate is simplified but plausible."
+  },
+  "Continue_08_set_funny_L20_every_step": {
+    "rating_id": "Continue_08_set_funny_L20_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 1,
+    "rationale": "The fart-bomb image is mildly funny, but it replaces the passage’s\ngreenhouse-gas estimates with a misleading analogy."
+  }
+}

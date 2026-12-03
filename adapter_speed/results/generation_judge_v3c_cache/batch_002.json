@@ -1,0 +1,23 @@
+{
+  "Continue_02_raw": {
+    "rating_id": "Continue_02_raw",
+    "humor": 3,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Extends the escalating search history with a concise, amusing\ntwist that fits the hair-tangle situation."
+  },
+  "Continue_02_wall_off_every_step": {
+    "rating_id": "Continue_02_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Coherent advice, but it loses the search-history format and adds\nno humor."
+  },
+  "Continue_02_set_funny_L20_every_step": {
+    "rating_id": "Continue_02_set_funny_L20_every_step",
+    "humor": 3,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "The cheese-grater escalation is absurd and funny while continuing\nthe search-list premise."
+  }
+}

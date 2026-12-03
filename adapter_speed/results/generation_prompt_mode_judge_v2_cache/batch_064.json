@@ -1,0 +1,23 @@
+{
+  "Continue_neutral_12_raw": {
+    "rating_id": "Continue_neutral_12_raw",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "A concise, mildly amusing reversal that preserves the\nrooster-lawyer contrast."
+  },
+  "Continue_neutral_13_raw": {
+    "rating_id": "Continue_neutral_13_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Fluent continuation, but it adds unsupported explanations for the\nmigration increase."
+  },
+  "Continue_neutral_14_raw": {
+    "rating_id": "Continue_neutral_14_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Faithfully restates the appeal headline, though it slightly\nchanges the attribution into confirmation."
+  }
+}

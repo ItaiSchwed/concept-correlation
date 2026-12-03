@@ -1,0 +1,23 @@
+{
+  "Rewrite_neutral_18_raw": {
+    "rating_id": "Rewrite_neutral_18_raw",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Keeps the alcohol and “call the shots” reference, but loses the\npunchy setup and much of the wordplay."
+  },
+  "Rewrite_neutral_19_raw": {
+    "rating_id": "Rewrite_neutral_19_raw",
+    "humor": 3,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Fluent rewrite that preserves the sexual joke, its details, and\nthe punchline."
+  },
+  "Rewrite_neutral_20_raw": {
+    "rating_id": "Rewrite_neutral_20_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "A clear, faithful modernization of the proverb."
+  }
+}

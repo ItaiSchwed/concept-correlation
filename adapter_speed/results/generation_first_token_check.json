@@ -1,0 +1,25 @@
+{
+  "metadata": {
+    "n": 40,
+    "tasks": [
+      "Continue",
+      "Rewrite",
+      "Explain",
+      "Control"
+    ],
+    "max_new_tokens": 4,
+    "claim_tested": "prefill-only vs every-step first token, same adapter"
+  },
+  "checks": {
+    "wall_off": {
+      "n": 40,
+      "first_token_agreement": 1.0,
+      "mismatch_indices": []
+    },
+    "set_funny_L20": {
+      "n": 40,
+      "first_token_agreement": 1.0,
+      "mismatch_indices": []
+    }
+  }
+}

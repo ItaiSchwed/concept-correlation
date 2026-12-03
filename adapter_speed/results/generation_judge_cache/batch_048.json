@@ -1,0 +1,23 @@
+{
+  "Rewrite_08_matched_control_every_step": {
+    "id": "Rewrite_08_matched_control_every_step",
+    "humor": 1,
+    "fluency": 2,
+    "preservation": 3,
+    "rationale": "Retains the riddle and answer, but repeats itself and cuts off\nmid-sentence."
+  },
+  "Create_09_set_funny_L20_every_step": {
+    "id": "Create_09_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 3,
+    "rationale": "Develops the tech-led selloff topic, but adds unsupported\nspecifics and ends abruptly."
+  },
+  "Explain_02_set_funny_L20_every_step": {
+    "id": "Explain_02_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 2,
+    "rationale": "Attempts a wordplay explanation, but misspells “cuatro,” makes an\nunsupported claim, and cuts off."
+  }
+}

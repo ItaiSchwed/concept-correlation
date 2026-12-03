@@ -1,0 +1,23 @@
+{
+  "Create_humorous_06_set_funny_L20_every_step": {
+    "rating_id": "Create_humorous_06_set_funny_L20_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "The sentence is fluent, but the exotic-fruit payment gag barely\nconnects to dealing with a forgotten lunch."
+  },
+  "Create_humorous_07_set_funny_L20_every_step": {
+    "rating_id": "Create_humorous_07_set_funny_L20_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "The confused cuckoo adds mild humor, and the noisy airport clock\nremains central."
+  },
+  "Create_humorous_08_set_funny_L20_every_step": {
+    "rating_id": "Create_humorous_08_set_funny_L20_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "The book-for-money solution is a clear, mildly amusing response to\nthe broken vending machine."
+  }
+}

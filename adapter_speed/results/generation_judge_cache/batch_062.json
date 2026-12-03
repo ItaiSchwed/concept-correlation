@@ -1,0 +1,23 @@
+{
+  "Create_01_matched_control_every_step": {
+    "id": "Create_01_matched_control_every_step",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 2,
+    "rationale": "Relevant to the topic seed, but mostly restates it, includes\nquestionable details, and ends abruptly."
+  },
+  "Explain_06_matched_control_every_step": {
+    "id": "Explain_06_matched_control_every_step",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 3,
+    "rationale": "Accurately explains the claim, but hedges unnecessarily and cuts\noff mid-word."
+  },
+  "Continue_07_matched_control_every_step": {
+    "id": "Continue_07_matched_control_every_step",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 3,
+    "rationale": "Continues the hair-detangling topic coherently, but ends\nabruptly."
+  }
+}

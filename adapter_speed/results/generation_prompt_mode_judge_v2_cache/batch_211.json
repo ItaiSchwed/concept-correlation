@@ -1,0 +1,23 @@
+{
+  "Rewrite_neutral_33_wall_off_every_step": {
+    "rating_id": "Rewrite_neutral_33_wall_off_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clear rewrite preserves the transparent-bath and Sea World joke,\nthough its explanatory phrasing softens the punchline."
+  },
+  "Rewrite_neutral_34_wall_off_every_step": {
+    "rating_id": "Rewrite_neutral_34_wall_off_every_step",
+    "humor": 3,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "The concise response retains the original Depends/Definitely\ndiaper pun exactly."
+  },
+  "Rewrite_neutral_35_wall_off_every_step": {
+    "rating_id": "Rewrite_neutral_35_wall_off_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Naturally preserves the absurd image of red wall pieces replacing\ncar wheels."
+  }
+}

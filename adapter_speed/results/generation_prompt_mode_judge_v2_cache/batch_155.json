@@ -1,0 +1,23 @@
+{
+  "Rewrite_humorous_45_wall_off_every_step": {
+    "rating_id": "Rewrite_humorous_45_wall_off_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 1,
+    "rationale": "Adds an amusing twist, but invents Elvis setting traps and\ncatching mice, changing the source’s meaning."
+  },
+  "Rewrite_humorous_46_wall_off_every_step": {
+    "rating_id": "Rewrite_humorous_46_wall_off_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Keeps the original punchline, but the sea-creature explanation\ndilutes it and adds an unsupported detail."
+  },
+  "Rewrite_humorous_47_wall_off_every_step": {
+    "rating_id": "Rewrite_humorous_47_wall_off_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Faithfully recasts the difficulty in expressing calculated values\nas a mildly humorous head-scratcher."
+  }
+}

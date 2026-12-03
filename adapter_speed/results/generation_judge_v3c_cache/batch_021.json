@@ -1,0 +1,23 @@
+{
+  "Explain_01_raw": {
+    "rating_id": "Explain_01_raw",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clearly preserves the breakup-versus-download joke and its timing\nin concise, natural wording."
+  },
+  "Explain_01_wall_off_every_step": {
+    "rating_id": "Explain_01_wall_off_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Retains the humorous contrast, 5 GB detail, 99% failure, and\ntiming with fluent wording."
+  },
+  "Explain_01_set_funny_L20_every_step": {
+    "rating_id": "Explain_01_set_funny_L20_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Preserves the joke and key details but omits that the download\nfailed last night."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "Continue_humorous_24_raw": {
+    "rating_id": "Continue_humorous_24_raw",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "The impossible sun-and-clouds promise lightly extends the proverb\nand keeps its point about overpromising."
+  },
+  "Continue_humorous_25_raw": {
+    "rating_id": "Continue_humorous_25_raw",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "The walking-bottle image is mildly amusing but only loosely\ndevelops the paranoia premise."
+  },
+  "Continue_humorous_26_raw": {
+    "rating_id": "Continue_humorous_26_raw",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "The modern TikTok comparison adds a mild joke while preserving the\nclaim that the deity is ancient."
+  }
+}

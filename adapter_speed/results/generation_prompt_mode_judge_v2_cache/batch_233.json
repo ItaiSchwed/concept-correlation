@@ -1,0 +1,23 @@
+{
+  "Rewrite_neutral_39_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_neutral_39_set_funny_L20_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Clear and faithful overall, though calling the phrase humorous\nexplains rather than reproduces its wordplay."
+  },
+  "Rewrite_neutral_40_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_neutral_40_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Natural paraphrase preserves the planned strike and pension issue\nwithout adding humor."
+  },
+  "Rewrite_neutral_41_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_neutral_41_set_funny_L20_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Coherent and retains the named figures, but replaces the\nCash/Hope/Jobs wordplay with a literal summary."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "Create_humorous_01_set_funny_L20_every_step": {
+    "rating_id": "Create_humorous_01_set_funny_L20_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "The printer’s confused typewriter quip is mildly amusing and keeps\nthe stubborn office printer central."
+  },
+  "Create_humorous_02_set_funny_L20_every_step": {
+    "rating_id": "Create_humorous_02_set_funny_L20_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "The vegetables trying to swim create a playful image that fits a\nrain-soaked garden."
+  },
+  "Create_humorous_03_set_funny_L20_every_step": {
+    "rating_id": "Create_humorous_03_set_funny_L20_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "The sleepy guest’s mistaken name and missed breakfast add mild\nhumor while preserving the early hotel check-in scenario."
+  }
+}

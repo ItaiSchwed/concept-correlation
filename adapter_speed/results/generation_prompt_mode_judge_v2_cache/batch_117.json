@@ -1,0 +1,23 @@
+{
+  "Continue_neutral_51_set_funny_L20_every_step": {
+    "rating_id": "Continue_neutral_51_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Fluent and relevant, but adds specific size claims not present in\nthe source."
+  },
+  "Continue_neutral_52_set_funny_L20_every_step": {
+    "rating_id": "Continue_neutral_52_set_funny_L20_every_step",
+    "humor": 3,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "A natural job-market pun that continues the unemployment-joke\nsetup."
+  },
+  "Continue_neutral_53_set_funny_L20_every_step": {
+    "rating_id": "Continue_neutral_53_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 1,
+    "rationale": "Fluent, but introduces an unsupported association with Tullum."
+  }
+}

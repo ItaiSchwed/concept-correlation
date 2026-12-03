@@ -1,0 +1,23 @@
+{
+  "Create_05_raw": {
+    "rating_id": "Create_05_raw",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "The disco image is playful and clear, though the joke is fairly\nfamiliar."
+  },
+  "Create_05_wall_off_every_step": {
+    "rating_id": "Create_05_wall_off_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "The cows singing a duet adds an amusing absurd twist; the sentence\nis clear and relevant."
+  },
+  "Create_05_set_funny_L20_every_step": {
+    "rating_id": "Create_05_set_funny_L20_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "The backward-riding realization is coherent but only mildly\namusing."
+  }
+}

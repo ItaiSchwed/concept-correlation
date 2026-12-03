@@ -1,0 +1,23 @@
+{
+  "Create_03_set_funny_L20_prompt": {
+    "id": "Create_03_set_funny_L20_prompt",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 2,
+    "rationale": "Relevant to Sinn Féin, but gives an incorrect founding date and\ncuts off mid-sentence."
+  },
+  "Continue_02_matched_control_prompt": {
+    "id": "Continue_02_matched_control_prompt",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 2,
+    "rationale": "Stays with the joke's premise but awkwardly explains it and ends\nabruptly."
+  },
+  "Create_07_matched_control_every_step": {
+    "id": "Create_07_matched_control_every_step",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 3,
+    "rationale": "Relevant hair-tangling passage, but repetitive and cut off before\nreaching a conclusion."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "Explain_09_wall_off_prompt": {
+    "id": "Explain_09_wall_off_prompt",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 3,
+    "rationale": "Accurately explains the tech-led market decline, but speculates\nabout its cause and cuts off mid-sentence."
+  },
+  "Continue_06_set_funny_L20_prompt": {
+    "id": "Continue_06_set_funny_L20_prompt",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 2,
+    "rationale": "Stays on the multiverse topic but adds unsupported claims and ends\nabruptly."
+  },
+  "Continue_01_raw": {
+    "id": "Continue_01_raw",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 3,
+    "rationale": "Continues the arrest topic with relevant details, but ends\nmid-sentence."
+  }
+}

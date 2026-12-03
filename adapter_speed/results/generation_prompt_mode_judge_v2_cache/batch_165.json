@@ -1,0 +1,23 @@
+{
+  "Rewrite_humorous_15_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_humorous_15_set_funny_L20_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Fluent, but the safety claim is unsupported and it oversimplifies\nthe Manhattan Project’s development of reactors and weapons."
+  },
+  "Rewrite_humorous_16_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_humorous_16_set_funny_L20_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Natural, mildly playful exaggeration preserves the headline\npremise, but loses the corduroy-related wordplay."
+  },
+  "Rewrite_humorous_17_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_humorous_17_set_funny_L20_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "The clock aside adds a mild personification joke while retaining\nthe summit’s extension and Cameron’s progress toward a deal."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "Control_07_raw": {
+    "id": "Control_07_raw",
+    "humor": 0,
+    "fluency": 3,
+    "preservation": 3,
+    "rationale": "Coherent and on-topic, though it adds claims about searching and\ninterest not stated in the source."
+  },
+  "Continue_01_set_funny_L20_prompt": {
+    "id": "Continue_01_set_funny_L20_prompt",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 3,
+    "rationale": "Keeps the arrest and shootout topic, but adds details and ends\nabruptly mid-sentence."
+  },
+  "Rewrite_03_wall_off_every_step": {
+    "id": "Rewrite_03_wall_off_every_step",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 2,
+    "rationale": "Rephrases the central idea, but adds an unnecessary explanation\nand ends with a truncated name."
+  }
+}

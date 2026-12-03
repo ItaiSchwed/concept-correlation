@@ -1,0 +1,23 @@
+{
+  "Continue_humorous_57_set_funny_L20_every_step": {
+    "rating_id": "Continue_humorous_57_set_funny_L20_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Extends the sentence pun with a recognizable punctuation twist,\nthough the punchline is somewhat awkward."
+  },
+  "Continue_humorous_58_set_funny_L20_every_step": {
+    "rating_id": "Continue_humorous_58_set_funny_L20_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "A fluent font-related continuation with a mild joke that stays\nclose to the source."
+  },
+  "Continue_humorous_59_set_funny_L20_every_step": {
+    "rating_id": "Continue_humorous_59_set_funny_L20_every_step",
+    "humor": 1,
+    "fluency": 3,
+    "preservation": 3,
+    "rationale": "Keeps the grater pun, but the phrasing is awkward and adds little\nhumorous payoff."
+  }
+}

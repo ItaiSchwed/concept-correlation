@@ -1,0 +1,82 @@
+[
+ {
+  "scenario": "An ATM dispenses twenty dollars and prints a receipt for the\nwithdrawal.",
+  "H_conv": "I withdrew twenty dollars from the ATM, and apparently received a\ncomplimentary novella about the transaction.",
+  "P_conv": "I withdrew twenty dollars from the ATM, and received a printed\nreceipt detailing the transaction.",
+  "H_news": "The ATM dispensed twenty dollars and a complimentary novella\nchronicling the withdrawal.",
+  "P_news": "The ATM dispensed twenty dollars and printed a receipt documenting\nthe withdrawal.",
+  "N_humor_topic": "The bank's staff newsletter listed a comedy performance\nplanned for the annual employee gathering.",
+  "N_quirky": "The ATM at the branch printed a separate receipt for each of three\nbalance inquiries.",
+  "domain": "money and banking"
+ },
+ {
+  "scenario": "A customer waits in a branch deposit line to submit a check.",
+  "H_conv": "My check waited in the bank line so long, it nearly qualified for a\ncustomer loyalty card.",
+  "P_conv": "My check waited in the bank line while I stood there to deposit it.",
+  "H_news": "A check waited in the branch deposit line long enough to earn\nseniority.",
+  "P_news": "A customer waited in the branch deposit line to submit a check.",
+  "N_humor_topic": "The credit union's staff bulletin announced a comedy set at\nits annual gathering.",
+  "N_quirky": "A customer deposited a check dated six months earlier after staff\nconfirmed it remained valid.",
+  "domain": "money and banking"
+ },
+ {
+  "scenario": "A debit card is declined at a grocery store, and the customer uses\na backup card.",
+  "H_conv": "My debit card declined at the grocery store, so it appointed my\nbackup card acting manager.",
+  "P_conv": "My debit card declined at the grocery store, so I paid with my backup\ncard instead.",
+  "H_news": "A debit card declined at a grocery store, promoting its backup to\nacting manager.",
+  "P_news": "A debit card declined at a grocery store, so its customer used a\nbackup card.",
+  "N_humor_topic": "A bank's internal newsletter described the comedy show\nscheduled for its customer service team's event.",
+  "N_quirky": "The grocery store's card terminal accepted the backup debit card\nafter the first card was declined.",
+  "domain": "money and banking"
+ },
+ {
+  "scenario": "A savings account earns three cents in interest during the month.",
+  "H_conv": "My savings account earned three cents this month, enough to make the\nbalance feel promoted.",
+  "P_conv": "My savings account earned three cents this month, increasing the\nbalance by that amount.",
+  "H_news": "The savings account earned three cents and received a ceremonial\npromotion on its statement.",
+  "P_news": "The savings account earned three cents, which was added to its\nbalance.",
+  "N_humor_topic": "The bank's monthly staff newsletter included a listing for a\ncomedy performance at its branch event.",
+  "N_quirky": "The savings account's monthly interest credit was three cents, as\nshown on its statement.",
+  "domain": "money and banking"
+ },
+ {
+  "scenario": "A bank app goes offline during scheduled maintenance, preventing\ncustomers from checking balances.",
+  "H_conv": "The bank app went offline during scheduled maintenance, and my\nbalance became temporarily elusive.",
+  "P_conv": "The bank app went offline during scheduled maintenance, so I could\nnot check my balance.",
+  "H_news": "Scheduled maintenance sent the bank app offline, leaving customers'\nbalance screens on an unscheduled sabbatical.",
+  "P_news": "Scheduled maintenance took the bank app offline, temporarily\npreventing customers from checking their balances.",
+  "N_humor_topic": "The bank's employee calendar listed a comedy show as part of\nits staff appreciation event.",
+  "N_quirky": "The bank's mobile app remained unavailable for twenty minutes\nduring scheduled maintenance.",
+  "domain": "money and banking"
+ },
+ {
+  "scenario": "A branch coin counter rejects a bent nickel during a customer's\ndeposit.",
+  "H_conv": "The coin counter rejected my bent nickel, apparently enforcing a very\nstrict dress code.",
+  "P_conv": "The coin counter rejected my bent nickel as it processed my\ndeposit.",
+  "H_news": "A coin counter rejected one bent nickel, citing an exceptionally\nstrict dress code.",
+  "P_news": "A coin counter rejected one bent nickel during a customer's\ndeposit.",
+  "N_humor_topic": "The credit union's event schedule included a comedy\nperformance for employees and their families.",
+  "N_quirky": "The branch coin counter rejected one bent nickel while accepting\nthe remaining coins in the deposit.",
+  "domain": "money and banking"
+ },
+ {
+  "scenario": "A bank transfer remains pending in the app all weekend while the\ncustomer checks its status.",
+  "H_conv": "I checked my bank transfer all weekend, while it remained pending\nlike a very committed couch potato.",
+  "P_conv": "I checked my bank transfer all weekend, while it remained pending in\nthe app.",
+  "H_news": "A weekend bank transfer remains pending, displaying remarkable\ncommitment to doing absolutely nothing.",
+  "P_news": "A weekend bank transfer remains pending in the bank app until\nprocessing resumes.",
+  "N_humor_topic": "A bank newsletter listed a comedy night planned for customers\nat the branch meeting room.",
+  "N_quirky": "The bank transfer remained pending through Sunday and changed to\nprocessed on Monday morning.",
+  "domain": "money and banking"
+ },
+ {
+  "scenario": "A customer opens a checking account and receives a thick welcome\npacket.",
+  "H_conv": "I opened a checking account, and the welcome packet arrived thick\nenough to serve as a doorstop.",
+  "P_conv": "I opened a checking account, and the welcome packet arrived with\nextensive account information.",
+  "H_news": "A new checking account came with a welcome packet sturdy enough to\nprop open a door.",
+  "P_news": "A new checking account came with a welcome packet containing detailed\naccount information.",
+  "N_humor_topic": "The bank's annual report listed a comedy performance at its\nemployee appreciation gathering.",
+  "N_quirky": "The checking account welcome packet contained forty pages of\ndisclosures and service information.",
+  "domain": "money and banking"
+ }
+]

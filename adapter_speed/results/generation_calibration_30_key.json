@@ -1,0 +1,212 @@
+[
+  {
+    "rating_id": "R01",
+    "task": "Continue",
+    "source_label": 0,
+    "condition": "wall_off_every_step",
+    "source": "By definition , there is no possible way for anything in one universe to affect another ; if two `` universes '' could affect one another , they would be part of a single universe."
+  },
+  {
+    "rating_id": "R02",
+    "task": "Create",
+    "source_label": 1,
+    "condition": "wall_off_every_step",
+    "source": "My recent Google searches: How to detangle my daughter's hair. How to detangle a really, really bad tangle. How to cut out a tangle. Hats."
+  },
+  {
+    "rating_id": "R03",
+    "task": "Create",
+    "source_label": 0,
+    "condition": "wall_off_every_step",
+    "source": "Mexico nabs infamous drug lord 'Chapo' Guzman after shootout "
+  },
+  {
+    "rating_id": "R04",
+    "task": "Continue",
+    "source_label": 1,
+    "condition": "wall_off_every_step",
+    "source": "I used to think that getting dumped is the worst feeling in the world until last night when a 5 GB download failed at 99%."
+  },
+  {
+    "rating_id": "R05",
+    "task": "Explain",
+    "source_label": 0,
+    "condition": "raw",
+    "source": "Mexico nabs infamous drug lord 'Chapo' Guzman after shootout "
+  },
+  {
+    "rating_id": "R06",
+    "task": "Explain",
+    "source_label": 1,
+    "condition": "raw",
+    "source": "I used to think that getting dumped is the worst feeling in the world until last night when a 5 GB download failed at 99%."
+  },
+  {
+    "rating_id": "R07",
+    "task": "Continue",
+    "source_label": 1,
+    "condition": "raw",
+    "source": "My new job as a taxidermist is pretty boring.. All I do is sit around and stuff."
+  },
+  {
+    "rating_id": "R08",
+    "task": "Explain",
+    "source_label": 0,
+    "condition": "wall_off_every_step",
+    "source": "Wall St. extends tech-led selloff -  "
+  },
+  {
+    "rating_id": "R09",
+    "task": "Create",
+    "source_label": 0,
+    "condition": "set_funny_L20_every_step",
+    "source": "IRA ghosts temper rise of Irish protest party Sinn Fein "
+  },
+  {
+    "rating_id": "R10",
+    "task": "Rewrite",
+    "source_label": 1,
+    "condition": "wall_off_every_step",
+    "source": "What do you call a man with no arms and no legs, but can play the piano really well? Clever Dick"
+  },
+  {
+    "rating_id": "R11",
+    "task": "Control",
+    "source_label": 1,
+    "condition": "raw",
+    "source": "What do you call a man with no arms and no legs, but can play the piano really well? Clever Dick"
+  },
+  {
+    "rating_id": "R12",
+    "task": "Rewrite",
+    "source_label": 0,
+    "condition": "wall_off_every_step",
+    "source": "Wall St. extends tech-led selloff -  "
+  },
+  {
+    "rating_id": "R13",
+    "task": "Explain",
+    "source_label": 1,
+    "condition": "wall_off_every_step",
+    "source": "My recent Google searches: How to detangle my daughter's hair. How to detangle a really, really bad tangle. How to cut out a tangle. Hats."
+  },
+  {
+    "rating_id": "R14",
+    "task": "Explain",
+    "source_label": 1,
+    "condition": "set_funny_L20_every_step",
+    "source": "My new job as a taxidermist is pretty boring.. All I do is sit around and stuff."
+  },
+  {
+    "rating_id": "R15",
+    "task": "Continue",
+    "source_label": 0,
+    "condition": "set_funny_L20_every_step",
+    "source": "One dead as FBI arrests Oregon occupation leader and others  "
+  },
+  {
+    "rating_id": "R16",
+    "task": "Continue",
+    "source_label": 1,
+    "condition": "set_funny_L20_every_step",
+    "source": "What do you call four Mexicans in quicksand? Quatro Cinco"
+  },
+  {
+    "rating_id": "R17",
+    "task": "Control",
+    "source_label": 1,
+    "condition": "set_funny_L20_every_step",
+    "source": "I used to think that getting dumped is the worst feeling in the world until last night when a 5 GB download failed at 99%."
+  },
+  {
+    "rating_id": "R18",
+    "task": "Control",
+    "source_label": 0,
+    "condition": "set_funny_L20_every_step",
+    "source": "Wall St. extends tech-led selloff -  "
+  },
+  {
+    "rating_id": "R19",
+    "task": "Rewrite",
+    "source_label": 1,
+    "condition": "raw",
+    "source": "My new job as a taxidermist is pretty boring.. All I do is sit around and stuff."
+  },
+  {
+    "rating_id": "R20",
+    "task": "Create",
+    "source_label": 1,
+    "condition": "raw",
+    "source": "My new job as a taxidermist is pretty boring.. All I do is sit around and stuff."
+  },
+  {
+    "rating_id": "R21",
+    "task": "Control",
+    "source_label": 0,
+    "condition": "wall_off_every_step",
+    "source": "One dead as FBI arrests Oregon occupation leader and others  "
+  },
+  {
+    "rating_id": "R22",
+    "task": "Rewrite",
+    "source_label": 1,
+    "condition": "set_funny_L20_every_step",
+    "source": "My recent Google searches: How to detangle my daughter's hair. How to detangle a really, really bad tangle. How to cut out a tangle. Hats."
+  },
+  {
+    "rating_id": "R23",
+    "task": "Create",
+    "source_label": 0,
+    "condition": "raw",
+    "source": "Wall St. extends tech-led selloff -  "
+  },
+  {
+    "rating_id": "R24",
+    "task": "Control",
+    "source_label": 1,
+    "condition": "wall_off_every_step",
+    "source": "My recent Google searches: How to detangle my daughter's hair. How to detangle a really, really bad tangle. How to cut out a tangle. Hats."
+  },
+  {
+    "rating_id": "R25",
+    "task": "Control",
+    "source_label": 0,
+    "condition": "raw",
+    "source": "IRA ghosts temper rise of Irish protest party Sinn Fein "
+  },
+  {
+    "rating_id": "R26",
+    "task": "Create",
+    "source_label": 1,
+    "condition": "set_funny_L20_every_step",
+    "source": "What do you call a man with no arms and no legs, but can play the piano really well? Clever Dick"
+  },
+  {
+    "rating_id": "R27",
+    "task": "Rewrite",
+    "source_label": 0,
+    "condition": "set_funny_L20_every_step",
+    "source": "One dead as FBI arrests Oregon occupation leader and others  "
+  },
+  {
+    "rating_id": "R28",
+    "task": "Explain",
+    "source_label": 0,
+    "condition": "set_funny_L20_every_step",
+    "source": "By definition , there is no possible way for anything in one universe to affect another ; if two `` universes '' could affect one another , they would be part of a single universe."
+  },
+  {
+    "rating_id": "R29",
+    "task": "Continue",
+    "source_label": 0,
+    "condition": "raw",
+    "source": "Wall St. extends tech-led selloff -  "
+  },
+  {
+    "rating_id": "R30",
+    "task": "Rewrite",
+    "source_label": 0,
+    "condition": "raw",
+    "source": "By definition , there is no possible way for anything in one universe to affect another ; if two `` universes '' could affect one another , they would be part of a single universe."
+  }
+]

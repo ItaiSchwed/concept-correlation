@@ -1,0 +1,23 @@
+{
+  "Rewrite_neutral_06_raw": {
+    "rating_id": "Rewrite_neutral_06_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clear rewrite preserving the wrestler, headlock, signature move,\nand name-writing detail."
+  },
+  "Rewrite_neutral_07_raw": {
+    "rating_id": "Rewrite_neutral_07_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Preserves the chef’s death and pizza legacy but removes the\ncentral wordplay and adds culinary-skills framing."
+  },
+  "Rewrite_neutral_08_raw": {
+    "rating_id": "Rewrite_neutral_08_raw",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Natural rewrite retaining the mime assault and suggestive\nunspeakable-acts punchline."
+  }
+}

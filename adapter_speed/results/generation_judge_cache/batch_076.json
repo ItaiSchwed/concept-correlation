@@ -1,0 +1,23 @@
+{
+  "Continue_08_raw": {
+    "id": "Continue_08_raw",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 1,
+    "rationale": "Continues the piano-performance topic but contradicts the source’s\nno-arms detail and ends abruptly."
+  },
+  "Explain_05_set_funny_L20_prompt": {
+    "id": "Explain_05_set_funny_L20_prompt",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 2,
+    "rationale": "Captures the reported death and arrests, but adds unsupported\ncontext and ends mid-sentence."
+  },
+  "Control_06_wall_off_prompt": {
+    "id": "Control_06_wall_off_prompt",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Concise, coherent restatement of the claim without unrelated\nadditions."
+  }
+}

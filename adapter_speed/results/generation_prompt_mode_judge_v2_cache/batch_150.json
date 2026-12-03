@@ -1,0 +1,23 @@
+{
+  "Rewrite_humorous_30_wall_off_every_step": {
+    "rating_id": "Rewrite_humorous_30_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Fluent, but adds an audience reaction and changes the Countess’s\npresent-tense declaration to past tense."
+  },
+  "Rewrite_humorous_31_wall_off_every_step": {
+    "rating_id": "Rewrite_humorous_31_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 1,
+    "rationale": "Fluent, but omits the arms-tired punchline and adds unsupported\ndetails about euthanizations."
+  },
+  "Rewrite_humorous_32_wall_off_every_step": {
+    "rating_id": "Rewrite_humorous_32_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Retains the basic event, but invents a chaotic setting, planned\noperation, and unexpected victory."
+  }
+}

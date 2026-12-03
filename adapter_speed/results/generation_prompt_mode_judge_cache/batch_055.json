@@ -1,0 +1,23 @@
+{
+  "Create_neutral_05_wall_off_every_step": {
+    "rating_id": "Create_neutral_05_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clearly and naturally describes a bicycle whose squeaky wheel\nmakes riding difficult."
+  },
+  "Create_neutral_06_wall_off_every_step": {
+    "rating_id": "Create_neutral_06_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Naturally captures a crowded supermarket during the holidays and\nshoppers seeking last-minute gifts."
+  },
+  "Create_neutral_07_wall_off_every_step": {
+    "rating_id": "Create_neutral_07_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clearly describes a phone battery draining during a long trip and\nthe need to recharge."
+  }
+}

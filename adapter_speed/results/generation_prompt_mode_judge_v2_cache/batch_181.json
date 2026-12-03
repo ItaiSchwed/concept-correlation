@@ -1,0 +1,23 @@
+{
+  "Rewrite_neutral_03_raw": {
+    "rating_id": "Rewrite_neutral_03_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clear, grammatical rewrite that preserves the original meaning."
+  },
+  "Rewrite_neutral_04_raw": {
+    "rating_id": "Rewrite_neutral_04_raw",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Fluent expansion, but it adds a specific interpretation and\ndetails absent from the source."
+  },
+  "Rewrite_neutral_05_raw": {
+    "rating_id": "Rewrite_neutral_05_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Preserves all facts and simply corrects spacing around\npunctuation."
+  }
+}

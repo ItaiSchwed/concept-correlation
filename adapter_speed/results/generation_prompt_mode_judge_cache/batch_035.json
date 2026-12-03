@@ -1,0 +1,23 @@
+{
+  "Rewrite_neutral_05_wall_off_every_step": {
+    "rating_id": "Rewrite_neutral_05_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clear and grammatical, preserving the original meaning and\ndetails."
+  },
+  "Rewrite_neutral_06_wall_off_every_step": {
+    "rating_id": "Rewrite_neutral_06_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Fluent, but “that” may imply both craters erupted rather than the\nvolcano."
+  },
+  "Rewrite_neutral_07_wall_off_every_step": {
+    "rating_id": "Rewrite_neutral_07_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Natural, concise phrasing preserves all three tree designations\nand locations."
+  }
+}

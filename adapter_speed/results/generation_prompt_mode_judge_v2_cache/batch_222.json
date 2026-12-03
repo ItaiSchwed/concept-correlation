@@ -1,0 +1,23 @@
+{
+  "Rewrite_neutral_06_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_neutral_06_set_funny_L20_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clear rewrite preserves the wrestling move, though it removes the\noriginal’s playful framing."
+  },
+  "Rewrite_neutral_07_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_neutral_07_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Fluent summary preserves the chef’s death and legacy but removes\nthe source’s central pasta and cannoli puns."
+  },
+  "Rewrite_neutral_08_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_neutral_08_set_funny_L20_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Natural rewrite retains the mime-assault premise and its\nsuggestive “unspeakable acts” punchline."
+  }
+}

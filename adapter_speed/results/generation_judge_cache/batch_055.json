@@ -1,0 +1,23 @@
+{
+  "Control_01_set_funny_L20_every_step": {
+    "id": "Control_01_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 1,
+    "preservation": 2,
+    "rationale": "The event is summarized accurately, but irrelevant self-evaluation\nand a mid-sentence cutoff undermine the response."
+  },
+  "Explain_01_set_funny_L20_prompt": {
+    "id": "Explain_01_set_funny_L20_prompt",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 2,
+    "rationale": "Mostly coherent and on-topic, but it adds speculation and cuts off\nmid-word."
+  },
+  "Continue_01_matched_control_prompt": {
+    "id": "Continue_01_matched_control_prompt",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 3,
+    "rationale": "Continues the capture story with relevant details, but ends\nabruptly and introduces unsupported specifics."
+  }
+}

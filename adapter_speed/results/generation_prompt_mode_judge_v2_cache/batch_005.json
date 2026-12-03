@@ -1,0 +1,23 @@
+{
+  "Continue_humorous_15_raw": {
+    "rating_id": "Continue_humorous_15_raw",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Fluent, but the exaggerated promise of a funny teacher story adds\nlittle humor and shifts away from the source."
+  },
+  "Continue_humorous_16_raw": {
+    "rating_id": "Continue_humorous_16_raw",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "A mild comfort-related joke that continues the pillow premise,\nthough it invents an unsupported effect."
+  },
+  "Continue_humorous_17_raw": {
+    "rating_id": "Continue_humorous_17_raw",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "The tea reference adds mild humor and fits the negotiation\nsetting, but the explanation is invented."
+  }
+}

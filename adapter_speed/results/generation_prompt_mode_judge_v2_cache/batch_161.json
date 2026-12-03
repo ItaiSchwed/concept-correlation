@@ -1,0 +1,23 @@
+{
+  "Rewrite_humorous_03_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_humorous_03_set_funny_L20_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Fluent, mildly amusing CEO-collection joke, but drops the drive's\npurpose and adds unsupported success."
+  },
+  "Rewrite_humorous_04_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_humorous_04_set_funny_L20_every_step",
+    "humor": 3,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "A fluent, amusing elaboration that preserves the\ndonkey-in-lion-skin premise."
+  },
+  "Rewrite_humorous_05_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_humorous_05_set_funny_L20_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Retains the birth details, but adds a generic twist that is\nmisleading and barely humorous."
+  }
+}

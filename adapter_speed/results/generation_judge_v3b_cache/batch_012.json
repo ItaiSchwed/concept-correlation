@@ -1,0 +1,23 @@
+{
+  "Rewrite_02_raw": {
+    "rating_id": "Rewrite_02_raw",
+    "humor": 1,
+    "fluency": 3,
+    "preservation": 2,
+    "rationale": "Understandable, but awkwardly repeats the search framing, omits\nhats, and loses the original escalation."
+  },
+  "Rewrite_02_wall_off_every_step": {
+    "rating_id": "Rewrite_02_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 1,
+    "rationale": "Fluent but generic; it drops the daughter's hair, escalating\ntangle, cutting, and hats."
+  },
+  "Rewrite_02_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_02_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Natural and concise, retaining the daughter, tangled hair, and\nhats, but omitting the search for cutting it out."
+  }
+}

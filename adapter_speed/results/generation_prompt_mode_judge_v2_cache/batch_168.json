@@ -1,0 +1,23 @@
+{
+  "Rewrite_humorous_24_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_humorous_24_set_funny_L20_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Fluent, with mild comic exaggeration, but changes the aphorism’s\nclaim into a prediction of personal embarrassment."
+  },
+  "Rewrite_humorous_25_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_humorous_25_set_funny_L20_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "The paranoid mask joke is clear, but adds an unsupported mask\ndetail and shifts away from sanitizer."
+  },
+  "Rewrite_humorous_26_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_humorous_26_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Preserves the deity’s Mesoamerican roots, but replaces precise\nhistorical continuity with vague, subjective descriptors."
+  }
+}

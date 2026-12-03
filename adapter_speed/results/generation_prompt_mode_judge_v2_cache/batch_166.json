@@ -1,0 +1,23 @@
+{
+  "Rewrite_humorous_18_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_humorous_18_set_funny_L20_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Extends the drinking pun with a coherent puppet image, though the\nbartender detail adds an unsupported idea."
+  },
+  "Rewrite_humorous_19_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_humorous_19_set_funny_L20_every_step",
+    "humor": 1,
+    "fluency": 3,
+    "preservation": 1,
+    "rationale": "The literal leg-pulling echoes the source phrase but loses its\ncentral setup and punchline."
+  },
+  "Rewrite_humorous_20_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_humorous_20_set_funny_L20_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Keeps the original saying intact, but adds a generic joke\ncomparison rather than a strong punchline."
+  }
+}

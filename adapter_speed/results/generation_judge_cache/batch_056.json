@@ -1,0 +1,23 @@
+{
+  "Rewrite_07_raw": {
+    "id": "Rewrite_07_raw",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 3,
+    "rationale": "Mostly preserves the searches, but adds speculation and ends\nabruptly mid-sentence."
+  },
+  "Control_07_wall_off_every_step": {
+    "id": "Control_07_wall_off_every_step",
+    "humor": 0,
+    "fluency": 3,
+    "preservation": 3,
+    "rationale": "Summarizes the searches, but oddly claims a distinct search was\nomitted as a repeat."
+  },
+  "Create_03_wall_off_prompt": {
+    "id": "Create_03_wall_off_prompt",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 2,
+    "rationale": "Relevant to Sinn Fein, but includes an incorrect founding date and\nends mid-sentence."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "Rewrite_neutral_03_raw": {
+    "rating_id": "Rewrite_neutral_03_raw",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Keeps the cheese-maturity pun and its meaning; the added\nconjunction reads naturally."
+  },
+  "Rewrite_neutral_04_raw": {
+    "rating_id": "Rewrite_neutral_04_raw",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Preserves the glue-book wordplay and meaning in fluent phrasing,\nthough the humor is understated."
+  },
+  "Rewrite_neutral_05_raw": {
+    "rating_id": "Rewrite_neutral_05_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Accurately and naturally restates the species and geographic\ndetails without adding claims."
+  }
+}

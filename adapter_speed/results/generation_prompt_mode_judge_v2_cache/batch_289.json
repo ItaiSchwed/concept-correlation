@@ -1,0 +1,23 @@
+{
+  "Create_neutral_27_wall_off_every_step": {
+    "rating_id": "Create_neutral_27_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clear and relevant response describing the noisy clock being\nturned off during a game."
+  },
+  "Create_neutral_28_wall_off_every_step": {
+    "rating_id": "Create_neutral_28_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Natural, relevant response that directly addresses the broken\nvending machine."
+  },
+  "Create_neutral_29_wall_off_every_step": {
+    "rating_id": "Create_neutral_29_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Coherent and relevant, though rerouting people to the parking lot\nis an added solution."
+  }
+}

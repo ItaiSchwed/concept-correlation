@@ -1,0 +1,23 @@
+{
+  "Rewrite_06_matched_control_every_step": {
+    "id": "Rewrite_06_matched_control_every_step",
+    "humor": 0,
+    "fluency": 1,
+    "preservation": 2,
+    "rationale": "Restates the definition but ends mid-sentence before completing\nthe key explanation."
+  },
+  "Continue_00_wall_off_prompt": {
+    "id": "Continue_00_wall_off_prompt",
+    "humor": 1,
+    "fluency": 2,
+    "preservation": 3,
+    "rationale": "Continues the failed-download topic, but repeats the frustration\nand ends abruptly."
+  },
+  "Create_00_matched_control_prompt": {
+    "id": "Create_00_matched_control_prompt",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 3,
+    "rationale": "Develops the breakup topic, but is generic and ends mid-sentence."
+  }
+}

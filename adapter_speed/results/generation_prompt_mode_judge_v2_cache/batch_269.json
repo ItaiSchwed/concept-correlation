@@ -1,0 +1,23 @@
+{
+  "Create_humorous_27_set_funny_L20_every_step": {
+    "rating_id": "Create_humorous_27_set_funny_L20_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "The clock joining practice is mildly amusing and relevant, though\nits noisy ticking is not developed."
+  },
+  "Create_humorous_28_set_funny_L20_every_step": {
+    "rating_id": "Create_humorous_28_set_funny_L20_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "The stale dreams wordplay adds a relevant, mildly amusing twist to\nthe broken vending machine."
+  },
+  "Create_humorous_29_set_funny_L20_every_step": {
+    "rating_id": "Create_humorous_29_set_funny_L20_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "The mayor being the sole attendee offers a small ironic twist\nwhile staying on topic."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "Continue_humorous_48_wall_off_every_step": {
+    "rating_id": "Continue_humorous_48_wall_off_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Coherent headline-style paraphrase with a mild miracle quip,\nthough it adds a broad claim about everyone else."
+  },
+  "Continue_humorous_49_wall_off_every_step": {
+    "rating_id": "Continue_humorous_49_wall_off_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 1,
+    "rationale": "Fluent, mildly whimsical continuation, but invents her name’s\norigin and a future career unrelated to the source."
+  },
+  "Continue_humorous_50_wall_off_every_step": {
+    "rating_id": "Continue_humorous_50_wall_off_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "The absurd career-path twist is amusing, but changes breaking into\na person’s home to breaking into shelters."
+  }
+}

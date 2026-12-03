@@ -1,0 +1,23 @@
+{
+  "Create_neutral_15_set_funny_L20_every_step": {
+    "rating_id": "Create_neutral_15_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clear, natural response addressing the bookstore’s slow elevator."
+  },
+  "Create_neutral_16_set_funny_L20_every_step": {
+    "rating_id": "Create_neutral_16_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Coherent, relevant response about retrieving a forgotten lunch."
+  },
+  "Create_neutral_17_set_funny_L20_every_step": {
+    "rating_id": "Create_neutral_17_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clear, relevant response about addressing a noisy clock."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "Continue_neutral_39_wall_off_every_step": {
+    "rating_id": "Continue_neutral_39_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 1,
+    "rationale": "Fluent, but replaces the source’s bawdy Santa wordplay with\ngeneric festive imagery."
+  },
+  "Continue_neutral_40_wall_off_every_step": {
+    "rating_id": "Continue_neutral_40_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Coherent and relevant, but adds an unsupported prediction about\nstrike disruptions."
+  },
+  "Continue_neutral_41_wall_off_every_step": {
+    "rating_id": "Continue_neutral_41_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Keeps the concern for Kevin Bacon but drops the source’s cash,\nhope, and jobs wordplay."
+  }
+}

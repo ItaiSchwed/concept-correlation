@@ -1,0 +1,23 @@
+{
+  "Rewrite_neutral_06_raw": {
+    "rating_id": "Rewrite_neutral_06_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clear, natural rewrite preserving the volcano’s type, two craters,\nand approximate eruption date."
+  },
+  "Rewrite_neutral_07_raw": {
+    "rating_id": "Rewrite_neutral_07_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Naturally combines the sentences and accurately preserves all tree\nand location associations."
+  },
+  "Rewrite_neutral_08_raw": {
+    "rating_id": "Rewrite_neutral_08_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Fluent and faithful; consolidates the estimates caveat while\nretaining the key residence-time information."
+  }
+}

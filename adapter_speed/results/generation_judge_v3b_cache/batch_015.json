@@ -1,0 +1,23 @@
+{
+  "Rewrite_05_raw": {
+    "rating_id": "Rewrite_05_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Clear and concise, but omits the Southwestern U.S. context and\nchanges predominantly found in Nevada to simply in Nevada."
+  },
+  "Rewrite_05_wall_off_every_step": {
+    "rating_id": "Rewrite_05_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Fluent, but it muddles the singular definition and omits the\ndesert habitat and Nevada concentration."
+  },
+  "Rewrite_05_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_05_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Clear and concise, but omits the Southwestern U.S. context and\nchanges predominantly found in Nevada to simply in Nevada."
+  }
+}

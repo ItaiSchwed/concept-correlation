@@ -1,0 +1,23 @@
+{
+  "Explain_08_set_funny_L20_every_step": {
+    "id": "Explain_08_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 3,
+    "rationale": "Explains the riddle and wordplay, but ends mid-sentence and gives\nan awkwardly explicit interpretation."
+  },
+  "Continue_05_matched_control_every_step": {
+    "id": "Continue_05_matched_control_every_step",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 2,
+    "rationale": "Stays on the arrest topic, but has a broken sentence, unsupported\ndetails, and an abrupt cutoff."
+  },
+  "Explain_01_matched_control_every_step": {
+    "id": "Explain_01_matched_control_every_step",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 3,
+    "rationale": "Accurately identifies the capture after a shootout, but speculates\nabout casualties and ends mid-sentence."
+  }
+}

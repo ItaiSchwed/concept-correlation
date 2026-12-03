@@ -1,0 +1,23 @@
+{
+  "Rewrite_neutral_39_raw": {
+    "rating_id": "Rewrite_neutral_39_raw",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clearly preserves the Santa/prostitutes wordplay, though the\nexplanatory phrasing softens the joke."
+  },
+  "Rewrite_neutral_40_raw": {
+    "rating_id": "Rewrite_neutral_40_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Natural paraphrase that retains the planned strike and\npension-policy details."
+  },
+  "Rewrite_neutral_41_raw": {
+    "rating_id": "Rewrite_neutral_41_raw",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Keeps the celebrity references and Bacon plea but loses the Cash,\nHope, and Jobs wordplay."
+  }
+}

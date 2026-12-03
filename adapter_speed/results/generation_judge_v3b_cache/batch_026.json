@@ -1,0 +1,23 @@
+{
+  "Explain_06_raw": {
+    "rating_id": "Explain_06_raw",
+    "humor": 0,
+    "fluency": 1,
+    "preservation": 2,
+    "rationale": "Preserves the volcano, craters, and eruption date, but repeats\ndetails and ends mid-sentence."
+  },
+  "Explain_06_wall_off_every_step": {
+    "rating_id": "Explain_06_wall_off_every_step",
+    "humor": 0,
+    "fluency": 1,
+    "preservation": 2,
+    "rationale": "Preserves key source details, but is repetitive and ends with an\nincomplete phrase."
+  },
+  "Explain_06_set_funny_L20_every_step": {
+    "rating_id": "Explain_06_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 1,
+    "preservation": 1,
+    "rationale": "Repetitive and truncated; invents a name and location while\nweakening the eruption date."
+  }
+}

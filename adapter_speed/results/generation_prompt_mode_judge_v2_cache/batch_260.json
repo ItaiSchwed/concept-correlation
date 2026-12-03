@@ -1,0 +1,23 @@
+{
+  "Create_humorous_00_set_funny_L20_every_step": {
+    "rating_id": "Create_humorous_00_set_funny_L20_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "The lost telegram adds a mildly absurd twist while keeping the\ndelayed-delivery scenario clear."
+  },
+  "Create_humorous_01_set_funny_L20_every_step": {
+    "rating_id": "Create_humorous_01_set_funny_L20_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "The metaphor is coherent and lightly witty, though the connection\nbetween the umbrella and strategy feels loose."
+  },
+  "Create_humorous_02_set_funny_L20_every_step": {
+    "rating_id": "Create_humorous_02_set_funny_L20_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "The garden’s literal solution to its missing key is a concise,\namusing bit of absurdity."
+  }
+}

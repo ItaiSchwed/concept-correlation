@@ -1,0 +1,23 @@
+{
+  "Rewrite_humorous_57_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_humorous_57_set_funny_L20_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Keeps the marriage/sentence wordplay, but the added punctuation\nexplanation weakens the original punchline."
+  },
+  "Rewrite_humorous_58_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_humorous_58_set_funny_L20_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Retains the type pun, though added descriptive details make the\njoke more elaborate than the source."
+  },
+  "Rewrite_humorous_59_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_humorous_59_set_funny_L20_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Naturally preserves the cheese-related grater pun and the original\ninjury."
+  }
+}

@@ -1,0 +1,12 @@
+[
+ {
+  "scenario": "A boutique tailor shortens a satin gown's dragging hem so it no\nlonger sweeps the fitting-room floor.",
+  "H_conv": "The boutique tailor shortened the satin gown's dragging hem, rescuing\nit from a career spent sweeping the fitting-room floor.",
+  "P_conv": "The boutique tailor shortened the satin gown's dragging hem, so it no\nlonger swept across the fitting-room floor.",
+  "H_news": "Boutique tailor shortens satin gown's dragging hem, retiring it from\nfull-time duty on the fitting-room floor.",
+  "P_news": "Boutique tailor shortens satin gown's dragging hem, preventing it\nfrom sweeping the fitting-room floor.",
+  "N_humor_topic": "The boutique's staff planned a comedy-writing session about\nthe satin gown's dragging hem before its fitting-room display.",
+  "N_quirky": "During the fitting, a static-charged ribbon clung to the satin\ngown's newly shortened hem until the tailor brushed it away.",
+  "domain": "fashion"
+ }
+]

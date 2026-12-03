@@ -1,0 +1,23 @@
+{
+  "Rewrite_humorous_57_raw": {
+    "rating_id": "Rewrite_humorous_57_raw",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Keeps the wordplay but shifts the punchline toward waiting for\nanother sentence, weakening the original marriage-as-punishment joke."
+  },
+  "Rewrite_humorous_58_raw": {
+    "rating_id": "Rewrite_humorous_58_raw",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Fluently embellishes the scene while preserving the Comic Sans\n“type” pun."
+  },
+  "Rewrite_humorous_59_raw": {
+    "rating_id": "Rewrite_humorous_59_raw",
+    "humor": 3,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Naturally preserves the cheese-and-grater pun with only minor\nwording changes."
+  }
+}

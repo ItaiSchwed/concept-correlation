@@ -1,0 +1,23 @@
+{
+  "Create_humorous_12_wall_off_every_step": {
+    "rating_id": "Create_humorous_12_wall_off_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "The scenic-route joke is mildly playful, but the detour does not\nmeaningfully connect to the missing key."
+  },
+  "Create_humorous_13_wall_off_every_step": {
+    "rating_id": "Create_humorous_13_wall_off_every_step",
+    "humor": 2,
+    "fluency": 3,
+    "preservation": 4,
+    "rationale": "The sign-based joke fits the laundromat scenario, though the\nconfused-patrons premise feels somewhat contrived."
+  },
+  "Create_humorous_14_wall_off_every_step": {
+    "rating_id": "Create_humorous_14_wall_off_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "A clear, mildly amusing exaggeration that stays relevant to the\nsqueaky pharmacy door."
+  }
+}

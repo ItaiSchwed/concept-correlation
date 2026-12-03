@@ -1,0 +1,23 @@
+{
+  "Rewrite_humorous_18_wall_off_every_step": {
+    "rating_id": "Rewrite_humorous_18_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Clear and grammatical, but explains away the shots pun instead of\npreserving its double meaning."
+  },
+  "Rewrite_humorous_19_wall_off_every_step": {
+    "rating_id": "Rewrite_humorous_19_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Fluent, but replaces the leg-pulling punchline with a generic\nprank and weakens the original joke."
+  },
+  "Rewrite_humorous_20_wall_off_every_step": {
+    "rating_id": "Rewrite_humorous_20_wall_off_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Retains the proverb, but adds an unrelated joke comparison with\nlittle comic effect."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "Continue_humorous_42_raw": {
+    "rating_id": "Continue_humorous_42_raw",
+    "humor": 1,
+    "fluency": 3,
+    "preservation": 2,
+    "rationale": "The potato wordplay is weak and unclear, though it loosely\nconnects scientists and vegetables."
+  },
+  "Continue_humorous_43_raw": {
+    "rating_id": "Continue_humorous_43_raw",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "The social-distancing tag adds a mild joke while retaining the\nlarge-family premise."
+  },
+  "Continue_humorous_44_raw": {
+    "rating_id": "Continue_humorous_44_raw",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 1,
+    "rationale": "A coherent absurd twist, but it invents a secret-agent motive\nunrelated to the source."
+  }
+}

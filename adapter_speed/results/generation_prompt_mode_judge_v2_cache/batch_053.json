@@ -1,0 +1,23 @@
+{
+  "Continue_humorous_39_set_funny_L20_every_step": {
+    "rating_id": "Continue_humorous_39_set_funny_L20_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Fluent continuation, but the reindeer joke is only loosely\nconnected to the original joke."
+  },
+  "Continue_humorous_40_set_funny_L20_every_step": {
+    "rating_id": "Continue_humorous_40_set_funny_L20_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "The pizza dance-off adds a weak, unrelated joke after accurately\nrestating the source."
+  },
+  "Continue_humorous_41_set_funny_L20_every_step": {
+    "rating_id": "Continue_humorous_41_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Fluent, but it misses the source’s wordplay and turns the plea\ninto an unrelated movie remark."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "Create_neutral_03_set_funny_L20_every_step": {
+    "rating_id": "Create_neutral_03_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clear, natural response about hotel staff addressing a confusing\nsign."
+  },
+  "Create_neutral_04_set_funny_L20_every_step": {
+    "rating_id": "Create_neutral_04_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Coherent, relevant solution to the squeaky kitchen door."
+  },
+  "Create_neutral_05_set_funny_L20_every_step": {
+    "rating_id": "Create_neutral_05_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Natural response connecting the slow elevator to bicycle shop\noperations."
+  }
+}

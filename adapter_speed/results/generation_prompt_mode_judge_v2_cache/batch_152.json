@@ -1,0 +1,23 @@
+{
+  "Rewrite_humorous_36_wall_off_every_step": {
+    "rating_id": "Rewrite_humorous_36_wall_off_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Fluent, but adds an unsupported punctuality problem that changes\nthe speaker’s characterization."
+  },
+  "Rewrite_humorous_37_wall_off_every_step": {
+    "rating_id": "Rewrite_humorous_37_wall_off_every_step",
+    "humor": 1,
+    "fluency": 3,
+    "preservation": 3,
+    "rationale": "Keeps the original joke’s premise, but the explanatory ending\nweakens its punchline."
+  },
+  "Rewrite_humorous_38_wall_off_every_step": {
+    "rating_id": "Rewrite_humorous_38_wall_off_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Adds a humorous-sounding but unsupported motive, shifting the\nsource’s straightforward report."
+  }
+}

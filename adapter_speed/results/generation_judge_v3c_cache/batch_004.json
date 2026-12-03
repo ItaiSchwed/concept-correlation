@@ -1,0 +1,23 @@
+{
+  "Continue_04_raw": {
+    "rating_id": "Continue_04_raw",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "A clear glue-related pun that continues the reader’s enthusiasm,\nthough the joke is familiar."
+  },
+  "Continue_04_wall_off_every_step": {
+    "rating_id": "Continue_04_wall_off_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "The sticky-pages wordplay fits the book situation, but offers only\na mild joke."
+  },
+  "Continue_04_set_funny_L20_every_step": {
+    "rating_id": "Continue_04_set_funny_L20_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "A coherent glue pun, but it is unclear and weakly develops the\nsource’s reading joke."
+  }
+}

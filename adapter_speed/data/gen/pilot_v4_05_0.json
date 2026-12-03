@@ -1,0 +1,12 @@
+[
+ {
+  "scenario": "A grocery app labels oat milk as unavailable while the store shelf\nis empty.",
+  "H_conv": "My grocery app labeled the oat milk \u201ctemporarily imaginary,\u201d while\nthe shelf was simply empty.",
+  "P_conv": "My grocery app labeled the oat milk \u201cout of stock,\u201d while the shelf\nwas simply empty.",
+  "H_news": "Grocery app calls oat milk \u201ctemporarily imaginary\u201d as empty shelf\nconfirms the inventory report.",
+  "P_news": "Grocery app lists oat milk \u201cout of stock\u201d as empty shelf confirms the\ninventory report.",
+  "N_humor_topic": "Store staff discussed adapting the app's oat-milk stock label\ninto a comedy sketch about the empty shelf.",
+  "N_quirky": "A shopper scanned the empty oat-milk shelf twice, and the app\ndisplayed the same stock count both times.",
+  "domain": "smartphones and apps"
+ }
+]

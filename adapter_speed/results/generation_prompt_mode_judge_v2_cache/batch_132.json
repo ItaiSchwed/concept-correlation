@@ -1,0 +1,23 @@
+{
+  "Rewrite_humorous_36_raw": {
+    "rating_id": "Rewrite_humorous_36_raw",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Fluent, but adds an unsupported blame interpretation that is only\nmildly amusing."
+  },
+  "Rewrite_humorous_37_raw": {
+    "rating_id": "Rewrite_humorous_37_raw",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Retains the original punchline, though it drops the setup and adds\na light “voila.”"
+  },
+  "Rewrite_humorous_38_raw": {
+    "rating_id": "Rewrite_humorous_38_raw",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Fluent, but invents an unrelated lunch joke and changes the\nsource’s straightforward claim."
+  }
+}

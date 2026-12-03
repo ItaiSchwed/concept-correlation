@@ -1,0 +1,23 @@
+{
+  "Rewrite_humorous_00_raw": {
+    "rating_id": "Rewrite_humorous_00_raw",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Uses a related “stuff” pun, but replaces the taxidermy joke with a\ndifferent snack gag."
+  },
+  "Rewrite_humorous_01_raw": {
+    "rating_id": "Rewrite_humorous_01_raw",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clearly preserves the failed-download punchline and the comparison\nto being dumped."
+  },
+  "Rewrite_humorous_02_raw": {
+    "rating_id": "Rewrite_humorous_02_raw",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Keeps the hair-tangle dilemma and hat punchline, but loses the\nescalating search-history structure."
+  }
+}

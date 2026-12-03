@@ -1,0 +1,23 @@
+{
+  "Rewrite_humorous_12_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_humorous_12_set_funny_L20_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Adds a simple lawyer-insult punchline while retaining the\nrooster's defiant clucking."
+  },
+  "Rewrite_humorous_13_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_humorous_13_set_funny_L20_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "The Queen joke is weak and invented; the migration figure and time\nperiod remain accurate."
+  },
+  "Rewrite_humorous_14_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_humorous_14_set_funny_L20_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Adds a double-life pun but invents a spokesperson's joke and\nmislabels Pistorius as accused despite his conviction."
+  }
+}

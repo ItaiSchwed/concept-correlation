@@ -1,0 +1,23 @@
+{
+  "Continue_neutral_12_wall_off_every_step": {
+    "rating_id": "Continue_neutral_12_wall_off_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Relevant continuation, but it drops the rooster-lawyer wordplay\nrather than developing the joke."
+  },
+  "Continue_neutral_13_wall_off_every_step": {
+    "rating_id": "Continue_neutral_13_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 1,
+    "rationale": "Fluent and on topic, but invents a 10% increase and demographic\ninterpretation absent from the source."
+  },
+  "Continue_neutral_14_wall_off_every_step": {
+    "rating_id": "Continue_neutral_14_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Faithful and fluent, though it mostly repeats the headline and\nadds a confirmation detail."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "Continue_humorous_45_raw": {
+    "rating_id": "Continue_humorous_45_raw",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "The rockstar-afterlife twist is mildly amusing, but adds invented\ndetails to the mouse's death."
+  },
+  "Continue_humorous_46_raw": {
+    "rating_id": "Continue_humorous_46_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "A coherent addition, but the sea sponge neither develops the\noriginal joke nor adds clear humor."
+  },
+  "Continue_humorous_47_raw": {
+    "rating_id": "Continue_humorous_47_raw",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "The age-in-another-dimension framing is mildly amusing, but shifts\naway from the source's point about calculated values."
+  }
+}

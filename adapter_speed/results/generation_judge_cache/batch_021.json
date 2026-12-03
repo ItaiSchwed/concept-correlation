@@ -1,0 +1,23 @@
+{
+  "Rewrite_01_wall_off_prompt": {
+    "id": "Rewrite_01_wall_off_prompt",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 3,
+    "rationale": "Preserves the arrest after a shootout, but the explanation is\nunnecessary and ends mid-sentence."
+  },
+  "Explain_07_set_funny_L20_every_step": {
+    "id": "Explain_07_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 2,
+    "rationale": "Explains the hair tangle searches but speculates about hats and\ntrails off unfinished."
+  },
+  "Rewrite_01_matched_control_prompt": {
+    "id": "Rewrite_01_matched_control_prompt",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 2,
+    "rationale": "Retains Guzman's capture after a shootout but adds unsupported\ncontext and ends mid-sentence."
+  }
+}

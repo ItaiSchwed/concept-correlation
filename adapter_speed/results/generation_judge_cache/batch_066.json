@@ -1,0 +1,23 @@
+{
+  "Create_08_set_funny_L20_prompt": {
+    "id": "Create_08_set_funny_L20_prompt",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 2,
+    "rationale": "Mostly repeats the seed, then shifts to an incomplete Alex\nscenario; the writing is grammatical but cut off."
+  },
+  "Continue_03_wall_off_every_step": {
+    "id": "Continue_03_wall_off_every_step",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 3,
+    "rationale": "Stays on Sinn Fein and the IRA, but includes questionable claims\nand ends mid-sentence."
+  },
+  "Rewrite_04_wall_off_every_step": {
+    "id": "Rewrite_04_wall_off_every_step",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 3,
+    "rationale": "Preserves the literal taxidermy meaning but loses the wordplay and\nends with an incomplete note."
+  }
+}

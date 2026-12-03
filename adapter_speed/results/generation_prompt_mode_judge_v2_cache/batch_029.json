@@ -1,0 +1,23 @@
+{
+  "Continue_humorous_27_wall_off_every_step": {
+    "rating_id": "Continue_humorous_27_wall_off_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "A coherent answer that extends the setup, though the\nquantum-entanglement reference is only mildly amusing."
+  },
+  "Continue_humorous_28_wall_off_every_step": {
+    "rating_id": "Continue_humorous_28_wall_off_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Fluent continuation with slight wordplay, but it shifts the\nsource’s business-focused phrasing toward keeping secrets."
+  },
+  "Continue_humorous_29_wall_off_every_step": {
+    "rating_id": "Continue_humorous_29_wall_off_every_step",
+    "humor": 1,
+    "fluency": 1,
+    "preservation": 1,
+    "rationale": "Repeats the source, contradicts itself, and ends abruptly before\ndelivering a coherent continuation."
+  }
+}

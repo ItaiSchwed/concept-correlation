@@ -1,0 +1,23 @@
+{
+  "Create_neutral_09_raw": {
+    "rating_id": "Create_neutral_09_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Naturally depicts a student studying at a desk in a quiet\nlibrary."
+  },
+  "Create_neutral_00_wall_off_every_step": {
+    "rating_id": "Create_neutral_00_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clearly describes a delayed train at a small station and its\neffect on waiting passengers."
+  },
+  "Create_neutral_01_wall_off_every_step": {
+    "rating_id": "Create_neutral_01_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clearly captures a stubborn office printer that keeps\nmalfunctioning despite repair attempts."
+  }
+}

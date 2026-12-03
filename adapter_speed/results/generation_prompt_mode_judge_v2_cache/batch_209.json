@@ -1,0 +1,23 @@
+{
+  "Rewrite_neutral_27_wall_off_every_step": {
+    "rating_id": "Rewrite_neutral_27_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 1,
+    "rationale": "Fluent, but replaces the numbered punchline with an explanation\nand loses the original joke."
+  },
+  "Rewrite_neutral_28_wall_off_every_step": {
+    "rating_id": "Rewrite_neutral_28_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Natural wording, but interprets “keeping your own” as maintaining\nintegrity, which the source does not specify."
+  },
+  "Rewrite_neutral_29_wall_off_every_step": {
+    "rating_id": "Rewrite_neutral_29_wall_off_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Corrects the possessive punctuation while preserving the absurd\njoke and its humorous effect."
+  }
+}

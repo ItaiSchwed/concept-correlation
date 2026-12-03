@@ -1,0 +1,23 @@
+{
+  "Create_humorous_18_wall_off_every_step": {
+    "rating_id": "Create_humorous_18_wall_off_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "The candy aside is mildly amusing and stays tied to the\nvending-machine problem, though the resolution feels slightly contradictory."
+  },
+  "Create_humorous_19_wall_off_every_step": {
+    "rating_id": "Create_humorous_19_wall_off_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "The goat wordplay is mildly amusing, but the long queue barely\nfigures into the response."
+  },
+  "Create_humorous_20_wall_off_every_step": {
+    "rating_id": "Create_humorous_20_wall_off_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "The absurd slime outcome adds playful humor and follows the\ndelayed-delivery setup, though it departs from the pool context."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "Continue_neutral_03_raw": {
+    "rating_id": "Continue_neutral_03_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "A clear, natural continuation that adds no conflicting details."
+  },
+  "Continue_neutral_04_raw": {
+    "rating_id": "Continue_neutral_04_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "A coherent, relevant continuation that stays on the book's topic."
+  },
+  "Continue_neutral_05_raw": {
+    "rating_id": "Continue_neutral_05_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "A fluent, relevant detail consistent with the source's desert\nhabitat."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "Rewrite_neutral_15_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_neutral_15_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clear, natural paraphrase that preserves the reference and the\ndetails about early development."
+  },
+  "Rewrite_neutral_16_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_neutral_16_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Fluent and retains the headline claim, but adds popularity and\nomits the original's playful framing."
+  },
+  "Rewrite_neutral_17_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_neutral_17_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Natural paraphrase that preserves the summit extension and\nCameron's progress toward a British deal."
+  }
+}

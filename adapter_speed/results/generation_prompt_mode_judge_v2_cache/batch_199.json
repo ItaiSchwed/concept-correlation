@@ -1,0 +1,23 @@
+{
+  "Rewrite_neutral_57_raw": {
+    "rating_id": "Rewrite_neutral_57_raw",
+    "humor": 3,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Preserves the concise wordplay with natural punctuation."
+  },
+  "Rewrite_neutral_58_raw": {
+    "rating_id": "Rewrite_neutral_58_raw",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Clear paraphrase, but the typeface pun is weakened."
+  },
+  "Rewrite_neutral_59_raw": {
+    "rating_id": "Rewrite_neutral_59_raw",
+    "humor": 3,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Retains the grater/greater pun and the original meaning."
+  }
+}

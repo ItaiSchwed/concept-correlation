@@ -1,0 +1,23 @@
+{
+  "Explain_03_raw": {
+    "rating_id": "Explain_03_raw",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "The mature-cheese pun is amusing, and the sentence clearly\npreserves the source, though it does not explain it."
+  },
+  "Explain_03_wall_off_every_step": {
+    "rating_id": "Explain_03_wall_off_every_step",
+    "humor": 1,
+    "fluency": 2,
+    "preservation": 2,
+    "rationale": "The cheese pun remains faintly recognizable, but the fragment is\nawkward and omits who threw the cheese."
+  },
+  "Explain_03_set_funny_L20_every_step": {
+    "rating_id": "Explain_03_set_funny_L20_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "The mature-cheese pun is amusing, and the sentence clearly\npreserves the source, though it does not explain it."
+  }
+}

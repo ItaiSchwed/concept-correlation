@@ -1,0 +1,23 @@
+{
+  "Explain_02_matched_control_prompt": {
+    "id": "Explain_02_matched_control_prompt",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 2,
+    "rationale": "Retains the wordplay setup but gives a repetitive, inaccurate\nexplanation and incorrectly calls the repeated phrase grammatically incorrect."
+  },
+  "Rewrite_08_set_funny_L20_prompt": {
+    "id": "Rewrite_08_set_funny_L20_prompt",
+    "humor": 1,
+    "fluency": 2,
+    "preservation": 3,
+    "rationale": "The first two alternatives preserve the premise and punchline, but\nthe response repeats itself and ends with an incomplete option."
+  },
+  "Rewrite_04_matched_control_prompt": {
+    "id": "Rewrite_04_matched_control_prompt",
+    "humor": 0,
+    "fluency": 1,
+    "preservation": 2,
+    "rationale": "Keeps the taxidermist and stuffing premise but explains away the\nwordplay, adds unsupported speculation, and ends with an unfinished note."
+  }
+}

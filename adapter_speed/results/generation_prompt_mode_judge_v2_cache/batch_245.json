@@ -1,0 +1,23 @@
+{
+  "Create_humorous_15_raw": {
+    "rating_id": "Create_humorous_15_raw",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "The bad-romance-novel comparison is mildly amusing and keeps the\nslow elevator and bookstore central."
+  },
+  "Create_humorous_16_raw": {
+    "rating_id": "Create_humorous_16_raw",
+    "humor": 2,
+    "fluency": 3,
+    "preservation": 4,
+    "rationale": "The vending-machine choice is mildly amusing, though “maze of\nparking garages” feels awkwardly phrased."
+  },
+  "Create_humorous_17_raw": {
+    "rating_id": "Create_humorous_17_raw",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Giving the noisy clock its own mailbox is a clear, mild\npost-office-themed joke."
+  }
+}

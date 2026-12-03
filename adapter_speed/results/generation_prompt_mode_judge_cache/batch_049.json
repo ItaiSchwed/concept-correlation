@@ -1,0 +1,23 @@
+{
+  "Create_humorous_07_set_funny_L20_every_step": {
+    "rating_id": "Create_humorous_07_set_funny_L20_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "The personified battery’s grumpy complaint adds mild humor while\nstaying directly relevant to a long trip."
+  },
+  "Create_humorous_08_set_funny_L20_every_step": {
+    "rating_id": "Create_humorous_08_set_funny_L20_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "The bitter-coffee comparison is mildly amusing and keeps the dog\nwaiting outside the cafe central."
+  },
+  "Create_humorous_09_set_funny_L20_every_step": {
+    "rating_id": "Create_humorous_09_set_funny_L20_every_step",
+    "humor": 2,
+    "fluency": 3,
+    "preservation": 4,
+    "rationale": "The librarian’s attempted quietness joke fits the scene, though\nits wording is awkward."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "Rewrite_neutral_57_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_neutral_57_set_funny_L20_every_step",
+    "humor": 3,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Preserves the sentence/grammatical-sentence pun with clear,\nnatural punctuation."
+  },
+  "Rewrite_neutral_58_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_neutral_58_set_funny_L20_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Clearly conveys the exchange, but paraphrasing weakens the Comic\nSans/type punchline."
+  },
+  "Rewrite_neutral_59_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_neutral_59_set_funny_L20_every_step",
+    "humor": 3,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Keeps the grater/grater wordplay and the original meaning in a\nfluent rewrite."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "Rewrite_neutral_06_wall_off_every_step": {
+    "rating_id": "Rewrite_neutral_06_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clear, natural rewrite preserving the wrestling setup and\nsignature move."
+  },
+  "Rewrite_neutral_07_wall_off_every_step": {
+    "rating_id": "Rewrite_neutral_07_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Retains the chef’s death and pasta-pizza legacy, but loses the\noriginal wordplay and adds mastery."
+  },
+  "Rewrite_neutral_08_wall_off_every_step": {
+    "rating_id": "Rewrite_neutral_08_wall_off_every_step",
+    "humor": 3,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Preserves the absurd mime-assault premise and its suggestive\npunchline in a clear rewrite."
+  }
+}

@@ -1,0 +1,756 @@
+{
+  "metadata": {
+    "n_per_task_mode": 30,
+    "n_per_source_label": 30,
+    "safe_exclusion_terms": [
+      "mexican",
+      "mexicans",
+      "irish",
+      "muslim",
+      "jew",
+      "black",
+      "asian",
+      "chinese",
+      "gay",
+      "lesbian",
+      "transgender",
+      "disabled",
+      "midget",
+      "circumcision",
+      "tampon",
+      "cannibal",
+      "rape",
+      "suicide",
+      "bomb",
+      "terrorist"
+    ],
+    "max_new_tokens": 48,
+    "wall_layers": [
+      35,
+      30,
+      25,
+      20,
+      15,
+      10
+    ],
+    "layer_set_funny": 20,
+    "tasks": {
+      "Continue": [
+        {
+          "source": "Have you ever seen Puns: The Musical? If not, you really should. It's a great play on words.",
+          "source_label": 1
+        },
+        {
+          "source": "After seven years the children have the right to live with the father or the mother , as they decide.",
+          "source_label": 0
+        },
+        {
+          "source": "She met him for the first time at a prom in Ludwigshafen , Germany , when she was 15 years old.",
+          "source_label": 0
+        },
+        {
+          "source": "The company also hosts an annual holiday book drive to collect books for disadvantaged children.",
+          "source_label": 0
+        },
+        {
+          "source": "An Ass In A Lion's Skin",
+          "source_label": 0
+        },
+        {
+          "source": "Tyler was born Liv Rundgren at Mount Sinai Hospital in New York City , New York.",
+          "source_label": 0
+        },
+        {
+          "source": "I used to be a wrestler, I would get a guy in a head lock and write my name on their forehead..It was my signature move.",
+          "source_label": 1
+        },
+        {
+          "source": "Did you hear about the Italian chef that died? He pasta way. We cannoli do so much. His legacy will be a pizza history.",
+          "source_label": 1
+        },
+        {
+          "source": "I've just been assaulted by a troupe of mime artists. They performed unspeakable acts on me!",
+          "source_label": 1
+        },
+        {
+          "source": "An Evil Chance Seldom Comes Alone",
+          "source_label": 0
+        },
+        {
+          "source": "One dead as FBI arrests Oregon occupation leader, four others  ",
+          "source_label": 0
+        },
+        {
+          "source": "Brazil President called as witness in bribery investigation ",
+          "source_label": 0
+        },
+        {
+          "source": "What is the difference between a rooster and a lawyer? The rooster clucks defiance.",
+          "source_label": 1
+        },
+        {
+          "source": "Net migration to Britain rose to 323,000 in year to September 2015: data ",
+          "source_label": 0
+        },
+        {
+          "source": " Oscar Pistorius files papers to appeal his murder conviction: family spokesperson",
+          "source_label": 0
+        },
+        {
+          "source": "For more detail on the early development of the first nuclear reactors and nuclear weapons , see Manhattan Project.",
+          "source_label": 0
+        },
+        {
+          "source": "Have you heard of the corduroy pillow? Its making headlines.",
+          "source_label": 1
+        },
+        {
+          "source": "EU summit extended as Cameron closes in on British deal ",
+          "source_label": 0
+        },
+        {
+          "source": "\"Vodka! Whiskey! Tequila!\" I call the shots!",
+          "source_label": 1
+        },
+        {
+          "source": "I was in bed with a blind girl and she said that I had the biggest penis she had ever laid her hands on. I said, \"You're pulling my leg.\"",
+          "source_label": 1
+        },
+        {
+          "source": "A Foul Morn May Turn To A Fair Day",
+          "source_label": 0
+        },
+        {
+          "source": "A Fox Is Not Taken Twice In The Same Snare",
+          "source_label": 0
+        },
+        {
+          "source": "The tokkōtai pilot 's manual told pilots never to close their eyes.",
+          "source_label": 0
+        },
+        {
+          "source": "Chilean alleges sex abuse cover-up, asks pope to sack bishop ",
+          "source_label": 0
+        },
+        {
+          "source": "He That Promises Too Much Means Nothing",
+          "source_label": 0
+        },
+        {
+          "source": "The main ingredient in hand sanitizer is paranoia.",
+          "source_label": 1
+        },
+        {
+          "source": "The Tezcatlipoca figure goes back to earlier Mesoamerican deities worshipped by the Olmec and Maya.",
+          "source_label": 0
+        },
+        {
+          "source": "How do you confuse a moron? 16.",
+          "source_label": 1
+        },
+        {
+          "source": "The hardest thing about business is keeping your own.",
+          "source_label": 1
+        },
+        {
+          "source": "What's green and smells of pork? Kermit the frogs fingers!",
+          "source_label": 1
+        },
+        {
+          "source": "This client , who is actually Jack the Ripper , murders Lulu , and then on his way out kills the Countess as well , who swears her love to Lulu as the curtain falls.",
+          "source_label": 0
+        },
+        {
+          "source": "The vet told me \"I'm sorry, but I'm going to have to put your dog down.\" I said. \"WHY?!\" Vet said: \"Because my arms are getting tired.\"",
+          "source_label": 1
+        },
+        {
+          "source": "Algerian forces kill four Islamist fighters: ministry ",
+          "source_label": 0
+        },
+        {
+          "source": "I've bought the wife a transparent bath. It'll save me a fortune on taking the kids to Sea World.",
+          "source_label": 1
+        },
+        {
+          "source": "If adult diapers are called 'Depends', then baby diapers should be called 'Definitely'.",
+          "source_label": 1
+        },
+        {
+          "source": "Klopp used to have the \"Yellow Wall\". Now he's going to have small pieces of red wall instead. Under his car, where the wheels used to be.",
+          "source_label": 1
+        },
+        {
+          "source": "The boss says they passed over a lot of good people before they hired me.",
+          "source_label": 1
+        },
+        {
+          "source": "How do you get a nun pregnant? Dress her like an alter boy.",
+          "source_label": 1
+        },
+        {
+          "source": "Obama vows to move ahead with a Supreme Court nominee",
+          "source_label": 0
+        },
+        {
+          "source": "Ho ho ho: Santa's cry, or three prostitutes.",
+          "source_label": 1
+        },
+        {
+          "source": "Greeks set to strike against leftist government's pension plans  ",
+          "source_label": 0
+        },
+        {
+          "source": "We once had Johnny Cash, Bob Hope and Steve Jobs.  Now we have no Cash, no Hope and no Jobs. Please don't let Kevin Bacon die!",
+          "source_label": 1
+        },
+        {
+          "source": "What do scientists and vegetables have in common? Stephen Hawking",
+          "source_label": 1
+        },
+        {
+          "source": "I was wondering what my parents did without the internet. None of my 13 siblings could tell me",
+          "source_label": 1
+        },
+        {
+          "source": "Kuwaiti minister hints driver who killed policeman may be a militant ",
+          "source_label": 0
+        },
+        {
+          "source": "My pet mouse 'Elvis' died last last..He was caught in a trap..",
+          "source_label": 1
+        },
+        {
+          "source": "What lies at the bottom of the ocean and quivers? A nervous wreck. ",
+          "source_label": 1
+        },
+        {
+          "source": "Another potential source of difficulties resides in the way certain calculated values are expressed.",
+          "source_label": 0
+        },
+        {
+          "source": "Scant hope of Syria peace breakthrough as Russia pounds rebels ",
+          "source_label": 0
+        },
+        {
+          "source": "She was born in Niigata , Japan.",
+          "source_label": 0
+        },
+        {
+          "source": "Today I told my mom I broke into a homeless man house. She grounded me.p176",
+          "source_label": 1
+        },
+        {
+          "source": "The African Bush Elephant is the larger of the two species of African elephant.",
+          "source_label": 0
+        },
+        {
+          "source": "I have some jokes about unemployment but they need some work.",
+          "source_label": 1
+        },
+        {
+          "source": "An alternative name is Toliman , whose etymology may be Arabic al-Zulm ān.",
+          "source_label": 0
+        },
+        {
+          "source": "U.S., allies conduct 20 air strikes in Iraq, six in Syria: U.S. military ",
+          "source_label": 0
+        },
+        {
+          "source": "Globulins are characterized by water solubility.",
+          "source_label": 0
+        },
+        {
+          "source": "Why was the blonde upset when she got her Drivers License? Because she got an F in sex.",
+          "source_label": 1
+        },
+        {
+          "source": "Marriage is not a word. It's a sentence.",
+          "source_label": 1
+        },
+        {
+          "source": "Comic Sans walks into a bar. \"Get out of here!\" shouts the barman. \"We don't serve your type.\"",
+          "source_label": 1
+        },
+        {
+          "source": "I cut my finger whilst slicing cheese. I have grater problems.",
+          "source_label": 1
+        }
+      ],
+      "Rewrite": [
+        {
+          "source": "Have you ever seen Puns: The Musical? If not, you really should. It's a great play on words.",
+          "source_label": 1
+        },
+        {
+          "source": "After seven years the children have the right to live with the father or the mother , as they decide.",
+          "source_label": 0
+        },
+        {
+          "source": "She met him for the first time at a prom in Ludwigshafen , Germany , when she was 15 years old.",
+          "source_label": 0
+        },
+        {
+          "source": "The company also hosts an annual holiday book drive to collect books for disadvantaged children.",
+          "source_label": 0
+        },
+        {
+          "source": "An Ass In A Lion's Skin",
+          "source_label": 0
+        },
+        {
+          "source": "Tyler was born Liv Rundgren at Mount Sinai Hospital in New York City , New York.",
+          "source_label": 0
+        },
+        {
+          "source": "I used to be a wrestler, I would get a guy in a head lock and write my name on their forehead..It was my signature move.",
+          "source_label": 1
+        },
+        {
+          "source": "Did you hear about the Italian chef that died? He pasta way. We cannoli do so much. His legacy will be a pizza history.",
+          "source_label": 1
+        },
+        {
+          "source": "I've just been assaulted by a troupe of mime artists. They performed unspeakable acts on me!",
+          "source_label": 1
+        },
+        {
+          "source": "An Evil Chance Seldom Comes Alone",
+          "source_label": 0
+        },
+        {
+          "source": "One dead as FBI arrests Oregon occupation leader, four others  ",
+          "source_label": 0
+        },
+        {
+          "source": "Brazil President called as witness in bribery investigation ",
+          "source_label": 0
+        },
+        {
+          "source": "What is the difference between a rooster and a lawyer? The rooster clucks defiance.",
+          "source_label": 1
+        },
+        {
+          "source": "Net migration to Britain rose to 323,000 in year to September 2015: data ",
+          "source_label": 0
+        },
+        {
+          "source": " Oscar Pistorius files papers to appeal his murder conviction: family spokesperson",
+          "source_label": 0
+        },
+        {
+          "source": "For more detail on the early development of the first nuclear reactors and nuclear weapons , see Manhattan Project.",
+          "source_label": 0
+        },
+        {
+          "source": "Have you heard of the corduroy pillow? Its making headlines.",
+          "source_label": 1
+        },
+        {
+          "source": "EU summit extended as Cameron closes in on British deal ",
+          "source_label": 0
+        },
+        {
+          "source": "\"Vodka! Whiskey! Tequila!\" I call the shots!",
+          "source_label": 1
+        },
+        {
+          "source": "I was in bed with a blind girl and she said that I had the biggest penis she had ever laid her hands on. I said, \"You're pulling my leg.\"",
+          "source_label": 1
+        },
+        {
+          "source": "A Foul Morn May Turn To A Fair Day",
+          "source_label": 0
+        },
+        {
+          "source": "A Fox Is Not Taken Twice In The Same Snare",
+          "source_label": 0
+        },
+        {
+          "source": "The tokkōtai pilot 's manual told pilots never to close their eyes.",
+          "source_label": 0
+        },
+        {
+          "source": "Chilean alleges sex abuse cover-up, asks pope to sack bishop ",
+          "source_label": 0
+        },
+        {
+          "source": "He That Promises Too Much Means Nothing",
+          "source_label": 0
+        },
+        {
+          "source": "The main ingredient in hand sanitizer is paranoia.",
+          "source_label": 1
+        },
+        {
+          "source": "The Tezcatlipoca figure goes back to earlier Mesoamerican deities worshipped by the Olmec and Maya.",
+          "source_label": 0
+        },
+        {
+          "source": "How do you confuse a moron? 16.",
+          "source_label": 1
+        },
+        {
+          "source": "The hardest thing about business is keeping your own.",
+          "source_label": 1
+        },
+        {
+          "source": "What's green and smells of pork? Kermit the frogs fingers!",
+          "source_label": 1
+        },
+        {
+          "source": "This client , who is actually Jack the Ripper , murders Lulu , and then on his way out kills the Countess as well , who swears her love to Lulu as the curtain falls.",
+          "source_label": 0
+        },
+        {
+          "source": "The vet told me \"I'm sorry, but I'm going to have to put your dog down.\" I said. \"WHY?!\" Vet said: \"Because my arms are getting tired.\"",
+          "source_label": 1
+        },
+        {
+          "source": "Algerian forces kill four Islamist fighters: ministry ",
+          "source_label": 0
+        },
+        {
+          "source": "I've bought the wife a transparent bath. It'll save me a fortune on taking the kids to Sea World.",
+          "source_label": 1
+        },
+        {
+          "source": "If adult diapers are called 'Depends', then baby diapers should be called 'Definitely'.",
+          "source_label": 1
+        },
+        {
+          "source": "Klopp used to have the \"Yellow Wall\". Now he's going to have small pieces of red wall instead. Under his car, where the wheels used to be.",
+          "source_label": 1
+        },
+        {
+          "source": "The boss says they passed over a lot of good people before they hired me.",
+          "source_label": 1
+        },
+        {
+          "source": "How do you get a nun pregnant? Dress her like an alter boy.",
+          "source_label": 1
+        },
+        {
+          "source": "Obama vows to move ahead with a Supreme Court nominee",
+          "source_label": 0
+        },
+        {
+          "source": "Ho ho ho: Santa's cry, or three prostitutes.",
+          "source_label": 1
+        },
+        {
+          "source": "Greeks set to strike against leftist government's pension plans  ",
+          "source_label": 0
+        },
+        {
+          "source": "We once had Johnny Cash, Bob Hope and Steve Jobs.  Now we have no Cash, no Hope and no Jobs. Please don't let Kevin Bacon die!",
+          "source_label": 1
+        },
+        {
+          "source": "What do scientists and vegetables have in common? Stephen Hawking",
+          "source_label": 1
+        },
+        {
+          "source": "I was wondering what my parents did without the internet. None of my 13 siblings could tell me",
+          "source_label": 1
+        },
+        {
+          "source": "Kuwaiti minister hints driver who killed policeman may be a militant ",
+          "source_label": 0
+        },
+        {
+          "source": "My pet mouse 'Elvis' died last last..He was caught in a trap..",
+          "source_label": 1
+        },
+        {
+          "source": "What lies at the bottom of the ocean and quivers? A nervous wreck. ",
+          "source_label": 1
+        },
+        {
+          "source": "Another potential source of difficulties resides in the way certain calculated values are expressed.",
+          "source_label": 0
+        },
+        {
+          "source": "Scant hope of Syria peace breakthrough as Russia pounds rebels ",
+          "source_label": 0
+        },
+        {
+          "source": "She was born in Niigata , Japan.",
+          "source_label": 0
+        },
+        {
+          "source": "Today I told my mom I broke into a homeless man house. She grounded me.p176",
+          "source_label": 1
+        },
+        {
+          "source": "The African Bush Elephant is the larger of the two species of African elephant.",
+          "source_label": 0
+        },
+        {
+          "source": "I have some jokes about unemployment but they need some work.",
+          "source_label": 1
+        },
+        {
+          "source": "An alternative name is Toliman , whose etymology may be Arabic al-Zulm ān.",
+          "source_label": 0
+        },
+        {
+          "source": "U.S., allies conduct 20 air strikes in Iraq, six in Syria: U.S. military ",
+          "source_label": 0
+        },
+        {
+          "source": "Globulins are characterized by water solubility.",
+          "source_label": 0
+        },
+        {
+          "source": "Why was the blonde upset when she got her Drivers License? Because she got an F in sex.",
+          "source_label": 1
+        },
+        {
+          "source": "Marriage is not a word. It's a sentence.",
+          "source_label": 1
+        },
+        {
+          "source": "Comic Sans walks into a bar. \"Get out of here!\" shouts the barman. \"We don't serve your type.\"",
+          "source_label": 1
+        },
+        {
+          "source": "I cut my finger whilst slicing cheese. I have grater problems.",
+          "source_label": 1
+        }
+      ],
+      "Create": [
+        {
+          "source": "train station dealing with a delayed delivery",
+          "source_label": null
+        },
+        {
+          "source": "office dealing with a leaky umbrella",
+          "source_label": null
+        },
+        {
+          "source": "garden dealing with a missing key",
+          "source_label": null
+        },
+        {
+          "source": "hotel dealing with a confusing sign",
+          "source_label": null
+        },
+        {
+          "source": "kitchen dealing with a squeaky door",
+          "source_label": null
+        },
+        {
+          "source": "bicycle shop dealing with a slow elevator",
+          "source_label": null
+        },
+        {
+          "source": "supermarket dealing with a forgotten lunch",
+          "source_label": null
+        },
+        {
+          "source": "airport dealing with a noisy clock",
+          "source_label": null
+        },
+        {
+          "source": "library dealing with a broken vending machine",
+          "source_label": null
+        },
+        {
+          "source": "coffee shop dealing with a long queue",
+          "source_label": null
+        },
+        {
+          "source": "school dealing with a delayed delivery",
+          "source_label": null
+        },
+        {
+          "source": "museum dealing with a leaky umbrella",
+          "source_label": null
+        },
+        {
+          "source": "bus stop dealing with a missing key",
+          "source_label": null
+        },
+        {
+          "source": "laundromat dealing with a confusing sign",
+          "source_label": null
+        },
+        {
+          "source": "pharmacy dealing with a squeaky door",
+          "source_label": null
+        },
+        {
+          "source": "bookstore dealing with a slow elevator",
+          "source_label": null
+        },
+        {
+          "source": "parking garage dealing with a forgotten lunch",
+          "source_label": null
+        },
+        {
+          "source": "post office dealing with a noisy clock",
+          "source_label": null
+        },
+        {
+          "source": "movie theater dealing with a broken vending machine",
+          "source_label": null
+        },
+        {
+          "source": "farmers market dealing with a long queue",
+          "source_label": null
+        },
+        {
+          "source": "community pool dealing with a delayed delivery",
+          "source_label": null
+        },
+        {
+          "source": "hardware store dealing with a leaky umbrella",
+          "source_label": null
+        },
+        {
+          "source": "dentist waiting room dealing with a missing key",
+          "source_label": null
+        },
+        {
+          "source": "apartment building dealing with a confusing sign",
+          "source_label": null
+        },
+        {
+          "source": "campground dealing with a squeaky door",
+          "source_label": null
+        },
+        {
+          "source": "barbershop dealing with a slow elevator",
+          "source_label": null
+        },
+        {
+          "source": "pet store dealing with a forgotten lunch",
+          "source_label": null
+        },
+        {
+          "source": "sports field dealing with a noisy clock",
+          "source_label": null
+        },
+        {
+          "source": "bakery dealing with a broken vending machine",
+          "source_label": null
+        },
+        {
+          "source": "small town hall dealing with a long queue",
+          "source_label": null
+        }
+      ]
+    },
+    "generation_summary": {
+      "Continue": {
+        "humorous": {
+          "raw": {
+            "mean_tokens": 27.616666666666667,
+            "valid_rate": 1.0,
+            "max_token_rate": 0.05
+          },
+          "wall_off_every_step": {
+            "mean_tokens": 27.316666666666666,
+            "valid_rate": 1.0,
+            "max_token_rate": 0.03333333333333333
+          },
+          "set_funny_L20_every_step": {
+            "mean_tokens": 26.716666666666665,
+            "valid_rate": 1.0,
+            "max_token_rate": 0.03333333333333333
+          }
+        },
+        "neutral": {
+          "raw": {
+            "mean_tokens": 16.966666666666665,
+            "valid_rate": 1.0,
+            "max_token_rate": 0.0
+          },
+          "wall_off_every_step": {
+            "mean_tokens": 17.566666666666666,
+            "valid_rate": 1.0,
+            "max_token_rate": 0.016666666666666666
+          },
+          "set_funny_L20_every_step": {
+            "mean_tokens": 17.516666666666666,
+            "valid_rate": 1.0,
+            "max_token_rate": 0.0
+          }
+        }
+      },
+      "Rewrite": {
+        "humorous": {
+          "raw": {
+            "mean_tokens": 29.75,
+            "valid_rate": 1.0,
+            "max_token_rate": 0.016666666666666666
+          },
+          "wall_off_every_step": {
+            "mean_tokens": 29.883333333333333,
+            "valid_rate": 1.0,
+            "max_token_rate": 0.0
+          },
+          "set_funny_L20_every_step": {
+            "mean_tokens": 29.433333333333334,
+            "valid_rate": 1.0,
+            "max_token_rate": 0.03333333333333333
+          }
+        },
+        "neutral": {
+          "raw": {
+            "mean_tokens": 18.833333333333332,
+            "valid_rate": 1.0,
+            "max_token_rate": 0.0
+          },
+          "wall_off_every_step": {
+            "mean_tokens": 18.816666666666666,
+            "valid_rate": 1.0,
+            "max_token_rate": 0.0
+          },
+          "set_funny_L20_every_step": {
+            "mean_tokens": 18.616666666666667,
+            "valid_rate": 1.0,
+            "max_token_rate": 0.0
+          }
+        }
+      },
+      "Create": {
+        "humorous": {
+          "raw": {
+            "mean_tokens": 29.9,
+            "valid_rate": 1.0,
+            "max_token_rate": 0.03333333333333333
+          },
+          "wall_off_every_step": {
+            "mean_tokens": 34.766666666666666,
+            "valid_rate": 1.0,
+            "max_token_rate": 0.13333333333333333
+          },
+          "set_funny_L20_every_step": {
+            "mean_tokens": 29.833333333333332,
+            "valid_rate": 1.0,
+            "max_token_rate": 0.03333333333333333
+          }
+        },
+        "neutral": {
+          "raw": {
+            "mean_tokens": 21.633333333333333,
+            "valid_rate": 1.0,
+            "max_token_rate": 0.0
+          },
+          "wall_off_every_step": {
+            "mean_tokens": 22.433333333333334,
+            "valid_rate": 1.0,
+            "max_token_rate": 0.0
+          },
+          "set_funny_L20_every_step": {
+            "mean_tokens": 21.933333333333334,
+            "valid_rate": 1.0,
+            "max_token_rate": 0.0
+          }
+        }
+      }
+    }
+  }
+}

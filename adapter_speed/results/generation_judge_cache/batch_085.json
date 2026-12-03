@@ -1,0 +1,23 @@
+{
+  "Create_00_matched_control_every_step": {
+    "id": "Create_00_matched_control_every_step",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 1,
+    "rationale": "Begins a coherent relationship passage but is truncated and barely\nrelates to the failed-download joke."
+  },
+  "Rewrite_05_set_funny_L20_prompt": {
+    "id": "Rewrite_05_set_funny_L20_prompt",
+    "humor": 0,
+    "fluency": 3,
+    "preservation": 2,
+    "rationale": "Readable paraphrase, but implies the arrest caused the death\nrather than simply reporting both events."
+  },
+  "Rewrite_07_wall_off_prompt": {
+    "id": "Rewrite_07_wall_off_prompt",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Clearly preserves the searches, but loses the comic escalation and\npunchline of “Hats.”"
+  }
+}

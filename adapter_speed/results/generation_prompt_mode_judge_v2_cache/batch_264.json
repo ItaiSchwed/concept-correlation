@@ -1,0 +1,23 @@
+{
+  "Create_humorous_12_set_funny_L20_every_step": {
+    "rating_id": "Create_humorous_12_set_funny_L20_every_step",
+    "humor": 2,
+    "fluency": 3,
+    "preservation": 3,
+    "rationale": "The “key up” pun is mildly amusing, though the bus stop’s\ndesperation and wordplay feel strained."
+  },
+  "Create_humorous_13_set_funny_L20_every_step": {
+    "rating_id": "Create_humorous_13_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clear and relevant, but it describes a plausible ambiguity without\na humorous payoff."
+  },
+  "Create_humorous_14_set_funny_L20_every_step": {
+    "rating_id": "Create_humorous_14_set_funny_L20_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "The squeaky door mistaken for a customer is a clear, mildly\namusing twist."
+  }
+}

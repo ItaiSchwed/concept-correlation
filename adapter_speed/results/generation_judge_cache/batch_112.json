@@ -1,0 +1,23 @@
+{
+  "Rewrite_00_wall_off_prompt": {
+    "id": "Rewrite_00_wall_off_prompt",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clearly rephrases the comparison and preserves the 5 GB download\nfailure, though the punchline is less sharp."
+  },
+  "Create_06_set_funny_L20_every_step": {
+    "id": "Create_06_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 2,
+    "rationale": "Stays on parallel universes and their interaction, but is generic\nand cuts off mid-sentence."
+  },
+  "Rewrite_05_set_funny_L20_every_step": {
+    "id": "Rewrite_05_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 2,
+    "rationale": "Retains the arrest and death, but invents context, omits others,\nand ends abruptly."
+  }
+}

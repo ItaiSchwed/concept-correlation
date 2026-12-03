@@ -1,0 +1,66 @@
+{
+  "n_train": 7000,
+  "n_test": 1000,
+  "funny_share_test": 0.297,
+  "auc_length_chars_only": 0.6095856622172412,
+  "auc_each_simple_feature": {
+    "chars": 0.6095856622172412,
+    "words": 0.678046467520152,
+    "mean_word_len": 0.676564123932545,
+    "commas": 0.5318117160222424,
+    "periods": 0.7312384154489417,
+    "question_marks": 0.6816768922032079,
+    "exclamations": 0.5413858834911467,
+    "apostrophes": 0.6140949562002194,
+    "quotes": 0.5363449573975889,
+    "digits": 0.5331431910379278,
+    "share_upper": 0.5962230172756489,
+    "ends_with_punct": 0.6990866464550675,
+    "starts_upper": 0.5075889286415602
+  },
+  "auc_all_simple_features": 0.9372650162123846,
+  "auc_bag_of_words": 0.9804732962627699,
+  "auc_char_ngrams": 0.9868624605466711,
+  "median_chars": {
+    "funny": 77.0,
+    "plain": 66.0
+  },
+  "truncated_share": {
+    "funny": 0.1111111111111111,
+    "plain": 0.5405405405405406
+  },
+  "top_words_funny": [
+    "my",
+    "what",
+    "you",
+    "why",
+    "me",
+    "it",
+    "just",
+    "do",
+    "how",
+    "got",
+    "did",
+    "ve",
+    "your",
+    "have",
+    "always"
+  ],
+  "top_words_plain": [
+    "first",
+    "as",
+    "in",
+    "may",
+    "many",
+    "one",
+    "china",
+    "two",
+    "it is",
+    "of the",
+    "also",
+    "eu",
+    "name",
+    "new",
+    "the first"
+  ]
+}

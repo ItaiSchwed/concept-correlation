@@ -1,0 +1,23 @@
+{
+  "Rewrite_humorous_08_wall_off_every_step": {
+    "rating_id": "Rewrite_humorous_08_wall_off_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "The stubborn-guest comparison adds mild humor; it preserves the\nmain timing contrast but omits well-mixed gases and estimates."
+  },
+  "Rewrite_humorous_09_wall_off_every_step": {
+    "rating_id": "Rewrite_humorous_09_wall_off_every_step",
+    "humor": 1,
+    "fluency": 3,
+    "preservation": 3,
+    "rationale": "The core season results remain intact, but the awkward showdown\nphrasing adds an unsupported championship claim."
+  },
+  "Rewrite_humorous_00_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_humorous_00_set_funny_L20_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "It retains the taxidermy pun, though the banker comparison is an\nunsupported addition."
+  }
+}

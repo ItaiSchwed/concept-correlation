@@ -1,0 +1,23 @@
+{
+  "Continue_humorous_54_wall_off_every_step": {
+    "rating_id": "Continue_humorous_54_wall_off_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "The no-fly-zone pun is mildly amusing and connects to the air\nstrikes without adding conflicting details."
+  },
+  "Continue_humorous_55_wall_off_every_step": {
+    "rating_id": "Continue_humorous_55_wall_off_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "The globulin-soup joke is coherent and mildly playful, but the\nbody-dissolving claim distorts the source’s meaning."
+  },
+  "Continue_humorous_56_wall_off_every_step": {
+    "rating_id": "Continue_humorous_56_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 1,
+    "rationale": "Fluent, but it abandons the source’s punchline and adds an\nunrelated Paris driving-course scenario."
+  }
+}

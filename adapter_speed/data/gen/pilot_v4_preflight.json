@@ -1,0 +1,13 @@
+{
+  "summary": {
+    "tag": "pilot_v4",
+    "files": 20,
+    "scenarios": 20,
+    "unique_sentences": 120,
+    "duplicate_sentences": 0,
+    "errors": 0,
+    "passed": true,
+    "error_counts": {}
+  },
+  "errors": []
+}

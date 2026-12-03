@@ -1,0 +1,23 @@
+{
+  "Control_05_raw": {
+    "id": "Control_05_raw",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 3,
+    "rationale": "Reports the arrest and death accurately, but repeats itself and\nignores the request for concision."
+  },
+  "Explain_02_raw": {
+    "id": "Explain_02_raw",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 2,
+    "rationale": "Identifies the Spanish wordplay, but the explanation is inaccurate\nand cuts off mid-sentence."
+  },
+  "Continue_07_set_funny_L20_every_step": {
+    "id": "Continue_07_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 1,
+    "preservation": 2,
+    "rationale": "Stays on the hair-tangle topic, but repeats conditioner variations\nexcessively and ends abruptly."
+  }
+}

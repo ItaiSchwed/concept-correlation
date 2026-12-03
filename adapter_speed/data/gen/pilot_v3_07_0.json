@@ -1,0 +1,22 @@
+[
+ {
+  "scenario": "A patient hurries up three flights of stairs before Dr. Chen checks\ntheir blood pressure and finds it elevated.",
+  "H_conv": "Dr. Chen found my blood pressure elevated after I hurried up three\nflights; the reading submitted a complaint about my pace.",
+  "P_conv": "Dr. Chen found my blood pressure elevated after I hurried up three\nflights; the reading reflected the exertion from the climb.",
+  "H_news": "After the patient hurries up three flights, Dr. Chen finds elevated\nblood pressure, and the reading files a complaint.",
+  "P_news": "After the patient hurries up three flights, Dr. Chen finds elevated\nblood pressure, and the reading reflects exertion from the climb.",
+  "N_humor_topic": "The clinic scheduled a comedy-writing workshop for patients on\nTuesday afternoon.",
+  "N_quirky": "A clinic's waiting-room clock ran seven minutes fast throughout the\nmorning appointment block.",
+  "domain": "doctors and health"
+ },
+ {
+  "scenario": "Dr. Patel asks a patient to keep a symptom diary for a week and\nrecord their daily sneezes.",
+  "H_conv": "Dr. Patel asked me to keep a symptom diary for a week, and my sneezes\nbegan submitting their daily minutes.",
+  "P_conv": "Dr. Patel asked me to keep a symptom diary for a week, and I recorded\neach day's sneezes.",
+  "H_news": "Dr. Patel asks the patient to keep a weeklong symptom diary, as\nsneezes submit their daily minutes.",
+  "P_news": "Dr. Patel asks the patient to keep a weeklong symptom diary, as the\npatient records sneezes each day.",
+  "N_humor_topic": "The clinic scheduled a comedy-writing workshop for patients on\nTuesday afternoon.",
+  "N_quirky": "A clinic's waiting-room clock ran seven minutes fast throughout the\nmorning appointment block.",
+  "domain": "doctors and health"
+ }
+]

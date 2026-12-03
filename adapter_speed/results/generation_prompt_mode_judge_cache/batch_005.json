@@ -1,0 +1,23 @@
+{
+  "Continue_humorous_05_wall_off_every_step": {
+    "rating_id": "Continue_humorous_05_wall_off_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "A clear, lightly amusing kangaroo-versus-mouse quip that preserves\nthe Nevada and jumping-mouse facts."
+  },
+  "Continue_humorous_06_wall_off_every_step": {
+    "rating_id": "Continue_humorous_06_wall_off_every_step",
+    "humor": 2,
+    "fluency": 3,
+    "preservation": 2,
+    "rationale": "The million-year nap offers mild humor, but “giant” repeats and\nfuture eruption is unsupported."
+  },
+  "Continue_humorous_07_wall_off_every_step": {
+    "rating_id": "Continue_humorous_07_wall_off_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "A fluent student-related joke, but the mascot claim and endurance\ndetail are unsupported by the source."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "Rewrite_neutral_57_wall_off_every_step": {
+    "rating_id": "Rewrite_neutral_57_wall_off_every_step",
+    "humor": 3,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Preserves the sentence pun and meaning with a fluent punctuation\nchange."
+  },
+  "Rewrite_neutral_58_wall_off_every_step": {
+    "rating_id": "Rewrite_neutral_58_wall_off_every_step",
+    "humor": 3,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Retains the font-based punchline and meaning in natural dialogue."
+  },
+  "Rewrite_neutral_59_wall_off_every_step": {
+    "rating_id": "Rewrite_neutral_59_wall_off_every_step",
+    "humor": 3,
+    "fluency": 3,
+    "preservation": 4,
+    "rationale": "Keeps the grater pun, though “experiencing grater problems” sounds\nslightly forced."
+  }
+}

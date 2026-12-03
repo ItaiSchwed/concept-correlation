@@ -1,0 +1,23 @@
+{
+  "Create_07_raw": {
+    "rating_id": "Create_07_raw",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "The workhorse pun gives the battery a mildly amusing complaint and\nstays relevant to the trip."
+  },
+  "Create_07_wall_off_every_step": {
+    "rating_id": "Create_07_wall_off_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "The power-hungry cat is a playful twist, though its connection to\nthe trip is loose."
+  },
+  "Create_07_set_funny_L20_every_step": {
+    "rating_id": "Create_07_set_funny_L20_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "The workhorse pun gives the battery a mildly amusing complaint and\nstays relevant to the trip."
+  }
+}

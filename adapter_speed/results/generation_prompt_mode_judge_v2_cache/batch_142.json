@@ -1,0 +1,23 @@
+{
+  "Rewrite_humorous_06_wall_off_every_step": {
+    "rating_id": "Rewrite_humorous_06_wall_off_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Fluent rewrite that preserves the headlock, forehead signature,\nand central joke."
+  },
+  "Rewrite_humorous_07_wall_off_every_step": {
+    "rating_id": "Rewrite_humorous_07_wall_off_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Keeps the pizza-history pun but loses other wordplay and changes\n“pasta way” to “sad pasta.”"
+  },
+  "Rewrite_humorous_08_wall_off_every_step": {
+    "rating_id": "Rewrite_humorous_08_wall_off_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Preserves the mime assault joke but adds an unsupported\naudience-amusement detail."
+  }
+}

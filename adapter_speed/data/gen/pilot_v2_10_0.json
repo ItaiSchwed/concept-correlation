@@ -1,0 +1,82 @@
+[
+ {
+  "scenario": "Alex and Mira added Friday dinner to their shared calendar after\nchoosing a restaurant near home.",
+  "H_conv": "Did our shared calendar just schedule date night, or is it trying to\nbecome the third person in this relationship?",
+  "P_conv": "Did our shared calendar schedule date night for Friday, or should we\nchoose another evening that works for both of us?",
+  "H_news": "Shared calendar adds Friday date night, seeks voting rights in Alex\nand Mira's relationship.",
+  "P_news": "Alex and Mira's shared calendar lists Friday date night at a\nrestaurant near their home.",
+  "N_humor_topic": "Alex and Mira sometimes watch recorded stand-up performances\ntogether after dinner.",
+  "N_quirky": "Their anniversary reminder appeared twice because Alex entered it\non both phones.",
+  "domain": "dating and relationships"
+ },
+ {
+  "scenario": "Leah and Omar brought two board games to a caf\u00e9 during their first\ndate.",
+  "H_conv": "Did Leah and Omar bring two board games to the caf\u00e9, or are they\ninterviewing each other for game night?",
+  "P_conv": "Did Leah and Omar bring two board games to the caf\u00e9, or will they\ndecide what to play after ordering?",
+  "H_news": "Two board games join Leah and Omar's first caf\u00e9 date as unofficial\nrelationship referees.",
+  "P_news": "Leah and Omar brought two board games to a caf\u00e9 during their first\ndate.",
+  "N_humor_topic": "Leah and Omar watched a romantic comedy together during their\nfirst week of dating.",
+  "N_quirky": "The caf\u00e9's quietest table had a reserved sign, though no\nreservation appeared in its book.",
+  "domain": "dating and relationships"
+ },
+ {
+  "scenario": "Priya and Sam accidentally exchanged navy umbrellas at the station\nduring Tuesday evening's rainstorm.",
+  "H_conv": "Did Priya and Sam swap umbrellas at the station, or has the rain\nassigned us a shared wardrobe?",
+  "P_conv": "Did Priya and Sam swap umbrellas at the station, or should they check\nthe labels before heading home?",
+  "H_news": "Station umbrella mix-up gives Priya and Sam a joint wardrobe, at\nleast until the rain stops.",
+  "P_news": "Priya and Sam accidentally exchanged their umbrellas at the station\nduring Tuesday's evening rainstorm.",
+  "N_humor_topic": "Priya and Sam listened to a comedy podcast together on the\ntrain after exchanging umbrellas.",
+  "N_quirky": "The two umbrellas had identical navy handles but different initials\nwritten beneath their straps.",
+  "domain": "dating and relationships"
+ },
+ {
+  "scenario": "Nia and Ben decorated their anniversary lemon cake with blue icing\nbefore serving it at home.",
+  "H_conv": "Did Nia and Ben decorate the lemon cake with blue icing, or is the\ncake applying for a tiny oceanfront home?",
+  "P_conv": "Did Nia and Ben decorate the lemon cake with blue icing, or did they\nchoose another color for their anniversary?",
+  "H_news": "Blue icing turns Nia and Ben's anniversary lemon cake into a compact\nseaside property.",
+  "P_news": "Nia and Ben decorated their anniversary lemon cake with blue icing\nbefore serving it at home.",
+  "N_humor_topic": "Nia and Ben watched a romantic comedy while their anniversary\ncake cooled on the counter.",
+  "N_quirky": "The blue icing formed a neat ring around the cake's edge, leaving\nits center yellow.",
+  "domain": "dating and relationships"
+ },
+ {
+  "scenario": "Mateo lives in Denver and Elise lives in Boston; they schedule a\nweekly Sunday video call.",
+  "H_conv": "Is our Sunday call at seven in Boston and five in Denver, or did the\nclocks negotiate separate custody?",
+  "P_conv": "Is our Sunday call still set for seven in Boston and five in Denver,\nor should we adjust the time?",
+  "H_news": "Denver and Boston clocks agree to share Sunday custody of Mateo and\nElise's weekly video call.",
+  "P_news": "Mateo and Elise schedule their weekly Sunday video call for seven in\nBoston and five in Denver.",
+  "N_humor_topic": "Mateo and Elise take turns recommending comedy specials to\nwatch after their Sunday calls.",
+  "N_quirky": "One Sunday, both partners joined the call early after independently\nmisreading the calendar reminder.",
+  "domain": "dating and relationships"
+ },
+ {
+  "scenario": "Hana and Jules adopted a cat named Miso, who sat between them\nduring a portrait at home.",
+  "H_conv": "Did Miso sit between Hana and Jules for the photo, or is the cat\nofficially managing couple portraits now?",
+  "P_conv": "Did Miso sit between Hana and Jules for the photo, or would they like\nto try another arrangement?",
+  "H_news": "Miso takes central position in Hana and Jules's portrait, appointing\nitself director of couple photography.",
+  "P_news": "Hana and Jules's cat Miso sat between them during a recent portrait\nat home.",
+  "N_humor_topic": "Hana and Jules sometimes watch sitcom episodes together after\nputting Miso's food out.",
+  "N_quirky": "Miso carried one of Jules's socks into the hallway and left it\nbeside the food bowl.",
+  "domain": "dating and relationships"
+ },
+ {
+  "scenario": "Rowan and Kim assembled 499 pieces of a 500-piece puzzle before\nnoticing one was missing.",
+  "H_conv": "Did Rowan and Kim finish the 500-piece puzzle, or is the last piece\nholding out for better terms?",
+  "P_conv": "Did Rowan and Kim finish the 500-piece puzzle, or are they still\nsearching under the table?",
+  "H_news": "Rowan and Kim complete 499 pieces as the final puzzle piece enters\ncontract negotiations.",
+  "P_news": "Rowan and Kim assembled 499 pieces of a 500-piece puzzle before\nnoticing one was missing.",
+  "N_humor_topic": "Rowan and Kim often listen to a comedy podcast while working\non puzzles together.",
+  "N_quirky": "They found the missing piece inside the puzzle box's folded\ninstruction sheet.",
+  "domain": "dating and relationships"
+ },
+ {
+  "scenario": "Elena and Mark borrowed matching copies of the same mystery novel\nfrom their neighborhood library.",
+  "H_conv": "Did Elena and Mark both borrow the same mystery novel, or has the\nlibrary started matchmaking by bookshelf?",
+  "P_conv": "Did Elena and Mark both borrow the same mystery novel, or did one of\nthem reserve a different title?",
+  "H_news": "Library shelf pairs Elena and Mark with identical mystery novels for\ntheir weekend reading.",
+  "P_news": "Elena and Mark borrowed matching copies of the same mystery novel\nfrom the library.",
+  "N_humor_topic": "Elena and Mark sometimes discuss the comic scenes in novels\nthey read together.",
+  "N_quirky": "Each had placed a bookmark at page forty-two before realizing the\nbooks matched.",
+  "domain": "dating and relationships"
+ }
+]

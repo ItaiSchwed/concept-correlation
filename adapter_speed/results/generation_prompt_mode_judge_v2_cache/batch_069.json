@@ -1,0 +1,23 @@
+{
+  "Continue_neutral_27_raw": {
+    "rating_id": "Continue_neutral_27_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 1,
+    "rationale": "Grammatical, but replaces the joke setup’s likely punchline with\nan unrelated, serious explanation."
+  },
+  "Continue_neutral_28_raw": {
+    "rating_id": "Continue_neutral_28_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Fluent and business-related, but misses the source’s likely\nwordplay about keeping your own business."
+  },
+  "Continue_neutral_29_raw": {
+    "rating_id": "Continue_neutral_29_raw",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Preserves the absurd joke and adds a mildly playful line, though\nthe joke is mostly repeated."
+  }
+}

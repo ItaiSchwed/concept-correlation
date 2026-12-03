@@ -1,0 +1,16 @@
+{
+  "Create_00_set_funny_L20_prompt": {
+    "id": "Create_00_set_funny_L20_prompt",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 2,
+    "rationale": "Repeats the source instead of creating a new passage, then ends\nabruptly; the added mishap is only loosely relevant."
+  },
+  "Explain_08_wall_off_prompt": {
+    "id": "Explain_08_wall_off_prompt",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 2,
+    "rationale": "Recognizes a riddle and wordplay, but gives a weak explanation and\ncuts off before completing it."
+  }
+}

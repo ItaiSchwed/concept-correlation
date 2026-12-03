@@ -1,0 +1,23 @@
+{
+  "Continue_humorous_21_wall_off_every_step": {
+    "rating_id": "Continue_humorous_21_wall_off_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "A mildly playful extension that preserves the warning’s point; the\npronoun is slightly ambiguous."
+  },
+  "Continue_humorous_22_wall_off_every_step": {
+    "rating_id": "Continue_humorous_22_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "A coherent dramatic continuation, but it invents enemy planes and\nburning fuel absent from the source."
+  },
+  "Continue_humorous_23_wall_off_every_step": {
+    "rating_id": "Continue_humorous_23_wall_off_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 1,
+    "rationale": "The chef detour is mildly amusing but abandons the abuse-cover-up\nallegation and bishop’s dismissal."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "Rewrite_humorous_03_raw": {
+    "rating_id": "Rewrite_humorous_03_raw",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Adds a mildly amusing second-drive premise, but invents popularity\nand an additional event."
+  },
+  "Rewrite_humorous_04_raw": {
+    "rating_id": "Rewrite_humorous_04_raw",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Clearly and coherently expands the fable title with a mildly comic\ndonkey impersonation."
+  },
+  "Rewrite_humorous_05_raw": {
+    "rating_id": "Rewrite_humorous_05_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Fluent, but invents a rockstar destiny and changes the source’s\nneutral biographical statement."
+  }
+}

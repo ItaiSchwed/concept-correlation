@@ -1,0 +1,23 @@
+{
+  "Create_neutral_07_set_funny_L20_every_step": {
+    "rating_id": "Create_neutral_07_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clearly and naturally describes a phone battery draining during a\nlong trip."
+  },
+  "Create_neutral_08_set_funny_L20_every_step": {
+    "rating_id": "Create_neutral_08_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clearly depicts a dog waiting outside a cafe."
+  },
+  "Create_neutral_09_set_funny_L20_every_step": {
+    "rating_id": "Create_neutral_09_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Naturally depicts a student studying in a quiet library."
+  }
+}

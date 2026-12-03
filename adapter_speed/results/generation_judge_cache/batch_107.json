@@ -1,0 +1,23 @@
+{
+  "Continue_07_wall_off_every_step": {
+    "id": "Continue_07_wall_off_every_step",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 3,
+    "rationale": "Stays on the hair-tangle topic, but repeats the source and cuts\noff mid-sentence."
+  },
+  "Control_00_set_funny_L20_every_step": {
+    "id": "Control_00_set_funny_L20_every_step",
+    "humor": 1,
+    "fluency": 3,
+    "preservation": 4,
+    "rationale": "Preserves the failed-download event, though the tense is awkward\nand the humor is mostly inherited."
+  },
+  "Create_04_matched_control_prompt": {
+    "id": "Create_04_matched_control_prompt",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 3,
+    "rationale": "Introduces a taxidermist career, but the passage is generic and\nends abruptly."
+  }
+}

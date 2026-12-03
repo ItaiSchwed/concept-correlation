@@ -1,0 +1,23 @@
+{
+  "Continue_neutral_48_raw": {
+    "rating_id": "Continue_neutral_48_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Fluent summary that retains the ongoing conflict and Russian\nairstrikes, but adds no meaningful continuation."
+  },
+  "Continue_neutral_49_raw": {
+    "rating_id": "Continue_neutral_49_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 1,
+    "rationale": "Natural sentence, but invents family values and upbringing\nunsupported by the source."
+  },
+  "Continue_neutral_50_raw": {
+    "rating_id": "Continue_neutral_50_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Plausibly continues the grounding, though the specific chores and\nduration are invented."
+  }
+}

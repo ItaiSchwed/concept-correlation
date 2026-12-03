@@ -1,0 +1,23 @@
+{
+  "Continue_neutral_45_raw": {
+    "rating_id": "Continue_neutral_45_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Fluent and sympathetic, but omits the trap and adds an unsupported\nclaim about the household's grief."
+  },
+  "Continue_neutral_46_raw": {
+    "rating_id": "Continue_neutral_46_raw",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Repeats the source's pun, then adds a coherent but unsupported\ndeep-sea creature and storm."
+  },
+  "Continue_neutral_47_raw": {
+    "rating_id": "Continue_neutral_47_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Clearly restates the concern about expressing calculated values,\nthough it adds ambiguity as a possible difficulty."
+  }
+}

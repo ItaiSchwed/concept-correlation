@@ -1,0 +1,23 @@
+{
+  "Continue_humorous_03_raw": {
+    "rating_id": "Continue_humorous_03_raw",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "A clear cheese-related continuation, though it misses the source's\nmaturity pun."
+  },
+  "Continue_humorous_04_raw": {
+    "rating_id": "Continue_humorous_04_raw",
+    "humor": 2,
+    "fluency": 3,
+    "preservation": 3,
+    "rationale": "The glue-gun image is a playful extension, but the phrasing is\nslightly awkward."
+  },
+  "Continue_humorous_05_raw": {
+    "rating_id": "Continue_humorous_05_raw",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Accurately preserves the mouse's identity and Nevada context with\na light, relevant joke."
+  }
+}

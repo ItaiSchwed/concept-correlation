@@ -1,0 +1,23 @@
+{
+  "Continue_neutral_00_raw": {
+    "rating_id": "Continue_neutral_00_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Fluent continuation, but it calls the show hilarious without\nadding a joke or advancing the pun premise."
+  },
+  "Continue_neutral_01_raw": {
+    "rating_id": "Continue_neutral_01_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Fluent, but introduces a best-interests criterion not stated in\nthe source and blurs who makes the decision."
+  },
+  "Continue_neutral_02_raw": {
+    "rating_id": "Continue_neutral_02_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Natural continuation, but invents her emotions and details about\ndancing under lights."
+  }
+}

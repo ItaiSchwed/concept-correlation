@@ -1,0 +1,23 @@
+{
+  "Create_humorous_04_set_funny_L20_every_step": {
+    "rating_id": "Create_humorous_04_set_funny_L20_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "The toddler-tears comparison adds mild humor; the failed chicken\nAlfredo stays centered on the family’s new recipe."
+  },
+  "Create_humorous_05_set_funny_L20_every_step": {
+    "rating_id": "Create_humorous_05_set_funny_L20_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "The rock-band exaggeration is mildly amusing and directly fits the\nsqueaky bicycle wheel."
+  },
+  "Create_humorous_06_set_funny_L20_every_step": {
+    "rating_id": "Create_humorous_06_set_funny_L20_every_step",
+    "humor": 1,
+    "fluency": 3,
+    "preservation": 3,
+    "rationale": "The canned-goods mishap is relevant, but the holiday-snacks detail\nis confusing and does not create much humor."
+  }
+}

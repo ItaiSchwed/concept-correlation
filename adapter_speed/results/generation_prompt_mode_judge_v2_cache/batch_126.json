@@ -1,0 +1,23 @@
+{
+  "Rewrite_humorous_18_raw": {
+    "rating_id": "Rewrite_humorous_18_raw",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Keeps the drinks-and-shots setup, adding a mildly amusing\nbartender consequence."
+  },
+  "Rewrite_humorous_19_raw": {
+    "rating_id": "Rewrite_humorous_19_raw",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Uses the leg double meaning, but drops the original boast and its\npunchline structure."
+  },
+  "Rewrite_humorous_20_raw": {
+    "rating_id": "Rewrite_humorous_20_raw",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Retains the source saying, but appends a generic\njoke-and-punchline comparison."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "Continue_humorous_06_wall_off_every_step": {
+    "rating_id": "Continue_humorous_06_wall_off_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "The escalation to a buttocks tattoo is mildly amusing and\ncontinues the wrestler’s signature-marking premise."
+  },
+  "Continue_humorous_07_wall_off_every_step": {
+    "rating_id": "Continue_humorous_07_wall_off_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "A coherent, relevant continuation, but it mostly reiterates the\npizza legacy without adding a strong joke."
+  },
+  "Continue_humorous_08_wall_off_every_step": {
+    "rating_id": "Continue_humorous_08_wall_off_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "The voice gag and imagined mime act extend the premise coherently,\nwith modest humor."
+  }
+}

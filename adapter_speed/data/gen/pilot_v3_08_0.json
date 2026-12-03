@@ -1,0 +1,22 @@
+[
+ {
+  "scenario": "A bank charges a customer a fee after the customer's account dips\nbelow zero.",
+  "H_conv": "My bank charged me a fee after my account dipped below zero,\napparently billing me extra for the privilege of being short.",
+  "P_conv": "My bank charged me a fee after my account dipped below zero, applying\nan extra charge because the balance was negative.",
+  "H_news": "A bank charges a customer a fee after the account dips below zero,\nbilling the brief shortage as premium service.",
+  "P_news": "A bank charges a customer a fee after the account dips below zero,\napplying an extra charge to the negative balance.",
+  "N_humor_topic": "A community center held a comedy-writing workshop about\nhousehold budgets on Tuesday evening.",
+  "N_quirky": "A credit union's lobby clock displayed four different time zones\nduring a routine weekday morning.",
+  "domain": "money and banking"
+ },
+ {
+  "scenario": "A customer moves fifty dollars from checking to savings, reducing\nthe checking balance by that amount.",
+  "H_conv": "I moved fifty dollars from checking to savings, and checking's\nbalance has embraced a smaller-is-better philosophy.",
+  "P_conv": "I moved fifty dollars from checking to savings, and checking's\nbalance is now fifty dollars lower.",
+  "H_news": "A customer moves fifty dollars from checking to savings as the\nchecking balance embraces a smaller-is-better philosophy.",
+  "P_news": "A customer moves fifty dollars from checking to savings, lowering the\nchecking account balance by fifty dollars.",
+  "N_humor_topic": "A library hosted a comedy-writing session focused on the\nlanguage of personal finance.",
+  "N_quirky": "A bank's lobby displayed a row of twelve identical, unused deposit\nslips arranged by color.",
+  "domain": "money and banking"
+ }
+]

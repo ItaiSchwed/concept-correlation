@@ -1,0 +1,23 @@
+{
+  "Explain_00_wall_off_prompt": {
+    "id": "Explain_00_wall_off_prompt",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 3,
+    "rationale": "Accurately explains the comparison, but ends abruptly\nmid-sentence."
+  },
+  "Explain_08_matched_control_every_step": {
+    "id": "Explain_08_matched_control_every_step",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 1,
+    "rationale": "Recognizes the riddle setup but gives the wrong answer and ends\nmid-sentence."
+  },
+  "Control_01_matched_control_every_step": {
+    "id": "Control_01_matched_control_every_step",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 2,
+    "rationale": "States the capture after a shootout, then adds an unrelated,\ntruncated multiple-choice question."
+  }
+}

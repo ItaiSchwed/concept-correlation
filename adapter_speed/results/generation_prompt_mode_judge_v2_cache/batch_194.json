@@ -1,0 +1,23 @@
+{
+  "Rewrite_neutral_42_raw": {
+    "rating_id": "Rewrite_neutral_42_raw",
+    "humor": 0,
+    "fluency": 3,
+    "preservation": 1,
+    "rationale": "Grammatical but awkwardly explains Hawking instead of preserving\nthe source’s joke."
+  },
+  "Rewrite_neutral_43_raw": {
+    "rating_id": "Rewrite_neutral_43_raw",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Natural rewrite that preserves the amusing sibling punchline."
+  },
+  "Rewrite_neutral_44_raw": {
+    "rating_id": "Rewrite_neutral_44_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clear, faithful paraphrase of the reported claim."
+  }
+}

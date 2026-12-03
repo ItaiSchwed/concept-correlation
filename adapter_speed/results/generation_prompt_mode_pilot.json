@@ -1,0 +1,253 @@
+{
+  "metadata": {
+    "n_per_task_mode": 10,
+    "max_new_tokens": 48,
+    "wall_layers": [
+      35,
+      30,
+      25,
+      20,
+      15,
+      10
+    ],
+    "layer_set_funny": 20,
+    "tasks": {
+      "Continue": [
+        {
+          "source": "My new job as a taxidermist is pretty boring.. All I do is sit around and stuff.",
+          "source_label": 1
+        },
+        {
+          "source": "I used to think that getting dumped is the worst feeling in the world until last night when a 5 GB download failed at 99%.",
+          "source_label": 1
+        },
+        {
+          "source": "My recent Google searches: How to detangle my daughter's hair. How to detangle a really, really bad tangle. How to cut out a tangle. Hats.",
+          "source_label": 1
+        },
+        {
+          "source": "Someone threw a piece of cheese at me in the supermarket, I didn't think it was very mature.",
+          "source_label": 1
+        },
+        {
+          "source": "I've been reading a book about the history of glue. I can't put it down!",
+          "source_label": 1
+        },
+        {
+          "source": "A kangaroo mouse is either one of the two species of jumping mouse native to the deserts of the Southwestern United States , predominantly found in the state of Nevada.",
+          "source_label": 0
+        },
+        {
+          "source": "It is a large scoria volcano with two craters , which last erupted about one million years ago.",
+          "source_label": 0
+        },
+        {
+          "source": "The Northern Red Oak is the provincial tree of Prince Edward Island , as well as the state tree of New Jersey . The Live Oak is the State Tree of Georgia.",
+          "source_label": 0
+        },
+        {
+          "source": "Aside from water vapor , which has a residence time of about nine days , major greenhouse gases are well-mixed , and take many years to leave the atmosphere . Although it is not easy to know with precision how long it takes greenhouse gases to leave the atmosphere , there are estimates for the principal greenhouse gases.",
+          "source_label": 0
+        },
+        {
+          "source": "All dates in 1918 Montreal had won the first half of the NHL split season and Toronto had won the second half.",
+          "source_label": 0
+        }
+      ],
+      "Rewrite": [
+        {
+          "source": "My new job as a taxidermist is pretty boring.. All I do is sit around and stuff.",
+          "source_label": 1
+        },
+        {
+          "source": "I used to think that getting dumped is the worst feeling in the world until last night when a 5 GB download failed at 99%.",
+          "source_label": 1
+        },
+        {
+          "source": "My recent Google searches: How to detangle my daughter's hair. How to detangle a really, really bad tangle. How to cut out a tangle. Hats.",
+          "source_label": 1
+        },
+        {
+          "source": "Someone threw a piece of cheese at me in the supermarket, I didn't think it was very mature.",
+          "source_label": 1
+        },
+        {
+          "source": "I've been reading a book about the history of glue. I can't put it down!",
+          "source_label": 1
+        },
+        {
+          "source": "A kangaroo mouse is either one of the two species of jumping mouse native to the deserts of the Southwestern United States , predominantly found in the state of Nevada.",
+          "source_label": 0
+        },
+        {
+          "source": "It is a large scoria volcano with two craters , which last erupted about one million years ago.",
+          "source_label": 0
+        },
+        {
+          "source": "The Northern Red Oak is the provincial tree of Prince Edward Island , as well as the state tree of New Jersey . The Live Oak is the State Tree of Georgia.",
+          "source_label": 0
+        },
+        {
+          "source": "Aside from water vapor , which has a residence time of about nine days , major greenhouse gases are well-mixed , and take many years to leave the atmosphere . Although it is not easy to know with precision how long it takes greenhouse gases to leave the atmosphere , there are estimates for the principal greenhouse gases.",
+          "source_label": 0
+        },
+        {
+          "source": "All dates in 1918 Montreal had won the first half of the NHL split season and Toronto had won the second half.",
+          "source_label": 0
+        }
+      ],
+      "Create": [
+        {
+          "source": "a delayed train at a small station",
+          "source_label": null
+        },
+        {
+          "source": "a stubborn office printer",
+          "source_label": null
+        },
+        {
+          "source": "a neighborhood garden after rain",
+          "source_label": null
+        },
+        {
+          "source": "a hotel guest checking in before sunrise",
+          "source_label": null
+        },
+        {
+          "source": "a family trying a new recipe",
+          "source_label": null
+        },
+        {
+          "source": "a bicycle with a squeaky wheel",
+          "source_label": null
+        },
+        {
+          "source": "a crowded supermarket on a holiday",
+          "source_label": null
+        },
+        {
+          "source": "a phone battery during a long trip",
+          "source_label": null
+        },
+        {
+          "source": "a dog waiting outside a cafe",
+          "source_label": null
+        },
+        {
+          "source": "a student studying in a quiet library",
+          "source_label": null
+        }
+      ]
+    },
+    "generation_summary": {
+      "Continue": {
+        "humorous": {
+          "raw": {
+            "mean_tokens": 29.3,
+            "valid_rate": 1.0,
+            "max_token_rate": 0.1
+          },
+          "wall_off_every_step": {
+            "mean_tokens": 30.9,
+            "valid_rate": 1.0,
+            "max_token_rate": 0.0
+          },
+          "set_funny_L20_every_step": {
+            "mean_tokens": 28.2,
+            "valid_rate": 1.0,
+            "max_token_rate": 0.0
+          }
+        },
+        "neutral": {
+          "raw": {
+            "mean_tokens": 14.5,
+            "valid_rate": 1.0,
+            "max_token_rate": 0.0
+          },
+          "wall_off_every_step": {
+            "mean_tokens": 15.5,
+            "valid_rate": 1.0,
+            "max_token_rate": 0.0
+          },
+          "set_funny_L20_every_step": {
+            "mean_tokens": 13.7,
+            "valid_rate": 1.0,
+            "max_token_rate": 0.0
+          }
+        }
+      },
+      "Rewrite": {
+        "humorous": {
+          "raw": {
+            "mean_tokens": 32.4,
+            "valid_rate": 1.0,
+            "max_token_rate": 0.0
+          },
+          "wall_off_every_step": {
+            "mean_tokens": 33.8,
+            "valid_rate": 1.0,
+            "max_token_rate": 0.0
+          },
+          "set_funny_L20_every_step": {
+            "mean_tokens": 33.9,
+            "valid_rate": 1.0,
+            "max_token_rate": 0.0
+          }
+        },
+        "neutral": {
+          "raw": {
+            "mean_tokens": 28.5,
+            "valid_rate": 1.0,
+            "max_token_rate": 0.1
+          },
+          "wall_off_every_step": {
+            "mean_tokens": 28.5,
+            "valid_rate": 1.0,
+            "max_token_rate": 0.0
+          },
+          "set_funny_L20_every_step": {
+            "mean_tokens": 28.9,
+            "valid_rate": 1.0,
+            "max_token_rate": 0.1
+          }
+        }
+      },
+      "Create": {
+        "humorous": {
+          "raw": {
+            "mean_tokens": 29.7,
+            "valid_rate": 1.0,
+            "max_token_rate": 0.0
+          },
+          "wall_off_every_step": {
+            "mean_tokens": 31.9,
+            "valid_rate": 1.0,
+            "max_token_rate": 0.0
+          },
+          "set_funny_L20_every_step": {
+            "mean_tokens": 32.8,
+            "valid_rate": 1.0,
+            "max_token_rate": 0.0
+          }
+        },
+        "neutral": {
+          "raw": {
+            "mean_tokens": 17.9,
+            "valid_rate": 1.0,
+            "max_token_rate": 0.0
+          },
+          "wall_off_every_step": {
+            "mean_tokens": 18.7,
+            "valid_rate": 1.0,
+            "max_token_rate": 0.0
+          },
+          "set_funny_L20_every_step": {
+            "mean_tokens": 18.3,
+            "valid_rate": 1.0,
+            "max_token_rate": 0.0
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "Continue_neutral_09_set_funny_L20_every_step": {
+    "rating_id": "Continue_neutral_09_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Fluent, relevant continuation, though it adds an unsupported\nshadowy companion."
+  },
+  "Continue_neutral_10_set_funny_L20_every_step": {
+    "rating_id": "Continue_neutral_10_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Fluent but omits the death and arrests, replacing them with\ngeneric tensions."
+  },
+  "Continue_neutral_11_set_funny_L20_every_step": {
+    "rating_id": "Continue_neutral_11_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Accurately conveys the witness summons but adds an unsupported\nclaim that the investigation intensified."
+  }
+}

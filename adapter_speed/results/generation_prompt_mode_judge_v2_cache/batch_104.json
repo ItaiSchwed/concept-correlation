@@ -1,0 +1,23 @@
+{
+  "Continue_neutral_12_set_funny_L20_every_step": {
+    "rating_id": "Continue_neutral_12_set_funny_L20_every_step",
+    "humor": 3,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Extends the rooster-lawyer pun neatly, with a clear and natural\ncontrast."
+  },
+  "Continue_neutral_13_set_funny_L20_every_step": {
+    "rating_id": "Continue_neutral_13_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Fluent, but adds unsupported explanations about attraction,\neconomic opportunity, and quality of life."
+  },
+  "Continue_neutral_14_set_funny_L20_every_step": {
+    "rating_id": "Continue_neutral_14_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Naturally restates the headline and attribution, though it adds\nthat the spokesperson confirms the decision."
+  }
+}

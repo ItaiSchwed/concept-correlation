@@ -1,0 +1,23 @@
+{
+  "Rewrite_humorous_04_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_humorous_04_set_funny_L20_every_step",
+    "humor": 1,
+    "fluency": 3,
+    "preservation": 2,
+    "rationale": "The glue reference remains, but the original pun is replaced by an\nawkward, unclear claim about imagining glue without the book."
+  },
+  "Rewrite_humorous_05_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_humorous_05_set_funny_L20_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "The speeding-kangaroo comparison adds mild humor, but invents a\nspeed claim and omits the Southwestern range."
+  },
+  "Rewrite_humorous_06_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_humorous_06_set_funny_L20_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "The volcano-as-comedian framing is mildly amusing, but changes an\neruption date into an age and adds unsupported details."
+  }
+}

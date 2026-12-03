@@ -1,0 +1,12 @@
+[
+ {
+  "scenario": "A driver uses a sedan's reversing camera while parking in a narrow\ngarage and needs three adjustments to center the car.",
+  "H_conv": "My sedan needed three adjustments to fit the garage, and its\nreversing camera gave each one the feel of a final edit.",
+  "P_conv": "My sedan needed three adjustments to fit the garage, and its\nreversing camera showed the alignment after each one.",
+  "H_news": "Driver centers sedan in narrow garage after three adjustments, with\nreversing camera treating each alignment as a final edit.",
+  "P_news": "Driver centers sedan in narrow garage after three adjustments, with\nreversing camera displaying the alignment after each adjustment.",
+  "N_humor_topic": "A local comedy workshop used the driver's three garage-parking\nadjustments as a topic for a session on observational writing.",
+  "N_quirky": "The garage's motion light switched on only after the driver had\nparked the sedan and shut its doors.",
+  "domain": "cars and driving"
+ }
+]

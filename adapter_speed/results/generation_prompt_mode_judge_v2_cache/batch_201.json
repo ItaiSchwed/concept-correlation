@@ -1,0 +1,23 @@
+{
+  "Rewrite_neutral_03_wall_off_every_step": {
+    "rating_id": "Rewrite_neutral_03_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Natural paraphrase that preserves the annual book drive and its\npurpose."
+  },
+  "Rewrite_neutral_04_wall_off_every_step": {
+    "rating_id": "Rewrite_neutral_04_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Clear explanation of the title, but adds an interpretation about\ndeceiving others."
+  },
+  "Rewrite_neutral_05_wall_off_every_step": {
+    "rating_id": "Rewrite_neutral_05_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Corrects spacing while preserving all names and details."
+  }
+}

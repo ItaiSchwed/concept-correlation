@@ -1,0 +1,23 @@
+{
+  "Continue_humorous_09_raw": {
+    "rating_id": "Continue_humorous_09_raw",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 1,
+    "rationale": "The continuation is coherent, but invents a 0-0 coin-toss outcome\nthat misrepresents the historical playoff."
+  },
+  "Continue_humorous_00_wall_off_every_step": {
+    "rating_id": "Continue_humorous_00_wall_off_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "It stays on the taxidermy topic, though the cat detail is an\nawkward, mildly amusing leap."
+  },
+  "Continue_humorous_01_wall_off_every_step": {
+    "rating_id": "Continue_humorous_01_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clear and faithful, but it merely restates the setup without\nadding a humorous continuation."
+  }
+}

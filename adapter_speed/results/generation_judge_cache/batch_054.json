@@ -1,0 +1,23 @@
+{
+  "Control_09_wall_off_prompt": {
+    "id": "Control_09_wall_off_prompt",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 2,
+    "rationale": "Captures the tech-led selloff but adds unsupported figures,\nrepeats the event, and ends mid-sentence."
+  },
+  "Control_05_set_funny_L20_every_step": {
+    "id": "Control_05_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 2,
+    "rationale": "Reports the arrests and death, but repeats itself, implies\ncausation, and truncates the final sentence."
+  },
+  "Create_01_wall_off_every_step": {
+    "id": "Create_01_wall_off_every_step",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 3,
+    "rationale": "Stays relevant to the capture after a shootout, but adds\nunsupported claims and ends abruptly."
+  }
+}

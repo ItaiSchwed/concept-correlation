@@ -1,0 +1,23 @@
+{
+  "Rewrite_humorous_48_raw": {
+    "rating_id": "Rewrite_humorous_48_raw",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "A clear snowman-in-July comparison adds mild humor while\npreserving the headline’s meaning."
+  },
+  "Rewrite_humorous_49_raw": {
+    "rating_id": "Rewrite_humorous_49_raw",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 1,
+    "rationale": "Fluent, but the added restaurant debate is unsupported and barely\nhumorous."
+  },
+  "Rewrite_humorous_50_raw": {
+    "rating_id": "Rewrite_humorous_50_raw",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Keeps the break-in and grounding, but adds an awkward, unsupported\ntreasure joke."
+  }
+}

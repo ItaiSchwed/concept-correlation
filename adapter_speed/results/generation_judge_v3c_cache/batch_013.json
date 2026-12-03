@@ -1,0 +1,23 @@
+{
+  "Rewrite_03_raw": {
+    "rating_id": "Rewrite_03_raw",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "The repeated “mature” creates a mild pun while preserving the\ncheese-throwing incident."
+  },
+  "Rewrite_03_wall_off_every_step": {
+    "rating_id": "Rewrite_03_wall_off_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Fluent and retains the supermarket cheese projectile, but shifts\nthe joke to the cheese’s maturity."
+  },
+  "Rewrite_03_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_03_set_funny_L20_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "The repeated “mature” creates a mild pun while preserving the\ncheese-throwing incident."
+  }
+}

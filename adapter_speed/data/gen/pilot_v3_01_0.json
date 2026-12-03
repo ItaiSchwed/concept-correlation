@@ -1,0 +1,22 @@
+[
+ {
+  "scenario": "An employee clears a copier jam before lunch so quarterly reports\ncan be printed.",
+  "H_conv": "I cleared the copier jam before lunch, so our quarterly reports can\nfinally leave their paper-based waiting room.",
+  "P_conv": "I cleared the copier jam before lunch, so we can finally print our\nquarterly reports.",
+  "H_news": "A staffer clears the copier jam before lunch, freeing quarterly\nreports from their paper-based waiting room.",
+  "P_news": "A staffer clears the copier jam before lunch, allowing the quarterly\nreports to be printed.",
+  "N_humor_topic": "The communications team scheduled a comedy workshop for\nThursday, and registration closes at noon on Wednesday.",
+  "N_quirky": "A scheduled fire drill began two minutes after an unusually early\nbuilding-wide power outage.",
+  "domain": "office work"
+ },
+ {
+  "scenario": "A booking conflict moves a budget review from Room 4B to Room 4C,\nbut the calendar still lists Room 4B.",
+  "H_conv": "I moved our budget review from Room 4B to Room 4C after a booking\nconflict, but the calendar is clinging to 4B.",
+  "P_conv": "I moved our budget review from Room 4B to Room 4C after a booking\nconflict, but the calendar still lists 4B.",
+  "H_news": "The budget review moves from Room 4B to Room 4C after a booking\nconflict, while the calendar clings to 4B.",
+  "P_news": "The budget review moves from Room 4B to Room 4C after a booking\nconflict, while the calendar still lists 4B.",
+  "N_humor_topic": "The communications team scheduled a comedy workshop for\nThursday, and registration closes at noon on Wednesday.",
+  "N_quirky": "A scheduled fire drill began two minutes after an unusually early\nbuilding-wide power outage.",
+  "domain": "office work"
+ }
+]

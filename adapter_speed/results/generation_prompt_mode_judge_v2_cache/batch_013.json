@@ -1,0 +1,23 @@
+{
+  "Continue_humorous_39_raw": {
+    "rating_id": "Continue_humorous_39_raw",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "The Kris callback adds mild wordplay while retaining the original\nsetup."
+  },
+  "Continue_humorous_40_raw": {
+    "rating_id": "Continue_humorous_40_raw",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "The yogurt-and-olives aside is mildly playful but invents an\nunrelated vacation image."
+  },
+  "Continue_humorous_41_raw": {
+    "rating_id": "Continue_humorous_41_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 1,
+    "rationale": "Fluent, but Fargo movies have no clear connection to the source's\nKevin Bacon plea."
+  }
+}

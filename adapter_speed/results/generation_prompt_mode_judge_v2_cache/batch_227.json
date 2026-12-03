@@ -1,0 +1,23 @@
+{
+  "Rewrite_neutral_21_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_neutral_21_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clearly restates the proverb without changing its meaning."
+  },
+  "Rewrite_neutral_22_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_neutral_22_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Corrects the possessive spacing and preserves the instruction."
+  },
+  "Rewrite_neutral_23_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_neutral_23_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Preserves the allegation and request, but adds an unsupported\ngender."
+  }
+}

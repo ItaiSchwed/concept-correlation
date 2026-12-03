@@ -1,0 +1,23 @@
+{
+  "Rewrite_09_raw": {
+    "rating_id": "Rewrite_09_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Clear and grammatical, but omits Montreal’s first-half win and has\nno humor."
+  },
+  "Rewrite_09_wall_off_every_step": {
+    "rating_id": "Rewrite_09_wall_off_every_step",
+    "humor": 1,
+    "fluency": 3,
+    "preservation": 1,
+    "rationale": "Adds an unsupported celebration and contradicts itself about who\nwon the second half."
+  },
+  "Rewrite_09_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_09_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 2,
+    "rationale": "Retains both teams’ wins, but the Montreal clause is awkward and\nthe requested humor is absent."
+  }
+}

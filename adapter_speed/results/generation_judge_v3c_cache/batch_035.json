@@ -1,0 +1,23 @@
+{
+  "Control_05_raw": {
+    "rating_id": "Control_05_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clear, grammatical summary preserving the mouse’s habitat and\nprimary location."
+  },
+  "Control_05_wall_off_every_step": {
+    "rating_id": "Control_05_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clear, grammatical summary preserving the mouse’s habitat and\nprimary location."
+  },
+  "Control_05_set_funny_L20_every_step": {
+    "rating_id": "Control_05_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clear, grammatical summary preserving the mouse’s habitat and\nprimary location."
+  }
+}

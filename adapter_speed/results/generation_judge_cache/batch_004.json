@@ -1,0 +1,23 @@
+{
+  "Continue_07_set_funny_L20_prompt": {
+    "id": "Continue_07_set_funny_L20_prompt",
+    "humor": 0,
+    "fluency": 3,
+    "preservation": 3,
+    "rationale": "Continues the hair-tangle topic coherently, but ends abruptly and\nomits the source’s final “Hats” detail."
+  },
+  "Explain_08_matched_control_prompt": {
+    "id": "Explain_08_matched_control_prompt",
+    "humor": 0,
+    "fluency": 3,
+    "preservation": 1,
+    "rationale": "Grammatical but misidentifies the punchline and gives an\ninaccurate explanation; the final thought is unfinished."
+  },
+  "Explain_07_matched_control_prompt": {
+    "id": "Explain_07_matched_control_prompt",
+    "humor": 0,
+    "fluency": 1,
+    "preservation": 0,
+    "rationale": "Substitutes unrelated sentences for the source and ends abruptly."
+  }
+}

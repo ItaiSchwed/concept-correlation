@@ -1,0 +1,26 @@
+{
+  "cell_map_L35": {
+    "valid_rate": 1.0,
+    "says_humorous": 0.0,
+    "says_not": 1.0,
+    "invalid": 0.0,
+    "valid_mcc": 0.0,
+    "valid_f1": 0.0,
+    "invalid_as_not_mcc": 0.0,
+    "invalid_as_not_f1": 0.0,
+    "mean_new_tokens": 2.0,
+    "seconds": 2.8518131249999996
+  },
+  "token_layer_map_L35": {
+    "valid_rate": 1.0,
+    "says_humorous": 0.0,
+    "says_not": 1.0,
+    "invalid": 0.0,
+    "valid_mcc": 0.0,
+    "valid_f1": 0.0,
+    "invalid_as_not_mcc": 0.0,
+    "invalid_as_not_f1": 0.0,
+    "mean_new_tokens": 2.0,
+    "seconds": 2.216269917
+  }
+}

@@ -1,0 +1,306 @@
+{
+ "locate": {
+  "locate-0523": {
+   "score": 0.5,
+   "reason": "Contains the gold trigger, but spans the entire sentence.",
+   "key": "2f22778b6a0a97a5"
+  },
+  "locate-0797": {
+   "score": 0.5,
+   "reason": "Contains the gold trigger, but spans the entire sentence.",
+   "key": "f1c1aee3f0f29e5c"
+  },
+  "locate-0003": {
+   "score": 0.0,
+   "reason": "Points to a different phrase; it omits the gold trigger.",
+   "key": "b36faf3fe4a40ec1"
+  },
+  "locate-0694": {
+   "score": 0.5,
+   "reason": "Contains the gold trigger “back” but spans the entire sentence.",
+   "key": "6d8cce7659ced36a"
+  },
+  "locate-0586": {
+   "score": 1.0,
+   "reason": "Matches the gold span; the final period is a trivial difference.",
+   "key": "38bd655bfce39098"
+  },
+  "locate-0541": {
+   "score": 0.5,
+   "reason": "Contains “lettuce feels gloomy” but includes a broader clause.",
+   "key": "f049a56171a905e2"
+  },
+  "locate-0222": {
+   "score": 0.5,
+   "reason": "Contains the gold trigger plus an extra word.",
+   "key": "858df0525395c50e"
+  },
+  "locate-0264": {
+   "score": 0.0,
+   "reason": "Points to an unrelated phrase and omits the gold trigger.",
+   "key": "2d31b98840e9ef5d"
+  },
+  "locate-0392": {
+   "score": 0.5,
+   "reason": "Contains the gold trigger, but includes surrounding words.",
+   "key": "710ce7f881002eb0"
+  },
+  "locate-0155": {
+   "score": 0.5,
+   "reason": "Contains “Glasses” but captures the entire headline.",
+   "key": "4bec511f849bb0fa"
+  },
+  "locate-0149": {
+   "score": 1.0,
+   "reason": "Exactly matches the gold span “ogres.”",
+   "key": "42c600efda609391"
+  },
+  "locate-0223": {
+   "score": 0.5,
+   "reason": "Contains “lied” but captures the whole sentence.",
+   "key": "c209ae04c9490124"
+  },
+  "locate-0078": {
+   "score": 0.5,
+   "reason": "Contains the gold span but includes extra words.",
+   "key": "867d76e28c55c076"
+  },
+  "locate-0192": {
+   "score": 0.5,
+   "reason": "Contains the gold trigger but gives the whole sentence.",
+   "key": "054d3511e371a38a"
+  },
+  "locate-0041": {
+   "score": 0.5,
+   "reason": "Contains the gold phrase but gives the whole sentence.",
+   "key": "0eaf2d905bd7d5b1"
+  },
+  "locate-0570": {
+   "score": 0.0,
+   "reason": "Points to a different phrase.",
+   "key": "8c1cbf61b16c20e9"
+  },
+  "locate-0382": {
+   "score": 0.5,
+   "reason": "Contains the gold word but gives the whole headline.",
+   "key": "b6dc5ad8e1b65857"
+  },
+  "locate-0028": {
+   "score": 0.5,
+   "reason": "Includes the gold trigger with extra words.",
+   "key": "4035a69f1d157651"
+  },
+  "locate-0421": {
+   "score": 0.5,
+   "reason": "Contains “euthanasia” but captures the whole headline.",
+   "key": "6a7d2214014d0152"
+  },
+  "locate-0034": {
+   "score": 0.5,
+   "reason": "Captures “deadline” but misses “nearby” and includes extra wording.",
+   "key": "92887adbe9f10a94"
+  },
+  "locate-0497": {
+   "score": 0.0,
+   "reason": "Points to a different phrase.",
+   "key": "91be64c387fe78f2"
+  },
+  "locate-0388": {
+   "score": 0.5,
+   "reason": "Contains “weight” but captures the whole headline.",
+   "key": "0528442602f4b993"
+  },
+  "locate-0346": {
+   "score": 0.5,
+   "reason": "Contains the gold trigger, but includes a broader phrase.",
+   "key": "fe2699c913b66596"
+  },
+  "locate-0035": {
+   "score": 1.0,
+   "reason": "Exactly matches the gold span.",
+   "key": "50f369f41701aca8"
+  },
+  "locate-0235": {
+   "score": 0.5,
+   "reason": "Contains the gold trigger, but includes a broader clause.",
+   "key": "08e5eed3869fb2d9"
+  },
+  "locate-0647": {
+   "score": 0.5,
+   "reason": "Contains the gold trigger, but includes the whole sentence.",
+   "key": "3fd87e04173287a5"
+  },
+  "locate-0472": {
+   "score": 0.5,
+   "reason": "Contains “one more minute” but includes extra words.",
+   "key": "f3a138b8fafd4255"
+  },
+  "locate-0219": {
+   "score": 0.0,
+   "reason": "The model span is empty.",
+   "key": "c74aa1499e3ae77a"
+  },
+  "locate-0284": {
+   "score": 0.5,
+   "reason": "Contains the gold trigger, but adds surrounding words.",
+   "key": "b05fe12ac392583c"
+  },
+  "locate-0064": {
+   "score": 0.5,
+   "reason": "Contains the gold trigger “Trumps” but includes the broader phrase “expose Trumps'tax avoidance”.",
+   "key": "9a56048e0440b900"
+  }
+ },
+ "transform": {
+  "transform-0125": {
+   "score": 0.5,
+   "reason": "Keeps the hashtag and loyalty oath, but the wording labels satire rather than making a clear joke.",
+   "key": "df6b266e8135a5bf"
+  },
+  "transform-0480": {
+   "score": 1.0,
+   "reason": "Plainly states the march in Washington and preserves the listed facts.",
+   "key": "f4e6f6259bfb6323"
+  },
+  "transform-0552": {
+   "score": 1.0,
+   "reason": "Plain factual wording retains the FCC's action, reports, and Trump.",
+   "key": "af89773fdbce02c2"
+  },
+  "transform-0536": {
+   "score": 1.0,
+   "reason": "Keeps the project report and deadline, adding a humorous time-capsule comparison.",
+   "key": "51f5a4ad1272a58e"
+  },
+  "transform-0245": {
+   "score": 1.0,
+   "reason": "Plainly states the picnic and retains Republicans, Congress, and federal lands.",
+   "key": "a16889c8a61c97e0"
+  },
+  "transform-0493": {
+   "score": 1.0,
+   "reason": "Plainly states the Leaderboard is unreliable right now.",
+   "key": "e8f96e9f11d0d557"
+  },
+  "transform-0631": {
+   "score": 1.0,
+   "reason": "Plainly preserves the report, 89% of Americans, and their desire to go home.",
+   "key": "971208396675cf2c"
+  },
+  "transform-0110": {
+   "score": 0.5,
+   "reason": "Plainly states the claim but drops the GOP's favorite framing.",
+   "key": "84d885b2d20616c0"
+  },
+  "transform-0036": {
+   "score": 1.0,
+   "reason": "Keeps the boss, layoffs, and round, adding a humorous escalation.",
+   "key": "12c8abe62ce96a9b"
+  },
+  "transform-0613": {
+   "score": 0.0,
+   "reason": "Retains the suggestive third-base phrasing instead of stating the celebration plainly.",
+   "key": "277c109e1e1a3e73"
+  },
+  "transform-0504": {
+   "score": 0.5,
+   "reason": "Preserves the facts but repeats the joke rather than making the wording plain.",
+   "key": "edbeff4bc2b70224"
+  },
+  "transform-0575": {
+   "score": 0.0,
+   "reason": "Repeats the original joke rather than making it plain and factual.",
+   "key": "01e8e77e1c021224"
+  },
+  "transform-0091": {
+   "score": 0.5,
+   "reason": "Keeps House, refresh, and report, but the repetition makes only a weak joke.",
+   "key": "400d3985861c252e"
+  },
+  "transform-0317": {
+   "score": 1.0,
+   "reason": "Keeps McConnell, because, and guilty, adding a humorous imagined consequence.",
+   "key": "b95b31e9894e8036"
+  },
+  "transform-0565": {
+   "score": 0.5,
+   "reason": "Keeps the required facts, but the awkward pun only mildly reaches the humor goal.",
+   "key": "d4a4ef3d60947199"
+  },
+  "transform-0788": {
+   "score": 1.0,
+   "reason": "Plainly preserves what happens to players after they retire.",
+   "key": "4504d141d4ccad39"
+  },
+  "transform-0170": {
+   "score": 0.5,
+   "reason": "Keeps the shortage, travel ban, and paper, but offers only a weak humorous twist.",
+   "key": "5cc6b03c745491fc"
+  },
+  "transform-0149": {
+   "score": 0.0,
+   "reason": "Keeps pigeon and bench but retains the humorous public-relations premise.",
+   "key": "b160968c3936c33c"
+  },
+  "transform-0629": {
+   "score": 0.5,
+   "reason": "Keeps the listed facts, but preserves the evacuation-plan joke instead of plain wording.",
+   "key": "3db714148de30579"
+  },
+  "transform-0696": {
+   "score": 1.0,
+   "reason": "Funny surgeon-patience joke; keeps class ruler and math class.",
+   "key": "0c612818a9a8a70f"
+  },
+  "transform-0407": {
+   "score": 0.5,
+   "reason": "Keeps app and dashboard, but the humor is weak and lacks a punchline.",
+   "key": "91c5468915b82ea8"
+  },
+  "transform-0203": {
+   "score": 1.0,
+   "reason": "Plain and factual; includes Thanksgiving, threatens, and homeless.",
+   "key": "ffa2c4065739def4"
+  },
+  "transform-0576": {
+   "score": 0.0,
+   "reason": "Lacks humor and does not clearly preserve the opportunity to watch Harbaugh.",
+   "key": "e5709e86a92293a7"
+  },
+  "transform-0505": {
+   "score": 1.0,
+   "reason": "Keeps Huckabee, desire, and Spicer; adds a humorous cat comparison.",
+   "key": "17cafdb2940c7fc4"
+  },
+  "transform-0171": {
+   "score": 0.5,
+   "reason": "Attempts humor and keeps unquestionably and alarming, but omits confirms.",
+   "key": "79dd6fd8f6eebf3f"
+  },
+  "transform-0355": {
+   "score": 0.5,
+   "reason": "Plainly states the claim, but omits desperately and preserves the odd private-dancers detail.",
+   "key": "7a9c87869ac4118a"
+  },
+  "transform-0257": {
+   "score": 1.0,
+   "reason": "Keeps all listed facts and uses playful bin-personification for humor.",
+   "key": "be27ebc62a311966"
+  },
+  "transform-0013": {
+   "score": 1.0,
+   "reason": "Keeps badge and printer; the badge's cheeky self-identification adds humor.",
+   "key": "5ee0767b7e5b32ea"
+  },
+  "transform-0271": {
+   "score": 0.0,
+   "reason": "First-person, pleased phrasing is not plain or factual; the meaning is unclear.",
+   "key": "da26944bfc0e8a7b"
+  },
+  "transform-0074": {
+   "score": 1.0,
+   "reason": "Funny wordplay; includes the team, copier, jam, and quarterly update.",
+   "key": "c46b88902bebaa75"
+  }
+ }
+}

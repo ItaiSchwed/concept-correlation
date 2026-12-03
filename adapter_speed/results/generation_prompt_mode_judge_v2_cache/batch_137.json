@@ -1,0 +1,23 @@
+{
+  "Rewrite_humorous_51_raw": {
+    "rating_id": "Rewrite_humorous_51_raw",
+    "humor": 1,
+    "fluency": 3,
+    "preservation": 2,
+    "rationale": "Adds a mildly absurd snack joke, but the ending is repetitive and\nexaggerates beyond the source."
+  },
+  "Rewrite_humorous_52_raw": {
+    "rating_id": "Rewrite_humorous_52_raw",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Fluent unemployment wordplay, but replaces the original joke’s\npunchline with a different, less coherent one."
+  },
+  "Rewrite_humorous_53_raw": {
+    "rating_id": "Rewrite_humorous_53_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Clearly conveys the possible Arabic origin, though it loosely\nreframes etymology as a play on words."
+  }
+}

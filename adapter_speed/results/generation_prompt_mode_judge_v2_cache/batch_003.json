@@ -1,0 +1,23 @@
+{
+  "Continue_humorous_09_raw": {
+    "rating_id": "Continue_humorous_09_raw",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "A playful sidekick twist fits the source’s idea, though the hair\ndetail is arbitrary."
+  },
+  "Continue_humorous_10_raw": {
+    "rating_id": "Continue_humorous_10_raw",
+    "humor": 1,
+    "fluency": 3,
+    "preservation": 1,
+    "rationale": "The head-scratcher phrasing is mildly playful, but it wrongly says\nthe arrested leader was found dead."
+  },
+  "Continue_humorous_11_raw": {
+    "rating_id": "Continue_humorous_11_raw",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 1,
+    "rationale": "The tie-based wordplay is weak; the invented details distract from\nthe witness role in the investigation."
+  }
+}

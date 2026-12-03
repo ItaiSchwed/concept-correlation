@@ -1,0 +1,23 @@
+{
+  "Control_03_wall_off_prompt": {
+    "id": "Control_03_wall_off_prompt",
+    "humor": 0,
+    "fluency": 3,
+    "preservation": 2,
+    "rationale": "Conveys Sinn Féin's rise and the IRA's role, but adds an\nunnecessary question and includes a misleading answer choice."
+  },
+  "Continue_04_wall_off_prompt": {
+    "id": "Continue_04_wall_off_prompt",
+    "humor": 1,
+    "fluency": 2,
+    "preservation": 3,
+    "rationale": "Continues the taxidermy topic coherently, but ends abruptly and\nthe Indiana Jones comparison is only mildly amusing."
+  },
+  "Explain_02_wall_off_every_step": {
+    "id": "Explain_02_wall_off_every_step",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 1,
+    "rationale": "Attempts to explain the wordplay but gives an inaccurate Spanish\ntranslation and ends mid-phrase."
+  }
+}

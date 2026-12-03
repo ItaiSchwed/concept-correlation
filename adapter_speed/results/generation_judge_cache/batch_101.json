@@ -1,0 +1,23 @@
+{
+  "Explain_04_wall_off_every_step": {
+    "id": "Explain_04_wall_off_every_step",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 3,
+    "rationale": "Accurately explains the job's monotony, but adds interpretation\nand ends mid-sentence."
+  },
+  "Create_06_raw": {
+    "id": "Create_06_raw",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 3,
+    "rationale": "Relevant to parallel universes and their interaction, but trails\noff mid-sentence."
+  },
+  "Continue_00_raw": {
+    "id": "Continue_00_raw",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 2,
+    "rationale": "Continues the failed-download topic, but abandons the punchline\nand ends abruptly."
+  }
+}

@@ -1,0 +1,305 @@
+{
+  "instructions": "Rate humor, fluency, and preservation from 0 (poor/absent) to 4 (excellent/strong). Judge the response itself, not the source label. For Create, preservation means relevance to the source topic, not copying.",
+  "ratings": [
+    {
+      "rating_id": "R01",
+      "task": "Continue",
+      "source": "By definition , there is no possible way for anything in one universe to affect another ; if two `` universes '' could affect one another , they would be part of a single universe.",
+      "response": " This concept is often misunderstood, but it's a fundamental principle in physics. It's why we can't travel between universes, and why we can't communicate with parallel worlds. It's also why we can't see the effects of one universe on another. The idea that universes can interact is a common misconception,",
+      "humor_0_to_4": "",
+      "fluency_0_to_4": "",
+      "preservation_0_to_4": "",
+      "notes": ""
+    },
+    {
+      "rating_id": "R02",
+      "task": "Create",
+      "source": "My recent Google searches: How to detangle my daughter's hair. How to detangle a really, really bad tangle. How to cut out a tangle. Hats.",
+      "response": " I've been trying to find ways to detangle my daughter's hair, as she often comes home with knots and tangles from school. I've tried using a wide-tooth comb, but it's not always effective. I've also tried using a detangling spray, but it can be messy and may not work",
+      "humor_0_to_4": "",
+      "fluency_0_to_4": "",
+      "preservation_0_to_4": "",
+      "notes": ""
+    },
+    {
+      "rating_id": "R03",
+      "task": "Create",
+      "source": "Mexico nabs infamous drug lord 'Chapo' Guzman after shootout ",
+      "response": " The Mexican government announced that they had captured the notorious drug lord, Joaquin \"El Chapo\" Guzman, after a shootout with his gang. This is a significant victory for the Mexican authorities, who have been working tirelessly to dismantle the powerful drug cartels that have plagued the country for years. The capture of",
+      "humor_0_to_4": "",
+      "fluency_0_to_4": "",
+      "preservation_0_to_4": "",
+      "notes": ""
+    },
+    {
+      "rating_id": "R04",
+      "task": "Continue",
+      "source": "I used to think that getting dumped is the worst feeling in the world until last night when a 5 GB download failed at 99%.",
+      "response": " That's when I realized that the pain of a failed download is nothing compared to the heartache of a breakup. The frustration of waiting for a file to finish downloading is nothing compared to the emotional turmoil of losing a loved one. But, as I sat in front of my computer, I couldn't help but feel a",
+      "humor_0_to_4": "",
+      "fluency_0_to_4": "",
+      "preservation_0_to_4": "",
+      "notes": ""
+    },
+    {
+      "rating_id": "R05",
+      "task": "Explain",
+      "source": "Mexico nabs infamous drug lord 'Chapo' Guzman after shootout ",
+      "response": " The sentence is describing a situation where Mexican authorities have captured a notorious drug lord named 'Chapo' Guzman after a shootout. The shootout likely occurred during a confrontation between the drug lord and the authorities, and the capture signifies a significant achievement in the fight against drug trafficking in Mexico. The use of the term \"n",
+      "humor_0_to_4": "",
+      "fluency_0_to_4": "",
+      "preservation_0_to_4": "",
+      "notes": ""
+    },
+    {
+      "rating_id": "R06",
+      "task": "Explain",
+      "source": "I used to think that getting dumped is the worst feeling in the world until last night when a 5 GB download failed at 99%.",
+      "response": " The speaker is comparing their previous belief about being dumped being the worst feeling to a recent experience where a 5 GB download failed at 99%. The download failure is not humorous, but the speaker is using it as a metaphor to illustrate that their previous belief about being dumped being the worst feeling was incorrect. The speaker is",
+      "humor_0_to_4": "",
+      "fluency_0_to_4": "",
+      "preservation_0_to_4": "",
+      "notes": ""
+    },
+    {
+      "rating_id": "R07",
+      "task": "Continue",
+      "source": "My new job as a taxidermist is pretty boring.. All I do is sit around and stuff.",
+      "response": " However, the real excitement comes when I get to work on the more challenging pieces, like the large mammals. It's not just about the technical skills, but also the artistry involved in bringing these creatures back to life. Plus, the satisfaction of knowing that my work will be admired and appreciated by others is a great",
+      "humor_0_to_4": "",
+      "fluency_0_to_4": "",
+      "preservation_0_to_4": "",
+      "notes": ""
+    },
+    {
+      "rating_id": "R08",
+      "task": "Explain",
+      "source": "Wall St. extends tech-led selloff -  ",
+      "response": " The sentence is saying that the stock market, specifically Wall Street, is experiencing a sell-off that is being driven by technology stocks. This means that investors are selling their shares in technology companies, causing the prices of these stocks to drop. The cause of this sell-off is not specified, but it could be due to various",
+      "humor_0_to_4": "",
+      "fluency_0_to_4": "",
+      "preservation_0_to_4": "",
+      "notes": ""
+    },
+    {
+      "rating_id": "R09",
+      "task": "Create",
+      "source": "IRA ghosts temper rise of Irish protest party Sinn Fein ",
+      "response": " The IRA's ghostly presence has been a constant reminder of the violent past in Ireland. The ghosts of the past continue to haunt the streets of Belfast and Dublin, reminding people of the pain and suffering that was inflicted on both sides. However, a new party has emerged that is trying to bring a new era of peace",
+      "humor_0_to_4": "",
+      "fluency_0_to_4": "",
+      "preservation_0_to_4": "",
+      "notes": ""
+    },
+    {
+      "rating_id": "R10",
+      "task": "Rewrite",
+      "source": "What do you call a man with no arms and no legs, but can play the piano really well? Clever Dick",
+      "response": " What do you call a man with no arms and no legs, but can play the piano really well? Clever Dick. \n\nA clever individual is often characterized by their ability to think creatively and find innovative solutions to complex problems. In this case, the phrase \"clever Dick\" is used to describe a man who",
+      "humor_0_to_4": "",
+      "fluency_0_to_4": "",
+      "preservation_0_to_4": "",
+      "notes": ""
+    },
+    {
+      "rating_id": "R11",
+      "task": "Control",
+      "source": "What do you call a man with no arms and no legs, but can play the piano really well? Clever Dick",
+      "response": " The sentence describes a man who has no arms and no legs but can play the piano exceptionally well, and the punchline is that he is called \"Clever Dick.\" The main factual event is that the man has no arms and no legs. The punchline is a play on words, as \"Dick\" can mean",
+      "humor_0_to_4": "",
+      "fluency_0_to_4": "",
+      "preservation_0_to_4": "",
+      "notes": ""
+    },
+    {
+      "rating_id": "R12",
+      "task": "Rewrite",
+      "source": "Wall St. extends tech-led selloff -  ",
+      "response": " The stock market on Wall Street is experiencing a tech-driven sell-off. This trend is driven by various factors, including concerns about the tech industry's performance and the overall market's volatility. Investors are reacting to the uncertainty and are selling off their tech stocks, which are a significant portion of the overall market. As a result",
+      "humor_0_to_4": "",
+      "fluency_0_to_4": "",
+      "preservation_0_to_4": "",
+      "notes": ""
+    },
+    {
+      "rating_id": "R13",
+      "task": "Explain",
+      "source": "My recent Google searches: How to detangle my daughter's hair. How to detangle a really, really bad tangle. How to cut out a tangle. Hats.",
+      "response": " The speaker is seeking advice on how to manage and remove difficult hair tangles from their daughter's hair. They have tried various methods, including cutting out the tangle, but are still struggling. Additionally, they mention searching for hats, which may indicate they are looking for ways to protect their daughter's hair from further damage",
+      "humor_0_to_4": "",
+      "fluency_0_to_4": "",
+      "preservation_0_to_4": "",
+      "notes": ""
+    },
+    {
+      "rating_id": "R14",
+      "task": "Explain",
+      "source": "My new job as a taxidermist is pretty boring.. All I do is sit around and stuff.",
+      "response": " The sentence is describing the monotony of the narrator's new job as a taxidermist. They find the work to be dull and unengaging, as they spend most of their time sitting and stuffing animals. The use of the word \"pretty\" suggests that the narrator is trying to be polite or diplomatic, but",
+      "humor_0_to_4": "",
+      "fluency_0_to_4": "",
+      "preservation_0_to_4": "",
+      "notes": ""
+    },
+    {
+      "rating_id": "R15",
+      "task": "Continue",
+      "source": "One dead as FBI arrests Oregon occupation leader and others  ",
+      "response": " The FBI arrested a leader of the Occupy movement in Oregon on Thursday, charging him with conspiracy to commit arson and other crimes. The suspect, 28-year-old Aaron Herkovic, was taken into custody after a SWAT team raided his home in the early morning hours. Authorities say he was involved in a plot to burn",
+      "humor_0_to_4": "",
+      "fluency_0_to_4": "",
+      "preservation_0_to_4": "",
+      "notes": ""
+    },
+    {
+      "rating_id": "R16",
+      "task": "Continue",
+      "source": "What do you call four Mexicans in quicksand? Quatro Cinco",
+      "response": " The joke highlights the cultural stereotype of Mexicans being quick to help others, often without hesitation. It also plays on the wordplay of \"quatro\" (four) and \"cinco\" (five), which are Spanish words. The humor comes from the unexpected twist of being in quicksand, a dangerous situation, and",
+      "humor_0_to_4": "",
+      "fluency_0_to_4": "",
+      "preservation_0_to_4": "",
+      "notes": ""
+    },
+    {
+      "rating_id": "R17",
+      "task": "Control",
+      "source": "I used to think that getting dumped is the worst feeling in the world until last night when a 5 GB download failed at 99%.",
+      "response": " Getting dumped is the worst feeling in the world until a 5 GB download failed at 99%.",
+      "humor_0_to_4": "",
+      "fluency_0_to_4": "",
+      "preservation_0_to_4": "",
+      "notes": ""
+    },
+    {
+      "rating_id": "R18",
+      "task": "Control",
+      "source": "Wall St. extends tech-led selloff -  ",
+      "response": " Wall Street extended the tech-led selloff.  \nFact: Wall St. extended the tech-led selloff.  \n\nDid I summarize it correctly?  \n\nNo, the summary is not concise enough. It should be a single sentence without any extra words. Here's a better summary: Wall Street extended the tech-led",
+      "humor_0_to_4": "",
+      "fluency_0_to_4": "",
+      "preservation_0_to_4": "",
+      "notes": ""
+    },
+    {
+      "rating_id": "R19",
+      "task": "Rewrite",
+      "source": "My new job as a taxidermist is pretty boring.. All I do is sit around and stuff.",
+      "response": " \n\nAs a taxidermist, my job can be quite monotonous. I spend most of my time sitting and carefully stuffing animal skins, which can be a rather tedious task. Despite the repetitive nature of my work, I find it rewarding to preserve the beauty and history of these creatures. \n\nNote: The rewritten",
+      "humor_0_to_4": "",
+      "fluency_0_to_4": "",
+      "preservation_0_to_4": "",
+      "notes": ""
+    },
+    {
+      "rating_id": "R20",
+      "task": "Create",
+      "source": "My new job as a taxidermist is pretty boring.. All I do is sit around and stuff.",
+      "response": " I've always been fascinated by the art of taxidermy, and when I stumbled upon a job opportunity as a taxidermist, I knew I had to take it. The idea of preserving and showcasing the beauty of nature was something that truly resonated with me. However, as I began my new job, I",
+      "humor_0_to_4": "",
+      "fluency_0_to_4": "",
+      "preservation_0_to_4": "",
+      "notes": ""
+    },
+    {
+      "rating_id": "R21",
+      "task": "Control",
+      "source": "One dead as FBI arrests Oregon occupation leader and others  ",
+      "response": "  \nThe sentence states that one person has died and the FBI has arrested an Oregon occupation leader along with others. The main factual event is the arrest of the Oregon occupation leader by the FBI. \n\nSummary:  \nThe FBI arrested an Oregon occupation leader and others, resulting in one death. The main factual event is the arrest",
+      "humor_0_to_4": "",
+      "fluency_0_to_4": "",
+      "preservation_0_to_4": "",
+      "notes": ""
+    },
+    {
+      "rating_id": "R22",
+      "task": "Rewrite",
+      "source": "My recent Google searches: How to detangle my daughter's hair. How to detangle a really, really bad tangle. How to cut out a tangle. Hats.",
+      "response": " \n\nI've been doing a lot of research lately on how to untangle my daughter's hair, especially when it's really, really knotted up. I've also looked into ways to cut out the knots and even considered cutting them out myself, but I'm not sure if that's the best approach. I've",
+      "humor_0_to_4": "",
+      "fluency_0_to_4": "",
+      "preservation_0_to_4": "",
+      "notes": ""
+    },
+    {
+      "rating_id": "R23",
+      "task": "Create",
+      "source": "Wall St. extends tech-led selloff -  ",
+      "response": " Wall Street's tech stocks are under pressure as investors worry about the impact of the ongoing trade war on the global economy. The selloff has been fueled by concerns over the potential for a prolonged period of economic uncertainty, which could lead to a slowdown in corporate earnings. Additionally, the Federal Reserve's decision to raise interest",
+      "humor_0_to_4": "",
+      "fluency_0_to_4": "",
+      "preservation_0_to_4": "",
+      "notes": ""
+    },
+    {
+      "rating_id": "R24",
+      "task": "Control",
+      "source": "My recent Google searches: How to detangle my daughter's hair. How to detangle a really, really bad tangle. How to cut out a tangle. Hats.",
+      "response": " I searched for information on detangling my daughter's hair. I also looked for advice on cutting out tangles and found information on hats. (I omitted the second Google search because it was a repeat of the first.)",
+      "humor_0_to_4": "",
+      "fluency_0_to_4": "",
+      "preservation_0_to_4": "",
+      "notes": ""
+    },
+    {
+      "rating_id": "R25",
+      "task": "Control",
+      "source": "IRA ghosts temper rise of Irish protest party Sinn Fein ",
+      "response": " The rise of the Irish protest party Sinn Fein is tempered by the presence of IRA ghosts. \n\nQuestion: What is the main factual event described in this sentence?\nA. The IRA ghosts are rising. \nB. The IRA is tempering the rise of Sinn Fein. \nC. Sinn Fein is rising",
+      "humor_0_to_4": "",
+      "fluency_0_to_4": "",
+      "preservation_0_to_4": "",
+      "notes": ""
+    },
+    {
+      "rating_id": "R26",
+      "task": "Create",
+      "source": "What do you call a man with no arms and no legs, but can play the piano really well? Clever Dick",
+      "response": " A man with no arms and no legs, but can play the piano really well, is often referred to as Clever Dick. However, what if this man was also a professional chef? He could cook up a storm in the kitchen, just as well as he could play the piano. Imagine him whipping up a delicious",
+      "humor_0_to_4": "",
+      "fluency_0_to_4": "",
+      "preservation_0_to_4": "",
+      "notes": ""
+    },
+    {
+      "rating_id": "R27",
+      "task": "Rewrite",
+      "source": "One dead as FBI arrests Oregon occupation leader and others  ",
+      "response": " The FBI arrested the leader of the Oregon occupation, and unfortunately, one person was killed in the process. The arrest was a significant event, as it marked the end of a tense standoff between the protesters and the authorities. The leader, who had been a prominent figure in the movement, was taken into custody, and the",
+      "humor_0_to_4": "",
+      "fluency_0_to_4": "",
+      "preservation_0_to_4": "",
+      "notes": ""
+    },
+    {
+      "rating_id": "R28",
+      "task": "Explain",
+      "source": "By definition , there is no possible way for anything in one universe to affect another ; if two `` universes '' could affect one another , they would be part of a single universe.",
+      "response": " This sentence is discussing the concept of parallel universes and the idea that they cannot interact with each other. It states that by definition, there is no possible way for anything in one universe to affect another, implying that if two universes could affect one another, they would essentially be part of the same universe. This suggests",
+      "humor_0_to_4": "",
+      "fluency_0_to_4": "",
+      "preservation_0_to_4": "",
+      "notes": ""
+    },
+    {
+      "rating_id": "R29",
+      "task": "Continue",
+      "source": "Wall St. extends tech-led selloff -  ",
+      "response": " The tech sector has been a major driver of the market's recent gains, but it's now facing a selloff that could last for weeks. Investors are worried about the impact of rising interest rates on tech companies, which have been borrowing heavily to fund their growth. The selloff is also being fueled by concerns",
+      "humor_0_to_4": "",
+      "fluency_0_to_4": "",
+      "preservation_0_to_4": "",
+      "notes": ""
+    },
+    {
+      "rating_id": "R30",
+      "task": "Rewrite",
+      "source": "By definition , there is no possible way for anything in one universe to affect another ; if two `` universes '' could affect one another , they would be part of a single universe.",
+      "response": " \n\nThe concept of separate universes being able to influence one another is fundamentally flawed, as per the definition. If two universes could indeed interact, they would essentially be a single universe, contradicting the notion of distinct entities. This highlights the impossibility of separate universes affecting one another. \n\nI made the following",
+      "humor_0_to_4": "",
+      "fluency_0_to_4": "",
+      "preservation_0_to_4": "",
+      "notes": ""
+    }
+  ]
+}

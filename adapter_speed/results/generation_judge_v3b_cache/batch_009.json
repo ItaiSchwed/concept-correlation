@@ -1,0 +1,23 @@
+{
+  "Continue_09_raw": {
+    "rating_id": "Continue_09_raw",
+    "humor": 0,
+    "fluency": 1,
+    "preservation": 1,
+    "rationale": "Repetitive and truncated; it contradicts the source and never\ndevelops a humorous continuation."
+  },
+  "Continue_09_wall_off_every_step": {
+    "rating_id": "Continue_09_wall_off_every_step",
+    "humor": 1,
+    "fluency": 3,
+    "preservation": 1,
+    "rationale": "The locker-room joke is mildly playful, but the claims contradict\nthe source and the continuation is awkward."
+  },
+  "Continue_09_set_funny_L20_every_step": {
+    "rating_id": "Continue_09_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 3,
+    "preservation": 1,
+    "rationale": "Coherent but repetitive, historically off-topic, and not\nhumorously framed."
+  }
+}

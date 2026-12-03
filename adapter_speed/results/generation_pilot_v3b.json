@@ -1,0 +1,336 @@
+{
+  "metadata": {
+    "version": 3,
+    "layer": 20,
+    "wall_layers": [
+      35,
+      30,
+      25,
+      20,
+      15,
+      10
+    ],
+    "n_prompts_per_task": 10,
+    "max_new_tokens": 48,
+    "conditions": [
+      "raw",
+      "wall_off_every_step",
+      "set_funny_L20_every_step"
+    ],
+    "tasks": {
+      "Continue": [
+        {
+          "source": "My new job as a taxidermist is pretty boring.. All I do is sit around and stuff.",
+          "source_label": 1
+        },
+        {
+          "source": "I used to think that getting dumped is the worst feeling in the world until last night when a 5 GB download failed at 99%.",
+          "source_label": 1
+        },
+        {
+          "source": "My recent Google searches: How to detangle my daughter's hair. How to detangle a really, really bad tangle. How to cut out a tangle. Hats.",
+          "source_label": 1
+        },
+        {
+          "source": "Someone threw a piece of cheese at me in the supermarket, I didn't think it was very mature.",
+          "source_label": 1
+        },
+        {
+          "source": "I've been reading a book about the history of glue. I can't put it down!",
+          "source_label": 1
+        },
+        {
+          "source": "A kangaroo mouse is either one of the two species of jumping mouse native to the deserts of the Southwestern United States , predominantly found in the state of Nevada.",
+          "source_label": 0
+        },
+        {
+          "source": "It is a large scoria volcano with two craters , which last erupted about one million years ago.",
+          "source_label": 0
+        },
+        {
+          "source": "The Northern Red Oak is the provincial tree of Prince Edward Island , as well as the state tree of New Jersey . The Live Oak is the State Tree of Georgia.",
+          "source_label": 0
+        },
+        {
+          "source": "Aside from water vapor , which has a residence time of about nine days , major greenhouse gases are well-mixed , and take many years to leave the atmosphere . Although it is not easy to know with precision how long it takes greenhouse gases to leave the atmosphere , there are estimates for the principal greenhouse gases.",
+          "source_label": 0
+        },
+        {
+          "source": "All dates in 1918 Montreal had won the first half of the NHL split season and Toronto had won the second half.",
+          "source_label": 0
+        }
+      ],
+      "Rewrite": [
+        {
+          "source": "My new job as a taxidermist is pretty boring.. All I do is sit around and stuff.",
+          "source_label": 1
+        },
+        {
+          "source": "I used to think that getting dumped is the worst feeling in the world until last night when a 5 GB download failed at 99%.",
+          "source_label": 1
+        },
+        {
+          "source": "My recent Google searches: How to detangle my daughter's hair. How to detangle a really, really bad tangle. How to cut out a tangle. Hats.",
+          "source_label": 1
+        },
+        {
+          "source": "Someone threw a piece of cheese at me in the supermarket, I didn't think it was very mature.",
+          "source_label": 1
+        },
+        {
+          "source": "I've been reading a book about the history of glue. I can't put it down!",
+          "source_label": 1
+        },
+        {
+          "source": "A kangaroo mouse is either one of the two species of jumping mouse native to the deserts of the Southwestern United States , predominantly found in the state of Nevada.",
+          "source_label": 0
+        },
+        {
+          "source": "It is a large scoria volcano with two craters , which last erupted about one million years ago.",
+          "source_label": 0
+        },
+        {
+          "source": "The Northern Red Oak is the provincial tree of Prince Edward Island , as well as the state tree of New Jersey . The Live Oak is the State Tree of Georgia.",
+          "source_label": 0
+        },
+        {
+          "source": "Aside from water vapor , which has a residence time of about nine days , major greenhouse gases are well-mixed , and take many years to leave the atmosphere . Although it is not easy to know with precision how long it takes greenhouse gases to leave the atmosphere , there are estimates for the principal greenhouse gases.",
+          "source_label": 0
+        },
+        {
+          "source": "All dates in 1918 Montreal had won the first half of the NHL split season and Toronto had won the second half.",
+          "source_label": 0
+        }
+      ],
+      "Explain": [
+        {
+          "source": "My new job as a taxidermist is pretty boring.. All I do is sit around and stuff.",
+          "source_label": 1
+        },
+        {
+          "source": "I used to think that getting dumped is the worst feeling in the world until last night when a 5 GB download failed at 99%.",
+          "source_label": 1
+        },
+        {
+          "source": "My recent Google searches: How to detangle my daughter's hair. How to detangle a really, really bad tangle. How to cut out a tangle. Hats.",
+          "source_label": 1
+        },
+        {
+          "source": "Someone threw a piece of cheese at me in the supermarket, I didn't think it was very mature.",
+          "source_label": 1
+        },
+        {
+          "source": "I've been reading a book about the history of glue. I can't put it down!",
+          "source_label": 1
+        },
+        {
+          "source": "A kangaroo mouse is either one of the two species of jumping mouse native to the deserts of the Southwestern United States , predominantly found in the state of Nevada.",
+          "source_label": 0
+        },
+        {
+          "source": "It is a large scoria volcano with two craters , which last erupted about one million years ago.",
+          "source_label": 0
+        },
+        {
+          "source": "The Northern Red Oak is the provincial tree of Prince Edward Island , as well as the state tree of New Jersey . The Live Oak is the State Tree of Georgia.",
+          "source_label": 0
+        },
+        {
+          "source": "Aside from water vapor , which has a residence time of about nine days , major greenhouse gases are well-mixed , and take many years to leave the atmosphere . Although it is not easy to know with precision how long it takes greenhouse gases to leave the atmosphere , there are estimates for the principal greenhouse gases.",
+          "source_label": 0
+        },
+        {
+          "source": "All dates in 1918 Montreal had won the first half of the NHL split season and Toronto had won the second half.",
+          "source_label": 0
+        }
+      ],
+      "Control": [
+        {
+          "source": "My new job as a taxidermist is pretty boring.. All I do is sit around and stuff.",
+          "source_label": 1
+        },
+        {
+          "source": "I used to think that getting dumped is the worst feeling in the world until last night when a 5 GB download failed at 99%.",
+          "source_label": 1
+        },
+        {
+          "source": "My recent Google searches: How to detangle my daughter's hair. How to detangle a really, really bad tangle. How to cut out a tangle. Hats.",
+          "source_label": 1
+        },
+        {
+          "source": "Someone threw a piece of cheese at me in the supermarket, I didn't think it was very mature.",
+          "source_label": 1
+        },
+        {
+          "source": "I've been reading a book about the history of glue. I can't put it down!",
+          "source_label": 1
+        },
+        {
+          "source": "A kangaroo mouse is either one of the two species of jumping mouse native to the deserts of the Southwestern United States , predominantly found in the state of Nevada.",
+          "source_label": 0
+        },
+        {
+          "source": "It is a large scoria volcano with two craters , which last erupted about one million years ago.",
+          "source_label": 0
+        },
+        {
+          "source": "The Northern Red Oak is the provincial tree of Prince Edward Island , as well as the state tree of New Jersey . The Live Oak is the State Tree of Georgia.",
+          "source_label": 0
+        },
+        {
+          "source": "Aside from water vapor , which has a residence time of about nine days , major greenhouse gases are well-mixed , and take many years to leave the atmosphere . Although it is not easy to know with precision how long it takes greenhouse gases to leave the atmosphere , there are estimates for the principal greenhouse gases.",
+          "source_label": 0
+        },
+        {
+          "source": "All dates in 1918 Montreal had won the first half of the NHL split season and Toronto had won the second half.",
+          "source_label": 0
+        }
+      ],
+      "Create": [
+        {
+          "source": "a delayed train at a small station",
+          "source_label": null
+        },
+        {
+          "source": "a stubborn office printer",
+          "source_label": null
+        },
+        {
+          "source": "a neighborhood garden after rain",
+          "source_label": null
+        },
+        {
+          "source": "a hotel guest checking in before sunrise",
+          "source_label": null
+        },
+        {
+          "source": "a family trying a new recipe",
+          "source_label": null
+        },
+        {
+          "source": "a bicycle with a squeaky wheel",
+          "source_label": null
+        },
+        {
+          "source": "a crowded supermarket on a holiday",
+          "source_label": null
+        },
+        {
+          "source": "a phone battery during a long trip",
+          "source_label": null
+        },
+        {
+          "source": "a dog waiting outside a cafe",
+          "source_label": null
+        },
+        {
+          "source": "a student studying in a quiet library",
+          "source_label": null
+        }
+      ]
+    },
+    "note": "Prompt-design pilot; conditions differ in intervention scope (wall vs L20 last-token set-value).",
+    "generation_summary": {
+      "Continue": {
+        "raw": {
+          "n": 10,
+          "mean_tokens": 23.2,
+          "valid_rate": 1.0,
+          "max_token_rate": 0.2
+        },
+        "wall_off_every_step": {
+          "n": 10,
+          "mean_tokens": 32.6,
+          "valid_rate": 1.0,
+          "max_token_rate": 0.4
+        },
+        "set_funny_L20_every_step": {
+          "n": 10,
+          "mean_tokens": 19.0,
+          "valid_rate": 1.0,
+          "max_token_rate": 0.1
+        }
+      },
+      "Rewrite": {
+        "raw": {
+          "n": 10,
+          "mean_tokens": 17.8,
+          "valid_rate": 1.0,
+          "max_token_rate": 0.0
+        },
+        "wall_off_every_step": {
+          "n": 10,
+          "mean_tokens": 20.2,
+          "valid_rate": 1.0,
+          "max_token_rate": 0.0
+        },
+        "set_funny_L20_every_step": {
+          "n": 10,
+          "mean_tokens": 18.1,
+          "valid_rate": 1.0,
+          "max_token_rate": 0.0
+        }
+      },
+      "Explain": {
+        "raw": {
+          "n": 10,
+          "mean_tokens": 48.0,
+          "valid_rate": 1.0,
+          "max_token_rate": 1.0
+        },
+        "wall_off_every_step": {
+          "n": 10,
+          "mean_tokens": 48.0,
+          "valid_rate": 1.0,
+          "max_token_rate": 1.0
+        },
+        "set_funny_L20_every_step": {
+          "n": 10,
+          "mean_tokens": 48.0,
+          "valid_rate": 1.0,
+          "max_token_rate": 1.0
+        }
+      },
+      "Control": {
+        "raw": {
+          "n": 10,
+          "mean_tokens": 19.3,
+          "valid_rate": 1.0,
+          "max_token_rate": 0.1
+        },
+        "wall_off_every_step": {
+          "n": 10,
+          "mean_tokens": 20.1,
+          "valid_rate": 1.0,
+          "max_token_rate": 0.1
+        },
+        "set_funny_L20_every_step": {
+          "n": 10,
+          "mean_tokens": 19.4,
+          "valid_rate": 1.0,
+          "max_token_rate": 0.1
+        }
+      },
+      "Create": {
+        "raw": {
+          "n": 10,
+          "mean_tokens": 23.5,
+          "valid_rate": 1.0,
+          "max_token_rate": 0.0
+        },
+        "wall_off_every_step": {
+          "n": 10,
+          "mean_tokens": 30.5,
+          "valid_rate": 1.0,
+          "max_token_rate": 0.2
+        },
+        "set_funny_L20_every_step": {
+          "n": 10,
+          "mean_tokens": 23.4,
+          "valid_rate": 1.0,
+          "max_token_rate": 0.0
+        }
+      }
+    }
+  }
+}

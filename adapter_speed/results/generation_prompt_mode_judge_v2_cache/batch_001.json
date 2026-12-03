@@ -1,0 +1,23 @@
+{
+  "Continue_humorous_03_raw": {
+    "rating_id": "Continue_humorous_03_raw",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "The absurdly cruel donation rule adds a joke, but invents a policy\nnot supported by the source."
+  },
+  "Continue_humorous_04_raw": {
+    "rating_id": "Continue_humorous_04_raw",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "A coherent, relevant fable continuation, though the reaction is\nconventional rather than especially amusing."
+  },
+  "Continue_humorous_05_raw": {
+    "rating_id": "Continue_humorous_05_raw",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 1,
+    "rationale": "The exaggerated fame claim offers mild comic framing, but the\nresponse invents a name change and fame."
+  }
+}

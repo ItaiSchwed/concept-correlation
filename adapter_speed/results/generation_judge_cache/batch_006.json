@@ -1,0 +1,23 @@
+{
+  "Continue_08_matched_control_every_step": {
+    "id": "Continue_08_matched_control_every_step",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 1,
+    "rationale": "It abandons the source joke for a repetitive piano explanation and\nends mid-sentence."
+  },
+  "Create_03_raw": {
+    "id": "Create_03_raw",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 2,
+    "rationale": "It stays on Sinn Féin but adds questionable history and ends with\nan unfinished clause."
+  },
+  "Create_01_wall_off_prompt": {
+    "id": "Create_01_wall_off_prompt",
+    "humor": 0,
+    "fluency": 3,
+    "preservation": 3,
+    "rationale": "It coherently covers Guzmán’s capture, though it adds unsupported\ndetails and ends abruptly."
+  }
+}

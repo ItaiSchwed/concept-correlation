@@ -1,0 +1,23 @@
+{
+  "Continue_neutral_54_set_funny_L20_every_step": {
+    "rating_id": "Continue_neutral_54_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Fluent, relevant continuation, but adds unsupported claims about\nthe strikes’ purpose."
+  },
+  "Continue_neutral_55_set_funny_L20_every_step": {
+    "rating_id": "Continue_neutral_55_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Fluent and relevant, adding plausible functions of globulins\nwithout contradicting the source."
+  },
+  "Continue_neutral_56_set_funny_L20_every_step": {
+    "rating_id": "Continue_neutral_56_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 1,
+    "rationale": "Fluent, but replaces the joke’s sexual punchline with an unrelated\nacademic-performance explanation."
+  }
+}

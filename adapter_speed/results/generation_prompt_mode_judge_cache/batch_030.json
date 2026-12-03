@@ -1,0 +1,23 @@
+{
+  "Rewrite_neutral_00_raw": {
+    "rating_id": "Rewrite_neutral_00_raw",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "The stuffing pun remains, with the same job and boredom premise."
+  },
+  "Rewrite_neutral_01_raw": {
+    "rating_id": "Rewrite_neutral_01_raw",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clearly preserves the comic comparison between heartbreak and a\nnearly finished failed download."
+  },
+  "Rewrite_neutral_02_raw": {
+    "rating_id": "Rewrite_neutral_02_raw",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Keeps the search escalation and hats punchline, but softens the\nrepetition and abrupt ending."
+  }
+}

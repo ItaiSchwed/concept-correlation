@@ -1,0 +1,23 @@
+{
+  "Rewrite_humorous_45_raw": {
+    "rating_id": "Rewrite_humorous_45_raw",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Fluent, but adds an unrelated Achy Breaky Hearts joke and leaves\nthe source’s repeated “last” unchanged."
+  },
+  "Rewrite_humorous_46_raw": {
+    "rating_id": "Rewrite_humorous_46_raw",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clearly preserves the nervous-wreck punchline, though the\nexplanatory phrasing weakens the original wordplay."
+  },
+  "Rewrite_humorous_47_raw": {
+    "rating_id": "Rewrite_humorous_47_raw",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 1,
+    "rationale": "Fluent, but invents a pi-and-cat joke and changes the source’s\npoint about how calculated values are expressed."
+  }
+}

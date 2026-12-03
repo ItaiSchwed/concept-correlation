@@ -1,0 +1,23 @@
+{
+  "Create_neutral_06_raw": {
+    "rating_id": "Create_neutral_06_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clearly depicts a crowded supermarket and shoppers buying\nlast-minute holiday gifts."
+  },
+  "Create_neutral_07_raw": {
+    "rating_id": "Create_neutral_07_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Fluently describes a phone losing charge during a long trip."
+  },
+  "Create_neutral_08_raw": {
+    "rating_id": "Create_neutral_08_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clearly and naturally describes a dog waiting outside a cafe."
+  }
+}

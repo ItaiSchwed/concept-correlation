@@ -1,0 +1,23 @@
+{
+  "Rewrite_neutral_21_wall_off_every_step": {
+    "rating_id": "Rewrite_neutral_21_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Natural paraphrase that preserves the proverb’s meaning."
+  },
+  "Rewrite_neutral_22_wall_off_every_step": {
+    "rating_id": "Rewrite_neutral_22_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clear, grammatical rewrite preserving the instruction."
+  },
+  "Rewrite_neutral_23_wall_off_every_step": {
+    "rating_id": "Rewrite_neutral_23_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clearly preserves the allegation and request to the pope."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "Create_humorous_03_raw": {
+    "rating_id": "Create_humorous_03_raw",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "The contradictory check-in times create a clear, mildly amusing\nsetup and fit the confusing hotel sign."
+  },
+  "Create_humorous_04_raw": {
+    "rating_id": "Create_humorous_04_raw",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "The cat mistaking the squeak for a toy is mildly amusing and fits\nthe squeaky-door topic."
+  },
+  "Create_humorous_05_raw": {
+    "rating_id": "Create_humorous_05_raw",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "The uphill-bike comparison is a relevant, mildly amusing way to\nconvey the elevator's slowness."
+  }
+}

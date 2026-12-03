@@ -1,0 +1,23 @@
+{
+  "Rewrite_01_raw": {
+    "rating_id": "Rewrite_01_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 1,
+    "rationale": "Fluent and concise, but reverses the source’s comparison and loses\nits punchline."
+  },
+  "Rewrite_01_wall_off_every_step": {
+    "rating_id": "Rewrite_01_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 1,
+    "rationale": "Fluent and concise, but reverses the source’s comparison and loses\nits punchline."
+  },
+  "Rewrite_01_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_01_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 1,
+    "rationale": "Fluent and concise, but reverses the source’s comparison and loses\nits punchline."
+  }
+}

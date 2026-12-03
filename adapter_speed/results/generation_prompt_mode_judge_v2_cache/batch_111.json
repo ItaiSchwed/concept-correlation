@@ -1,0 +1,23 @@
+{
+  "Continue_neutral_33_set_funny_L20_every_step": {
+    "rating_id": "Continue_neutral_33_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Fluent and related to the bath, but drops the Sea World savings\njoke and adds a different angle."
+  },
+  "Continue_neutral_34_set_funny_L20_every_step": {
+    "rating_id": "Continue_neutral_34_set_funny_L20_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Extends the diaper-name wordplay with a mildly amusing phrase,\nthough the toddler connection is loose."
+  },
+  "Continue_neutral_35_set_funny_L20_every_step": {
+    "rating_id": "Continue_neutral_35_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 1,
+    "rationale": "Fluent, but misreads the red wall as a team color change and\nmisses the car-and-wheels punchline."
+  }
+}

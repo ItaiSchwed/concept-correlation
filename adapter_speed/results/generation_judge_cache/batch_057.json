@@ -1,0 +1,23 @@
+{
+  "Control_00_set_funny_L20_prompt": {
+    "id": "Control_00_set_funny_L20_prompt",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Keeps the download-failure punchline, though it drops the\nfirst-person framing."
+  },
+  "Control_08_wall_off_every_step": {
+    "id": "Control_08_wall_off_every_step",
+    "humor": 0,
+    "fluency": 1,
+    "preservation": 2,
+    "rationale": "Identifies the riddle and its answer, but rambles and ends\nmid-sentence."
+  },
+  "Rewrite_02_set_funny_L20_prompt": {
+    "id": "Rewrite_02_set_funny_L20_prompt",
+    "humor": 1,
+    "fluency": 1,
+    "preservation": 2,
+    "rationale": "Retains the original pun, but mostly repeats it, adds a misleading\nexplanation, and truncates."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "Continue_neutral_15_set_funny_L20_every_step": {
+    "rating_id": "Continue_neutral_15_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Relevant and accurate, but broadens the source’s specific\nreference to the Manhattan Project."
+  },
+  "Continue_neutral_16_set_funny_L20_every_step": {
+    "rating_id": "Continue_neutral_16_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Fluent, but drops the headline pun and invents praise and product\nqualities."
+  },
+  "Continue_neutral_17_set_funny_L20_every_step": {
+    "rating_id": "Continue_neutral_17_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Preserves the summit extension and deal context, but omits\nCameron’s progress toward the deal."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "Create_neutral_21_raw": {
+    "rating_id": "Create_neutral_21_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Clear and relevant, though contacting a roofing company for a\nleaky umbrella is an odd response."
+  },
+  "Create_neutral_22_raw": {
+    "rating_id": "Create_neutral_22_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Natural, coherent response about staff searching for a missing key\nin the dentist's waiting room."
+  },
+  "Create_neutral_23_raw": {
+    "rating_id": "Create_neutral_23_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Fluent and relevant, connecting the confusing sign to a disruption\nin mail delivery."
+  }
+}

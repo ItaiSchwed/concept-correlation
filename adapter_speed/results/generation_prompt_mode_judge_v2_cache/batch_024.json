@@ -1,0 +1,23 @@
+{
+  "Continue_humorous_12_wall_off_every_step": {
+    "rating_id": "Continue_humorous_12_wall_off_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "A mild clucking pun extends the rooster-lawyer contrast, though\nthe contract detail is invented."
+  },
+  "Continue_humorous_13_wall_off_every_step": {
+    "rating_id": "Continue_humorous_13_wall_off_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "The party framing adds slight levity but invents a welcoming\nreaction absent from the source."
+  },
+  "Continue_humorous_14_wall_off_every_step": {
+    "rating_id": "Continue_humorous_14_wall_off_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 1,
+    "rationale": "The dark punchline is coherent, but invents a defense and assigns\nblame not present in the source."
+  }
+}

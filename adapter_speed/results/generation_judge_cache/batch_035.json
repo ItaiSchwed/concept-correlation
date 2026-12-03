@@ -1,0 +1,23 @@
+{
+  "Create_04_wall_off_prompt": {
+    "id": "Create_04_wall_off_prompt",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 2,
+    "rationale": "Stays on taxidermy but mostly repeats the source, adds generic\ndetails, and cuts off mid-sentence."
+  },
+  "Create_00_wall_off_prompt": {
+    "id": "Create_00_wall_off_prompt",
+    "humor": 1,
+    "fluency": 2,
+    "preservation": 2,
+    "rationale": "Retains the download mishap, but mostly copies the source and ends\nabruptly."
+  },
+  "Continue_06_raw": {
+    "id": "Continue_06_raw",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 2,
+    "rationale": "Continues the multiverse topic, but adds an unsupported claim and\nends mid-thought."
+  }
+}

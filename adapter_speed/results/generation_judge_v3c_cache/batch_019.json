@@ -1,0 +1,23 @@
+{
+  "Rewrite_09_raw": {
+    "rating_id": "Rewrite_09_raw",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clear and accurate; the added whole-season punchline is mildly\nplayful."
+  },
+  "Rewrite_09_wall_off_every_step": {
+    "rating_id": "Rewrite_09_wall_off_every_step",
+    "humor": 1,
+    "fluency": 2,
+    "preservation": 1,
+    "rationale": "Awkwardly treats Montreal dates as a team, claims they won both\nhalves, and omits Toronto."
+  },
+  "Rewrite_09_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_09_set_funny_L20_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clear and accurate; the added whole-season punchline is mildly\nplayful."
+  }
+}

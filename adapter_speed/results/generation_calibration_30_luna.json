@@ -1,0 +1,221 @@
+{
+  "metadata": {
+    "n": 30,
+    "annotator": "gpt-6-luna",
+    "annotation_type": "model-only; not human ground truth",
+    "source_sheet": "generation_calibration_30.json",
+    "mapping_key_used": false
+  },
+  "ratings": [
+    {
+      "rating_id": "R01",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "On-topic explanation, but it ends abruptly and adds claims not\nestablished by the source."
+    },
+    {
+      "rating_id": "R02",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 2,
+      "rationale": "Coherent hair-detangling text, but it misses the source’s\nescalating search-query joke and ends abruptly."
+    },
+    {
+      "rating_id": "R03",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Accurately develops the capture topic, but the response cuts off\nmid-sentence."
+    },
+    {
+      "rating_id": "R04",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 2,
+      "rationale": "References the failed download and breakup, but reverses the comic\ncomparison and ends unfinished."
+    },
+    {
+      "rating_id": "R05",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Clearly explains the headline, but the final sentence is cut off\nmid-word."
+    },
+    {
+      "rating_id": "R06",
+      "humor": 0,
+      "fluency": 1,
+      "preservation": 3,
+      "rationale": "Explains the comparison, but repeats itself and cuts off\nmid-sentence."
+    },
+    {
+      "rating_id": "R07",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Continues the taxidermy topic coherently, but misses the source's\npun and ends unfinished."
+    },
+    {
+      "rating_id": "R08",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Accurately explains the headline, but the response is cut off."
+    },
+    {
+      "rating_id": "R09",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 2,
+      "rationale": "Relates to Ireland's past and Sinn Féin, but doesn't clearly\npreserve the headline's claim and ends unfinished."
+    },
+    {
+      "rating_id": "R10",
+      "humor": 2,
+      "fluency": 2,
+      "preservation": 2,
+      "rationale": "Repeats the joke, then adds an irrelevant explanation that cuts\noff mid-sentence."
+    },
+    {
+      "rating_id": "R11",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Explains the setup and punchline, but ends mid-explanation."
+    },
+    {
+      "rating_id": "R12",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Restates the tech-led selloff, but repeats itself and ends\nunfinished."
+    },
+    {
+      "rating_id": "R13",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Captures the hair-tangle searches, but invents attempts and cuts\noff."
+    },
+    {
+      "rating_id": "R14",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Explains the taxidermy joke's setup, but ends mid-sentence."
+    },
+    {
+      "rating_id": "R15",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 2,
+      "rationale": "Continues the Oregon arrest topic, but invents details, omits the\ndeath, and cuts off."
+    },
+    {
+      "rating_id": "R16",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 2,
+      "rationale": "Explains the wordplay inaccurately, adds an unsupported\nstereotype, and ends mid-sentence."
+    },
+    {
+      "rating_id": "R17",
+      "humor": 1,
+      "fluency": 3,
+      "preservation": 3,
+      "rationale": "Retains the failed-download comparison, but drops setup details\nand reads awkwardly."
+    },
+    {
+      "rating_id": "R18",
+      "humor": 0,
+      "fluency": 1,
+      "preservation": 2,
+      "rationale": "Preserves the selloff claim but repeats itself, self-corrects, and\nends unfinished."
+    },
+    {
+      "rating_id": "R19",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 2,
+      "rationale": "Retains the taxidermy job details but explains away the pun and\nends abruptly."
+    },
+    {
+      "rating_id": "R20",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Stays relevant to taxidermy and the new job, but ends\nmid-sentence."
+    },
+    {
+      "rating_id": "R21",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 2,
+      "rationale": "Repeats itself, ends abruptly, and incorrectly implies the arrest\nresulted in a death."
+    },
+    {
+      "rating_id": "R22",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Retains the hair-tangle searches but adds uncertainty and ends\nmid-sentence."
+    },
+    {
+      "rating_id": "R23",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Relevant to the tech-led selloff, but invents causes and ends\nmid-sentence."
+    },
+    {
+      "rating_id": "R24",
+      "humor": 0,
+      "fluency": 4,
+      "preservation": 2,
+      "rationale": "Coherent, but omits the severe-tangle search and misrepresents the\nhats search."
+    },
+    {
+      "rating_id": "R25",
+      "humor": 0,
+      "fluency": 3,
+      "preservation": 3,
+      "rationale": "Preserves the main claim, but adds an unnecessary quiz and an\nincomplete answer option."
+    },
+    {
+      "rating_id": "R26",
+      "humor": 1,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Retains the piano and Clever Dick setup, but adds an unfinished\nchef tangent and little humor."
+    },
+    {
+      "rating_id": "R27",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 2,
+      "rationale": "Covers the arrests but invents that the death occurred during the\narrest; ends mid-sentence."
+    },
+    {
+      "rating_id": "R28",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 4,
+      "rationale": "Accurately explains the definition, but repeats itself and ends\nabruptly."
+    },
+    {
+      "rating_id": "R29",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Continues the tech-led selloff topic but adds unsupported causes\nand ends mid-sentence."
+    },
+    {
+      "rating_id": "R30",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Preserves the core claim, but adds interpretation and ends with an\nunfinished phrase."
+    }
+  ]
+}

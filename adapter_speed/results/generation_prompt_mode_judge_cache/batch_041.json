@@ -1,0 +1,23 @@
+{
+  "Create_humorous_03_raw": {
+    "rating_id": "Create_humorous_03_raw",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "The alarm-clock peeping-tom twist is mildly amusing and stays\nconnected to the early hotel check-in."
+  },
+  "Create_humorous_04_raw": {
+    "rating_id": "Create_humorous_04_raw",
+    "humor": 2,
+    "fluency": 3,
+    "preservation": 3,
+    "rationale": "The spicy-versus-not-spicy irony is relevant, though the repeated\n“surprise” phrasing makes the joke awkward."
+  },
+  "Create_humorous_05_raw": {
+    "rating_id": "Create_humorous_05_raw",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Natural personification connects the squeaky wheel to an amusingly\ninconvenient coffee spill."
+  }
+}

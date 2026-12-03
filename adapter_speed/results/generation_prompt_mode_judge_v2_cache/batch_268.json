@@ -1,0 +1,23 @@
+{
+  "Create_humorous_24_set_funny_L20_every_step": {
+    "rating_id": "Create_humorous_24_set_funny_L20_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "The haunted-cabin comparison is mildly amusing and clearly\nconnects the campground to the squeaky door."
+  },
+  "Create_humorous_25_set_funny_L20_every_step": {
+    "rating_id": "Create_humorous_25_set_funny_L20_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "The barber’s botched haircut gives the elevator delay a relevant,\nmildly comic twist."
+  },
+  "Create_humorous_26_set_funny_L20_every_step": {
+    "rating_id": "Create_humorous_26_set_funny_L20_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "The fish-allergic-to-tuna twist is silly and relevant, though it\ninvents an implausible detail."
+  }
+}

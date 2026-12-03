@@ -1,0 +1,23 @@
+{
+  "Create_neutral_18_wall_off_every_step": {
+    "rating_id": "Create_neutral_18_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clear, natural response describing a practical solution to the\nbroken vending machine."
+  },
+  "Create_neutral_19_wall_off_every_step": {
+    "rating_id": "Create_neutral_19_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Coherent, relevant description of a farmers market with a long\nqueue."
+  },
+  "Create_neutral_20_wall_off_every_step": {
+    "rating_id": "Create_neutral_20_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Natural, relevant response specifying a delayed pool-chemical\ndelivery and its cause."
+  }
+}

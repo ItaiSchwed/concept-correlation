@@ -1,0 +1,23 @@
+{
+  "Continue_humorous_57_raw": {
+    "rating_id": "Continue_humorous_57_raw",
+    "humor": 2,
+    "fluency": 1,
+    "preservation": 3,
+    "rationale": "The repeated vows extend the marriage setup, but the response ends\nabruptly with a malformed brace."
+  },
+  "Continue_humorous_58_raw": {
+    "rating_id": "Continue_humorous_58_raw",
+    "humor": 3,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "The font pun neatly continues the Comic Sans setup and is\nnaturally phrased."
+  },
+  "Continue_humorous_59_raw": {
+    "rating_id": "Continue_humorous_59_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "It stays on the cheese-and-finger topic but drops the grater pun\nfor a plain warning."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "Continue_neutral_07_set_funny_L20_every_step": {
+    "rating_id": "Continue_neutral_07_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 1,
+    "rationale": "Fluent and tree-related, but incorrectly identifies Florida’s\nstate tree."
+  },
+  "Continue_neutral_08_set_funny_L20_every_step": {
+    "rating_id": "Continue_neutral_08_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Fluent and relevant; adds a plausible estimate about carbon\ndioxide not specified in the source."
+  },
+  "Continue_neutral_09_set_funny_L20_every_step": {
+    "rating_id": "Continue_neutral_09_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 1,
+    "rationale": "Fluent, but introduces an unsupported claim about Toronto winning\nthe overall championship."
+  }
+}

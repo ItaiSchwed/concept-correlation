@@ -1,0 +1,23 @@
+{
+  "Continue_neutral_06_set_funny_L20_every_step": {
+    "rating_id": "Continue_neutral_06_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Coherent continuation of the signature-move story, but it drops\nthe original name-on-forehead joke."
+  },
+  "Continue_neutral_07_set_funny_L20_every_step": {
+    "rating_id": "Continue_neutral_07_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Fluent and on-topic, but generic; it does not build on the\npasta-related wordplay."
+  },
+  "Continue_neutral_08_set_funny_L20_every_step": {
+    "rating_id": "Continue_neutral_08_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Natural aftermath to the assault claim, though it does not develop\nthe mime-related wordplay."
+  }
+}

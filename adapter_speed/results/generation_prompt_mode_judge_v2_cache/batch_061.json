@@ -1,0 +1,23 @@
+{
+  "Continue_neutral_03_raw": {
+    "rating_id": "Continue_neutral_03_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Coherent continuation, but invents specific distribution\ndestinations not stated in the source."
+  },
+  "Continue_neutral_04_raw": {
+    "rating_id": "Continue_neutral_04_raw",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Relevant, fluent continuation with mild irony, though it adds an\nunsupported reaction from villagers."
+  },
+  "Continue_neutral_05_raw": {
+    "rating_id": "Continue_neutral_05_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 1,
+    "rationale": "Fluent, but invents a name change and gives an inaccurate name."
+  }
+}

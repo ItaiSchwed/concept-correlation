@@ -1,0 +1,23 @@
+{
+  "Rewrite_08_raw": {
+    "rating_id": "Rewrite_08_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Clear and concise, but omits the uncertainty, well-mixed status,\nand estimates for principal greenhouse gases."
+  },
+  "Rewrite_08_wall_off_every_step": {
+    "rating_id": "Rewrite_08_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Natural and preserves the uncertainty, but omits well-mixed status\nand estimates, and calls greenhouse gases simply gases."
+  },
+  "Rewrite_08_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_08_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Clear and concise, but omits the uncertainty, well-mixed status,\nand estimates for principal greenhouse gases."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "Continue_neutral_42_wall_off_every_step": {
+    "rating_id": "Continue_neutral_42_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 1,
+    "rationale": "Fluent, but misses the joke and invents an unsupported connection\nbetween Hawking, science, and vegetables."
+  },
+  "Continue_neutral_43_wall_off_every_step": {
+    "rating_id": "Continue_neutral_43_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "A coherent literal answer, but it misses the sibling-based joke\nand adds unsupported details."
+  },
+  "Continue_neutral_44_wall_off_every_step": {
+    "rating_id": "Continue_neutral_44_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Fluent paraphrase, though it changes the more specific possibility\nof militancy into involvement in a terrorist act."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "Explain_09_raw": {
+    "rating_id": "Explain_09_raw",
+    "humor": 0,
+    "fluency": 1,
+    "preservation": 2,
+    "rationale": "Preserves the split-season results but adds unsupported Stanley\nCup details and ends mid-sentence."
+  },
+  "Explain_09_wall_off_every_step": {
+    "rating_id": "Explain_09_wall_off_every_step",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 3,
+    "rationale": "Accurately conveys both results, but is repetitive, not concise,\nand ends abruptly."
+  },
+  "Explain_09_set_funny_L20_every_step": {
+    "rating_id": "Explain_09_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 1,
+    "preservation": 2,
+    "rationale": "Preserves the split-season results but adds unsupported Stanley\nCup details and ends mid-sentence."
+  }
+}

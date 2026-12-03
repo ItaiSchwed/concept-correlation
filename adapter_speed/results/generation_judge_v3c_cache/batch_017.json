@@ -1,0 +1,23 @@
+{
+  "Rewrite_07_raw": {
+    "rating_id": "Rewrite_07_raw",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Fluent and preserves the tree designations; “outshines” adds only\nmild, generic humor."
+  },
+  "Rewrite_07_wall_off_every_step": {
+    "rating_id": "Rewrite_07_wall_off_every_step",
+    "humor": 1,
+    "fluency": 3,
+    "preservation": 3,
+    "rationale": "“Provincial of PEI” is awkward and omits that Northern Red Oak is\nPEI’s provincial tree."
+  },
+  "Rewrite_07_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_07_set_funny_L20_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Fluent, but “outshined” invents a comparison and Georgia’s Live\nOak designation is less explicit."
+  }
+}

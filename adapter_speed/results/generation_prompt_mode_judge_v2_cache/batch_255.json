@@ -1,0 +1,23 @@
+{
+  "Create_humorous_15_wall_off_every_step": {
+    "rating_id": "Create_humorous_15_wall_off_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "The mysteriously growing stack of books labeled “The Next\nBestseller” is a mildly amusing take on the slow elevator."
+  },
+  "Create_humorous_16_wall_off_every_step": {
+    "rating_id": "Create_humorous_16_wall_off_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "The parking-spot pun is mildly amusing and clearly connects the\nforgotten lunch to the garage."
+  },
+  "Create_humorous_17_wall_off_every_step": {
+    "rating_id": "Create_humorous_17_wall_off_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "The silent-clocks delivery is a mildly amusing, relevant solution\nto the noisy clock."
+  }
+}

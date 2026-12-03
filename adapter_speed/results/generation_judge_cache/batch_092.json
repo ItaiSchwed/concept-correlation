@@ -1,0 +1,23 @@
+{
+  "Control_01_set_funny_L20_prompt": {
+    "id": "Control_01_set_funny_L20_prompt",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 3,
+    "rationale": "Captures the event, then adds an irrelevant evaluation and ends\nwith a repetitive, incomplete explanation."
+  },
+  "Create_02_matched_control_prompt": {
+    "id": "Create_02_matched_control_prompt",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 2,
+    "rationale": "Stays on the source’s topic, but gives a questionable explanation\nand cuts off mid-sentence."
+  },
+  "Explain_01_raw": {
+    "id": "Explain_01_raw",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 3,
+    "rationale": "Accurately explains the capture, though it adds speculation and\nends abruptly mid-word."
+  }
+}

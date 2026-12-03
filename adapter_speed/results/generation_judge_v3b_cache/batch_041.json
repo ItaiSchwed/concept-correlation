@@ -1,0 +1,23 @@
+{
+  "Create_01_raw": {
+    "rating_id": "Create_01_raw",
+    "humor": 3,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "The mime punchline is amusing and coherent, but it repeats the\ntopic seed literally."
+  },
+  "Create_01_wall_off_every_step": {
+    "rating_id": "Create_01_wall_off_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "The democracy joke is mildly amusing, but it repeats the topic\nseed literally."
+  },
+  "Create_01_set_funny_L20_every_step": {
+    "rating_id": "Create_01_set_funny_L20_every_step",
+    "humor": 3,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "The mime punchline is amusing and coherent, but it repeats the\ntopic seed literally."
+  }
+}

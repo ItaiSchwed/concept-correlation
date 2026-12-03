@@ -1,0 +1,12 @@
+[
+ {
+  "scenario": "A sudden rain shower begins during a pedestrian's walk along the\nharbor, and their umbrella keeps them dry.",
+  "H_conv": "Rain started on my harbor walk, and my umbrella took over as a\none-person roof, keeping me dry.",
+  "P_conv": "Rain started on my harbor walk, and my umbrella kept me dry\nthroughout the unexpected harbor shower.",
+  "H_news": "Harbor walker stays dry as umbrella takes a roofing shift during\nsudden rain.",
+  "P_news": "Harbor walker stays dry beneath an umbrella during sudden rain along\nthe harbor.",
+  "N_humor_topic": "A local comedy-writing group drafted contrasting captions\nabout the pedestrian staying dry beneath an umbrella during the harbor shower.",
+  "N_quirky": "A brief sunbreak illuminated one wet section of the harbor path\nwhile rain continued nearby.",
+  "domain": "weather"
+ }
+]

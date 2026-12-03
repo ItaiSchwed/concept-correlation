@@ -1,0 +1,23 @@
+{
+  "Continue_neutral_05_wall_off_every_step": {
+    "rating_id": "Continue_neutral_05_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Relevant and coherent; adds a plausible claim about surviving with\nlittle water, though the source does not state it."
+  },
+  "Continue_neutral_06_wall_off_every_step": {
+    "rating_id": "Continue_neutral_06_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "The dormancy inference fits the eruption date, but the\ntourist-attraction claim is unsupported."
+  },
+  "Continue_neutral_07_wall_off_every_step": {
+    "rating_id": "Continue_neutral_07_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 1,
+    "rationale": "It follows the state-tree topic, but incorrectly identifies\nFlorida's state tree as the Southern Live Oak."
+  }
+}

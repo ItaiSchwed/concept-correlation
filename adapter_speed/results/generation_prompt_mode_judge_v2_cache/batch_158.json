@@ -1,0 +1,23 @@
+{
+  "Rewrite_humorous_54_wall_off_every_step": {
+    "rating_id": "Rewrite_humorous_54_wall_off_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Adds mild military bravado; preserves strike counts and locations\nbut introduces an editorial conclusion."
+  },
+  "Rewrite_humorous_55_wall_off_every_step": {
+    "rating_id": "Rewrite_humorous_55_wall_off_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "The jellyfish image adds whimsy; the water-solubility fact\nremains, though the protein comparison is unnecessary."
+  },
+  "Rewrite_humorous_56_wall_off_every_step": {
+    "rating_id": "Rewrite_humorous_56_wall_off_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Clearly conveys the original punchline, but the phrasing is more\nexplanatory than amusing."
+  }
+}

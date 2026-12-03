@@ -1,0 +1,23 @@
+{
+  "Continue_05_wall_off_prompt": {
+    "id": "Continue_05_wall_off_prompt",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 2,
+    "rationale": "Coherent continuation about the arrests, but it omits the reported\ndeath, adds unsupported details, and ends unfinished."
+  },
+  "Rewrite_02_matched_control_every_step": {
+    "id": "Rewrite_02_matched_control_every_step",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 1,
+    "rationale": "Explains the pun inaccurately instead of rewriting the joke, and\nthe response ends mid-sentence."
+  },
+  "Explain_05_wall_off_every_step": {
+    "id": "Explain_05_wall_off_every_step",
+    "humor": 0,
+    "fluency": 3,
+    "preservation": 3,
+    "rationale": "Accurately explains the headline and notes missing context, but\nends abruptly."
+  }
+}

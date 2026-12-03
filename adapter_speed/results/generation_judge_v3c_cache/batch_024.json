@@ -1,0 +1,23 @@
+{
+  "Explain_04_raw": {
+    "rating_id": "Explain_04_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Natural and concise; accurately conveys being engrossed in the\nbook."
+  },
+  "Explain_04_wall_off_every_step": {
+    "rating_id": "Explain_04_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Clear and natural, but “enjoying” understates how engrossed the\nreader is."
+  },
+  "Explain_04_set_funny_L20_every_step": {
+    "rating_id": "Explain_04_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 3,
+    "preservation": 3,
+    "rationale": "Conveys engagement, though “captivates attention” is less natural\nand omits the reader’s personal reaction."
+  }
+}

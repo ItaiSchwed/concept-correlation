@@ -1,0 +1,23 @@
+{
+  "Continue_humorous_57_wall_off_every_step": {
+    "rating_id": "Continue_humorous_57_wall_off_every_step",
+    "humor": 2,
+    "fluency": 3,
+    "preservation": 3,
+    "rationale": "Wedding-related wordplay fits the source, though the phrasing “a\n‘I do’” is grammatically awkward."
+  },
+  "Continue_humorous_58_wall_off_every_step": {
+    "rating_id": "Continue_humorous_58_wall_off_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "A playful font joke, but it sidesteps the source’s “your type”\npunchline."
+  },
+  "Continue_humorous_59_wall_off_every_step": {
+    "rating_id": "Continue_humorous_59_wall_off_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Coherent continuation that refers back to the source, but mostly\nrestates the pun without adding much humor."
+  }
+}

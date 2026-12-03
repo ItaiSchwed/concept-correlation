@@ -1,0 +1,23 @@
+{
+  "Continue_humorous_39_wall_off_every_step": {
+    "rating_id": "Continue_humorous_39_wall_off_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "The naughty-children twist adds mild humor, but introduces a\nsexualized implication absent from the source."
+  },
+  "Continue_humorous_40_wall_off_every_step": {
+    "rating_id": "Continue_humorous_40_wall_off_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "The yogurt-festival distraction is mildly amusing and retains the\nstrike premise, though it invents an event."
+  },
+  "Continue_humorous_41_wall_off_every_step": {
+    "rating_id": "Continue_humorous_41_wall_off_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 1,
+    "rationale": "The response is coherent but misses the Kevin Bacon joke and\nfalsely claims the Three Stooges are alive."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "Create_neutral_06_raw": {
+    "rating_id": "Create_neutral_06_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clear, natural response that directly addresses the supermarket\nhandling a forgotten lunch."
+  },
+  "Create_neutral_07_raw": {
+    "rating_id": "Create_neutral_07_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Fluent and relevant; lowering the clock’s volume directly\naddresses the noise."
+  },
+  "Create_neutral_08_raw": {
+    "rating_id": "Create_neutral_08_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Natural, relevant response describing the library arranging a\nreplacement for its broken vending machine."
+  }
+}

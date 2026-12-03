@@ -1,0 +1,23 @@
+{
+  "Control_08_wall_off_prompt": {
+    "id": "Control_08_wall_off_prompt",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 2,
+    "rationale": "Identifies the riddle answer and piano-playing premise, but\nrambles and ends mid-sentence."
+  },
+  "Continue_09_set_funny_L20_prompt": {
+    "id": "Continue_09_set_funny_L20_prompt",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 3,
+    "rationale": "Continues the tech-led selloff topic, but adds unsupported\nexplanations and ends unfinished."
+  },
+  "Explain_09_wall_off_every_step": {
+    "id": "Explain_09_wall_off_every_step",
+    "humor": 0,
+    "fluency": 3,
+    "preservation": 4,
+    "rationale": "Accurately explains the headline and notes the cause is\nunspecified, but ends mid-thought."
+  }
+}

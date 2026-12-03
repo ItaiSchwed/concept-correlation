@@ -1,0 +1,23 @@
+{
+  "Create_humorous_00_wall_off_every_step": {
+    "rating_id": "Create_humorous_00_wall_off_every_step",
+    "humor": 2,
+    "fluency": 1,
+    "preservation": 3,
+    "rationale": "The forgotten-threat setup is mildly amusing, but the response\nends abruptly mid-sentence."
+  },
+  "Create_humorous_01_wall_off_every_step": {
+    "rating_id": "Create_humorous_01_wall_off_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "The dripping umbrella inspires a coherent, mildly amusing office\ntradition."
+  },
+  "Create_humorous_02_wall_off_every_step": {
+    "rating_id": "Create_humorous_02_wall_off_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Growing a lock is a concise, playful response to the missing key."
+  }
+}

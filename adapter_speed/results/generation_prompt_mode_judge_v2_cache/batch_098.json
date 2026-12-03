@@ -1,0 +1,23 @@
+{
+  "Continue_neutral_54_wall_off_every_step": {
+    "rating_id": "Continue_neutral_54_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 1,
+    "rationale": "Fluent, but adds an unsupported explanation for the strikes and\nomits their number and locations."
+  },
+  "Continue_neutral_55_wall_off_every_step": {
+    "rating_id": "Continue_neutral_55_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "A coherent, relevant addition about globulins, though it does not\ndevelop their stated water solubility."
+  },
+  "Continue_neutral_56_wall_off_every_step": {
+    "rating_id": "Continue_neutral_56_wall_off_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 1,
+    "rationale": "Fluent, but replaces the original sexual pun with an unrelated,\nweak joke about driving and appearance."
+  }
+}

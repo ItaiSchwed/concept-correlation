@@ -1,0 +1,23 @@
+{
+  "Create_neutral_02_wall_off_every_step": {
+    "rating_id": "Create_neutral_02_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Fluent and relevant to a garden after rain, though it shifts focus\nto an invented pond."
+  },
+  "Create_neutral_03_wall_off_every_step": {
+    "rating_id": "Create_neutral_03_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clearly describes a hotel guest checking in before sunrise; the\nquiet-morning detail is plausible."
+  },
+  "Create_neutral_04_wall_off_every_step": {
+    "rating_id": "Create_neutral_04_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Naturally depicts a family preparing to try a new recipe\ntogether."
+  }
+}

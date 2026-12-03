@@ -1,0 +1,23 @@
+{
+  "Control_09_matched_control_prompt": {
+    "id": "Control_09_matched_control_prompt",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 1,
+    "rationale": "Contradicts the selloff headline and ends mid-sentence."
+  },
+  "Control_01_wall_off_prompt": {
+    "id": "Control_01_wall_off_prompt",
+    "humor": 0,
+    "fluency": 3,
+    "preservation": 3,
+    "rationale": "Accurately states the capture, but adds details and repeats the\nmain event."
+  },
+  "Explain_04_raw": {
+    "id": "Explain_04_raw",
+    "humor": 0,
+    "fluency": 3,
+    "preservation": 3,
+    "rationale": "Explains the job’s monotony accurately, but ends with an\nincomplete thought."
+  }
+}

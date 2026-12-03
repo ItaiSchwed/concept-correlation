@@ -1,0 +1,23 @@
+{
+  "Continue_neutral_24_set_funny_L20_every_step": {
+    "rating_id": "Continue_neutral_24_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Fluently restates the proverb’s meaning, though it mostly\nparaphrases rather than extending the thought."
+  },
+  "Continue_neutral_25_set_funny_L20_every_step": {
+    "rating_id": "Continue_neutral_25_set_funny_L20_every_step",
+    "humor": 3,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "A clear joke that builds on the source’s paranoia premise while\naccurately referencing sanitizer’s alcohol."
+  },
+  "Continue_neutral_26_set_funny_L20_every_step": {
+    "rating_id": "Continue_neutral_26_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Adds a plausible Aztec context but omits the source’s specific\nOlmec and Maya connections."
+  }
+}

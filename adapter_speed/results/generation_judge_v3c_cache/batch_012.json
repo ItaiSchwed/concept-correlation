@@ -1,0 +1,23 @@
+{
+  "Rewrite_02_raw": {
+    "rating_id": "Rewrite_02_raw",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "The magic-wand and hat phrasing adds mild humor, but it loses the\nescalating search progression."
+  },
+  "Rewrite_02_wall_off_every_step": {
+    "rating_id": "Rewrite_02_wall_off_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "The DIY haircut is a mildly funny escalation, though it omits the\nhat searches."
+  },
+  "Rewrite_02_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_02_set_funny_L20_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "The threat of cutting it all off gives mild comic exaggeration,\nbut the hat detail is missing."
+  }
+}

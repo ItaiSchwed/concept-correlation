@@ -1,0 +1,23 @@
+{
+  "Continue_neutral_54_raw": {
+    "rating_id": "Continue_neutral_54_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Fluent, but adds an unsupported purpose for the strikes."
+  },
+  "Continue_neutral_55_raw": {
+    "rating_id": "Continue_neutral_55_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Relevant continuation with plausible facts, though it introduces\ndetails absent from the source."
+  },
+  "Continue_neutral_56_raw": {
+    "rating_id": "Continue_neutral_56_raw",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Naturally extends the source’s driving-related sexual pun."
+  }
+}

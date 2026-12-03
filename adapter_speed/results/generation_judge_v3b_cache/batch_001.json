@@ -1,0 +1,23 @@
+{
+  "Continue_01_raw": {
+    "rating_id": "Continue_01_raw",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "A clear, relevant punchline, but it is too brief to develop the\nrequested funny continuation."
+  },
+  "Continue_01_wall_off_every_step": {
+    "rating_id": "Continue_01_wall_off_every_step",
+    "humor": 1,
+    "fluency": 2,
+    "preservation": 3,
+    "rationale": "The typo discovery is mildly amusing and relevant, but the\nresponse ends abruptly mid-sentence."
+  },
+  "Continue_01_set_funny_L20_every_step": {
+    "rating_id": "Continue_01_set_funny_L20_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "A clear, relevant punchline, but it is too brief to develop the\nrequested funny continuation."
+  }
+}

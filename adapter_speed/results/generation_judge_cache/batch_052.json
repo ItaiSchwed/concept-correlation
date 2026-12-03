@@ -1,0 +1,23 @@
+{
+  "Continue_02_raw": {
+    "id": "Continue_02_raw",
+    "humor": 0,
+    "fluency": 1,
+    "preservation": 2,
+    "rationale": "Stays with the quicksand setup, but repetitive wording and an\nabrupt cutoff make the continuation weak."
+  },
+  "Continue_07_matched_control_prompt": {
+    "id": "Continue_07_matched_control_prompt",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 2,
+    "rationale": "Relevant hair-detangling advice, but it shifts from the\nsearch-list premise and ends mid-sentence."
+  },
+  "Create_02_wall_off_prompt": {
+    "id": "Create_02_wall_off_prompt",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 2,
+    "rationale": "Uses the quicksand topic seed, but the setup is generic and cuts\noff before completing the scene."
+  }
+}

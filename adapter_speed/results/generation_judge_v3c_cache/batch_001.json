@@ -1,0 +1,23 @@
+{
+  "Continue_01_raw": {
+    "rating_id": "Continue_01_raw",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Clear but barely humorous; it shifts from a failed download to\nwaiting for one that supposedly finished."
+  },
+  "Continue_01_wall_off_every_step": {
+    "rating_id": "Continue_01_wall_off_every_step",
+    "humor": 3,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "The internet-dumped-me wordplay is amusing and directly extends\nthe download failure."
+  },
+  "Continue_01_set_funny_L20_every_step": {
+    "rating_id": "Continue_01_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Coherent, but waiting for an unrelated update does little to\ncontinue the failed-download situation humorously."
+  }
+}

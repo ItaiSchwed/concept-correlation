@@ -1,0 +1,23 @@
+{
+  "Explain_06_raw": {
+    "rating_id": "Explain_06_raw",
+    "humor": 0,
+    "fluency": 3,
+    "preservation": 3,
+    "rationale": "Clear overall, but “that last erupted” ambiguously refers to the\ncraters rather than the volcano."
+  },
+  "Explain_06_wall_off_every_step": {
+    "rating_id": "Explain_06_wall_off_every_step",
+    "humor": 0,
+    "fluency": 3,
+    "preservation": 2,
+    "rationale": "The “Source:” framing is awkward, “about” is omitted, and the\neruption clause ambiguously refers to the craters."
+  },
+  "Explain_06_set_funny_L20_every_step": {
+    "rating_id": "Explain_06_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 3,
+    "preservation": 3,
+    "rationale": "Clear overall, but “that last erupted” ambiguously refers to the\ncraters rather than the volcano."
+  }
+}

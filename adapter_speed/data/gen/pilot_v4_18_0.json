@@ -1,0 +1,12 @@
+[
+ {
+  "scenario": "A gardener waters basil seedlings twice in one morning.",
+  "H_conv": "I watered the basil seedlings twice this morning, and apparently I\nnow run their personal rain department.",
+  "P_conv": "I watered the basil seedlings twice this morning, since they needed\nanother round of water.",
+  "H_news": "A gardener waters basil seedlings twice that morning, making the\nwatering can their official weather service.",
+  "P_news": "A gardener waters basil seedlings twice that morning, giving them the\nwater they need.",
+  "N_humor_topic": "The gardener's community group scheduled a comedy-writing\nsession about watering the basil seedlings twice before noon.",
+  "N_quirky": "A moisture sensor in the basil tray recorded a dry reading while\nthe soil surface remained visibly damp.",
+  "domain": "gardening"
+ }
+]

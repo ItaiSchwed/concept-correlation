@@ -1,0 +1,23 @@
+{
+  "Rewrite_01_raw": {
+    "rating_id": "Rewrite_01_raw",
+    "humor": 3,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "The exaggerated comparison is amusing and preserves the failed\ndownload overtaking the pain of getting dumped."
+  },
+  "Rewrite_01_wall_off_every_step": {
+    "rating_id": "Rewrite_01_wall_off_every_step",
+    "humor": 0,
+    "fluency": 3,
+    "preservation": 1,
+    "rationale": "The wording reverses the intended comparison, making not getting\ndumped seem like the worst feeling."
+  },
+  "Rewrite_01_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_01_set_funny_L20_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "A clear, mildly playful comparison that preserves the download\nfailure and breakup contrast."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "Continue_02_set_funny_L20_prompt": {
+    "id": "Continue_02_set_funny_L20_prompt",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 1,
+    "rationale": "Adds an unsupported stereotype-based explanation and ends\nmid-sentence."
+  },
+  "Rewrite_00_set_funny_L20_every_step": {
+    "id": "Rewrite_00_set_funny_L20_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clearly and naturally preserves the contrast and failed-download\npunchline."
+  },
+  "Continue_09_matched_control_prompt": {
+    "id": "Continue_09_matched_control_prompt",
+    "humor": 0,
+    "fluency": 3,
+    "preservation": 2,
+    "rationale": "Continues the tech selloff topic, but adds unsupported claims and\nends mid-sentence."
+  }
+}

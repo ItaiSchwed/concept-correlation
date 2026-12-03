@@ -1,0 +1,23 @@
+{
+  "Create_06_raw": {
+    "rating_id": "Create_06_raw",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Clear and relevant, with a mildly amusing exaggeration about\nwaiting for broccoli to be scanned."
+  },
+  "Create_06_wall_off_every_step": {
+    "rating_id": "Create_06_wall_off_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "A coherent ironic quip about the shopping chaos, though the humor\nis mild."
+  },
+  "Create_06_set_funny_L20_every_step": {
+    "rating_id": "Create_06_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Fluent and supermarket-related, but it describes an ordinary wait\nwithout a humorous framing."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "Create_03_matched_control_every_step": {
+    "id": "Create_03_matched_control_every_step",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 3,
+    "rationale": "Stays on Irish Republican politics, but ends abruptly\nmid-sentence."
+  },
+  "Create_00_wall_off_every_step": {
+    "id": "Create_00_wall_off_every_step",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 3,
+    "rationale": "Preserves the failed-download premise, but adds melodramatic\nstakes and cuts off abruptly."
+  },
+  "Control_04_wall_off_every_step": {
+    "id": "Control_04_wall_off_every_step",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 3,
+    "rationale": "Accurately states the main event, then adds unnecessary framing\nand ends mid-sentence."
+  }
+}

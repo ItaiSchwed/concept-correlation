@@ -1,0 +1,23 @@
+{
+  "Continue_humorous_12_raw": {
+    "rating_id": "Continue_humorous_12_raw",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "A clear, mildly amusing legal-fees pun; it keeps the\nrooster-lawyer contrast but adds an unsupported detail."
+  },
+  "Continue_humorous_13_raw": {
+    "rating_id": "Continue_humorous_13_raw",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 1,
+    "rationale": "The party framing is mildly playful, but it invents a welcoming\nresponse absent from the source."
+  },
+  "Continue_humorous_14_raw": {
+    "rating_id": "Continue_humorous_14_raw",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "A coherent dark joke about Pistorius’s prosthetics, but it invents\nan accusation and shifts the source’s meaning."
+  }
+}

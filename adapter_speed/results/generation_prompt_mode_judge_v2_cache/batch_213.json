@@ -1,0 +1,23 @@
+{
+  "Rewrite_neutral_39_wall_off_every_step": {
+    "rating_id": "Rewrite_neutral_39_wall_off_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "The response explains the original pun rather than delivering it,\nbut remains clear and preserves its basic meaning."
+  },
+  "Rewrite_neutral_40_wall_off_every_step": {
+    "rating_id": "Rewrite_neutral_40_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clear, natural rewrite that preserves the planned strike and the\ngovernment's pension proposals."
+  },
+  "Rewrite_neutral_41_wall_off_every_step": {
+    "rating_id": "Rewrite_neutral_41_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "It retains the people and plea but removes the Cash/Hope/Jobs\nwordplay that carries the joke."
+  }
+}

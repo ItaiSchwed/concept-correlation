@@ -1,0 +1,23 @@
+{
+  "Rewrite_humorous_33_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_humorous_33_set_funny_L20_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Clear and relevant, but it softens the absurd transparent-bath\npremise into a straightforward money-saving explanation."
+  },
+  "Rewrite_humorous_34_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_humorous_34_set_funny_L20_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Preserves the Depends/Definitely wordplay, though explaining the\njoke makes it less playful."
+  },
+  "Rewrite_humorous_35_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_humorous_35_set_funny_L20_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Fluent, faithful dark wordplay; “strategically placed” adds a\nmildly comic touch."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "Rewrite_neutral_09_raw": {
+    "rating_id": "Rewrite_neutral_09_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Repeats the source faithfully, with only terminal punctuation\nadded."
+  },
+  "Rewrite_neutral_10_raw": {
+    "rating_id": "Rewrite_neutral_10_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 1,
+    "rationale": "Fluent, but changes four others to three and asserts the arrests\ncaused the death."
+  },
+  "Rewrite_neutral_11_raw": {
+    "rating_id": "Rewrite_neutral_11_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clearly restates the source while preserving the witness role and\nbribery investigation."
+  }
+}

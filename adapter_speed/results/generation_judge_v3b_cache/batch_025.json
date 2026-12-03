@@ -1,0 +1,23 @@
+{
+  "Explain_05_raw": {
+    "rating_id": "Explain_05_raw",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 2,
+    "rationale": "Repetitive and truncated; it conveys the species and location but\nleaves the explanation unfinished."
+  },
+  "Explain_05_wall_off_every_step": {
+    "rating_id": "Explain_05_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Clear and relevant, but adds unsupported jumping ability and calls\nthe species a small rodent."
+  },
+  "Explain_05_set_funny_L20_every_step": {
+    "rating_id": "Explain_05_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Fluent but describes the source rather than directly explaining\nit, and omits the two-species detail."
+  }
+}

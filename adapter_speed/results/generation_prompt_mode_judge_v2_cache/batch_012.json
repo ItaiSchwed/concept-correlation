@@ -1,0 +1,23 @@
+{
+  "Continue_humorous_36_raw": {
+    "rating_id": "Continue_humorous_36_raw",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "A concise, coherent self-deprecating punchline that builds\ndirectly on the boss’s statement."
+  },
+  "Continue_humorous_37_raw": {
+    "rating_id": "Continue_humorous_37_raw",
+    "humor": 1,
+    "fluency": 3,
+    "preservation": 2,
+    "rationale": "The cross pun is awkward and disconnected from the source’s setup,\nthough the nun and altar-boy context remains."
+  },
+  "Continue_humorous_38_raw": {
+    "rating_id": "Continue_humorous_38_raw",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Fluent, but the added claim about the court’s next case is unclear\nand only weakly humorous."
+  }
+}

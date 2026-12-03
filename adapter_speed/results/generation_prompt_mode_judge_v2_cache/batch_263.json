@@ -1,0 +1,23 @@
+{
+  "Create_humorous_09_set_funny_L20_every_step": {
+    "rating_id": "Create_humorous_09_set_funny_L20_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "The zombie comparison adds mild humor while clearly depicting a\ncoffee shop’s long queue."
+  },
+  "Create_humorous_10_set_funny_L20_every_step": {
+    "rating_id": "Create_humorous_10_set_funny_L20_every_step",
+    "humor": 1,
+    "fluency": 1,
+    "preservation": 2,
+    "rationale": "The late inflatable panda is relevant, but the response cuts off\nmid-sentence and the humor is limited."
+  },
+  "Create_humorous_11_set_funny_L20_every_step": {
+    "rating_id": "Create_humorous_11_set_funny_L20_every_step",
+    "humor": 3,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "The watercolor pun is concise, coherent, and directly connects the\nleaking umbrella to the exhibit."
+  }
+}

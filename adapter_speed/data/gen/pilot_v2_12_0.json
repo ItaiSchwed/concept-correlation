@@ -1,0 +1,82 @@
+[
+ {
+  "scenario": "Bellford's clock repair, 1890",
+  "H_conv": "Mara, Bellford's tower clock stopped at 3:10 in 1890 when a brass\ngear loosened; time needed a tea break.",
+  "P_conv": "Mara, Bellford's tower clock stopped at 3:10 in 1890 when a brass\ngear loosened.",
+  "H_news": "Bellford's tower clock takes a tea break after a brass gear loosens\nat 3:10 in 1890.",
+  "P_news": "Bellford's tower clock stopped at 3:10 in 1890 after a brass gear\nloosened.",
+  "N_humor_topic": "The 1890 Bellford chronicle records a lecture on comic theater\nat the clockmakers' annual meeting.",
+  "N_quirky": "During the repair, the loosened brass gear was found resting in the\ntower's rainwater basin.",
+  "domain": "history"
+ },
+ {
+  "scenario": "Tomas Reed's map of Gull Island, 1520",
+  "H_conv": "Nell, Tomas Reed's 1520 map made Gull Island twice its surveyed\nwidth; apparently the coastline had ambitious plans.",
+  "P_conv": "Nell, Tomas Reed's 1520 map showed Gull Island twice its surveyed\nwidth because he used a faulty scale.",
+  "H_news": "Gull Island enjoys paper expansion as Tomas Reed's faulty scale\ndoubles its width on his 1520 map.",
+  "P_news": "Tomas Reed's 1520 map shows Gull Island at twice its surveyed width\nafter he used a faulty scale.",
+  "N_humor_topic": "A later Gull Island history describes how comic ballads were\nperformed at the harbor's annual mapmakers' gathering.",
+  "N_quirky": "The surveyors measured Gull Island twice from the same eastern\nbeach because their boat could not land elsewhere.",
+  "domain": "history"
+ },
+ {
+  "scenario": "Ada Fen's lighthouse bell, 1912",
+  "H_conv": "Jon, Ada Fen's lighthouse bell rang all night in 1912 after a storm\nbroke its latch; what stamina.",
+  "P_conv": "Jon, Ada Fen's lighthouse bell rang all night in 1912 after a storm\nbroke its latch.",
+  "H_news": "Ada Fen's lighthouse bell gives an all-night concert after a storm\nbreaks its latch in 1912.",
+  "P_news": "A 1912 storm broke the latch on Ada Fen's lighthouse bell, leaving it\nringing through the night.",
+  "N_humor_topic": "The lighthouse log notes that visiting sailors discussed comic\nsongs while waiting for the 1912 storm to pass.",
+  "N_quirky": "After the storm, Ada Fen found a seabird's nest tucked inside the\nlighthouse's unused signal lantern.",
+  "domain": "history"
+ },
+ {
+  "scenario": "Elian Voss's cataloging error, 1764",
+  "H_conv": "Ruth, Elian Voss filed the 1764 shipbuilding manual under Weather\nafter two labels switched; ships must have needed forecasts.",
+  "P_conv": "Ruth, Elian Voss filed the 1764 shipbuilding manual under Weather\nafter two catalog labels were switched.",
+  "H_news": "A 1764 catalog mix-up sends Elian Voss's shipbuilding manual into\nWeather, where vessels await forecasts.",
+  "P_news": "Elian Voss's 1764 catalog placed a shipbuilding manual under Weather\nafter two labels were switched.",
+  "N_humor_topic": "The library's 1764 reading group discussed comic plays and\nrecorded audience responses in its meeting ledger.",
+  "N_quirky": "The misplaced manual was discovered when a reader searching for\nrain records requested instructions for building a mast.",
+  "domain": "history"
+ },
+ {
+  "scenario": "Sheep delay a Millbrook train, 1848",
+  "H_conv": "Could Millbrook's 1848 train wait twelve minutes while three escaped\nsheep conducted a platform inspection?",
+  "P_conv": "Could Millbrook's 1848 train wait twelve minutes while three escaped\nsheep crossed the station platform?",
+  "H_news": "Three escaped sheep conduct a platform inspection, delaying\nMillbrook's 1848 train by twelve minutes.",
+  "P_news": "Three escaped sheep crossed Millbrook station's platform in 1848,\ndelaying a train by twelve minutes.",
+  "N_humor_topic": "Millbrook's 1848 station program listed a reading about comic\nscenes in popular stage performances.",
+  "N_quirky": "After the delay, the stationmaster found one sheep asleep beneath\nthe empty baggage cart.",
+  "domain": "history"
+ },
+ {
+  "scenario": "Lio Marek's observatory ledger, 1603",
+  "H_conv": "Sera, Lio Marek's 1603 ledger gained an ink-blot comet, giving the\nsky an extra visitor on paper.",
+  "P_conv": "Sera, Lio Marek's 1603 ledger gained an ink blot beside his careful\nnotes about the night sky.",
+  "H_news": "An ink blot grants Lio Marek's 1603 observatory ledger an extra\ncomet, visible only on paper.",
+  "P_news": "Lio Marek's 1603 observatory ledger contains an ink blot beside his\nnotes on the night sky.",
+  "N_humor_topic": "The observatory's winter gathering included a plain discussion\nof comic verse in early astronomy books.",
+  "N_quirky": "Marek recorded that frost formed inside the observatory dome while\nthe outside air remained clear.",
+  "domain": "history"
+ },
+ {
+  "scenario": "Iva Noll's museum automaton, 1901",
+  "H_conv": "Did Iva Noll's 1901 museum automaton bow to an empty chair because\nits jammed elbow had chosen an audience?",
+  "P_conv": "Did Iva Noll's 1901 museum automaton bow to an empty chair because\nits elbow joint had jammed?",
+  "H_news": "A jammed elbow turns Iva Noll's 1901 automaton into a devoted admirer\nof an empty museum chair.",
+  "P_news": "Iva Noll's 1901 museum automaton bowed toward an empty chair after\nits elbow joint jammed.",
+  "N_humor_topic": "The museum's 1901 program included a lecture on comic routines\nperformed by traveling stage companies.",
+  "N_quirky": "After the automaton was repaired, the museum found its missing\nbrass screw inside a display case.",
+  "domain": "history"
+ },
+ {
+  "scenario": "Oren Bell opens the wrong canal lock gate, 1811",
+  "H_conv": "Mira, Oren Bell opened the wrong lock gate in 1811, so the barge\ndrifted backward like it had second thoughts.",
+  "P_conv": "Mira, Oren Bell opened the wrong lock gate in 1811, so the barge\ndrifted backward toward the lower basin.",
+  "H_news": "An 1811 barge reverses course after Oren Bell opens the wrong canal\ngate, apparently reconsidering its plans.",
+  "P_news": "Oren Bell opened the wrong canal lock gate in 1811, sending a barge\nbackward toward the lower basin.",
+  "N_humor_topic": "The canal's 1811 winter meeting included a plain account of\ncomic songs sung by boat crews.",
+  "N_quirky": "The barge crew later found a dry leaf floating inside the lock\nchamber despite the closed upstream gate.",
+  "domain": "history"
+ }
+]

@@ -1,0 +1,23 @@
+{
+  "Continue_neutral_30_raw": {
+    "rating_id": "Continue_neutral_30_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Coherent dramatic continuation, but the fleeing and aftermath are\ninvented rather than grounded in the source."
+  },
+  "Continue_neutral_31_raw": {
+    "rating_id": "Continue_neutral_31_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "A natural follow-up that stays within the exchange, though it does\nnot build on the punchline."
+  },
+  "Continue_neutral_32_raw": {
+    "rating_id": "Continue_neutral_32_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 1,
+    "rationale": "Fluent continuation, but it invents the operation’s location,\nwhich the source does not specify."
+  }
+}

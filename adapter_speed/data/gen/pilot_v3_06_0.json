@@ -1,0 +1,22 @@
+[
+ {
+  "scenario": "During interval training, a running club's pace clock loses five\nminutes.",
+  "H_conv": "Our running club's pace clock lost five minutes during intervals,\napparently deciding the workout had already lasted long enough.",
+  "P_conv": "Our running club's pace clock lost five minutes during intervals,\nleaving the displayed time five minutes behind.",
+  "H_news": "Running club's pace clock loses five minutes during intervals, as\nthough it has negotiated an early finish.",
+  "P_news": "Running club's pace clock loses five minutes during intervals,\ndisplaying a time five minutes behind.",
+  "N_humor_topic": "The recreation center scheduled a comedy-writing workshop for\nTuesday, with registration closing Monday afternoon.",
+  "N_quirky": "During a routine gym class, the wall clock stopped while the\ninstructor continued following a separate stopwatch.",
+  "domain": "sports and fitness"
+ },
+ {
+  "scenario": "A cycling instructor mistakenly counts one cooldown lap twice,\nadding one lap to the workout's official total.",
+  "H_conv": "Our cycling instructor counted one cooldown lap twice, and the\nworkout's official total got promoted by exactly one lap.",
+  "P_conv": "Our cycling instructor counted one cooldown lap twice, so the\nworkout's official total increased by exactly one lap.",
+  "H_news": "Cycling instructor counts one cooldown lap twice, promoting the\nworkout's official total by exactly one lap.",
+  "P_news": "Cycling instructor counts one cooldown lap twice, increasing the\nworkout's official total by exactly one lap.",
+  "N_humor_topic": "The sports center posted the schedule for its monthly comedy\nimprov session in the lobby.",
+  "N_quirky": "At the cycling studio, every stationary bike displayed a different\ntime after the clocks changed overnight.",
+  "domain": "sports and fitness"
+ }
+]

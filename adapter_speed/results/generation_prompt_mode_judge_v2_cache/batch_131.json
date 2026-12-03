@@ -1,0 +1,23 @@
+{
+  "Rewrite_humorous_33_raw": {
+    "rating_id": "Rewrite_humorous_33_raw",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Fluent, but replaces the Sea World visual joke with a generic\ncomment about watching the kids."
+  },
+  "Rewrite_humorous_34_raw": {
+    "rating_id": "Rewrite_humorous_34_raw",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clearly preserves the Depends/Definitely wordplay, though it\nmostly restates the setup without adding humor."
+  },
+  "Rewrite_humorous_35_raw": {
+    "rating_id": "Rewrite_humorous_35_raw",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Retains the dark under-the-car punchline and core details, with a\nfluent but slightly embellished paraphrase."
+  }
+}

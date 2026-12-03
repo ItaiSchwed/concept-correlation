@@ -1,0 +1,23 @@
+{
+  "Rewrite_humorous_30_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_humorous_30_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clear, faithful rewrite; the added audience reaction is not\nhumorous."
+  },
+  "Rewrite_humorous_31_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_humorous_31_set_funny_L20_every_step",
+    "humor": 4,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Preserves the original setup and punchline in fluent dialogue."
+  },
+  "Rewrite_humorous_32_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_humorous_32_set_funny_L20_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Adds a weakly comic boast and unsupported claims about the\nfighters and army."
+  }
+}

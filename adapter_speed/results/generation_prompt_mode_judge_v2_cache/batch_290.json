@@ -1,0 +1,23 @@
+{
+  "Create_neutral_00_set_funny_L20_every_step": {
+    "rating_id": "Create_neutral_00_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Coherent response about a delayed delivery, though rerouting the\nshipment and minimizing passenger delays are loosely connected."
+  },
+  "Create_neutral_01_set_funny_L20_every_step": {
+    "rating_id": "Create_neutral_01_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clear, natural response describing a practical office reaction to\na leaky umbrella."
+  },
+  "Create_neutral_02_set_funny_L20_every_step": {
+    "rating_id": "Create_neutral_02_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 1,
+    "rationale": "The response addresses a missing key but illogically claims it can\nbe removed from the lock."
+  }
+}

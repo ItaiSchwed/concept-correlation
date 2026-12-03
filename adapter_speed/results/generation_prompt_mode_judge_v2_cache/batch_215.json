@@ -1,0 +1,23 @@
+{
+  "Rewrite_neutral_45_wall_off_every_step": {
+    "rating_id": "Rewrite_neutral_45_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clear, natural rewrite that preserves Elvis's death and the trap\nas its cause."
+  },
+  "Rewrite_neutral_46_wall_off_every_step": {
+    "rating_id": "Rewrite_neutral_46_wall_off_every_step",
+    "humor": 3,
+    "fluency": 3,
+    "preservation": 4,
+    "rationale": "The nervous-wreck pun survives, though the declarative phrasing is\nslightly less natural than the original riddle."
+  },
+  "Rewrite_neutral_47_wall_off_every_step": {
+    "rating_id": "Rewrite_neutral_47_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Natural paraphrase that retains the idea that expressing certain\ncalculated values may cause difficulties."
+  }
+}

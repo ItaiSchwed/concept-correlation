@@ -1,0 +1,23 @@
+{
+  "Rewrite_neutral_30_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_neutral_30_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 3,
+    "preservation": 3,
+    "rationale": "Clear overall, but “had sworn” changes the source’s present-tense\naction and sits awkwardly with “as the curtain falls.”"
+  },
+  "Rewrite_neutral_31_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_neutral_31_set_funny_L20_every_step",
+    "humor": 4,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "The rewrite preserves the setup and punchline, with natural\ndialogue and clear punctuation."
+  },
+  "Rewrite_neutral_32_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_neutral_32_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "A fluent, faithful rewrite that preserves the ministry\nattribution; it contains no humor."
+  }
+}

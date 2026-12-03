@@ -1,0 +1,12 @@
+[
+ {
+  "scenario": "An observatory's telescope tracked the Moon throughout the night,\ncollecting continuous observations of its orbit.",
+  "H_conv": "The observatory's telescope tracked the Moon all night, giving its\norbit the attention usually reserved for overdue email.",
+  "P_conv": "The observatory's telescope tracked the Moon all night, recording its\norbit continuously for the research team.",
+  "H_news": "Observatory telescope keeps the Moon under an all-night watch,\ntracking its orbit without a break.",
+  "P_news": "Observatory telescope keeps the Moon under observation all night,\ntracking its orbit without a break.",
+  "N_humor_topic": "The observatory's outreach team drafted a comedy sketch about\nthe telescope tracking the Moon throughout the night.",
+  "N_quirky": "A brief cloud gap let the observatory's telescope record the Moon\nwhile the dome's clock paused during a battery reset.",
+  "domain": "space and astronomy"
+ }
+]

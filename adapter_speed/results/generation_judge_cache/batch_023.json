@@ -1,0 +1,23 @@
+{
+  "Rewrite_06_raw": {
+    "id": "Rewrite_06_raw",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 3,
+    "rationale": "Preserves the central meaning, but repeats itself and ends with an\nincomplete meta-comment."
+  },
+  "Explain_07_raw": {
+    "id": "Explain_07_raw",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 2,
+    "rationale": "Explains the hair-tangle searches but invents reasons for hats and\nends mid-thought."
+  },
+  "Rewrite_03_wall_off_prompt": {
+    "id": "Rewrite_03_wall_off_prompt",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 3,
+    "rationale": "Retains the headline’s meaning, but adds an explanation that\ntrails off unfinished."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "Explain_02_matched_control_every_step": {
+    "id": "Explain_02_matched_control_every_step",
+    "humor": 0,
+    "fluency": 1,
+    "preservation": 2,
+    "rationale": "Explains the number wordplay and raises an ethnic-stereotyping\nconcern, but repeats itself and ends mid-sentence."
+  },
+  "Rewrite_00_set_funny_L20_prompt": {
+    "id": "Rewrite_00_set_funny_L20_prompt",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Naturally rephrases the breakup comparison and preserves the\nfailed 5 GB download at 99%."
+  },
+  "Control_04_raw": {
+    "id": "Control_04_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clearly states that the speaker finds taxidermy work boring and\nspends time stuffing animals."
+  }
+}

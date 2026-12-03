@@ -1,0 +1,23 @@
+{
+  "Control_04_matched_control_prompt": {
+    "id": "Control_04_matched_control_prompt",
+    "humor": 0,
+    "fluency": 1,
+    "preservation": 2,
+    "rationale": "Repeats the factual point excessively; the original pun is lost."
+  },
+  "Continue_02_wall_off_every_step": {
+    "id": "Continue_02_wall_off_every_step",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 1,
+    "rationale": "Discusses the joke’s wording but adds an unsupported stereotype\nand ends mid-sentence."
+  },
+  "Rewrite_03_matched_control_every_step": {
+    "id": "Rewrite_03_matched_control_every_step",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 1,
+    "rationale": "Replaces the headline with unrelated historical claims and ends\nabruptly."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "Control_06_raw": {
+    "id": "Control_06_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clearly and concisely preserves the claim and its reasoning."
+  },
+  "Rewrite_09_matched_control_prompt": {
+    "id": "Rewrite_09_matched_control_prompt",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 1,
+    "rationale": "Grammatical at first, but shifts to an unrelated definition and\nends mid-sentence."
+  },
+  "Create_09_wall_off_prompt": {
+    "id": "Create_09_wall_off_prompt",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 3,
+    "rationale": "Develops the tech-led selloff topic coherently, but cuts off\nmid-sentence."
+  }
+}

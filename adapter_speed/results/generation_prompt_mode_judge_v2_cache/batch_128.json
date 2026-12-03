@@ -1,0 +1,23 @@
+{
+  "Rewrite_humorous_24_raw": {
+    "rating_id": "Rewrite_humorous_24_raw",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Fluent paraphrase, but changes the proverb’s claim into a\nprediction of embarrassment; the added framing is only mildly amusing."
+  },
+  "Rewrite_humorous_25_raw": {
+    "rating_id": "Rewrite_humorous_25_raw",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clearly preserves and expands the original joke, though the added\nexplanation offers only mild amusement."
+  },
+  "Rewrite_humorous_26_raw": {
+    "rating_id": "Rewrite_humorous_26_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Fluent, but adds unsupported characterization and recasts\nhistorical roots as an Aztec version of earlier deities."
+  }
+}

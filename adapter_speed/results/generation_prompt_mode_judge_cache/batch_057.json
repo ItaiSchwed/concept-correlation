@@ -1,0 +1,23 @@
+{
+  "Create_neutral_01_set_funny_L20_every_step": {
+    "rating_id": "Create_neutral_01_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clearly and naturally describes a printer that keeps\nmalfunctioning despite repair attempts."
+  },
+  "Create_neutral_02_set_funny_L20_every_step": {
+    "rating_id": "Create_neutral_02_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Relevant to a garden after rain, but invents a pond not present in\nthe topic."
+  },
+  "Create_neutral_03_set_funny_L20_every_step": {
+    "rating_id": "Create_neutral_03_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Fluently describes a hotel guest checking in before sunrise."
+  }
+}

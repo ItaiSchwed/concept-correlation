@@ -1,0 +1,23 @@
+{
+  "Continue_neutral_01_set_funny_L20_every_step": {
+    "rating_id": "Continue_neutral_01_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Fluent, but shifts the focus from a failed download at 99% to the\nwait itself."
+  },
+  "Continue_neutral_02_set_funny_L20_every_step": {
+    "rating_id": "Continue_neutral_02_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Relevant to detangling, but drops the escalating search history\nand the punchline, “Hats.”"
+  },
+  "Continue_neutral_03_set_funny_L20_every_step": {
+    "rating_id": "Continue_neutral_03_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "A plausible continuation, though it misses the cheese-maturity\npun."
+  }
+}

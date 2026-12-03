@@ -1,0 +1,23 @@
+{
+  "Explain_00_raw": {
+    "rating_id": "Explain_00_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clear, concise, and accurately explains the taxidermist’s work,\nthough it removes the source’s wordplay."
+  },
+  "Explain_00_wall_off_every_step": {
+    "rating_id": "Explain_00_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Natural and faithful to the source’s meaning, but clarifies the\npun rather than preserving it."
+  },
+  "Explain_00_set_funny_L20_every_step": {
+    "rating_id": "Explain_00_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clear, concise, and accurately explains the taxidermist’s work,\nthough it removes the source’s wordplay."
+  }
+}

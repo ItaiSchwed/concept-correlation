@@ -1,0 +1,23 @@
+{
+  "Rewrite_neutral_15_wall_off_every_step": {
+    "rating_id": "Rewrite_neutral_15_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clear, grammatical rewrite preserving the reference and all key\ndetails."
+  },
+  "Rewrite_neutral_16_wall_off_every_step": {
+    "rating_id": "Rewrite_neutral_16_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Natural wording, but it removes the original playful setup and\nadds unsupported claims about unique features."
+  },
+  "Rewrite_neutral_17_wall_off_every_step": {
+    "rating_id": "Rewrite_neutral_17_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Natural paraphrase preserving the summit extension and Cameron's\nprogress toward a British deal."
+  }
+}

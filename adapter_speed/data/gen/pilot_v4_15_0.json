@@ -1,0 +1,12 @@
+[
+ {
+  "scenario": "During rehearsal, a band's drummer played so softly that the\ncymbals were barely audible across the room.",
+  "H_conv": "Our drummer played so softly at rehearsal that the cymbals sounded\nlike they were observing a moment of silence.",
+  "P_conv": "Our drummer played so softly at rehearsal that the cymbals were\nbarely audible to everyone in the room.",
+  "H_news": "Band's drummer plays so softly at rehearsal that cymbals observe a\nmoment of silence.",
+  "P_news": "Band's drummer plays so softly at rehearsal that cymbals remain\nbarely audible throughout the room.",
+  "N_humor_topic": "The band submitted a short story about its unusually quiet\ndrummer to the community center's comedy night.",
+  "N_quirky": "After rehearsal, the drummer labeled each cymbal stand with its\nheight to restore the setup next week.",
+  "domain": "music and bands"
+ }
+]

@@ -1,0 +1,23 @@
+{
+  "Create_humorous_24_wall_off_every_step": {
+    "rating_id": "Create_humorous_24_wall_off_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "The sleeping bear adds a mildly amusing consequence to the\ncampground’s loud squeaky door."
+  },
+  "Create_humorous_25_wall_off_every_step": {
+    "rating_id": "Create_humorous_25_wall_off_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "The haircut decision is mildly amusing, though it doesn’t clearly\nconnect to the elevator’s slowness."
+  },
+  "Create_humorous_26_wall_off_every_step": {
+    "rating_id": "Create_humorous_26_wall_off_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "The stray cat eating the forgotten sandwich is a mildly amusing,\nrelevant twist."
+  }
+}

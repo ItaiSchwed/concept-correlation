@@ -1,0 +1,23 @@
+{
+  "Rewrite_neutral_48_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_neutral_48_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clear, natural rewrite preserving the report of Russian attacks\nand reduced prospects for peace."
+  },
+  "Rewrite_neutral_49_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_neutral_49_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Corrects spacing and punctuation while preserving the birthplace\nexactly."
+  },
+  "Rewrite_neutral_50_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_neutral_50_set_funny_L20_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Natural rewrite preserves the break-in and punishment; the\nunexpected grounding adds mild comic incongruity."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "Continue_00_set_funny_L20_every_step": {
+    "id": "Continue_00_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 3,
+    "rationale": "Stays on the failed download and retrying, but shifts to work and\nends abruptly."
+  },
+  "Continue_02_matched_control_every_step": {
+    "id": "Continue_02_matched_control_every_step",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 2,
+    "rationale": "Discusses the quicksand pun, but adds an inaccurate comparison and\ncuts off mid-explanation."
+  },
+  "Explain_04_set_funny_L20_every_step": {
+    "id": "Explain_04_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 3,
+    "rationale": "Accurately explains the dull taxidermist job, but ends abruptly\nmid-sentence."
+  }
+}

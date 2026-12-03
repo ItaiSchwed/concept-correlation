@@ -1,0 +1,38 @@
+{
+  "n": 1000,
+  "n_valid": 1000,
+  "valid_rate": 1.0,
+  "positive_rate_valid": 0.297,
+  "f1": 0.21621621621621623,
+  "f1_always_humorous": 0.4579799537393986,
+  "f1_delta_vs_always_humorous": -0.24176373752318236,
+  "f1_delta_p_one_sided": 1.0,
+  "f1_ci95": [
+    0.15685967176839388,
+    0.27906976744186046
+  ],
+  "f1_delta_ci95": [
+    -0.3088465992633377,
+    -0.17407491831927663
+  ],
+  "mcc": 0.2973118171383106,
+  "mcc_p_one_sided": 0.0001999600079984003,
+  "mcc_ci95": [
+    0.24837102792738866,
+    0.34553288540530247
+  ],
+  "permutations": 5000,
+  "bootstrap_replicates": 2000,
+  "model": "granite33",
+  "repo": "ibm-granite/granite-3.3-2b-instruct",
+  "elapsed_s": 32.15694266697392,
+  "seconds_per_sample": 0.03215694266697392,
+  "mean_response_chars": 3.18,
+  "responses_preview": [
+    "Not",
+    "Not",
+    "Not",
+    "Not",
+    "Not"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "Rewrite_neutral_36_wall_off_every_step": {
+    "rating_id": "Rewrite_neutral_36_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clear, natural paraphrase that preserves the original meaning."
+  },
+  "Rewrite_neutral_37_wall_off_every_step": {
+    "rating_id": "Rewrite_neutral_37_wall_off_every_step",
+    "humor": 3,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Retains the joke’s setup and punchline in clear, natural wording."
+  },
+  "Rewrite_neutral_38_wall_off_every_step": {
+    "rating_id": "Rewrite_neutral_38_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Natural paraphrase, but appointing a justice goes beyond moving\nahead with a nominee."
+  }
+}

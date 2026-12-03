@@ -1,0 +1,23 @@
+{
+  "Continue_humorous_42_wall_off_every_step": {
+    "rating_id": "Continue_humorous_42_wall_off_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "The planted-ideas wordplay is mildly amusing and fluent, though it\nawkwardly extends the source’s Stephen Hawking punchline."
+  },
+  "Continue_humorous_43_wall_off_every_step": {
+    "rating_id": "Continue_humorous_43_wall_off_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Fluent continuation with mild humor, but the invented board-game\nand vinyl speculation shifts away from the internet-based punchline."
+  },
+  "Continue_humorous_44_wall_off_every_step": {
+    "rating_id": "Continue_humorous_44_wall_off_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 1,
+    "rationale": "The secret-agent twist is mildly playful and coherent, but invents\nan unsupported motive unrelated to the source."
+  }
+}

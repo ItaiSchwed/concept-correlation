@@ -1,0 +1,23 @@
+{
+  "Continue_neutral_04_set_funny_L20_every_step": {
+    "rating_id": "Continue_neutral_04_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Relevant to glue history, but drops the source’s wordplay."
+  },
+  "Continue_neutral_05_set_funny_L20_every_step": {
+    "rating_id": "Continue_neutral_05_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Relevant continuation, though limited-water survival is not stated\nin the source."
+  },
+  "Continue_neutral_06_set_funny_L20_every_step": {
+    "rating_id": "Continue_neutral_06_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Dormancy follows from the eruption date, but its landmark status\nis unsupported."
+  }
+}

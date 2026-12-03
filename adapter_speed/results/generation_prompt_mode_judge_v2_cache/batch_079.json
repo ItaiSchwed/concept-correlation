@@ -1,0 +1,23 @@
+{
+  "Continue_neutral_57_raw": {
+    "rating_id": "Continue_neutral_57_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Fluent romantic continuation, but it drops the source’s\nsentence-based wordplay."
+  },
+  "Continue_neutral_58_raw": {
+    "rating_id": "Continue_neutral_58_raw",
+    "humor": 3,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "A concise, natural continuation that extends the font-based joke."
+  },
+  "Continue_neutral_59_raw": {
+    "rating_id": "Continue_neutral_59_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Coherent, but introduces grinders and abandons the source’s\ncheese-grater wordplay."
+  }
+}

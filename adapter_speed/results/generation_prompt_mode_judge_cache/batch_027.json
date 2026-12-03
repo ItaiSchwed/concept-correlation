@@ -1,0 +1,23 @@
+{
+  "Rewrite_humorous_01_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_humorous_01_set_funny_L20_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clearly preserves the dramatic comparison, with the failed\ndownload framed as even worse than being dumped."
+  },
+  "Rewrite_humorous_02_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_humorous_02_set_funny_L20_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Fluent, but replaces the escalating search-history joke with a\nconfusing hair-versus-hat question."
+  },
+  "Rewrite_humorous_03_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_humorous_03_set_funny_L20_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Keeps the supermarket and maturity pun, but adds an unsupported\nclaim about cheese-obsessed shopping habits."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "Continue_neutral_42_set_funny_L20_every_step": {
+    "rating_id": "Continue_neutral_42_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 1,
+    "rationale": "Fluent, but invents a gardening anecdote instead of continuing the\njoke setup."
+  },
+  "Continue_neutral_43_set_funny_L20_every_step": {
+    "rating_id": "Continue_neutral_43_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Relevant answer, but misses the source’s sibling-based joke and\nadds generic details."
+  },
+  "Continue_neutral_44_set_funny_L20_every_step": {
+    "rating_id": "Continue_neutral_44_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clearly and accurately restates the minister’s suggestion."
+  }
+}

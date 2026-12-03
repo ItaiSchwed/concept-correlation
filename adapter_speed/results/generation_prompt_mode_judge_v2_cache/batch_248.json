@@ -1,0 +1,23 @@
+{
+  "Create_humorous_24_raw": {
+    "rating_id": "Create_humorous_24_raw",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "The haunted-cabin comparison gives the squeaky door a clear,\nmildly amusing effect."
+  },
+  "Create_humorous_25_raw": {
+    "rating_id": "Create_humorous_25_raw",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "The bad haircut and speed-demon contrast are mildly amusing,\nthough the joke feels contrived."
+  },
+  "Create_humorous_26_raw": {
+    "rating_id": "Create_humorous_26_raw",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Parrots eating stale chips creates a mildly amusing mess that fits\nthe pet-store seed."
+  }
+}

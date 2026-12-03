@@ -1,0 +1,23 @@
+{
+  "Create_humorous_06_raw": {
+    "rating_id": "Create_humorous_06_raw",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "The whole loaf as a sandwich is a mildly amusing solution, and the\nresponse fits the seed."
+  },
+  "Create_humorous_07_raw": {
+    "rating_id": "Create_humorous_07_raw",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "The clock taking a break is lightly whimsical and directly\naddresses the noisy airport clock."
+  },
+  "Create_humorous_08_raw": {
+    "rating_id": "Create_humorous_08_raw",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "The heartfelt plea adds a playful touch, while the librarian fixes\nthe broken vending machine as requested."
+  }
+}

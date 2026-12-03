@@ -1,0 +1,12 @@
+[
+ {
+  "scenario": "During a recreational swim, a swimmer completes twelve laps while\nthe lane clock is stopped.",
+  "H_conv": "I finished twelve laps at the pool, and the stopped lane clock seemed\nto be taking a well-earned rest.",
+  "P_conv": "I finished twelve laps at the pool, and the stopped lane clock was\nnot displaying the elapsed time.",
+  "H_news": "Swimmer completes twelve pool laps as stopped lane clock stages a\nquiet walkout.",
+  "P_news": "Swimmer completes twelve pool laps while lane clock remains stopped\nthroughout the session.",
+  "N_humor_topic": "The recreation center's writing group drafted a comedy caption\nabout the swimmer's twelve laps and the stopped lane clock.",
+  "N_quirky": "A pool attendant marked each of the swimmer's twelve laps with a\npencil tally after the lane clock stopped.",
+  "domain": "sports and fitness"
+ }
+]

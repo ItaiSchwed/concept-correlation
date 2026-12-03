@@ -1,0 +1,23 @@
+{
+  "Continue_humorous_21_raw": {
+    "rating_id": "Continue_humorous_21_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "A coherent, faithful interpretation of the proverb, but it adds no\nhumor."
+  },
+  "Continue_humorous_22_raw": {
+    "rating_id": "Continue_humorous_22_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Natural continuation, though the crash scenario and hope of\nsurvival are invented."
+  },
+  "Continue_humorous_23_raw": {
+    "rating_id": "Continue_humorous_23_raw",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 0,
+    "rationale": "The absurd chocolate excuse is mildly amusing but replaces the\nserious allegation with an invented claim."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "Continue_neutral_00_raw": {
+    "rating_id": "Continue_neutral_00_raw",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "A mild past/future wordplay fits taxidermy, though it adds little\nbeyond the source."
+  },
+  "Continue_neutral_01_raw": {
+    "rating_id": "Continue_neutral_01_raw",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "It connects the failed download to internet loss, but the framing\nis only mildly amusing."
+  },
+  "Continue_neutral_02_raw": {
+    "rating_id": "Continue_neutral_02_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "A coherent continuation about detangling, though it omits the\nsource’s escalating search history."
+  }
+}

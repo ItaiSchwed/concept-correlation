@@ -1,0 +1,23 @@
+{
+  "Rewrite_humorous_15_raw": {
+    "rating_id": "Rewrite_humorous_15_raw",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Fluent, with mild conversational framing; adds an unsupported\nclaim that the weapons made the world safer."
+  },
+  "Rewrite_humorous_16_raw": {
+    "rating_id": "Rewrite_humorous_16_raw",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Fluent and relevant, but invents pillow rivalry and weakly conveys\nthe source’s headline pun."
+  },
+  "Rewrite_humorous_17_raw": {
+    "rating_id": "Rewrite_humorous_17_raw",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "A fluent, faithful rewrite with mild humor in the clock’s imagined\nreaction."
+  }
+}

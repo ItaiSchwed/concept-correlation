@@ -1,0 +1,23 @@
+{
+  "Rewrite_09_set_funny_L20_every_step": {
+    "id": "Rewrite_09_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 2,
+    "rationale": "Relevant to the headline, but adds unsupported explanations and\nends mid-sentence."
+  },
+  "Explain_07_set_funny_L20_prompt": {
+    "id": "Explain_07_set_funny_L20_prompt",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 3,
+    "rationale": "Captures the hair-tangle searches and hats, but speculates about\ntheir purpose and ends abruptly."
+  },
+  "Explain_04_set_funny_L20_prompt": {
+    "id": "Explain_04_set_funny_L20_prompt",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 3,
+    "rationale": "Explains the taxidermist’s repetitive work, but misses the\nstuffing pun and ends mid-thought."
+  }
+}

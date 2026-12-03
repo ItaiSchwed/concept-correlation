@@ -1,0 +1,82 @@
+[
+ {
+  "scenario": "Mara's sourdough starter rose four centimeters overnight in her\nwarm kitchen.",
+  "H_conv": "Did Mara's starter rise four centimeters overnight, or is it\ncampaigning to become the kitchen's tallest resident?",
+  "P_conv": "Did Mara's starter rise four centimeters overnight, or did the warm\nkitchen help it expand that much?",
+  "H_news": "Mara's starter rose four centimeters overnight, campaigning to become\nthe kitchen's tallest resident.",
+  "P_news": "Mara's sourdough starter rose four centimeters overnight in her warm\nkitchen.",
+  "N_humor_topic": "Mara's cooking club discussed how food-related comedy can make\na shared meal feel more relaxed.",
+  "N_quirky": "Mara's starter reached the marked line on its jar before breakfast\nafter rising four centimeters overnight.",
+  "domain": "cooking and food"
+ },
+ {
+  "scenario": "Lina's rice cooker kept rice warm for nine hours while she visited\nthe market.",
+  "H_conv": "Lina's rice cooker kept the rice warm for nine hours, apparently\napplying for overnight hotel work.",
+  "P_conv": "Lina's rice cooker kept the rice warm for nine hours while she\nvisited the evening market.",
+  "H_news": "Lina's rice cooker kept rice warm for nine hours, seeking an\novernight hospitality license.",
+  "P_news": "Lina's rice cooker kept the rice warm for nine hours while she\nvisited the market.",
+  "N_humor_topic": "Lina's cooking group discussed how comedy about kitchen\nappliances can prompt laughter during dinner.",
+  "N_quirky": "The rice stayed warm for nine hours in Lina's cooker while she was\naway at the market.",
+  "domain": "cooking and food"
+ },
+ {
+  "scenario": "Chef Niko served tomato soup from the caf\u00e9's blue teapot at\nlunch.",
+  "H_conv": "Did Chef Niko serve tomato soup from the blue teapot, or has tea\nfinally changed careers?",
+  "P_conv": "Did Chef Niko serve tomato soup from the blue teapot, or was the\nteapot holding something else?",
+  "H_news": "Chef Niko's blue teapot pours tomato soup as the caf\u00e9's newest\nbeverage executive.",
+  "P_news": "Chef Niko served tomato soup from the caf\u00e9's blue teapot at lunch.",
+  "N_humor_topic": "The caf\u00e9's staff discussed how food comedy can bring laughter\nto a lunch gathering.",
+  "N_quirky": "At lunch, the caf\u00e9 served tomato soup from its blue teapot instead\nof a pitcher.",
+  "domain": "cooking and food"
+ },
+ {
+  "scenario": "Ravi's mixer moved twelve centimeters across the counter while\nmixing bread dough, stopping against a folded towel.",
+  "H_conv": "Ravi's mixer walked twelve centimeters across the counter, then\nstopped at a folded towel like it had reached its destination.",
+  "P_conv": "Ravi's mixer moved twelve centimeters across the counter during bread\nmixing, then stopped against a folded towel.",
+  "H_news": "Ravi's mixer completes a twelve-centimeter counter trek before\nparking at a folded towel.",
+  "P_news": "Ravi's mixer moved twelve centimeters during bread mixing and stopped\nagainst a folded towel.",
+  "N_humor_topic": "Ravi's baking group discussed how comic stories about kitchen\nequipment can make people laugh.",
+  "N_quirky": "During bread mixing, Ravi's appliance shifted twelve centimeters\nand stopped when it reached a folded towel.",
+  "domain": "cooking and food"
+ },
+ {
+  "scenario": "Mei's batch of twenty-four dumplings included one folded into a\nstar shape.",
+  "H_conv": "Did Mei's batch include one star-shaped dumpling, or is dinner trying\nto earn a place in the sky?",
+  "P_conv": "Did Mei's batch include one star-shaped dumpling, or did another\ndumpling fold into that shape?",
+  "H_news": "Mei's dumpling batch includes one star-shaped parcel, applying for\nevening-sky duty.",
+  "P_news": "Mei's dumpling batch included one star-shaped parcel among\ntwenty-four folded dumplings.",
+  "N_humor_topic": "Mei's cooking class discussed how jokes about food shapes can\ndraw laughter during a meal.",
+  "N_quirky": "One of the twenty-four dumplings in Mei's batch had five distinct\npoints and a star shape.",
+  "domain": "cooking and food"
+ },
+ {
+  "scenario": "Eli's six-pancake stack reached eighteen centimeters at the market\nbreakfast stall.",
+  "H_conv": "Did Eli stack six pancakes to eighteen centimeters, or is the\nbreakfast tower requesting its own address?",
+  "P_conv": "Did Eli stack six pancakes to eighteen centimeters, or should we\nmeasure the plate as well?",
+  "H_news": "Eli's six-pancake stack reaches eighteen centimeters, seeking a\nseparate market stall.",
+  "P_news": "Eli's six-pancake stack reached eighteen centimeters at the market\nbreakfast stall.",
+  "N_humor_topic": "The breakfast stall's team discussed how comic food stories\ncan encourage laughter among customers.",
+  "N_quirky": "Eli served a six-pancake stack measuring eighteen centimeters tall\nat the market breakfast stall.",
+  "domain": "cooking and food"
+ },
+ {
+  "scenario": "Asha's frozen peas thawed on the sunny kitchen sill in fourteen\nminutes before lunch.",
+  "H_conv": "Asha's frozen peas thawed in fourteen minutes on the sunny sill,\nclearly booking a shortcut to lunch.",
+  "P_conv": "Asha's frozen peas thawed in fourteen minutes on the sunny sill while\nshe prepared lunch.",
+  "H_news": "Asha's frozen peas thaw on the sunny sill in fourteen minutes,\noutpacing lunch preparation.",
+  "P_news": "Asha's frozen peas thawed on the sunny sill in fourteen minutes\nbefore lunch.",
+  "N_humor_topic": "Asha's recipe group discussed how comedy about cooking can add\nlaughter to a meal.",
+  "N_quirky": "Sunlight through the kitchen window thawed Asha's peas on the sill\nin fourteen minutes.",
+  "domain": "cooking and food"
+ },
+ {
+  "scenario": "The community kitchen's pumpkin pie slid five centimeters on its\ntray before the raised rim stopped it.",
+  "H_conv": "The pumpkin pie slid five centimeters across the tray, then let the\nrim negotiate its retirement.",
+  "P_conv": "The pumpkin pie slid five centimeters across the tray before the\nraised rim stopped it.",
+  "H_news": "The community kitchen's pumpkin pie slides five centimeters, retires\nat the tray's raised rim.",
+  "P_news": "The community kitchen's pumpkin pie slid five centimeters before the\nraised rim stopped it.",
+  "N_humor_topic": "The community kitchen's baking group discussed how food comedy\ncan bring laughter to shared meals.",
+  "N_quirky": "The pie traveled five centimeters on its tray and stopped when its\nedge met the raised rim.",
+  "domain": "cooking and food"
+ }
+]

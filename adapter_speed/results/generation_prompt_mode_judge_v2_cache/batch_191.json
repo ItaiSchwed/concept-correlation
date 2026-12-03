@@ -1,0 +1,23 @@
+{
+  "Rewrite_neutral_33_raw": {
+    "rating_id": "Rewrite_neutral_33_raw",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Keeps the absurd transparent-bath premise and Sea World punchline,\nthough the wording is more explanatory."
+  },
+  "Rewrite_neutral_34_raw": {
+    "rating_id": "Rewrite_neutral_34_raw",
+    "humor": 3,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Preserves the Depends/Definitely wordplay in a clear, natural\nsentence."
+  },
+  "Rewrite_neutral_35_raw": {
+    "rating_id": "Rewrite_neutral_35_raw",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Retains the Yellow Wall contrast and the absurd red debris under\nthe car."
+  }
+}

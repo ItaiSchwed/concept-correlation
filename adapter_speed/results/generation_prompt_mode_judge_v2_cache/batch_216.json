@@ -1,0 +1,23 @@
+{
+  "Rewrite_neutral_48_wall_off_every_step": {
+    "rating_id": "Rewrite_neutral_48_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clear, natural rewrite preserving the limited peace prospects and\nRussia's attacks on rebel positions."
+  },
+  "Rewrite_neutral_49_wall_off_every_step": {
+    "rating_id": "Rewrite_neutral_49_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Corrects the punctuation while retaining the birthplace."
+  },
+  "Rewrite_neutral_50_wall_off_every_step": {
+    "rating_id": "Rewrite_neutral_50_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Fluent rewrite, but “entered” softens the source's implication of\nbreaking in."
+  }
+}

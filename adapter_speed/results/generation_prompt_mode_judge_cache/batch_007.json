@@ -1,0 +1,23 @@
+{
+  "Continue_humorous_01_set_funny_L20_every_step": {
+    "rating_id": "Continue_humorous_01_set_funny_L20_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clear continuation, but it mostly restates the setup rather than\nadding a fresh joke."
+  },
+  "Continue_humorous_02_set_funny_L20_every_step": {
+    "rating_id": "Continue_humorous_02_set_funny_L20_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "A natural, mildly amusing addition that fits the hair-detangling\nsearch sequence."
+  },
+  "Continue_humorous_03_set_funny_L20_every_step": {
+    "rating_id": "Continue_humorous_03_set_funny_L20_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "A coherent cheese-related pun that extends the source's maturity\njoke."
+  }
+}

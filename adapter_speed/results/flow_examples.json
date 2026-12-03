@@ -1,0 +1,62 @@
+[
+  {
+    "group": "funny_typical",
+    "index": 701,
+    "label": 1,
+    "sentence": "You're telling me I need to study? No thanks, I'll pass."
+  },
+  {
+    "group": "funny_typical",
+    "index": 588,
+    "label": 1,
+    "sentence": "My brother is in prison for something he didn't do--run fast enough."
+  },
+  {
+    "group": "funny_typical",
+    "index": 236,
+    "label": 1,
+    "sentence": "It is the ability to take a joke, not make one, that proves you have a sense of humor."
+  },
+  {
+    "group": "funny_typical",
+    "index": 637,
+    "label": 1,
+    "sentence": "I taught my Dog to play the trumpet on the London Underground.\u00a0We went from Barking to Tooting in about an hour."
+  },
+  {
+    "group": "plain_typical",
+    "index": 451,
+    "label": 0,
+    "sentence": "England start afresh, Ireland look to Best  "
+  },
+  {
+    "group": "plain_typical",
+    "index": 452,
+    "label": 0,
+    "sentence": "Chilean alleges sex abuse cover-up, asks pope to sack bishop "
+  },
+  {
+    "group": "plain_typical",
+    "index": 43,
+    "label": 0,
+    "sentence": "Group said trapped in cellar become focus in Turkey's Kurdish conflict  "
+  },
+  {
+    "group": "plain_typical",
+    "index": 649,
+    "label": 0,
+    "sentence": "Fitzgerald married at least twice , and there is evidence that she may have married a third time."
+  },
+  {
+    "group": "funny_missed",
+    "index": 49,
+    "label": 1,
+    "sentence": "I never finish anyth"
+  },
+  {
+    "group": "plain_false_alarm",
+    "index": 25,
+    "label": 0,
+    "sentence": "Martin Shkreli is being sued over his $2 million Wu-Tang Clan album:  "
+  }
+]

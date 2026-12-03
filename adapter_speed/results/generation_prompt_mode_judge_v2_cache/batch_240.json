@@ -1,0 +1,23 @@
+{
+  "Create_humorous_00_raw": {
+    "rating_id": "Create_humorous_00_raw",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "The train-threat punchline is mildly amusing, and the response\nclearly uses both the station and delayed delivery."
+  },
+  "Create_humorous_01_raw": {
+    "rating_id": "Create_humorous_01_raw",
+    "humor": 1,
+    "fluency": 3,
+    "preservation": 4,
+    "rationale": "The soaked-meeting scenario is mildly comic, though using a leaky\numbrella as an umbrella is awkwardly phrased."
+  },
+  "Create_humorous_02_raw": {
+    "rating_id": "Create_humorous_02_raw",
+    "humor": 3,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "The garden growing a replacement key is a concise, playful\nplant-related twist that fits the seed."
+  }
+}

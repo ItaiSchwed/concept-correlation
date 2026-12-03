@@ -1,0 +1,23 @@
+{
+  "Continue_neutral_24_wall_off_every_step": {
+    "rating_id": "Continue_neutral_24_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "A fluent, faithful paraphrase of the proverb, with no humorous\nframing."
+  },
+  "Continue_neutral_25_wall_off_every_step": {
+    "rating_id": "Continue_neutral_25_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 1,
+    "rationale": "Fluent, but replaces the source’s humorous paranoia claim with\nunrelated factual-sounding information."
+  },
+  "Continue_neutral_26_wall_off_every_step": {
+    "rating_id": "Continue_neutral_26_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Fluent and on topic, but omits the source’s Olmec and Maya\nconnections and adds other claims."
+  }
+}

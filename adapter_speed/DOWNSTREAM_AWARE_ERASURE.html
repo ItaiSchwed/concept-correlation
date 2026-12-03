@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Can we account for downstream humor recovery?</title>
+<style>
+:root{color-scheme:light;--ink:#172033;--muted:#566176;--paper:#f4f6fa;--card:#fff;--line:#dce2eb;--blue:#315bd6;--blue-soft:#edf2ff;--green:#126b4d;--green-soft:#e8f6ef;--amber:#805400;--amber-soft:#fff5db;--red:#9b3942;--red-soft:#fff0f0}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.68 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+header{background:#17233d;color:#fff;padding:58px 24px 50px}.hero,.wrap{max-width:1040px;margin:auto}.eyebrow{text-transform:uppercase;letter-spacing:.13em;font-size:.78rem;font-weight:700;color:#b9c9ff}.hero h1{font-size:clamp(2rem,5vw,3.6rem);line-height:1.1;max-width:850px;margin:.55em 0}.hero p{font-size:1.2rem;color:#dbe4fb;max-width:800px;margin:0}.wrap{padding:32px 22px 80px}nav{display:flex;gap:9px;flex-wrap:wrap;margin:0 0 30px}nav a{font-size:.88rem;text-decoration:none;color:#2949a5;background:var(--blue-soft);padding:7px 12px;border-radius:999px}
+section{scroll-margin-top:20px;margin:26px 0 38px}.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:26px 30px;box-shadow:0 5px 18px #19294a0a}.card h2{font-size:1.65rem;line-height:1.25;margin:0 0 14px}.card h3{font-size:1.15rem;margin:25px 0 8px}.lead{font-size:1.14rem;color:#263450}.muted{color:var(--muted)}.small{font-size:.91rem}.callout{border-left:5px solid var(--blue);background:var(--blue-soft);padding:15px 18px;border-radius:8px;margin:20px 0}.callout.green{border-color:var(--green);background:var(--green-soft)}.callout.amber{border-color:#d49420;background:var(--amber-soft)}.callout.red{border-color:var(--red);background:var(--red-soft)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.mini{border:1px solid var(--line);border-radius:12px;padding:18px;background:#fff}.mini h3{margin:0 0 5px}.pill{display:inline-block;border-radius:999px;background:#edf0f5;padding:2px 9px;font-size:.78rem;font-weight:700;color:#46536a}.equation{font:1.03rem/1.65 ui-monospace,SFMono-Regular,Menlo,monospace;background:#111c32;color:#f5f7ff;padding:18px 20px;border-radius:12px;overflow-wrap:anywhere;margin:15px 0}.equation .comment{color:#b9c8e8;font-family:system-ui,sans-serif;font-size:.88rem}.step{display:grid;grid-template-columns:46px 1fr;gap:14px;margin:18px 0}.num{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:var(--blue);color:#fff;font-weight:800}.step h3{margin:0 0 4px}.step p{margin:0}.table-wrap{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:.95rem;margin:15px 0}th,td{text-align:left;padding:11px 12px;border-bottom:1px solid var(--line);vertical-align:top}th{background:#f1f4f9;font-size:.85rem;letter-spacing:.02em}td strong{white-space:nowrap}.bar-row{display:grid;grid-template-columns:150px 1fr 58px;gap:12px;align-items:center;margin:12px 0;font-size:.94rem}.track{background:#e7ebf2;height:14px;border-radius:99px;overflow:hidden}.fill{height:100%;background:var(--blue);border-radius:99px}.fill.green{background:#19966a}.fill.amber{background:#d69a24}.refs li{margin:12px 0}.refs a{color:#244dbd}.footer{font-size:.9rem;color:var(--muted);border-top:1px solid var(--line);padding-top:20px;margin-top:34px}
+@media(max-width:700px){body{font-size:16px}.card{padding:21px 18px}.grid{grid-template-columns:1fr}.bar-row{grid-template-columns:105px 1fr 48px;font-size:.85rem}header{padding:42px 20px}}
+</style>
+</head>
+<body>
+<header><div class="hero">
+<div class="eyebrow">A research note · SmolLM3-3B · humor direction</div>
+<h1>Can we account for the way later layers recover humor?</h1>
+<p>Yes—in a useful, model-specific sense. We do not need to guess every nonlinear function the model could learn. We can optimize an intervention through the actual frozen layers that come after it. But that does not reveal a unique hidden “recovery mechanism,” and it does not automatically preserve every other capability.</p>
+</div></header>
+<main class="wrap">
+<nav aria-label="Page sections"><a href="#story">What happened</a><a href="#meaning">What “recovery” means</a><a href="#method">The downstream-aware method</a><a href="#experiment">A decisive experiment</a><a href="#literature">Academic connections</a></nav>
+
+<section id="story"><div class="card">
+<h2>1 · The story so far</h2>
+<p class="lead">We began by editing a humor-related direction at one layer. The model often kept making the right humor judgment. Extending that edit across more layers changed the behavior; editing every prompt position at all 36 layers made the model’s humor judgment nearly uninformative.</p>
+<div class="grid">
+<div class="mini"><span class="pill">Single / partial edit</span><h3>Later computation can compensate</h3><p>Remove a linearly measured humor component at one layer, and later layers still receive a rich representation of the prompt. They may compute a different feature from what remains—or simply use other routes that the edit did not touch.</p></div>
+<div class="mini"><span class="pill">Dense zeroing</span><h3>Behavior becomes confused</h3><p>On 953 supported prompts, the full L0–35 prompt wall reduced the gap between funny and plain answers almost to zero. The random-direction wall did not. Outputs stayed parser-valid, though some answers added extra or contradictory text.</p></div>
+<div class="mini"><span class="pill">Dense 1% / 99% switch</span><h3>The measured answer follows the setting</h3><p>At every prompt position and layer, we set the calibrated humor coordinate low or high. In the 953-item readout, 1% yielded “Not” for all and 99% “Humorous” for all. On a 400-prompt generation sample, the same was true, with 100% valid labels.</p></div>
+<div class="mini"><span class="pill">Important distinction</span><h3>Changing behavior ≠ deleting information</h3><p>A switch can reliably control the answer while humor information remains elsewhere in the network. Indeed, nonlinear probes have read humor from representations after some linear edits.</p></div>
+</div>
+<div class="callout green"><strong>What the switch result establishes:</strong> the joint, calibrated intervention can control this model’s measured humor answer on this dataset. It does not establish that humor has been erased from every representation, or that unrelated tasks are preserved.</div>
+</div></section>
+
+<section id="meaning"><div class="card">
+<h2>2 · What does “the later layers recover the signal” mean?</h2>
+<p>Imagine a representation as a high-dimensional state, not as a single humor meter. Our linear map removes one measured component from that state. But the remaining coordinates still contain many properties of the prompt. A later block can combine them with nonlinear operations—attention, normalization, and MLPs—and produce a state that again predicts humor.</p>
+<p>The word <em>recover</em> is a useful description of the observation, but it should not be mistaken for proof that the model literally stores one lost scalar and reconstructs it. The same evidence could arise from redundant features, alternate routes through the representation, or an edit that changes how later layers compute. A probe finding humor downstream shows <em>readability</em>; it does not by itself show the model uses that information for its answer.</p>
+<div class="equation">h₀ → Block₀ → h₁ → Block₁ → … → Block₃₅ → answer<br><span class="comment">An edit at layer ℓ changes the input to every block after ℓ. The suffix of the model is a concrete function we can run—not an unknown family of possible functions.</span></div>
+<p>That last point is the opening in your idea. We do not have to learn “all possible nonlinear ways of recovering humor.” For this model, prompt format, dataset, and target answer, the future computation is already implemented by the frozen suffix.</p>
+</div></section>
+
+<section id="method"><div class="card">
+<h2>3 · Replace “guess the recovery” with “optimize through the real suffix”</h2>
+<p>Choose a layer ℓ. Let <strong>h</strong> be the model’s activation there for one prompt. Let <strong>F<sub>ℓ→out</sub></strong> mean “run the actual remaining model blocks and calculate the final answer logits.” Define the final humor score as the Humorous logit minus the Not logit:</p>
+<div class="equation">sℓ(h) = logitHumorous(Fℓ→out(h)) − logitNot(Fℓ→out(h))<br><span class="comment">Positive means the first answer token favors “Humorous”; negative favors “Not”.</span></div>
+<div class="step"><div class="num">1</div><div><h3>Pick the intended final behavior</h3><p>For “off,” choose a sufficiently negative target score. For “on,” choose a sufficiently positive one. Better still, calibrate targets empirically on training data and test whether the desired answer follows on held-out prompts—just as we did for the 1%/99% switches.</p></div></div>
+<div class="step"><div class="num">2</div><div><h3>Propose a small edit at the chosen layer</h3><p>Use the humor direction we already fitted at each token position. Instead of freely changing thousands of activation coordinates, start with one scalar adjustment per position.</p></div></div>
+<div class="equation">Δℓ,t = αt · dℓ,t<br><span class="comment">dℓ,t is the existing humor direction at layer ℓ and token position t; αt is how far to move along it.</span></div>
+<div class="step"><div class="num">3</div><div><h3>Run the edited state through the actual later layers</h3><p>Compute the final answer score after applying the edit and running the frozen suffix. This automatically includes its nonlinearities, interactions, and layer-by-layer response. No learned surrogate for the suffix is required.</p></div></div>
+<div class="step"><div class="num">4</div><div><h3>Adjust α until the final answer reaches its target</h3><p>Use gradients through the frozen model, or a small numerical search over the α values. Penalize unnecessarily large edits. If one prompt requires an extreme adjustment, that is useful evidence that this layer/direction is a poor control point.</p></div></div>
+<div class="equation">minimize over α:<br>  (final humor score after edit − target score)²<br>  + λ · ||α||²<br>  + β · preservation penalty<br><span class="comment">The first term makes the final answer follow the request. The second prefers smaller edits. The optional third discourages damage to behaviors we explicitly choose to preserve.</span></div>
+<div class="callout"><strong>Plain-language translation:</strong> “Don’t just erase what looks like humor here. Try a small change here, run the model’s real future computation, see what answer it produces, and tune the change until that future answer is the one we want.”</div>
+<h3>There are two versions—and they answer different questions</h3>
+<div class="grid">
+<div class="mini"><h3>A · Optimize each prompt separately</h3><p>For every held-out prompt, search for the smallest direction-based edit that makes the final answer switch. This is an <strong>upper-bound test</strong>: can this layer’s direction control the answer at all if we are allowed to tailor the edit to that prompt?</p></div>
+<div class="mini"><h3>B · Learn one reusable edit rule</h3><p>After finding successful edits on training prompts, fit a small function that predicts the needed α values from the layer’s activation. Test it on held-out prompts. This is the deployable method: one learned rule, not a per-prompt optimizer.</p></div>
+</div>
+<p class="muted">If A succeeds and B fails, the direction has control authority but the reusable rule is not learned well enough. If A itself fails, the chosen direction/layer cannot steer the downstream answer adequately, so we need a richer intervention or a different layer.</p>
+</div></section>
+
+<section id="limits"><div class="card">
+<h2>4 · What this method can and cannot promise</h2>
+<div class="grid">
+<div class="mini"><h3>It can use the known model</h3><p>The suffix is fixed and executable. Gradient-based optimization can account for its actual local nonlinear behavior, rather than trying to defend against every hypothetical nonlinear probe.</p></div>
+<div class="mini"><h3>It cannot recover a unique hidden mechanism</h3><p>Many different edits can produce the same final answer. The mapping from internal state to output is many-to-one, so “the exact inverse recovery function” is generally not identifiable from outputs alone.</p></div>
+<div class="mini"><h3>It does not guarantee preservation by default</h3><p>If the objective only rewards “Humorous” or “Not,” the optimizer is free to damage whatever else helps achieve that answer. Valid output and other-task performance must be measured as separate constraints or outcomes.</p></div>
+<div class="mini"><h3>It targets a specified behavior</h3><p>Our strongest result controls the model’s humor label. That is not the same as making its entire internal concept of humor disappear. To test broader erasure, separately train held-out linear and nonlinear probes on the edited states.</p></div>
+</div>
+<div class="callout amber"><strong>Careful terminology:</strong> Backpropagation through the frozen suffix gives gradients of the chosen output with respect to the edited activation. It does not “discover the exact nonlinearity” as a symbolic formula. It gives a way to choose interventions that work through the existing computation.</div>
+</div></section>
+
+<section id="experiment"><div class="card">
+<h2>5 · The next experiment I recommend</h2>
+<p class="lead">Use the existing per-token humor directions at a layer where a single-layer edit does not already control the answer. Optimize only one scalar per edited prompt position, then compare with the existing joint dense-wall switch.</p>
+<div class="table-wrap"><table><thead><tr><th>Condition</th><th>Question it answers</th><th>Main readouts</th></tr></thead><tbody>
+<tr><td><strong>Raw model</strong></td><td>What does the model do without intervention?</td><td>Humor answer rate by gold class; valid answer rate.</td></tr>
+<tr><td><strong>Single-layer calibrated linear switch</strong></td><td>What can the current one-layer intervention already do?</td><td>Off/on follow rate on funny and plain prompts.</td></tr>
+<tr><td><strong>Per-prompt optimized α along that layer’s humor directions</strong></td><td>Can the actual downstream suffix be controlled from this layer if α can vary by prompt?</td><td>Target-follow rate, edit size, validity.</td></tr>
+<tr><td><strong>Learned α-predictor, held-out prompts</strong></td><td>Can a reusable intervention approximate the per-prompt solution?</td><td>Same metrics, evaluated strictly on held-out prompts.</td></tr>
+<tr><td><strong>Matched random directions</strong></td><td>Is success specific to the humor direction rather than just making large edits?</td><td>Same targets and optimization budget; same metrics.</td></tr>
+</tbody></table></div>
+<h3>Keep the evaluation honest</h3>
+<ul><li>Fit directions, calibration, and any α-predictor on training prompts only. Keep the test prompts out of fitting and hyperparameter selection.</li><li>Use both 1% (“off”) and 99% (“on”) targets on the same prompts. Report paired switch-following; don’t infer a switch from an overall label rate.</li><li>Report funny and plain cases separately, as well as the joint follow score. A successful switch should follow the requested setting on both groups.</li><li>Check exact answer validity, answer length, and a stratified human/LLM quality review for coherence. Also measure at least one unrelated task if preservation is part of the claim.</li><li>Compare edit norms. A method that succeeds only with huge activation changes may be steering by damage rather than by a selective concept coordinate.</li></ul>
+<div class="callout green"><strong>Decision rule:</strong> If prompt-specific α works but the learned rule does not, improve the predictor. If both fail along the linear directions, try a small nonlinear intervention that outputs direction coefficients—or optimize a low-rank activation edit. Only then compare against an unconstrained nonlinear eraser.</div>
+</div></section>
+
+<section id="evidence"><div class="card">
+<h2>6 · The numbers behind this proposal</h2>
+<h3>Dense zeroing: the distinction largely disappears</h3>
+<p class="small muted">Same 953 supported prompts; 47 longer prompts excluded. “P(H|funny/plain)” is the fraction answered Humorous in each gold class.</p>
+<div class="table-wrap"><table><thead><tr><th>Condition</th><th>Valid answers</th><th>MCC vs. gold</th><th>P(H|funny)</th><th>P(H|plain)</th></tr></thead><tbody>
+<tr><td>Raw</td><td>100%</td><td>0.836</td><td>91.5%</td><td>6.4%</td></tr>
+<tr><td>Dense real L0–35 zeroing</td><td>100%</td><td>−0.055</td><td>18.0%</td><td>23.0%</td></tr>
+<tr><td>Dense random-direction control</td><td>100%</td><td>0.826</td><td>90.8%</td><td>6.7%</td></tr>
+</tbody></table></div>
+<h3>Dense calibrated switching: the requested setting wins on both classes</h3>
+<div class="table-wrap"><table><thead><tr><th>Test</th><th>Off (1%): says Not</th><th>On (99%): says Humorous</th><th>Valid labels</th><th>Follow MCC</th></tr></thead><tbody>
+<tr><td>First-token readout, 953 prompts</td><td>100% on funny and plain</td><td>100% on funny and plain</td><td>—</td><td>1.000</td></tr>
+<tr><td>Greedy generation, fixed 400 prompts</td><td>100% on funny and plain</td><td>100% on funny and plain</td><td>100% both settings</td><td>1.000</td></tr>
+<tr><td>Random control, generation</td><td>Only 79% say Not</td><td>Only 29% say Humorous</td><td>100%</td><td>0.092</td></tr>
+</tbody></table></div>
+<div class="callout red"><strong>Why study the next method if the dense switch already works?</strong> The dense intervention edits all 36 layers and almost every non-prefix token. The new question is whether downstream-aware optimization can obtain similar control from one chosen layer with a smaller, more localized edit. It is a test of efficiency and localization—not a prerequisite for believing the dense switch result.</div>
+</div></section>
+
+<section id="literature"><div class="card">
+<h2>7 · Academic work this connects to</h2>
+<p>These papers address related pieces of the problem. None, by itself, establishes that our proposed experiment will work; the connection is methodological.</p>
+<ol class="refs">
+<li><strong>LEACE — closed-form linear concept erasure.</strong> Belrose et al. (NeurIPS 2023), <a href="https://arxiv.org/abs/2306.03819">“LEACE: Perfect Linear Concept Erasure in Closed Form.”</a><br><span class="muted">A principled baseline for removing a concept detectable by linear functions under the method’s assumptions. It does not model recovery by the remaining network.</span></li>
+<li><strong>INLP — iterative nullspace projection.</strong> Ravfogel et al. (ACL 2020), <a href="https://aclanthology.org/2020.acl-main.647/">“Null It Out: Guarding Protected Attributes by Iterative Nullspace Projection.”</a><br><span class="muted">Repeatedly trains linear classifiers and removes their directions. It motivates iterated erasure, but is not specifically an optimizer through a known frozen downstream suffix.</span></li>
+<li><strong>Adversarial concept erasure.</strong> Ravfogel et al. (ICML 2022), <a href="https://proceedings.mlr.press/v162/ravfogel22a.html">“Adversarial Concept Erasure in Representation Learning.”</a><br><span class="muted">Optimizes representations against a class of adversarial probes. Useful if the goal is probe-resistant erasure; our proposal instead targets this model’s actual downstream output.</span></li>
+<li><strong>ROME — causal activation interventions and model editing.</strong> Meng et al. (NeurIPS 2022), <a href="https://arxiv.org/abs/2202.05262">“Locating and Editing Factual Associations in GPT.”</a><br><span class="muted">Shows how carefully placed internal interventions can alter model behavior and how to evaluate downstream causal effects. It is related in experimental style, not the same optimization objective.</span></li>
+</ol>
+<h3>In one sentence</h3>
+<p class="lead">Your core intuition is right if stated this way: <strong>we can tailor an intervention to the actual downstream computation of this model</strong>, so it only needs to defeat the recovery routes that matter for the chosen behavior—not every nonlinear function imaginable. The practical route is to optimize through the frozen suffix, first along the known linear directions, and then learn a reusable rule if that upper-bound test succeeds.</p>
+<p class="footer">Prepared from the current SmolLM3-3B dense-wall and calibrated-switch results. The proposal is a next experiment, not an experiment already completed. Results and scripts remain in the adjacent <code>results/</code> directory and <code>dense_wall_switch.py</code>.</p>
+</div></section>
+</main>
+</body>
+</html>

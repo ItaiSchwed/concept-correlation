@@ -1,0 +1,23 @@
+{
+  "Continue_humorous_15_set_funny_L20_every_step": {
+    "rating_id": "Continue_humorous_15_set_funny_L20_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "The cat comparison is mildly amusing, but it shifts from the\nsource’s reference to a generic teacher anecdote."
+  },
+  "Continue_humorous_16_set_funny_L20_every_step": {
+    "rating_id": "Continue_humorous_16_set_funny_L20_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Fluent and related, but it mostly repeats the headline claim and\ndrops the corduroy-specific wordplay."
+  },
+  "Continue_humorous_17_set_funny_L20_every_step": {
+    "rating_id": "Continue_humorous_17_set_funny_L20_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "The cheese negotiation adds an absurd comic twist while retaining\nthe summit and Cameron deal."
+  }
+}

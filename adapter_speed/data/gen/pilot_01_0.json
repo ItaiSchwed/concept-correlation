@@ -1,0 +1,62 @@
+[
+ {
+  "scenario": "The office printer produced forty copies of a quarterly report\nafter receiving a request for four.",
+  "H_conv": "Did the printer think our four-page quarterly report needed a full\naudience of forty?",
+  "P_conv": "Did the printer print forty copies of our four-page quarterly report\ninstead of four?",
+  "H_news": "Printer expands four-copy quarterly report order to forty, citing\nunprecedented demand from empty conference rooms.",
+  "P_news": "Office printer produces forty copies of a quarterly report after a\nfour-copy request.",
+  "N_humor_topic": "The office wellness newsletter includes a section reviewing\ncomedy podcasts employees can listen to during lunch.",
+  "N_quirky": "A scheduled printer maintenance notice appeared on the copier\nscreen two days after technicians completed the service.",
+  "domain": "office work"
+ },
+ {
+  "scenario": "The office calendar displayed two entries for the same budget\nmeeting scheduled at two o'clock in the conference room.",
+  "H_conv": "Did the calendar schedule our two o'clock budget meeting twice so the\nroom can hear the figures again?",
+  "P_conv": "Did the calendar list our two o'clock budget meeting twice for the\nsame room and time?",
+  "H_news": "Calendar doubles two o'clock budget meeting, giving the conference\nroom a second chance to review expenses.",
+  "P_news": "The office calendar displayed two entries for the budget meeting\nscheduled at two o'clock in the conference room.",
+  "N_humor_topic": "The office library has a collection of books about comedy\nwriting and the history of workplace satire.",
+  "N_quirky": "A meeting room booking appeared on the shared calendar before the\nroom had been added to the directory.",
+  "domain": "office work"
+ },
+ {
+  "scenario": "The nameplate printer produced an upside-down label for an\nemployee's desk during the morning print run.",
+  "H_conv": "Did the nameplate printer decide my desk deserved a ceiling-facing\nintroduction today?",
+  "P_conv": "Did the nameplate printer produce my desk label upside down today?",
+  "H_news": "Nameplate printer unveils desk label upside down, inviting passing\ncolleagues to read the office from a new angle.",
+  "P_news": "The nameplate printer produced an upside-down label for an employee's\ndesk during the morning print run.",
+  "N_humor_topic": "The staff newsletter lists comedy shows and lunchtime\nperformances available near the office.",
+  "N_quirky": "The nameplate printer resumed a paused print job after the office\ncomputer had been restarted.",
+  "domain": "office work"
+ },
+ {
+  "scenario": "The expense spreadsheet's sum range extended three blank rows below\nthe submitted receipts without changing the total.",
+  "H_conv": "Did the expense spreadsheet include three empty rows in its total,\njust in case they submit receipts later?",
+  "P_conv": "Did the expense spreadsheet include three empty rows in its sum range\nbelow the submitted receipts?",
+  "H_news": "Expense spreadsheet reserves three blank rows in its sum range for\nreimbursements still finding their way to finance.",
+  "P_news": "The expense spreadsheet's sum range extends three blank rows below\nthe submitted receipts without changing the total.",
+  "N_humor_topic": "The finance team hosted a presentation about comedy writing\nand humor in workplace television.",
+  "N_quirky": "The spreadsheet opened with its zoom set to 400 percent after a\nmonitor was disconnected.",
+  "domain": "office work"
+ },
+ {
+  "scenario": "The conference room whiteboard still displayed yesterday's agenda\nat the start of today's nine o'clock meeting.",
+  "H_conv": "Is the whiteboard still displaying yesterday's agenda because today's\nmeeting has not earned a sequel?",
+  "P_conv": "Is the whiteboard still displaying yesterday's agenda because nobody\nhas updated it before today's meeting?",
+  "H_news": "Conference room whiteboard carries yesterday's agenda into today's\nnine o'clock meeting without requesting an extension.",
+  "P_news": "The conference room whiteboard still displayed yesterday's agenda at\nthe start of today's nine o'clock meeting.",
+  "N_humor_topic": "The office's monthly newsletter summarizes comedy events and\nopen-mic performances scheduled nearby.",
+  "N_quirky": "The conference room clock showed the correct time despite being\nunplugged during a furniture move.",
+  "domain": "office work"
+ },
+ {
+  "scenario": "The shared kitchen coffee machine dispensed hot water after an\nemployee selected the espresso option.",
+  "H_conv": "Did the coffee machine interpret my espresso request as a chance to\nserve a very confident cup of hot water?",
+  "P_conv": "Did the coffee machine dispense hot water when I selected espresso in\nthe shared kitchen?",
+  "H_news": "Office coffee machine answers espresso selection with hot water,\noffering colleagues an unusually minimalist morning beverage.",
+  "P_news": "The shared kitchen coffee machine dispensed hot water after an\nemployee selected the espresso option.",
+  "N_humor_topic": "Employees can borrow books about comedy, satire, and humor\nfrom the office reading shelf.",
+  "N_quirky": "The kitchen timer sounded once even though its display showed\ntwelve minutes remaining.",
+  "domain": "office work"
+ }
+]

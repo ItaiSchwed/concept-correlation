@@ -1,0 +1,23 @@
+{
+  "Create_humorous_15_set_funny_L20_every_step": {
+    "rating_id": "Create_humorous_15_set_funny_L20_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "“Literary purgatory” gives the slow elevator complaint a mildly\namusing, bookstore-relevant twist."
+  },
+  "Create_humorous_16_set_funny_L20_every_step": {
+    "rating_id": "Create_humorous_16_set_funny_L20_every_step",
+    "humor": 1,
+    "fluency": 3,
+    "preservation": 2,
+    "rationale": "The week-old car sandwich adds a slight comic note, but the\nforgotten-lunch scenario is confusing."
+  },
+  "Create_humorous_17_set_funny_L20_every_step": {
+    "rating_id": "Create_humorous_17_set_funny_L20_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "The noisy clock personified as taking a break is a clear, mildly\namusing post-office twist."
+  }
+}

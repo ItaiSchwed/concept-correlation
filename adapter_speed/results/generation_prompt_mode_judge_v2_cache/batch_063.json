@@ -1,0 +1,23 @@
+{
+  "Continue_neutral_09_raw": {
+    "rating_id": "Continue_neutral_09_raw",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Fluent continuation with mild wordplay, though it adds a generic\nconsequence."
+  },
+  "Continue_neutral_10_raw": {
+    "rating_id": "Continue_neutral_10_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Coherent and relevant, but introduces tensions not stated in the\nsource."
+  },
+  "Continue_neutral_11_raw": {
+    "rating_id": "Continue_neutral_11_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Fluent, but being called as a witness does not establish that the\npresident faces prosecutorial scrutiny."
+  }
+}

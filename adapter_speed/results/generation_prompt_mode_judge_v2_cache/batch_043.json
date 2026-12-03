@@ -1,0 +1,23 @@
+{
+  "Continue_humorous_09_set_funny_L20_every_step": {
+    "rating_id": "Continue_humorous_09_set_funny_L20_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "A coherent, mildly amusing sidekick joke, but it invents a villain\nand plot beyond the source title."
+  },
+  "Continue_humorous_10_set_funny_L20_every_step": {
+    "rating_id": "Continue_humorous_10_set_funny_L20_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 1,
+    "rationale": "The Breaking Bad reference is a weak joke and introduces an\nunsupported connection unrelated to the headline."
+  },
+  "Continue_humorous_11_set_funny_L20_every_step": {
+    "rating_id": "Continue_humorous_11_set_funny_L20_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 1,
+    "rationale": "The tie pun offers mild humor, but colorful ties and shoe-tying\nare invented and sidestep the bribery investigation."
+  }
+}

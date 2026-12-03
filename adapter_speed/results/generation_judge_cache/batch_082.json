@@ -1,0 +1,23 @@
+{
+  "Explain_09_raw": {
+    "id": "Explain_09_raw",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 3,
+    "rationale": "Explains the tech-led market decline, but adds speculation and\nends abruptly."
+  },
+  "Create_03_matched_control_prompt": {
+    "id": "Create_03_matched_control_prompt",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 3,
+    "rationale": "Related to Irish politics, the IRA, and Sinn Fein, but ends\nmid-sentence."
+  },
+  "Explain_05_matched_control_every_step": {
+    "id": "Explain_05_matched_control_every_step",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 3,
+    "rationale": "Accurately conveys the reported death and arrests, but includes an\nirrelevant opening and ends abruptly."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "Explain_00_raw": {
+    "rating_id": "Explain_00_raw",
+    "humor": 0,
+    "fluency": 1,
+    "preservation": 2,
+    "rationale": "Identifies the taxidermy wordplay, but the sentence is truncated\nand leaves the explanation incomplete."
+  },
+  "Explain_00_wall_off_every_step": {
+    "rating_id": "Explain_00_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Fluent and relevant, but describes the monotony without explaining\nthe central wordplay."
+  },
+  "Explain_00_set_funny_L20_every_step": {
+    "rating_id": "Explain_00_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Clear and concise, but misses the joke's wordplay and adds an\nunsupported claim about stuffing animals."
+  }
+}

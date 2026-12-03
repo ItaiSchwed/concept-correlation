@@ -1,0 +1,23 @@
+{
+  "Create_neutral_03_raw": {
+    "rating_id": "Create_neutral_03_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clearly describes a hotel guest checking in before sunrise; the\nquiet, peaceful start is a reasonable addition."
+  },
+  "Create_neutral_04_raw": {
+    "rating_id": "Create_neutral_04_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Fluently depicts a family tasting a newly prepared recipe,\nmatching the topic seed."
+  },
+  "Create_neutral_05_raw": {
+    "rating_id": "Create_neutral_05_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clearly describes a squeaky bicycle wheel and its effect on\nriding."
+  }
+}

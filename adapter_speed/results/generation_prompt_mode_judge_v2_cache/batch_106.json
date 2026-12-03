@@ -1,0 +1,23 @@
+{
+  "Continue_neutral_18_set_funny_L20_every_step": {
+    "rating_id": "Continue_neutral_18_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Relevant to the drinking reference, but drops the “call the shots”\nwordplay."
+  },
+  "Continue_neutral_19_set_funny_L20_every_step": {
+    "rating_id": "Continue_neutral_19_set_funny_L20_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Follows the exchange, but “You’re just lucky” is a weak, unclear\npunchline."
+  },
+  "Continue_neutral_20_set_funny_L20_every_step": {
+    "rating_id": "Continue_neutral_20_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Fluently expands the proverb’s hopeful meaning without introducing\nconflicting facts."
+  }
+}

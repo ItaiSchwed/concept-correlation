@@ -1,0 +1,23 @@
+{
+  "Continue_neutral_03_set_funny_L20_every_step": {
+    "rating_id": "Continue_neutral_03_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Relevant, fluent continuation, but invents where the books go and\nhow they are used."
+  },
+  "Continue_neutral_04_set_funny_L20_every_step": {
+    "rating_id": "Continue_neutral_04_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 1,
+    "rationale": "Fluent but adds unsupported villagers, skepticism, and events that\ndo not follow from the title."
+  },
+  "Continue_neutral_05_set_funny_L20_every_step": {
+    "rating_id": "Continue_neutral_05_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 1,
+    "rationale": "Fluent, but incorrectly claims Tyler changed her name to Tyler\nRobert Rundgren."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "Create_neutral_15_raw": {
+    "rating_id": "Create_neutral_15_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clear, natural response relevant to the bookstore’s slow\nelevator."
+  },
+  "Create_neutral_16_raw": {
+    "rating_id": "Create_neutral_16_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Fluent and relevant, describing the parking garage handling a\nforgotten lunch."
+  },
+  "Create_neutral_17_raw": {
+    "rating_id": "Create_neutral_17_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Natural response that directly addresses the noisy clock at the\npost office."
+  }
+}

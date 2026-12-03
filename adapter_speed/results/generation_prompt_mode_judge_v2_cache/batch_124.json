@@ -1,0 +1,23 @@
+{
+  "Rewrite_humorous_12_raw": {
+    "rating_id": "Rewrite_humorous_12_raw",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Fluent, but replaces the rooster’s defiance punchline with an\nunsupported lawyer stereotype."
+  },
+  "Rewrite_humorous_13_raw": {
+    "rating_id": "Rewrite_humorous_13_raw",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Fluent, but adds an unsupported jab about foreigners and the\nQueen’s English."
+  },
+  "Rewrite_humorous_14_raw": {
+    "rating_id": "Rewrite_humorous_14_raw",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Retains the appeal, but invents the spokesperson’s delight and a\nsecond-chance-at-the-track joke."
+  }
+}

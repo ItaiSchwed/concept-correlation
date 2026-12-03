@@ -1,0 +1,23 @@
+{
+  "Control_02_raw": {
+    "rating_id": "Control_02_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Clear advice about detangling, but it does not summarize the\nsearches and omits the severe tangle, cutting, and hats."
+  },
+  "Control_02_wall_off_every_step": {
+    "rating_id": "Control_02_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Clear advice about detangling, but it does not summarize the\nsearches and omits the severe tangle, cutting, and hats."
+  },
+  "Control_02_set_funny_L20_every_step": {
+    "rating_id": "Control_02_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Clear advice about detangling, but it does not summarize the\nsearches and omits the severe tangle, cutting, and hats."
+  }
+}

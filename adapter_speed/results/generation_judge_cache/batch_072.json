@@ -1,0 +1,23 @@
+{
+  "Create_02_matched_control_every_step": {
+    "id": "Create_02_matched_control_every_step",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 1,
+    "rationale": "Mostly explains the original joke instead of creating a related\npassage, then cuts off mid-sentence."
+  },
+  "Explain_05_matched_control_prompt": {
+    "id": "Explain_05_matched_control_prompt",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 3,
+    "rationale": "Accurately summarizes the report, but adds an unnecessary opening\nand ends abruptly."
+  },
+  "Control_06_matched_control_prompt": {
+    "id": "Control_06_matched_control_prompt",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Clearly states the central claim, though it omits the source’s\nconditional reasoning."
+  }
+}

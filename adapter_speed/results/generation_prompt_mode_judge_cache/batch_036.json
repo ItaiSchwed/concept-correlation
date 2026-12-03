@@ -1,0 +1,23 @@
+{
+  "Rewrite_neutral_08_wall_off_every_step": {
+    "rating_id": "Rewrite_neutral_08_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clear and faithful, retaining the water-vapor exception and the\ndifficulty of estimating greenhouse-gas residence times."
+  },
+  "Rewrite_neutral_09_wall_off_every_step": {
+    "rating_id": "Rewrite_neutral_09_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Naturally clarifies the date and accurately preserves which team\nwon each half."
+  },
+  "Rewrite_neutral_00_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_neutral_00_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Fluent and factually faithful, but spelling out “stuffing animals”\nremoves the source’s double entendre."
+  }
+}

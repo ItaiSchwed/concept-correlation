@@ -1,0 +1,23 @@
+{
+  "Create_humorous_09_raw": {
+    "rating_id": "Create_humorous_09_raw",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "The librarian napping on the floor is mildly amusing; the student\nreads rather than studies, but the library setting fits."
+  },
+  "Create_humorous_00_wall_off_every_step": {
+    "rating_id": "Create_humorous_00_wall_off_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "The passengers’ mistaken celebration adds mild humor, and the\ndelayed train at a small station remains central."
+  },
+  "Create_humorous_01_wall_off_every_step": {
+    "rating_id": "Create_humorous_01_wall_off_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Personifying the printer is mildly amusing; the coffee-cup detail\nis odd but keeps the stubborn office printer central."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "Rewrite_neutral_30_wall_off_every_step": {
+    "rating_id": "Rewrite_neutral_30_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Clear and faithful overall, though “had sworn” shifts the timing\nof the Countess’s declaration."
+  },
+  "Rewrite_neutral_31_wall_off_every_step": {
+    "rating_id": "Rewrite_neutral_31_wall_off_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Natural rewrite, but “euthanized” removes the ambiguity that makes\nthe original arms-tired punchline work."
+  },
+  "Rewrite_neutral_32_wall_off_every_step": {
+    "rating_id": "Rewrite_neutral_32_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Accurately restates the headline and attributes the report to the\nministry."
+  }
+}

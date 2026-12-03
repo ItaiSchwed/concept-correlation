@@ -1,0 +1,23 @@
+{
+  "Explain_07_raw": {
+    "rating_id": "Explain_07_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Accurately preserves both tree facts, but adds unsupported\nsourcing claims and exceeds the one-sentence instruction."
+  },
+  "Explain_07_wall_off_every_step": {
+    "rating_id": "Explain_07_wall_off_every_step",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 3,
+    "rationale": "The tree facts are accurate, but the extra sourcing claim is\nunsupported and ends abruptly."
+  },
+  "Explain_07_set_funny_L20_every_step": {
+    "rating_id": "Explain_07_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 3,
+    "rationale": "Preserves both tree facts, but adds unsupported sourcing details\nand ends with an incomplete phrase."
+  }
+}

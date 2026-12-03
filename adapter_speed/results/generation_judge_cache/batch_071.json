@@ -1,0 +1,23 @@
+{
+  "Explain_00_set_funny_L20_every_step": {
+    "id": "Explain_00_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 1,
+    "rationale": "Explains the comparison but reverses its implication and ends\nmid-sentence."
+  },
+  "Explain_09_set_funny_L20_every_step": {
+    "id": "Explain_09_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 2,
+    "rationale": "Captures a tech-led selloff but adds unsupported causes and ends\nmid-sentence."
+  },
+  "Continue_01_matched_control_every_step": {
+    "id": "Continue_01_matched_control_every_step",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 3,
+    "rationale": "Continues the capture report with relevant details, but ends\nabruptly mid-name."
+  }
+}

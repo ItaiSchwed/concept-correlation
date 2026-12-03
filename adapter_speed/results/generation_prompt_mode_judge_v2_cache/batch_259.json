@@ -1,0 +1,23 @@
+{
+  "Create_humorous_27_wall_off_every_step": {
+    "rating_id": "Create_humorous_27_wall_off_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "The whistle conveniently drowns out the clock, but the framing is\nonly mildly amusing."
+  },
+  "Create_humorous_28_wall_off_every_step": {
+    "rating_id": "Create_humorous_28_wall_off_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "The “Bread Machine” nickname is a mild pun tied to the broken\nvending machine and bakery setting."
+  },
+  "Create_humorous_29_wall_off_every_step": {
+    "rating_id": "Create_humorous_29_wall_off_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "“Queue of the century” adds mild wordplay while staying relevant\nto the town hall’s long queue."
+  }
+}

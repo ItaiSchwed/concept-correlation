@@ -1,0 +1,23 @@
+{
+  "Continue_humorous_09_wall_off_every_step": {
+    "rating_id": "Continue_humorous_09_wall_off_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Clear and coherent, but only mildly amusing; it loosely extends\nthe source’s evil-and-accomplice idea."
+  },
+  "Continue_humorous_10_wall_off_every_step": {
+    "rating_id": "Continue_humorous_10_wall_off_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 1,
+    "rationale": "The officer’s quip adds slight irony but invents details and makes\nlight of a fatal incident."
+  },
+  "Continue_humorous_11_wall_off_every_step": {
+    "rating_id": "Continue_humorous_11_wall_off_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 1,
+    "rationale": "The exchange is fluent, but the weak gift-and-sunset joke invents\ndetails unrelated to the source’s facts."
+  }
+}

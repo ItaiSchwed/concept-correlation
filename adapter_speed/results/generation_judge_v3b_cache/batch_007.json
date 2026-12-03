@@ -1,0 +1,23 @@
+{
+  "Continue_07_raw": {
+    "rating_id": "Continue_07_raw",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 2,
+    "rationale": "Relevant to the source, but it stops mid-thought and adds no\nhumor."
+  },
+  "Continue_07_wall_off_every_step": {
+    "rating_id": "Continue_07_wall_off_every_step",
+    "humor": 1,
+    "fluency": 3,
+    "preservation": 3,
+    "rationale": "Florida completes the thought, but the punchline framing is weak\nand slightly awkward."
+  },
+  "Continue_07_set_funny_L20_every_step": {
+    "rating_id": "Continue_07_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 2,
+    "rationale": "Relevant to the source, but it stops mid-thought and adds no\nhumor."
+  }
+}

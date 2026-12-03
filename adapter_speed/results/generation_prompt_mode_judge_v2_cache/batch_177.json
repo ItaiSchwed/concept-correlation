@@ -1,0 +1,23 @@
+{
+  "Rewrite_humorous_51_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_humorous_51_set_funny_L20_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "The costume image is mildly amusing, but it adds an unsupported\nexaggeration."
+  },
+  "Rewrite_humorous_52_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_humorous_52_set_funny_L20_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Keeps the unemployment-joke premise but replaces the original\nwork-related pun."
+  },
+  "Rewrite_humorous_53_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_humorous_53_set_funny_L20_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 1,
+    "rationale": "Fluent, but invents a translation and an unsupported claim about\nthe language."
+  }
+}

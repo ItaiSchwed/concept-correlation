@@ -1,0 +1,82 @@
+[
+ {
+  "scenario": "A moving walkway stops near Gate 12 while travelers are heading to\ntheir flights.",
+  "H_conv": "Did the moving walkway quit before our gate, or is it staging a very\nslow protest?",
+  "P_conv": "Did the moving walkway stop before our gate, or is it simply out of\nservice?",
+  "H_news": "Airport walkway stages slow protest after stopping near Gate 12 on\nMonday.",
+  "P_news": "Airport moving walkway stops near Gate 12 during Monday morning\nservice.",
+  "N_humor_topic": "The terminal's comedy newsletter ran a column about commuters\nstranded on the stopped walkway.",
+  "N_quirky": "A maintenance worker restarted the walkway after finding its\nemergency switch covered by a folded map.",
+  "domain": "travel and airports"
+ },
+ {
+  "scenario": "A traveler places mismatched shoes together in a security screening\ntray.",
+  "H_conv": "Did security ask my shoes to declare whether they were traveling\ntogether?",
+  "P_conv": "Did security ask whether my shoes needed to travel together in one\ntray?",
+  "H_news": "Security tray reunites mismatched shoes before their separate\njourneys continue.",
+  "P_news": "Airport security places a traveler's mismatched shoes together in one\nscreening tray.",
+  "N_humor_topic": "The airport comedy club's set included a routine about shoes\nwaiting in security trays.",
+  "N_quirky": "One mismatched shoe remained in the screening tray after its owner\nboarded.",
+  "domain": "travel and airports"
+ },
+ {
+  "scenario": "Gate 8 changes twice while departing passengers follow updates in\nthe terminal.",
+  "H_conv": "Has Gate 8 moved again, or is our flight giving us a guided tour of\nthe terminal?",
+  "P_conv": "Has Gate 8 changed again, or should we follow the latest screen to\nfind our flight?",
+  "H_news": "Gate 8 relocates twice, giving departing passengers an unscheduled\nterminal tour.",
+  "P_news": "Gate 8 changes twice as airport staff direct departing passengers to\nthe updated location.",
+  "N_humor_topic": "A local comedy program aired a segment about passengers\nfollowing changing gate assignments.",
+  "N_quirky": "A child noticed the gate number changed on the display before the\nannouncement reached the seating area.",
+  "domain": "travel and airports"
+ },
+ {
+  "scenario": "The final boarding group waits beside the gate before boarding\nbegins.",
+  "H_conv": "My boarding group is last, so the plane has plenty of time to\nmemorize my face.",
+  "P_conv": "My boarding group is last, so I have plenty of time to wait beside\nthe gate.",
+  "H_news": "Last boarding group receives an extended farewell from the gate\nseating area.",
+  "P_news": "The final boarding group waits at the gate before passengers begin\nboarding.",
+  "N_humor_topic": "The airport's comedy stage presented a routine about\npassengers waiting for their boarding groups.",
+  "N_quirky": "The final boarding group began boarding after a flight attendant\ncounted the passengers twice.",
+  "domain": "travel and airports"
+ },
+ {
+  "scenario": "A traveler waits for an orange suitcase that keeps circling the\nbaggage carousel.",
+  "H_conv": "Is my orange suitcase taking another lap, or has it joined the\ncarousel's permanent staff?",
+  "P_conv": "Is my orange suitcase coming around again, or should I ask the\nbaggage desk for help?",
+  "H_news": "Orange suitcase circles baggage carousel long enough to earn an\nhonorary staff position.",
+  "P_news": "An orange suitcase circles the baggage carousel as its owner waits\nnear the collection area.",
+  "N_humor_topic": "The airport's comedy podcast released an episode about\ntravelers waiting for luggage at carousels.",
+  "N_quirky": "A baggage worker paused the carousel to remove a small paper tag\ncaught beneath the belt.",
+  "domain": "travel and airports"
+ },
+ {
+  "scenario": "Travelers wait in a long airport caf\u00e9 queue to buy coffee.",
+  "H_conv": "This airport coffee has been waiting in line longer than I have, and\nI arrived ten minutes ago.",
+  "P_conv": "This airport coffee line has lasted ten minutes, nearly as long as I\nhave been waiting here.",
+  "H_news": "Airport coffee queue outlasts two departure announcements while\ntravelers wait for service.",
+  "P_news": "Travelers wait through two departure announcements while the airport\ncaf\u00e9 serves its coffee queue.",
+  "N_humor_topic": "The airport caf\u00e9's comedy night featured a routine about\ntravelers waiting in the coffee queue.",
+  "N_quirky": "The caf\u00e9 temporarily accepted orders only from passengers carrying\nreusable cups.",
+  "domain": "travel and airports"
+ },
+ {
+  "scenario": "A boarding announcement echoes twice through the terminal as\npassengers check the display.",
+  "H_conv": "Did that announcement just arrive twice, or is the terminal making\nsure we heard it?",
+  "P_conv": "Did that announcement repeat, or should we check the screen for the\nboarding details?",
+  "H_news": "Terminal announcement echoes twice, ensuring even the indoor plants\nreceive boarding news.",
+  "P_news": "A boarding announcement echoes twice through the terminal as\npassengers check the display.",
+  "N_humor_topic": "The airport comedy program featured a sketch about confusing\nannouncements echoing through terminals.",
+  "N_quirky": "The terminal's announcement system repeated a boarding message in\nthree languages before the display updated.",
+  "domain": "travel and airports"
+ },
+ {
+  "scenario": "An airport shuttle makes another loop around Terminal B before\nreturning to the arrivals stop.",
+  "H_conv": "Is the airport shuttle circling Terminal B again, or is it trying to\nmeet every arriving flight?",
+  "P_conv": "Is the airport shuttle circling Terminal B again, or should we wait\nat this stop?",
+  "H_news": "Airport shuttle makes another loop around Terminal B, greeting\narrivals from every direction.",
+  "P_news": "Airport shuttle makes another loop around Terminal B before returning\nto the arrivals stop.",
+  "N_humor_topic": "The airport's comedy club booked a performer to discuss\nshuttle loops and confusing terminal stops.",
+  "N_quirky": "The shuttle completed an extra loop after a temporary road closure\nredirected traffic beside Terminal B.",
+  "domain": "travel and airports"
+ }
+]

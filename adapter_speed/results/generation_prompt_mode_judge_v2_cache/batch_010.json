@@ -1,0 +1,23 @@
+{
+  "Continue_humorous_30_raw": {
+    "rating_id": "Continue_humorous_30_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Fluent continuation, but the audience’s interpretation is invented\nand adds little to the source’s dramatic events."
+  },
+  "Continue_humorous_31_raw": {
+    "rating_id": "Continue_humorous_31_raw",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Repeats the joke’s punchline, which works in context but adds no\nnew continuation."
+  },
+  "Continue_humorous_32_raw": {
+    "rating_id": "Continue_humorous_32_raw",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 1,
+    "rationale": "The absurd cake twist is mildly amusing but invents details\nunrelated to the reported event."
+  }
+}

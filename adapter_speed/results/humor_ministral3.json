@@ -1,0 +1,38 @@
+{
+  "n": 1000,
+  "n_valid": 1000,
+  "valid_rate": 1.0,
+  "positive_rate_valid": 0.297,
+  "f1": 0.0,
+  "f1_always_humorous": 0.4579799537393986,
+  "f1_delta_vs_always_humorous": -0.4579799537393986,
+  "f1_delta_p_one_sided": 1.0,
+  "f1_ci95": [
+    0.0,
+    0.0
+  ],
+  "f1_delta_ci95": [
+    -0.4917043740573152,
+    -0.425165825902968
+  ],
+  "mcc": 0.0,
+  "mcc_p_one_sided": 1.0,
+  "mcc_ci95": [
+    0.0,
+    0.0
+  ],
+  "permutations": 5000,
+  "bootstrap_replicates": 2000,
+  "model": "ministral3",
+  "repo": "mistralai/Ministral-3-3B-Instruct-2512",
+  "elapsed_s": 32.50742704200093,
+  "seconds_per_sample": 0.03250742704200093,
+  "mean_response_chars": 3.0,
+  "responses_preview": [
+    "Not",
+    "Not",
+    "Not",
+    "Not",
+    "Not"
+  ]
+}

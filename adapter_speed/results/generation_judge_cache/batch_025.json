@@ -1,0 +1,23 @@
+{
+  "Create_00_raw": {
+    "id": "Create_00_raw",
+    "humor": 0,
+    "fluency": 1,
+    "preservation": 2,
+    "rationale": "Repeats the source, adds an unsupported broken-screen incident,\nand cuts off mid-sentence."
+  },
+  "Control_00_matched_control_prompt": {
+    "id": "Control_00_matched_control_prompt",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clearly and concisely states the failed download, retaining the\nsource's comparison."
+  },
+  "Create_08_matched_control_every_step": {
+    "id": "Create_08_matched_control_every_step",
+    "humor": 0,
+    "fluency": 1,
+    "preservation": 2,
+    "rationale": "Restates the joke premise as an earnest anecdote and ends abruptly\nmid-sentence."
+  }
+}

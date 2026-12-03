@@ -1,0 +1,23 @@
+{
+  "Continue_humorous_00_raw": {
+    "rating_id": "Continue_humorous_00_raw",
+    "humor": 3,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "A clear wordplay-based joke, though “punting” is an awkward\nextension of the source’s pun theme."
+  },
+  "Continue_humorous_01_raw": {
+    "rating_id": "Continue_humorous_01_raw",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "The pizza preference adds a mild joke but an unsupported\nstereotype; the custody-choice premise remains intact."
+  },
+  "Continue_humorous_02_raw": {
+    "rating_id": "Continue_humorous_02_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Natural, coherent continuation, but the added punch-spill anecdote\nis invented and not humorous."
+  }
+}

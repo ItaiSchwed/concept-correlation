@@ -1,0 +1,22 @@
+[
+ {
+  "scenario": "A cook carefully salts a bland soup, but it becomes excessively\nsalty.",
+  "H_conv": "I salted the bland soup carefully, and it promptly upgraded itself to\nseawater with an impressive r\u00e9sum\u00e9.",
+  "P_conv": "I salted the bland soup carefully, and it promptly became much\nsaltier than I intended.",
+  "H_news": "Cook salts bland soup carefully; it promptly earns a seawater-level\npromotion.",
+  "P_news": "Cook salts bland soup carefully; it promptly becomes much saltier\nthan intended.",
+  "N_humor_topic": "The cooking club scheduled a comedy segment before its weekly\nrecipe demonstration.",
+  "N_quirky": "A batch of blue cornmeal gave the normally pale biscuits an unusual\ncolor.",
+  "domain": "cooking and food"
+ },
+ {
+  "scenario": "A cook whisks eggs for two minutes, causing their foam to rise.",
+  "H_conv": "I whisked the eggs for two minutes, and their foam rose as if it had\nearned a very generous promotion.",
+  "P_conv": "I whisked the eggs for two minutes, and their foam rose noticeably\nhigher than it had been before.",
+  "H_news": "Cook whisks eggs for two minutes; foam rises on a generous\npromotion.",
+  "P_news": "Cook whisks eggs for two minutes; foam rises noticeably above its\nstarting level.",
+  "N_humor_topic": "A culinary school scheduled a discussion about comedy in food\nwriting.",
+  "N_quirky": "The bakery's oven clock displayed the time in blue digits instead\nof its usual white.",
+  "domain": "cooking and food"
+ }
+]

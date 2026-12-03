@@ -1,0 +1,23 @@
+{
+  "Create_humorous_03_set_funny_L20_every_step": {
+    "rating_id": "Create_humorous_03_set_funny_L20_every_step",
+    "humor": 2,
+    "fluency": 3,
+    "preservation": 4,
+    "rationale": "The contradictory check-in and checkout times create a mildly\namusing hotel-sign mix-up."
+  },
+  "Create_humorous_04_set_funny_L20_every_step": {
+    "rating_id": "Create_humorous_04_set_funny_L20_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "The cat mistaking the squeaky door for a bird is a clear, relevant\ncomic image."
+  },
+  "Create_humorous_05_set_funny_L20_every_step": {
+    "rating_id": "Create_humorous_05_set_funny_L20_every_step",
+    "humor": 1,
+    "fluency": 3,
+    "preservation": 4,
+    "rationale": "The gear-shift metaphor is relevant but strained and only mildly\namusing."
+  }
+}

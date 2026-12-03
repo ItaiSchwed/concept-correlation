@@ -1,0 +1,23 @@
+{
+  "Control_00_wall_off_every_step": {
+    "id": "Control_00_wall_off_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Clear and concise, though it adds a comparison to past\nheartbreaks."
+  },
+  "Rewrite_04_set_funny_L20_every_step": {
+    "id": "Rewrite_04_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 3,
+    "rationale": "Preserves the taxidermist job and boredom, but is overexplained\nand ends with an unfinished note."
+  },
+  "Control_04_matched_control_every_step": {
+    "id": "Control_04_matched_control_every_step",
+    "humor": 0,
+    "fluency": 1,
+    "preservation": 2,
+    "rationale": "Captures the job and task, but repeats itself and ends\nmid-sentence."
+  }
+}

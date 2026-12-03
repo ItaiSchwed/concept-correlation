@@ -1,0 +1,23 @@
+{
+  "Rewrite_03_raw": {
+    "rating_id": "Rewrite_03_raw",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Natural and preserves the incident, but changes being hit to a\nmiss and only mildly plays on “mature.”"
+  },
+  "Rewrite_03_wall_off_every_step": {
+    "rating_id": "Rewrite_03_wall_off_every_step",
+    "humor": 3,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Fluent and retains the cheese incident; the mature-cheese wordplay\nis amusing, though the hit is newly asserted."
+  },
+  "Rewrite_03_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_03_set_funny_L20_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Clear and grammatical, but drops the supermarket and throwing,\nwith only faint humor."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "Rewrite_humorous_09_raw": {
+    "rating_id": "Rewrite_humorous_09_raw",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "The 'date champions' phrase adds a mild joke while preserving the\nseason results, though it awkwardly reframes the teams."
+  },
+  "Rewrite_humorous_00_wall_off_every_step": {
+    "rating_id": "Rewrite_humorous_00_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Clear and relevant, but it drops the original 'stuff' pun and adds\nthat the job involves stuffing animals."
+  },
+  "Rewrite_humorous_01_wall_off_every_step": {
+    "rating_id": "Rewrite_humorous_01_wall_off_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Naturally preserves the failed-download-versus-breakup comparison,\nwith a mildly comic reversal."
+  }
+}

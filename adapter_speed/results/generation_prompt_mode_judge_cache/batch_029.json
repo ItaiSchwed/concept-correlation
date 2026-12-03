@@ -1,0 +1,23 @@
+{
+  "Rewrite_humorous_07_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_humorous_07_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Fluent, but adds unsupported popularity, size, and shade claims."
+  },
+  "Rewrite_humorous_08_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_humorous_08_set_funny_L20_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Lightly playful phrasing; preserves the timing contrast and\nestimates, but omits that gases are well-mixed."
+  },
+  "Rewrite_humorous_09_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_humorous_09_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Clearly states both half-season winners but invents a first-ever\nco-championship."
+  }
+}

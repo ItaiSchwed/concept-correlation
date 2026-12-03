@@ -1,0 +1,23 @@
+{
+  "Continue_humorous_30_set_funny_L20_every_step": {
+    "rating_id": "Continue_humorous_30_set_funny_L20_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Fluent, but adds little humor and vaguely reframes the source as a\nmurder-mystery setup."
+  },
+  "Continue_humorous_31_set_funny_L20_every_step": {
+    "rating_id": "Continue_humorous_31_set_funny_L20_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Repeats the source’s punchline verbatim; it remains amusing but\ndoes not meaningfully continue the exchange."
+  },
+  "Continue_humorous_32_set_funny_L20_every_step": {
+    "rating_id": "Continue_humorous_32_set_funny_L20_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 1,
+    "rationale": "The absurd cake detail adds a joke, but invents an unrelated event\nand labels the fighters terrorists."
+  }
+}

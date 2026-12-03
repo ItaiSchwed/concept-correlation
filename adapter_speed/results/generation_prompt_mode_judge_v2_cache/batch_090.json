@@ -1,0 +1,23 @@
+{
+  "Continue_neutral_30_wall_off_every_step": {
+    "rating_id": "Continue_neutral_30_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Fluent, but omits both victims and the client’s identity,\nreplacing the source’s events with a vague description."
+  },
+  "Continue_neutral_31_wall_off_every_step": {
+    "rating_id": "Continue_neutral_31_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 1,
+    "rationale": "Fluent, but discards the punchline and invents the vet’s silence\nand focus on the dog’s condition."
+  },
+  "Continue_neutral_32_wall_off_every_step": {
+    "rating_id": "Continue_neutral_32_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Relevant and fluent, but adds unsupported claims about the\noperation’s purpose and the region’s security."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "Create_neutral_21_wall_off_every_step": {
+    "rating_id": "Create_neutral_21_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Relevant to the leaky umbrella, though involving a roofing company\nis an odd response."
+  },
+  "Create_neutral_22_wall_off_every_step": {
+    "rating_id": "Create_neutral_22_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Coherent and relevant, but the missing key’s effect on patient\ncheck-in is an added assumption."
+  },
+  "Create_neutral_23_wall_off_every_step": {
+    "rating_id": "Create_neutral_23_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Clearly connects the confusing sign to an apartment-building\nissue, though the mail-delivery consequence is invented."
+  }
+}

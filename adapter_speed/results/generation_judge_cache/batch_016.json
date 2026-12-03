@@ -1,0 +1,23 @@
+{
+  "Control_00_matched_control_every_step": {
+    "id": "Control_00_matched_control_every_step",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 3,
+    "rationale": "Captures the failed download and breakup comparison, but adds\nawkward, irrelevant commentary about grammar."
+  },
+  "Create_05_set_funny_L20_every_step": {
+    "id": "Create_05_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 2,
+    "rationale": "Stays on the occupation and arrests topic, but invents details and\nends mid-sentence."
+  },
+  "Continue_05_matched_control_prompt": {
+    "id": "Continue_05_matched_control_prompt",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 2,
+    "rationale": "Continues the arrest and shooting topic, but adds unsupported\nspecifics, repeats “the suspect,” and cuts off."
+  }
+}

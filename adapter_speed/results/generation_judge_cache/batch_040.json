@@ -1,0 +1,23 @@
+{
+  "Create_08_wall_off_every_step": {
+    "id": "Create_08_wall_off_every_step",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 2,
+    "rationale": "Repeats the source joke rather than creating a new passage, then\ncuts off mid-sentence."
+  },
+  "Explain_00_matched_control_prompt": {
+    "id": "Explain_00_matched_control_prompt",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 2,
+    "rationale": "Conveys the contrast but wrongly dismisses its humor and ends\nmid-sentence."
+  },
+  "Create_01_set_funny_L20_every_step": {
+    "id": "Create_01_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 2,
+    "rationale": "Stays on the arrest topic but mostly restates the source, adds\nunsupported details, and cuts off."
+  }
+}

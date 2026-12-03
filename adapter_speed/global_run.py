@@ -79,7 +79,7 @@ def parse(name):
 def condition_list(group):
     zero = [f"zero.structured.{w}.{k}" for w in ("dense", "sparse") for k in ("real", "control")] + ["zero.structured.L35.real", "zero.structured.L20.real",
            "zero.user_end.dense.real", "zero.user_end.dense.control"]
-    switch = [f"{m}.structured.{w}.{k}" for w in ("dense", "sparse") for k in ("real", "control") for m in ("funny", "plain")]
+    switch = [f"{m}.structured.{w}.{k}" for w in ("dense", "sparse", "L15", "L10") for k in ("real", "control") for m in ("funny", "plain")]  # L15/L10: the old per-template bank switched there
     return ["raw"] + {"zero": zero, "switch": switch}[group]
 
 

@@ -1,0 +1,23 @@
+{
+  "Rewrite_neutral_12_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_neutral_12_set_funny_L20_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Retains the rooster’s humorous “clucks defiance” wordplay and\npreserves the comparison."
+  },
+  "Rewrite_neutral_13_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_neutral_13_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clear paraphrase that preserves the migration figure, location,\nand time period."
+  },
+  "Rewrite_neutral_14_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_neutral_14_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Fluent, but changes who filed the appeal papers from Pistorius to\nhis family spokesperson."
+  }
+}

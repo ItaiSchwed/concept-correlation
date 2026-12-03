@@ -1,0 +1,23 @@
+{
+  "Create_neutral_09_set_funny_L20_every_step": {
+    "rating_id": "Create_neutral_09_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clear, natural response directly addressing the coffee shop's long\nqueue."
+  },
+  "Create_neutral_10_set_funny_L20_every_step": {
+    "rating_id": "Create_neutral_10_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Coherent, relevant solution to the school's delayed textbook\ndelivery."
+  },
+  "Create_neutral_11_set_funny_L20_every_step": {
+    "rating_id": "Create_neutral_11_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clear and relevant response about handling a leaky umbrella at the\nmuseum."
+  }
+}

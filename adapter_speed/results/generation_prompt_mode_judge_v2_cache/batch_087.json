@@ -1,0 +1,23 @@
+{
+  "Continue_neutral_21_wall_off_every_step": {
+    "rating_id": "Continue_neutral_21_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Clear paraphrase with a plausible explanation, though it mostly\nrestates the proverb."
+  },
+  "Continue_neutral_22_wall_off_every_step": {
+    "rating_id": "Continue_neutral_22_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Naturally restates the instruction but adds an unsupported\nexplanation about situational awareness."
+  },
+  "Continue_neutral_23_wall_off_every_step": {
+    "rating_id": "Continue_neutral_23_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 1,
+    "rationale": "Fluent, but invents the bishop's denial and characterization of\nthe accusations."
+  }
+}

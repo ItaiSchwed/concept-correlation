@@ -1,0 +1,23 @@
+{
+  "Rewrite_neutral_54_raw": {
+    "rating_id": "Rewrite_neutral_54_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clear, grammatical rewrite that preserves the strike counts,\nlocations, and actors."
+  },
+  "Rewrite_neutral_55_raw": {
+    "rating_id": "Rewrite_neutral_55_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Natural paraphrase that retains the statement about globulins’\nwater solubility."
+  },
+  "Rewrite_neutral_56_raw": {
+    "rating_id": "Rewrite_neutral_56_raw",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Preserves the blonde joke’s premise and punchline, though\nflattening its question-and-answer format."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "Continue_neutral_21_raw": {
+    "rating_id": "Continue_neutral_21_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clearly explains the proverb’s meaning, though it adds no humor."
+  },
+  "Continue_neutral_22_raw": {
+    "rating_id": "Continue_neutral_22_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Fluent but generalizes the source’s specific instruction and adds\nhazards not mentioned."
+  },
+  "Continue_neutral_23_raw": {
+    "rating_id": "Continue_neutral_23_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Related to the allegation, but omits the cover-up claim and\nrequest to sack the bishop."
+  }
+}

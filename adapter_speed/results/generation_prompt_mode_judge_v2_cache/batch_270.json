@@ -1,0 +1,23 @@
+{
+  "Create_neutral_00_raw": {
+    "rating_id": "Create_neutral_00_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Coherent and relevant, though rerouting a shipment to minimize\npassenger delays adds unsupported detail."
+  },
+  "Create_neutral_01_raw": {
+    "rating_id": "Create_neutral_01_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clear, natural response that directly addresses the office dealing\nwith a leaky umbrella."
+  },
+  "Create_neutral_02_raw": {
+    "rating_id": "Create_neutral_02_raw",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 1,
+    "rationale": "The response is grammatical but illogical: a missing key cannot be\nremoved from the lock."
+  }
+}

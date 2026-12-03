@@ -1,0 +1,23 @@
+{
+  "Continue_neutral_33_raw": {
+    "rating_id": "Continue_neutral_33_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 1,
+    "rationale": "Fluent, but shifts the joke to watching children and misses the\ntransparent-bath premise."
+  },
+  "Continue_neutral_34_raw": {
+    "rating_id": "Continue_neutral_34_raw",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Extends the diaper-name wordplay with a mildly amusing toddler\nphrase."
+  },
+  "Continue_neutral_35_raw": {
+    "rating_id": "Continue_neutral_35_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 1,
+    "rationale": "Fluent but reverses the source's car-wheels punchline and does not\ncontinue its joke."
+  }
+}

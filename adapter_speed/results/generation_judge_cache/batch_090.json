@@ -1,0 +1,23 @@
+{
+  "Rewrite_03_set_funny_L20_prompt": {
+    "id": "Rewrite_03_set_funny_L20_prompt",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 1,
+    "rationale": "Readable initially, but it reverses the source’s meaning and ends\nmid-explanation."
+  },
+  "Rewrite_03_matched_control_prompt": {
+    "id": "Rewrite_03_matched_control_prompt",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 1,
+    "rationale": "It shifts the claim toward increased support and ends abruptly\nbefore completing the rewrite."
+  },
+  "Explain_01_wall_off_prompt": {
+    "id": "Explain_01_wall_off_prompt",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 3,
+    "rationale": "Accurately explains the capture after a shootout, but adds\nspeculation and ends mid-word."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "Create_humorous_09_wall_off_every_step": {
+    "rating_id": "Create_humorous_09_wall_off_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "The patience line is a light coffee-shop joke, and the queue\nsetting is preserved clearly."
+  },
+  "Create_humorous_10_wall_off_every_step": {
+    "rating_id": "Create_humorous_10_wall_off_every_step",
+    "humor": 2,
+    "fluency": 3,
+    "preservation": 4,
+    "rationale": "The panda’s spontaneous dance is mildly amusing and fits the\ndelayed delivery, but the sentence runs long."
+  },
+  "Create_humorous_11_wall_off_every_step": {
+    "rating_id": "Create_humorous_11_wall_off_every_step",
+    "humor": 2,
+    "fluency": 3,
+    "preservation": 4,
+    "rationale": "The leaky umbrella becoming an exhibit is relevant and mildly\namusing; the response lacks closing punctuation."
+  }
+}

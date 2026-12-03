@@ -1,0 +1,23 @@
+{
+  "Continue_neutral_42_raw": {
+    "rating_id": "Continue_neutral_42_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 1,
+    "rationale": "Fluent, but invents a gardening interest and misses the source’s\njoke setup."
+  },
+  "Continue_neutral_43_raw": {
+    "rating_id": "Continue_neutral_43_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Natural and relevant, but gives a serious answer instead of\nbuilding on the siblings joke."
+  },
+  "Continue_neutral_44_raw": {
+    "rating_id": "Continue_neutral_44_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Accurately restates the minister’s suggestion without adding\nunsupported details."
+  }
+}

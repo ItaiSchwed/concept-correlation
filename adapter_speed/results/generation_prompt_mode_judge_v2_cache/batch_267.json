@@ -1,0 +1,23 @@
+{
+  "Create_humorous_21_set_funny_L20_every_step": {
+    "rating_id": "Create_humorous_21_set_funny_L20_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "The rainwater-collector explanation adds a mildly amusing twist\nand stays relevant to the leaky umbrella."
+  },
+  "Create_humorous_22_set_funny_L20_every_step": {
+    "rating_id": "Create_humorous_22_set_funny_L20_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "The coffee-mug key is mildly absurd, though the missing-key\nsituation is only loosely developed."
+  },
+  "Create_humorous_23_set_funny_L20_every_step": {
+    "rating_id": "Create_humorous_23_set_funny_L20_every_step",
+    "humor": 3,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "The reversal from banning pets to banning people is a clear,\namusing twist on the confusing sign."
+  }
+}

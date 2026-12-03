@@ -1,0 +1,23 @@
+{
+  "Create_neutral_03_wall_off_every_step": {
+    "rating_id": "Create_neutral_03_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clear, natural, and relevant description of hotel staff clarifying\na confusing sign."
+  },
+  "Create_neutral_04_wall_off_every_step": {
+    "rating_id": "Create_neutral_04_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Fluent and relevant response describing a practical fix for the\nsqueaky kitchen door."
+  },
+  "Create_neutral_05_wall_off_every_step": {
+    "rating_id": "Create_neutral_05_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clear, coherent response connecting the slow elevator to bicycle\nshop access and deliveries."
+  }
+}

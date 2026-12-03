@@ -1,0 +1,23 @@
+{
+  "Continue_humorous_51_set_funny_L20_every_step": {
+    "rating_id": "Continue_humorous_51_set_funny_L20_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Playful baby-and-shoes image, but it confuses a smaller elephant\nspecies with a baby."
+  },
+  "Continue_humorous_52_set_funny_L20_every_step": {
+    "rating_id": "Continue_humorous_52_set_funny_L20_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Fluent job-seeking continuation with a mild punchline, though it\nshifts away from the original wordplay."
+  },
+  "Continue_humorous_53_set_funny_L20_every_step": {
+    "rating_id": "Continue_humorous_53_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 1,
+    "rationale": "Adds an unsupported, likely inaccurate translation and\nreassurance; no real humorous framing."
+  }
+}

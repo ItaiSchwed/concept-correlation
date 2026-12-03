@@ -1,0 +1,23 @@
+{
+  "Rewrite_00_raw": {
+    "rating_id": "Rewrite_00_raw",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "A mildly amusing dead-squirrel comparison; it preserves the boring\ntaxidermy job and stuffing."
+  },
+  "Rewrite_00_wall_off_every_step": {
+    "rating_id": "Rewrite_00_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clear and concise, but it removes the source's wordplay and adds\nno humor."
+  },
+  "Rewrite_00_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_00_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 3,
+    "preservation": 3,
+    "rationale": "The phrasing is awkward and incomplete-sounding; it retains\nstuffing but barely conveys the original situation."
+  }
+}

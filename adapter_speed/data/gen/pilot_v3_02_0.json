@@ -1,0 +1,22 @@
+[
+ {
+  "scenario": "A student finishes an exam with three minutes remaining before the\ndeadline.",
+  "H_conv": "I finished the exam with three minutes left, a tiny encore before the\ndeadline.",
+  "P_conv": "I finished the exam with three minutes left, a short interval before\nthe deadline.",
+  "H_news": "A student finishes the exam with three minutes left, leaving a tiny\nencore before the deadline.",
+  "P_news": "A student finishes the exam with three minutes left, leaving a short\ninterval before the deadline.",
+  "N_humor_topic": "The school drama club scheduled a workshop on comic timing for\nThursday.",
+  "N_quirky": "A school custodian found a turtle beneath the library's indoor\nplant stand before morning classes.",
+  "domain": "school and exams"
+ },
+ {
+  "scenario": "A student checks every comma in their exam answers twice during\nfinal review.",
+  "H_conv": "I checked my exam answers twice, examining each comma as if it were\nan international treaty.",
+  "P_conv": "I checked my exam answers twice, examining each comma carefully\nduring my final review.",
+  "H_news": "A student checks exam answers twice, examining each comma as if it\nwere a treaty clause.",
+  "P_news": "A student checks exam answers twice, examining each comma carefully\nduring final review.",
+  "N_humor_topic": "The school drama club scheduled a workshop on comic timing for\nThursday.",
+  "N_quirky": "A school custodian found a turtle beneath the library's indoor\nplant stand before morning classes.",
+  "domain": "school and exams"
+ }
+]

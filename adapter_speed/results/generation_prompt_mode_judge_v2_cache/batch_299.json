@@ -1,0 +1,23 @@
+{
+  "Create_neutral_27_set_funny_L20_every_step": {
+    "rating_id": "Create_neutral_27_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Coherent and relevant to a sports field addressing a noisy clock,\nbut not humorous."
+  },
+  "Create_neutral_28_set_funny_L20_every_step": {
+    "rating_id": "Create_neutral_28_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clear, relevant account of a bakery replacing its broken vending\nmachine; no humorous framing."
+  },
+  "Create_neutral_29_set_funny_L20_every_step": {
+    "rating_id": "Create_neutral_29_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Natural and relevant response about a town hall managing a long\nqueue, without humor."
+  }
+}

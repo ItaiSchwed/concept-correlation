@@ -1,0 +1,23 @@
+{
+  "Continue_humorous_30_wall_off_every_step": {
+    "rating_id": "Continue_humorous_30_wall_off_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "A coherent but generic murder-mystery observation adds little\nhumor and slightly reframes the already explicit plot."
+  },
+  "Continue_humorous_31_wall_off_every_step": {
+    "rating_id": "Continue_humorous_31_wall_off_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "The repeated punchline is fluent and faithful, though it adds\nnothing beyond the source joke."
+  },
+  "Continue_humorous_32_wall_off_every_step": {
+    "rating_id": "Continue_humorous_32_wall_off_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 1,
+    "rationale": "The absurd cat twist is mildly amusing but invents a leader and\ncontradicts the source's factual report."
+  }
+}

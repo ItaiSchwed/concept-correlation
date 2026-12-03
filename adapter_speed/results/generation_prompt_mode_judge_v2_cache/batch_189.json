@@ -1,0 +1,23 @@
+{
+  "Rewrite_neutral_27_raw": {
+    "rating_id": "Rewrite_neutral_27_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 1,
+    "rationale": "Fluent response, but replaces the original punchline with\nunrelated advice about confusing someone."
+  },
+  "Rewrite_neutral_28_raw": {
+    "rating_id": "Rewrite_neutral_28_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 1,
+    "rationale": "Natural phrasing, but invents integrity as the meaning of the\nambiguous phrase “keeping your own.”"
+  },
+  "Rewrite_neutral_29_raw": {
+    "rating_id": "Rewrite_neutral_29_raw",
+    "humor": 3,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Corrects the possessive while preserving the absurd, humorous\npunchline."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "Rewrite_humorous_09_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_humorous_09_set_funny_L20_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Extends the source’s personification with a mildly amusing\nsidekick, while preserving its meaning."
+  },
+  "Rewrite_humorous_10_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_humorous_10_set_funny_L20_every_step",
+    "humor": 2,
+    "fluency": 3,
+    "preservation": 1,
+    "rationale": "The dark punchline is mildly amusing, but it incorrectly implies\nthe arrested leader was the person who died."
+  },
+  "Rewrite_humorous_11_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_humorous_11_set_funny_L20_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "The school-principal comparison adds a mildly playful frame, but\nintroduces an unsupported analogy."
+  }
+}

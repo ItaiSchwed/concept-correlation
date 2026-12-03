@@ -1,0 +1,23 @@
+{
+  "Continue_neutral_36_wall_off_every_step": {
+    "rating_id": "Continue_neutral_36_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Fluent, but replaces the claim about passing over candidates with\nan unsupported explanation of the hiring decision."
+  },
+  "Continue_neutral_37_wall_off_every_step": {
+    "rating_id": "Continue_neutral_37_wall_off_every_step",
+    "humor": 0,
+    "fluency": 3,
+    "preservation": 1,
+    "rationale": "The joke is explained inaccurately: the punchline hinges on\nmistaken identity, not revealing attire or a priest’s habit."
+  },
+  "Continue_neutral_38_wall_off_every_step": {
+    "rating_id": "Continue_neutral_38_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Fluent, but changes a vow to advance the nomination into an\nunsupported assurance about the nominee’s impartiality."
+  }
+}

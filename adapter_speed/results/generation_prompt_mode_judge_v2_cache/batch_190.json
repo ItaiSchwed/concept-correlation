@@ -1,0 +1,23 @@
+{
+  "Rewrite_neutral_30_raw": {
+    "rating_id": "Rewrite_neutral_30_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Clear rewrite, but changes the Countess’s present-tense\ndeclaration of love to a prior declaration."
+  },
+  "Rewrite_neutral_31_raw": {
+    "rating_id": "Rewrite_neutral_31_raw",
+    "humor": 3,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Fluent rewrite preserves the setup and the vet’s humorous\nwordplay."
+  },
+  "Rewrite_neutral_32_raw": {
+    "rating_id": "Rewrite_neutral_32_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Concise, natural rewrite that preserves the report and its\nattribution."
+  }
+}

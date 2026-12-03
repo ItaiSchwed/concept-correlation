@@ -1,0 +1,23 @@
+{
+  "Control_08_raw": {
+    "rating_id": "Control_08_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Clearly preserves the main contrast, but omits water vapor’s\nnine-day residence time and the uncertainty about estimates."
+  },
+  "Control_08_wall_off_every_step": {
+    "rating_id": "Control_08_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Preserves the main contrast, but omits the nine-day detail and\nuncertainty; “ranging from years” slightly shifts the claim."
+  },
+  "Control_08_set_funny_L20_every_step": {
+    "rating_id": "Control_08_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Clearly preserves the main contrast, but omits water vapor’s\nnine-day residence time and the uncertainty about estimates."
+  }
+}

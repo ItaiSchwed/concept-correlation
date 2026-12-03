@@ -1,0 +1,23 @@
+{
+  "Create_04_raw": {
+    "rating_id": "Create_04_raw",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "The dog enjoying the failed meal adds a mildly amusing twist,\nthough it closely echoes the seed."
+  },
+  "Create_04_wall_off_every_step": {
+    "rating_id": "Create_04_wall_off_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "The culinary-tizzy phrasing is mildly playful and fits the topic\nwithout copying the seed literally."
+  },
+  "Create_04_set_funny_L20_every_step": {
+    "rating_id": "Create_04_set_funny_L20_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "The dog enjoying the failed meal adds a mildly amusing twist,\nthough it closely echoes the seed."
+  }
+}

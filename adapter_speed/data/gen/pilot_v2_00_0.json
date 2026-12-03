@@ -1,0 +1,82 @@
+[
+ {
+  "scenario": "Miso the cat sits on a kitchen scale, which displays her weight\nwith several short beeps.",
+  "H_conv": "Did Miso really sit on the kitchen scale until it announced her\nweight in tiny, judgmental beeps?",
+  "P_conv": "Did Miso sit on the kitchen scale until it displayed her weight with\nseveral short beeps?",
+  "H_news": "Local Cat Holds Kitchen Scale Hostage Until It Reports Her Weight in\na Series of Tiny Beeps.",
+  "P_news": "Miso Sat on the Kitchen Scale, Which Displayed Her Weight with\nSeveral Short Beeps.",
+  "N_humor_topic": "Miso's owner played a radio comedy segment in the kitchen\nwhile the scale displayed her weight.",
+  "N_quirky": "After weighing, Miso curled up on the scale and remained there\nthrough the kitchen's dinner preparations.",
+  "domain": "pets and animals"
+ },
+ {
+  "scenario": "Pip the parrot answers the microwave's beep with the same musical\nnote from his kitchen perch.",
+  "H_conv": "Does Pip think the microwave is a rival, since he answers its beep\nwith the exact same note?",
+  "P_conv": "Does Pip answer the microwave's beep with the same note whenever it\nsounds in the kitchen?",
+  "H_news": "Parrot Challenges Microwave to Repeated Note-for-Note Duels from His\nPerch.",
+  "P_news": "Pip Repeats the Microwave's Beep from His Kitchen Perch Whenever It\nSounds.",
+  "N_humor_topic": "Pip's family listens to a comedy program in the kitchen, and\nhe sometimes imitates its laughter.",
+  "N_quirky": "One morning, Pip repeated the microwave's beep six times before\nanyone had opened the kitchen door.",
+  "domain": "pets and animals"
+ },
+ {
+  "scenario": "Bruno the beagle carries one blue slipper to the front door\nwhenever his owner returns home.",
+  "H_conv": "Why does Bruno greet me with one blue slipper, as if the other shoe\nis still negotiating?",
+  "P_conv": "Why does Bruno bring me one blue slipper when I come home, rather\nthan bringing both?",
+  "H_news": "Beagle Welcomes Returning Owner with One Slipper; Second Shoe Remains\nUnaccounted For.",
+  "P_news": "Bruno Brings His Returning Owner One Blue Slipper at the Front\nDoor.",
+  "N_humor_topic": "Bruno's family shares short comedy clips during dinner, and\nthe children often laugh together.",
+  "N_quirky": "Bruno once carried the blue slipper to the front door before the\ncar had entered the driveway.",
+  "domain": "pets and animals"
+ },
+ {
+  "scenario": "Two goats, Clover and Juniper, escape their garden pen and stand\ntogether on a low stone wall.",
+  "H_conv": "Clover and Juniper are on the wall again; should we start charging\nadmission to their balcony?",
+  "P_conv": "Clover and Juniper are standing on the low wall again; should we\nguide them back into the pen?",
+  "H_news": "Two Goats Occupy Garden Wall, Establishing an Unlicensed Balcony\nAbove Their Pen.",
+  "P_news": "Clover and Juniper Escape Their Garden Pen and Stand on a Low Stone\nWall.",
+  "N_humor_topic": "The farm's visitors hear recorded animal comedy during tours,\nincluding a segment about goats.",
+  "N_quirky": "Clover and Juniper remained side by side on the wall until their\nkeeper opened the garden gate.",
+  "domain": "pets and animals"
+ },
+ {
+  "scenario": "Nori the rabbit pushes her metal food bowl across the hutch floor\nbefore breakfast each morning.",
+  "H_conv": "Nori is pushing her bowl across the hutch again; is breakfast\narriving by express delivery?",
+  "P_conv": "Nori is pushing her bowl across the hutch again; should I bring her\nbreakfast now?",
+  "H_news": "Rabbit Moves Breakfast Bowl Across Hutch Floor, Apparently Testing\nthe Household's Delivery Service.",
+  "P_news": "Nori Pushes Her Metal Food Bowl Across the Hutch Floor Before\nBreakfast.",
+  "N_humor_topic": "Nori's caretaker reads a comic monologue about rabbits aloud\nduring the shelter's weekly gathering.",
+  "N_quirky": "Nori pushed her bowl into the same corner of the hutch on four\nconsecutive mornings.",
+  "domain": "pets and animals"
+ },
+ {
+  "scenario": "An otter named Finn carries a smooth green stone to the same\nshallow pool beside his enclosure.",
+  "H_conv": "Finn has brought his green stone to the pool again; is he opening a\nvery small beach shop?",
+  "P_conv": "Finn has carried his green stone to the shallow pool again; should we\nleave it there?",
+  "H_news": "Otter Delivers Green Stone to Pool, Quietly Expanding His One-Item\nBeach Shop.",
+  "P_news": "Finn Carries a Smooth Green Stone to the Shallow Pool Beside His\nEnclosure.",
+  "N_humor_topic": "Visitors sometimes hear a recorded comedy routine about otters\nwhile waiting near Finn's enclosure.",
+  "N_quirky": "Finn placed the green stone at the pool's edge, then carried it\nback to his enclosure.",
+  "domain": "pets and animals"
+ },
+ {
+  "scenario": "A crow named Ash collects silver bottle caps and places them on a\nflat stump near the garden fence.",
+  "H_conv": "Ash has arranged another cap collection on the stump; is the garden\nnow accepting shiny currency?",
+  "P_conv": "Ash has placed more silver bottle caps on the stump; should we move\nthem away from the fence?",
+  "H_news": "Crow Establishes Stump-Based Silver Exchange, Accepting Bottle Caps\nfrom Across the Garden.",
+  "P_news": "Ash the Crow Arranges Silver Bottle Caps on a Flat Stump Near the\nGarden Fence.",
+  "N_humor_topic": "A local wildlife center offers a comedy show about birds, with\nticket proceeds supporting its educational programs.",
+  "N_quirky": "Ash moved three bottle caps from the stump to the fence rail, then\nreturned them before sunset.",
+  "domain": "pets and animals"
+ },
+ {
+  "scenario": "A husky named Tala steps onto a snowy porch and leaves a neat trail\nof pawprints to the gate.",
+  "H_conv": "Tala has mapped the snowy porch again; should we ask her to add the\nroute to our calendar?",
+  "P_conv": "Tala has left pawprints across the snowy porch again; should we clear\na path to the gate?",
+  "H_news": "Husky Produces Detailed Porch Map in Pawprints, Leaving Gate Marked\nfor Household Use.",
+  "P_news": "Tala Leaves a Trail of Pawprints Across the Snowy Porch to the\nGate.",
+  "N_humor_topic": "Tala's family listens to a comedy podcast indoors while she\nrests beside the porch door.",
+  "N_quirky": "Tala walked the same snowy route to the gate three times before\nreturning to the porch.",
+  "domain": "pets and animals"
+ }
+]

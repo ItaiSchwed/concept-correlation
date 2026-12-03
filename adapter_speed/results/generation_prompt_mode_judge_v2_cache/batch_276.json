@@ -1,0 +1,23 @@
+{
+  "Create_neutral_18_raw": {
+    "rating_id": "Create_neutral_18_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clear, natural response describing a practical solution that keeps\nsnacks available despite the broken vending machine."
+  },
+  "Create_neutral_19_raw": {
+    "rating_id": "Create_neutral_19_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Fluent and relevant description of customers waiting in a long\nqueue at the farmers market."
+  },
+  "Create_neutral_20_raw": {
+    "rating_id": "Create_neutral_20_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clear, relevant response addressing the delayed chemical delivery\nand its importance for swimmer safety."
+  }
+}

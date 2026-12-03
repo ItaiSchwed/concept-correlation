@@ -1,0 +1,23 @@
+{
+  "Rewrite_humorous_05_wall_off_every_step": {
+    "rating_id": "Rewrite_humorous_05_wall_off_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "The kangaroo comparison adds mild wordplay; it omits the\nSouthwestern range and adds an unnecessary clarification."
+  },
+  "Rewrite_humorous_06_wall_off_every_step": {
+    "rating_id": "Rewrite_humorous_06_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Fluent, dramatic phrasing, but it changes “large” to “massive” and\nadds figurative descriptions."
+  },
+  "Rewrite_humorous_07_wall_off_every_step": {
+    "rating_id": "Rewrite_humorous_07_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "It preserves the tree designations but invents an unsupported\npopularity comparison."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "Rewrite_humorous_42_wall_off_every_step": {
+    "rating_id": "Rewrite_humorous_42_wall_off_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 1,
+    "rationale": "Fluent vegetable pun, but replaces the source’s Stephen Hawking\npunchline with an unrelated joke."
+  },
+  "Rewrite_humorous_43_wall_off_every_step": {
+    "rating_id": "Rewrite_humorous_43_wall_off_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Keeps the internet question and sibling count, but invents a\nreason that weakens the original punchline."
+  },
+  "Rewrite_humorous_44_wall_off_every_step": {
+    "rating_id": "Rewrite_humorous_44_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 1,
+    "rationale": "Grammatical, but invents a secret-agent theory and diplomatic\nmotive, changing the source’s claim."
+  }
+}

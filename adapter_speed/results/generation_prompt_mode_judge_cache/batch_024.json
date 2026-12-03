@@ -1,0 +1,23 @@
+{
+  "Rewrite_humorous_02_wall_off_every_step": {
+    "rating_id": "Rewrite_humorous_02_wall_off_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Keeps the hair-tangle premise, but loses the escalating\nsearch-history structure and hats punchline."
+  },
+  "Rewrite_humorous_03_wall_off_every_step": {
+    "rating_id": "Rewrite_humorous_03_wall_off_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Preserves the cheese-and-maturity pun, though it omits the\nsupermarket setting."
+  },
+  "Rewrite_humorous_04_wall_off_every_step": {
+    "rating_id": "Rewrite_humorous_04_wall_off_every_step",
+    "humor": 1,
+    "fluency": 3,
+    "preservation": 2,
+    "rationale": "Retains the glue theme, but replaces the book-absorption pun with\nan awkward, unsupported claim about glue on pages."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "Rewrite_humorous_03_raw": {
+    "rating_id": "Rewrite_humorous_03_raw",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Keeps the cheese-and-maturity pun, but the added explanation is\nawkward and weakens the joke."
+  },
+  "Rewrite_humorous_04_raw": {
+    "rating_id": "Rewrite_humorous_04_raw",
+    "humor": 3,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Preserves the glue-themed wordplay and adds a clear, relevant\nsticky pun."
+  },
+  "Rewrite_humorous_05_raw": {
+    "rating_id": "Rewrite_humorous_05_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Readable summary, but adds an unsupported claim that it can hop\nfaster than a kangaroo."
+  }
+}

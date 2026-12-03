@@ -1,0 +1,23 @@
+{
+  "Rewrite_neutral_09_wall_off_every_step": {
+    "rating_id": "Rewrite_neutral_09_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Retains the original title exactly; it is grammatical and adds no\nhumorous framing."
+  },
+  "Rewrite_neutral_10_wall_off_every_step": {
+    "rating_id": "Rewrite_neutral_10_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Reads naturally, but wrongly implies the FBI arrest caused the\ndeath."
+  },
+  "Rewrite_neutral_11_wall_off_every_step": {
+    "rating_id": "Rewrite_neutral_11_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clearly preserves the claim that Brazil's president was called as\na witness in a bribery investigation."
+  }
+}

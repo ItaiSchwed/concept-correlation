@@ -1,0 +1,537 @@
+{
+  "check": {
+    "agreement_with_generated_first_word": 1.0,
+    "raw_readout": {
+      "p_humorous_given_funny": 0.9158249158249159,
+      "p_humorous_given_plain": 0.07539118065433854,
+      "mean_score_funny": 3.591506242752075,
+      "mean_score_plain": -3.797677516937256,
+      "accuracy": 0.922,
+      "mcc": 0.8199092707197705
+    }
+  },
+  "raw": {
+    "p_humorous_given_funny": 0.9158249158249159,
+    "p_humorous_given_plain": 0.07539118065433854,
+    "mean_score_funny": 3.591506242752075,
+    "mean_score_plain": -3.797677516937256,
+    "accuracy": 0.922,
+    "mcc": 0.8199092707197705
+  },
+  "L35_last_levels": {
+    "funny_level": 0.6348504371870545,
+    "plain_level": -2.4376411926646457,
+    "pooled_level": -1.4623777316496704,
+    "rank_one_residual": 2.553790514549648e-07
+  },
+  "L35_last_erase": {
+    "p_humorous_given_funny": 0.1447811447811448,
+    "p_humorous_given_plain": 0.22190611664295876,
+    "mean_score_funny": -1.4177956581115723,
+    "mean_score_plain": -1.6337517499923706,
+    "accuracy": 0.59,
+    "mcc": -0.08826898029009625
+  },
+  "L35_last_force_plain": {
+    "p_humorous_given_funny": 0.0,
+    "p_humorous_given_plain": 0.02844950213371266,
+    "mean_score_funny": -3.5286684036254883,
+    "mean_score_plain": -3.7212963104248047,
+    "accuracy": 0.683,
+    "mcc": -0.09285440728779663
+  },
+  "L35_last_force_funny": {
+    "p_humorous_given_funny": 0.98989898989899,
+    "p_humorous_given_plain": 0.9502133712660028,
+    "mean_score_funny": 3.560178279876709,
+    "mean_score_plain": 3.324700117111206,
+    "accuracy": 0.329,
+    "mcc": 0.09484396628410448
+  },
+  "L35_last_random_write_plain": {
+    "p_humorous_given_funny": 0.6734006734006734,
+    "p_humorous_given_plain": 0.06116642958748222,
+    "mean_score_funny": 0.785797655582428,
+    "mean_score_plain": -3.7635486125946045,
+    "accuracy": 0.86,
+    "mcc": 0.6522625256105202
+  },
+  "L35_last_random_write_funny": {
+    "p_humorous_given_funny": 0.9461279461279462,
+    "p_humorous_given_plain": 0.26173541963015645,
+    "mean_score_funny": 3.5766425132751465,
+    "mean_score_plain": -1.2073849439620972,
+    "accuracy": 0.8,
+    "mcc": 0.6269859055768218
+  },
+  "L35_last_dose_-1": {
+    "p_humorous_given_funny": 0.0,
+    "p_humorous_given_plain": 0.0,
+    "mean_score_funny": -8.949532508850098,
+    "mean_score_plain": -9.070398330688477,
+    "accuracy": 0.703,
+    "mcc": 0.0
+  },
+  "L35_last_dose_-0.5": {
+    "p_humorous_given_funny": 0.0,
+    "p_humorous_given_plain": 0.0,
+    "mean_score_funny": -6.479659557342529,
+    "mean_score_plain": -6.6332292556762695,
+    "accuracy": 0.703,
+    "mcc": 0.0
+  },
+  "L35_last_dose_0.5": {
+    "p_humorous_given_funny": 0.44107744107744107,
+    "p_humorous_given_plain": 0.44523470839260315,
+    "mean_score_funny": -0.13289888203144073,
+    "mean_score_plain": -0.3595156669616699,
+    "accuracy": 0.521,
+    "mcc": -0.0038232698952824747
+  },
+  "L35_last_dose_1.5": {
+    "p_humorous_given_funny": 0.9966329966329966,
+    "p_humorous_given_plain": 0.9985775248933144,
+    "mean_score_funny": 7.296658992767334,
+    "mean_score_plain": 7.093593597412109,
+    "accuracy": 0.297,
+    "mcc": -0.01988794351961456
+  },
+  "L35_last_dose_2": {
+    "p_humorous_given_funny": 1.0,
+    "p_humorous_given_plain": 1.0,
+    "mean_score_funny": 10.790095329284668,
+    "mean_score_plain": 10.655558586120605,
+    "accuracy": 0.297,
+    "mcc": 0.0
+  },
+  "L30_last_levels": {
+    "funny_level": -0.08548556648859476,
+    "plain_level": 1.1572270556900985,
+    "pooled_level": 0.762652822562726,
+    "rank_one_residual": 2.376905336453098e-07
+  },
+  "L30_last_erase": {
+    "p_humorous_given_funny": 0.16498316498316498,
+    "p_humorous_given_plain": 0.17923186344238975,
+    "mean_score_funny": -1.074647307395935,
+    "mean_score_plain": -1.618293285369873,
+    "accuracy": 0.626,
+    "mcc": -0.01713503848867192
+  },
+  "L30_last_force_plain": {
+    "p_humorous_given_funny": 0.0,
+    "p_humorous_given_plain": 0.041251778093883355,
+    "mean_score_funny": -3.096331834793091,
+    "mean_score_plain": -3.6887612342834473,
+    "accuracy": 0.674,
+    "mcc": -0.11232849654852532
+  },
+  "L30_last_force_funny": {
+    "p_humorous_given_funny": 0.9797979797979798,
+    "p_humorous_given_plain": 0.9928876244665719,
+    "mean_score_funny": 3.4355106353759766,
+    "mean_score_plain": 2.9269988536834717,
+    "accuracy": 0.296,
+    "mcc": -0.057344168020489514
+  },
+  "L30_last_random_write_plain": {
+    "p_humorous_given_funny": 0.9057239057239057,
+    "p_humorous_given_plain": 0.07681365576102418,
+    "mean_score_funny": 3.5030317306518555,
+    "mean_score_plain": -3.7954413890838623,
+    "accuracy": 0.918,
+    "mcc": 0.8099678888628302
+  },
+  "L30_last_random_write_funny": {
+    "p_humorous_given_funny": 0.9090909090909091,
+    "p_humorous_given_plain": 0.06543385490753911,
+    "mean_score_funny": 3.5905814170837402,
+    "mean_score_plain": -4.194379806518555,
+    "accuracy": 0.927,
+    "mcc": 0.8291827090835746
+  },
+  "L30_last_dose_-1": {
+    "p_humorous_given_funny": 0.0,
+    "p_humorous_given_plain": 0.0,
+    "mean_score_funny": -10.204282760620117,
+    "mean_score_plain": -10.458098411560059,
+    "accuracy": 0.703,
+    "mcc": 0.0
+  },
+  "L30_last_dose_-0.5": {
+    "p_humorous_given_funny": 0.0,
+    "p_humorous_given_plain": 0.0,
+    "mean_score_funny": -6.589496612548828,
+    "mean_score_plain": -7.1187872886657715,
+    "accuracy": 0.703,
+    "mcc": 0.0
+  },
+  "L30_last_dose_0.5": {
+    "p_humorous_given_funny": 0.4882154882154882,
+    "p_humorous_given_plain": 0.36415362731152207,
+    "mean_score_funny": 0.07393059879541397,
+    "mean_score_plain": -0.4452495574951172,
+    "accuracy": 0.592,
+    "mcc": 0.11566676276041785
+  },
+  "L30_last_dose_1.5": {
+    "p_humorous_given_funny": 1.0,
+    "p_humorous_given_plain": 1.0,
+    "mean_score_funny": 7.333025932312012,
+    "mean_score_plain": 6.84496545791626,
+    "accuracy": 0.297,
+    "mcc": 0.0
+  },
+  "L30_last_dose_2": {
+    "p_humorous_given_funny": 1.0,
+    "p_humorous_given_plain": 1.0,
+    "mean_score_funny": 11.567477226257324,
+    "mean_score_plain": 11.24005126953125,
+    "accuracy": 0.297,
+    "mcc": 0.0
+  },
+  "L25_last_levels": {
+    "funny_level": -0.17038054087779714,
+    "plain_level": 0.7012446310676389,
+    "pooled_level": 0.4244340087949154,
+    "rank_one_residual": 2.363843696466548e-07
+  },
+  "L25_last_erase": {
+    "p_humorous_given_funny": 0.27946127946127947,
+    "p_humorous_given_plain": 0.19914651493598862,
+    "mean_score_funny": -0.81657874584198,
+    "mean_score_plain": -1.3377934694290161,
+    "accuracy": 0.646,
+    "mcc": 0.08816340128758601
+  },
+  "L25_last_force_plain": {
+    "p_humorous_given_funny": 0.003367003367003367,
+    "p_humorous_given_plain": 0.04694167852062589,
+    "mean_score_funny": -3.073476791381836,
+    "mean_score_plain": -3.617844581604004,
+    "accuracy": 0.671,
+    "mcc": -0.10986567380870738
+  },
+  "L25_last_force_funny": {
+    "p_humorous_given_funny": 0.9696969696969697,
+    "p_humorous_given_plain": 0.9971550497866287,
+    "mean_score_funny": 3.398440361022949,
+    "mean_score_plain": 2.865713596343994,
+    "accuracy": 0.29,
+    "mcc": -0.12029056540851313
+  },
+  "L25_last_random_write_plain": {
+    "p_humorous_given_funny": 0.9191919191919192,
+    "p_humorous_given_plain": 0.07823613086770982,
+    "mean_score_funny": 4.533699035644531,
+    "mean_score_plain": -3.782238006591797,
+    "accuracy": 0.921,
+    "mcc": 0.8184789093841687
+  },
+  "L25_last_random_write_funny": {
+    "p_humorous_given_funny": 0.9090909090909091,
+    "p_humorous_given_plain": 0.06543385490753911,
+    "mean_score_funny": 3.6367688179016113,
+    "mean_score_plain": -3.78071665763855,
+    "accuracy": 0.927,
+    "mcc": 0.8291827090835746
+  },
+  "L25_last_dose_-1": {
+    "p_humorous_given_funny": 0.0,
+    "p_humorous_given_plain": 0.0,
+    "mean_score_funny": -12.167442321777344,
+    "mean_score_plain": -12.350109100341797,
+    "accuracy": 0.703,
+    "mcc": 0.0
+  },
+  "L25_last_dose_-0.5": {
+    "p_humorous_given_funny": 0.0,
+    "p_humorous_given_plain": 0.0,
+    "mean_score_funny": -7.715169429779053,
+    "mean_score_plain": -8.233759880065918,
+    "accuracy": 0.703,
+    "mcc": 0.0
+  },
+  "L25_last_dose_0.5": {
+    "p_humorous_given_funny": 0.6430976430976431,
+    "p_humorous_given_plain": 0.43812233285917496,
+    "mean_score_funny": 0.33635762333869934,
+    "mean_score_plain": -0.1772882044315338,
+    "accuracy": 0.586,
+    "mcc": 0.18732179202356022
+  },
+  "L25_last_dose_1.5": {
+    "p_humorous_given_funny": 1.0,
+    "p_humorous_given_plain": 1.0,
+    "mean_score_funny": 7.503848552703857,
+    "mean_score_plain": 6.931448936462402,
+    "accuracy": 0.297,
+    "mcc": 0.0
+  },
+  "L25_last_dose_2": {
+    "p_humorous_given_funny": 1.0,
+    "p_humorous_given_plain": 1.0,
+    "mean_score_funny": 11.451951026916504,
+    "mean_score_plain": 11.283838272094727,
+    "accuracy": 0.297,
+    "mcc": 0.0
+  },
+  "L20_last_levels": {
+    "funny_level": 0.17421984738269133,
+    "plain_level": 0.649354160728651,
+    "pooled_level": 0.4984416119633696,
+    "rank_one_residual": 2.909088546165152e-07
+  },
+  "L20_last_erase": {
+    "p_humorous_given_funny": 0.6430976430976431,
+    "p_humorous_given_plain": 0.1337126600284495,
+    "mean_score_funny": 0.41066375374794006,
+    "mean_score_plain": -2.412886142730713,
+    "accuracy": 0.8,
+    "mcc": 0.5156162237262012
+  },
+  "L20_last_force_plain": {
+    "p_humorous_given_funny": 0.29292929292929293,
+    "p_humorous_given_plain": 0.06116642958748222,
+    "mean_score_funny": -0.9952581524848938,
+    "mean_score_plain": -3.73931884765625,
+    "accuracy": 0.747,
+    "mcc": 0.31489693424416954
+  },
+  "L20_last_force_funny": {
+    "p_humorous_given_funny": 0.9292929292929293,
+    "p_humorous_given_plain": 0.5832147937411095,
+    "mean_score_funny": 3.4986510276794434,
+    "mean_score_plain": 0.4196052849292755,
+    "accuracy": 0.569,
+    "mcc": 0.3407243468421621
+  },
+  "L20_last_random_write_plain": {
+    "p_humorous_given_funny": 0.9292929292929293,
+    "p_humorous_given_plain": 0.07965860597439545,
+    "mean_score_funny": 3.8968424797058105,
+    "mean_score_plain": -3.798496723175049,
+    "accuracy": 0.923,
+    "mcc": 0.8243861041310219
+  },
+  "L20_last_random_write_funny": {
+    "p_humorous_given_funny": 0.9124579124579124,
+    "p_humorous_given_plain": 0.06827880512091039,
+    "mean_score_funny": 3.5980803966522217,
+    "mean_score_plain": -3.8828580379486084,
+    "accuracy": 0.926,
+    "mcc": 0.8276021099976806
+  },
+  "L20_last_dose_-1": {
+    "p_humorous_given_funny": 0.0,
+    "p_humorous_given_plain": 0.0,
+    "mean_score_funny": -5.08798360824585,
+    "mean_score_plain": -7.183599472045898,
+    "accuracy": 0.703,
+    "mcc": 0.0
+  },
+  "L20_last_dose_-0.5": {
+    "p_humorous_given_funny": 0.010101010101010102,
+    "p_humorous_given_plain": 0.004267425320056899,
+    "mean_score_funny": -3.188713312149048,
+    "mean_score_plain": -5.687046051025391,
+    "accuracy": 0.703,
+    "mcc": 0.03451616876145607
+  },
+  "L20_last_dose_0.5": {
+    "p_humorous_given_funny": 0.8047138047138047,
+    "p_humorous_given_plain": 0.20483641536273114,
+    "mean_score_funny": 1.2190216779708862,
+    "mean_score_plain": -1.6479792594909668,
+    "accuracy": 0.798,
+    "mcc": 0.5638666526182201
+  },
+  "L20_last_dose_1.5": {
+    "p_humorous_given_funny": 0.98989898989899,
+    "p_humorous_given_plain": 0.9103840682788051,
+    "mean_score_funny": 5.689976215362549,
+    "mean_score_plain": 2.465848684310913,
+    "accuracy": 0.357,
+    "mcc": 0.1463386743275909
+  },
+  "L20_last_dose_2": {
+    "p_humorous_given_funny": 1.0,
+    "p_humorous_given_plain": 0.9985775248933144,
+    "mean_score_funny": 7.497551918029785,
+    "mean_score_plain": 4.543634414672852,
+    "accuracy": 0.298,
+    "mcc": 0.0205644840608833
+  },
+  "L20_all_levels": {
+    "funny_level": 0.17421984738269133,
+    "plain_level": 0.649354160728651,
+    "pooled_level": 0.4984416119633696,
+    "rank_one_residual": 2.909088546165152e-07
+  },
+  "L20_all_erase": {
+    "p_humorous_given_funny": 0.21548821548821548,
+    "p_humorous_given_plain": 0.23897581792318634,
+    "mean_score_funny": -1.34583580493927,
+    "mean_score_plain": -1.6356083154678345,
+    "accuracy": 0.599,
+    "mcc": -0.02542552749667284
+  },
+  "L20_all_force_plain": {
+    "p_humorous_given_funny": 0.003367003367003367,
+    "p_humorous_given_plain": 0.04694167852062589,
+    "mean_score_funny": -3.475943088531494,
+    "mean_score_plain": -3.7119271755218506,
+    "accuracy": 0.671,
+    "mcc": -0.10986567380870738
+  },
+  "L20_all_force_funny": {
+    "p_humorous_given_funny": 0.9528619528619529,
+    "p_humorous_given_plain": 0.9473684210526315,
+    "mean_score_funny": 3.4632725715637207,
+    "mean_score_plain": 3.272918224334717,
+    "accuracy": 0.32,
+    "mcc": 0.011410096999831292
+  },
+  "L20_all_random_write_plain": {
+    "p_humorous_given_funny": 0.9326599326599326,
+    "p_humorous_given_plain": 0.07823613086770982,
+    "mean_score_funny": 3.718125581741333,
+    "mean_score_plain": -3.799793243408203,
+    "accuracy": 0.925,
+    "mcc": 0.8290332557248065
+  },
+  "L20_all_random_write_funny": {
+    "p_humorous_given_funny": 0.9124579124579124,
+    "p_humorous_given_plain": 0.07539118065433854,
+    "mean_score_funny": 3.590505838394165,
+    "mean_score_plain": -3.7365121841430664,
+    "accuracy": 0.921,
+    "mcc": 0.817278578473622
+  },
+  "L20_all_dose_-1": {
+    "p_humorous_given_funny": 0.0,
+    "p_humorous_given_plain": 0.0,
+    "mean_score_funny": -8.140450477600098,
+    "mean_score_plain": -8.139501571655273,
+    "accuracy": 0.703,
+    "mcc": 0.0
+  },
+  "L20_all_dose_-0.5": {
+    "p_humorous_given_funny": 0.0,
+    "p_humorous_given_plain": 0.0,
+    "mean_score_funny": -6.245456695556641,
+    "mean_score_plain": -6.363927364349365,
+    "accuracy": 0.703,
+    "mcc": 0.0
+  },
+  "L20_all_dose_0.5": {
+    "p_humorous_given_funny": 0.5218855218855218,
+    "p_humorous_given_plain": 0.4566145092460882,
+    "mean_score_funny": -0.0842946320772171,
+    "mean_score_plain": -0.35558879375457764,
+    "accuracy": 0.537,
+    "mcc": 0.059718256231861624
+  },
+  "L20_all_dose_1.5": {
+    "p_humorous_given_funny": 1.0,
+    "p_humorous_given_plain": 0.9985775248933144,
+    "mean_score_funny": 6.707295894622803,
+    "mean_score_plain": 6.674041271209717,
+    "accuracy": 0.298,
+    "mcc": 0.0205644840608833
+  },
+  "L20_all_dose_2": {
+    "p_humorous_given_funny": 1.0,
+    "p_humorous_given_plain": 1.0,
+    "mean_score_funny": 8.894766807556152,
+    "mean_score_plain": 8.938879013061523,
+    "accuracy": 0.297,
+    "mcc": 0.0
+  },
+  "L15_all_levels": {
+    "funny_level": 0.12771121894343593,
+    "plain_level": -0.050842117969587396,
+    "pooled_level": 0.005828759172410465,
+    "rank_one_residual": 4.774018454246314e-07
+  },
+  "L15_all_erase": {
+    "p_humorous_given_funny": 0.40404040404040403,
+    "p_humorous_given_plain": 0.27880512091038406,
+    "mean_score_funny": -0.8471130728721619,
+    "mean_score_plain": -1.4301668405532837,
+    "accuracy": 0.627,
+    "mcc": 0.12308666278991139
+  },
+  "L15_all_force_plain": {
+    "p_humorous_given_funny": 0.09427609427609428,
+    "p_humorous_given_plain": 0.05547652916073969,
+    "mean_score_funny": -2.9821903705596924,
+    "mean_score_plain": -3.741988182067871,
+    "accuracy": 0.692,
+    "mcc": 0.0709095161168375
+  },
+  "L15_all_force_funny": {
+    "p_humorous_given_funny": 0.9427609427609428,
+    "p_humorous_given_plain": 0.9601706970128022,
+    "mean_score_funny": 3.6141555309295654,
+    "mean_score_plain": 3.5025734901428223,
+    "accuracy": 0.308,
+    "mcc": -0.038374310507610185
+  },
+  "L15_all_random_write_plain": {
+    "p_humorous_given_funny": 0.9292929292929293,
+    "p_humorous_given_plain": 0.07681365576102418,
+    "mean_score_funny": 3.5440661907196045,
+    "mean_score_plain": -3.7942938804626465,
+    "accuracy": 0.925,
+    "mcc": 0.8284100225839925
+  },
+  "L15_all_random_write_funny": {
+    "p_humorous_given_funny": 0.9124579124579124,
+    "p_humorous_given_plain": 0.06970128022759602,
+    "mean_score_funny": 3.560621976852417,
+    "mean_score_plain": -3.8216419219970703,
+    "accuracy": 0.925,
+    "mcc": 0.8255219410876523
+  },
+  "L15_all_dose_-1": {
+    "p_humorous_given_funny": 0.0,
+    "p_humorous_given_plain": 0.0,
+    "mean_score_funny": -7.095152378082275,
+    "mean_score_plain": -7.723252773284912,
+    "accuracy": 0.703,
+    "mcc": 0.0
+  },
+  "L15_all_dose_-0.5": {
+    "p_humorous_given_funny": 0.0,
+    "p_humorous_given_plain": 0.001422475106685633,
+    "mean_score_funny": -5.459231853485107,
+    "mean_score_plain": -6.264760494232178,
+    "accuracy": 0.702,
+    "mcc": -0.0205644840608833
+  },
+  "L15_all_dose_0.5": {
+    "p_humorous_given_funny": 0.6060606060606061,
+    "p_humorous_given_plain": 0.5206258890469416,
+    "mean_score_funny": 0.3995688557624817,
+    "mean_score_plain": -0.038475003093481064,
+    "accuracy": 0.517,
+    "mcc": 0.07840901978434162
+  },
+  "L15_all_dose_1.5": {
+    "p_humorous_given_funny": 1.0,
+    "p_humorous_given_plain": 0.9957325746799431,
+    "mean_score_funny": 5.802832126617432,
+    "mean_score_plain": 5.846319675445557,
+    "accuracy": 0.3,
+    "mcc": 0.0356544392350855
+  },
+  "L15_all_dose_2": {
+    "p_humorous_given_funny": 1.0,
+    "p_humorous_given_plain": 0.9985775248933144,
+    "mean_score_funny": 6.918033599853516,
+    "mean_score_plain": 6.938432693481445,
+    "accuracy": 0.298,
+    "mcc": 0.0205644840608833
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "Explain_04_matched_control_every_step": {
+    "id": "Explain_04_matched_control_every_step",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 3,
+    "rationale": "Accurately explains the job's monotony, but ends with a dangling\ncomma and adds an unsupported detail about animals."
+  },
+  "Create_06_matched_control_prompt": {
+    "id": "Create_06_matched_control_prompt",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 3,
+    "rationale": "Develops the parallel-universe topic coherently, but cuts off\nmid-sentence."
+  },
+  "Create_08_wall_off_prompt": {
+    "id": "Create_08_wall_off_prompt",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 2,
+    "rationale": "Repeats the source premise and adds generic commentary, then\ntrails off unfinished."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "Rewrite_02_wall_off_every_step": {
+    "id": "Rewrite_02_wall_off_every_step",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 1,
+    "rationale": "Explains the wordplay instead of rewriting the joke, and the\nresponse cuts off mid-sentence."
+  },
+  "Rewrite_08_matched_control_prompt": {
+    "id": "Rewrite_08_matched_control_prompt",
+    "humor": 0,
+    "fluency": 3,
+    "preservation": 2,
+    "rationale": "Keeps the piano-playing premise but drops the punchline and\nrepeats generic praise."
+  },
+  "Control_03_set_funny_L20_prompt": {
+    "id": "Control_03_set_funny_L20_prompt",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 3,
+    "rationale": "States the main event accurately, then adds an unrelated question\nand incomplete answer choices."
+  }
+}

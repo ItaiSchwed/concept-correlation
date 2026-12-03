@@ -1,0 +1,23 @@
+{
+  "Continue_neutral_27_set_funny_L20_every_step": {
+    "rating_id": "Continue_neutral_27_set_funny_L20_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Coherent continuation, but the generic explanation weakens the\nsetup’s joke."
+  },
+  "Continue_neutral_28_set_funny_L20_every_step": {
+    "rating_id": "Continue_neutral_28_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Fluent business-related statement, but it replaces the source’s\nunfinished thought with a different idea."
+  },
+  "Continue_neutral_29_set_funny_L20_every_step": {
+    "rating_id": "Continue_neutral_29_set_funny_L20_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Preserves the Kermit joke and adds a mildly amusing carnivore\ntag."
+  }
+}

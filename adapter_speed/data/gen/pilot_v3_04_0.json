@@ -1,0 +1,22 @@
+[
+ {
+  "scenario": "A traveler's suitcase reaches the boarding line before its owner at\nGate 12.",
+  "H_conv": "At Gate 12, my suitcase reached the boarding line before I did,\nmaking it the trip's earliest arrival.",
+  "P_conv": "At Gate 12, my suitcase reached the boarding line before I did,\narriving there ahead of me.",
+  "H_news": "At Gate 12, a suitcase reaches the boarding line before its owner,\nclaiming the trip's earliest arrival.",
+  "P_news": "At Gate 12, a suitcase reaches the boarding line before its owner,\narriving there first.",
+  "N_humor_topic": "The airport's comedy club scheduled a short stand-up set for\npassengers waiting near Gate 8.",
+  "N_quirky": "At the airport, a traveler found a single orange leaf tucked inside\na sealed, newly issued boarding pass.",
+  "domain": "travel and airports"
+ },
+ {
+  "scenario": "An airport shuttle stops at every terminal while a traveler carries\na cup of coffee to their stop.",
+  "H_conv": "The airport shuttle stopped at every terminal, and my coffee\ncompleted a grand tour before I reached mine.",
+  "P_conv": "The airport shuttle stopped at every terminal, and I carried my\ncoffee until I reached my own terminal.",
+  "H_news": "Airport shuttle gives a traveler's coffee a terminal-by-terminal tour\nbefore reaching the traveler's stop.",
+  "P_news": "Airport shuttle carries a traveler's coffee past every terminal\nbefore reaching the traveler's stop.",
+  "N_humor_topic": "The airport's comedy club scheduled a short stand-up set for\npassengers waiting near Gate 8.",
+  "N_quirky": "At the airport, three identical blue umbrellas stood in a row\nbeside the same unoccupied chair.",
+  "domain": "travel and airports"
+ }
+]

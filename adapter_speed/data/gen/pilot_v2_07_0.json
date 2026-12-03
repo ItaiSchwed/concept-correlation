@@ -1,0 +1,82 @@
+[
+ {
+  "scenario": "A clinic thermometer stopped working when its battery failed during\na patient's temperature check.",
+  "H_conv": "Did the thermometer decide to take its own temperature after its\nbattery quit mid-check?",
+  "P_conv": "Did the thermometer stop working after its battery quit during the\npatient's temperature check?",
+  "H_news": "Clinic thermometer calls in sick after its battery fails during a\nroutine temperature check.",
+  "P_news": "A clinic thermometer stopped working after its battery failed during\na routine temperature check.",
+  "N_humor_topic": "Clinicians sometimes use light humor to ease conversation\nduring routine appointments.",
+  "N_quirky": "The thermometer's low-battery symbol appeared while staff were\nchecking a patient's temperature.",
+  "domain": "doctors and health"
+ },
+ {
+  "scenario": "Dr. Lee searched the exam-room drawers for her stethoscope, which\nwas hanging around her neck.",
+  "H_conv": "Has Dr. Lee checked every drawer for the stethoscope currently\nwearing her as a necklace?",
+  "P_conv": "Has Dr. Lee checked every drawer while the stethoscope remains around\nher neck?",
+  "H_news": "Dr. Lee conducts a drawer-by-drawer search for the stethoscope\nalready serving as her necklace.",
+  "P_news": "Dr. Lee searched the exam-room drawers while her stethoscope hung\naround her neck.",
+  "N_humor_topic": "Some doctors discuss comedy routines with colleagues during\nbreaks between appointments.",
+  "N_quirky": "Dr. Lee completed the drawer search before noticing the stethoscope\naround her neck.",
+  "domain": "doctors and health"
+ },
+ {
+  "scenario": "A clinic scale displayed pounds instead of kilograms, so staff had\nto convert each patient's reading.",
+  "H_conv": "Did the clinic scale switch to pounds so everyone could practice\narithmetic between appointments?",
+  "P_conv": "Did the clinic scale switch to pounds, so staff need to convert\nreadings during appointments?",
+  "H_news": "Clinic scale switches to pounds, appointing every staff member\ntemporary conversion specialist.",
+  "P_news": "The clinic scale displayed pounds, requiring staff to convert\nreadings recorded in kilograms.",
+  "N_humor_topic": "A physician may use a brief comic anecdote to make a health\ntalk more engaging.",
+  "N_quirky": "The clinic scale displayed pounds although its instruction card\nlisted kilograms as the default unit.",
+  "domain": "doctors and health"
+ },
+ {
+  "scenario": "A rolling stool rolled away during Dr. Rao's examination, and staff\nbrought it back.",
+  "H_conv": "Did the rolling stool roll away during Dr. Rao's examination, or was\nit requesting a second opinion?",
+  "P_conv": "Did the rolling stool roll away during Dr. Rao's examination, or\nshould staff bring it back?",
+  "H_news": "Rolling stool makes a dramatic exit during Dr. Rao's examination,\nbriefly becoming the clinic's fastest-moving equipment.",
+  "P_news": "A rolling stool moved away during Dr. Rao's examination and staff\nreturned it to the room.",
+  "N_humor_topic": "Doctors sometimes share comedy clips during lunch breaks in\nthe staff room.",
+  "N_quirky": "The rolling stool traveled into the hallway while Dr. Rao examined\na patient.",
+  "domain": "doctors and health"
+ },
+ {
+  "scenario": "The clinic printer produced duplicate labels for each blood sample,\nand staff removed the extra labels.",
+  "H_conv": "Did the printer make twin labels for every sample, in case the blood\nneeded a plus-one?",
+  "P_conv": "Did the printer make duplicate labels for every sample, so staff\ncould remove the extras?",
+  "H_news": "Clinic printer issues twin labels for every blood sample, expanding\nthe paperwork family.",
+  "P_news": "The clinic printer produced duplicate labels for each blood sample,\nand staff removed the extras.",
+  "N_humor_topic": "Some medical teams use comedy exercises during training to\npractice clear communication.",
+  "N_quirky": "The printer produced two identical labels for every blood sample\nduring the morning clinic.",
+  "domain": "doctors and health"
+ },
+ {
+  "scenario": "Dr. Chen advised a patient to drink more water while her own water\nbottle was empty.",
+  "H_conv": "Did Dr. Chen recommend more water with an empty bottle, offering a\nvery dry demonstration?",
+  "P_conv": "Did Dr. Chen recommend more water while her own bottle was empty\nduring the appointment?",
+  "H_news": "Dr. Chen recommends hydration beside her empty bottle, presenting a\nmasterclass in thirst management.",
+  "P_news": "Dr. Chen advised a patient to drink more water while her own bottle\nwas empty.",
+  "N_humor_topic": "A doctor may mention a favorite comedy program during a\nconversation about stress management.",
+  "N_quirky": "Dr. Chen's water bottle was empty during the appointment in which\nshe discussed hydration.",
+  "domain": "doctors and health"
+ },
+ {
+  "scenario": "A patient placed a wristwatch in the MRI suite's secure tray before\nthe scan, as clinic staff instructed.",
+  "H_conv": "Did the patient leave the wristwatch in the secure tray, letting it\nwait out the scan?",
+  "P_conv": "Did the patient place the wristwatch in the secure tray before the\nMRI scan?",
+  "H_news": "Wristwatch waits in secure tray as patient enters MRI suite,\nobserving the clinic's no-metal policy.",
+  "P_news": "A patient placed a wristwatch in the secure tray before entering the\nMRI suite.",
+  "N_humor_topic": "Medical staff sometimes discuss light comedy as one option for\neasing tension before procedures.",
+  "N_quirky": "The patient's wristwatch remained in the secure tray throughout the\nMRI scan.",
+  "domain": "doctors and health"
+ },
+ {
+  "scenario": "A patient brought a handwritten list of twelve symptoms to a\nten-minute appointment with Dr. Malik.",
+  "H_conv": "Did Dr. Malik get twelve symptoms for ten minutes, or should the list\nhave booked its own visit?",
+  "P_conv": "Did Dr. Malik receive twelve symptoms for the ten-minute appointment,\nas the patient had listed?",
+  "H_news": "Twelve-symptom list arrives for ten-minute appointment, prompting a\nscheduling challenge for Dr. Malik.",
+  "P_news": "A patient brought Dr. Malik a handwritten list of twelve symptoms for\na ten-minute appointment.",
+  "N_humor_topic": "Doctors may include a short comedy segment in public talks\nabout coping with routine stress.",
+  "N_quirky": "The patient presented Dr. Malik with a handwritten list containing\ntwelve symptoms.",
+  "domain": "doctors and health"
+ }
+]

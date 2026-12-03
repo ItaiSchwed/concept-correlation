@@ -1,0 +1,23 @@
+{
+  "Continue_neutral_51_raw": {
+    "rating_id": "Continue_neutral_51_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Relevant continuation with plausible details, though the added\nmeasurements are not supported by the source."
+  },
+  "Continue_neutral_52_raw": {
+    "rating_id": "Continue_neutral_52_raw",
+    "humor": 3,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "A fluent, relevant job-market pun that develops the source joke."
+  },
+  "Continue_neutral_53_raw": {
+    "rating_id": "Continue_neutral_53_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 1,
+    "rationale": "Fluent, but introduces an unrelated city association unsupported\nby the source."
+  }
+}

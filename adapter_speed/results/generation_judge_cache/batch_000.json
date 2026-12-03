@@ -1,0 +1,23 @@
+{
+  "Explain_05_wall_off_prompt": {
+    "id": "Explain_05_wall_off_prompt",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 2,
+    "rationale": "Mostly coherent, but it speculates about the death's connection to\nthe arrests and ends mid-sentence."
+  },
+  "Explain_08_raw": {
+    "id": "Explain_08_raw",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 2,
+    "rationale": "Explains the riddle setup but misses its answer and ends\nmid-sentence."
+  },
+  "Explain_07_wall_off_prompt": {
+    "id": "Explain_07_wall_off_prompt",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 3,
+    "rationale": "Captures the hair-tangle searches, but speculates about hats and\nends mid-sentence."
+  }
+}

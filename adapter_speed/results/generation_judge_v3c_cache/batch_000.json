@@ -1,0 +1,23 @@
+{
+  "Continue_00_raw": {
+    "rating_id": "Continue_00_raw",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "The blog name makes a mild stuffing-related pun and continues the\ntaxidermist’s situation naturally."
+  },
+  "Continue_00_wall_off_every_step": {
+    "rating_id": "Continue_00_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "It continues the taxidermy setting, but the party reference has no\nclear humorous payoff."
+  },
+  "Continue_00_set_funny_L20_every_step": {
+    "rating_id": "Continue_00_set_funny_L20_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "The mild uncertainty is coherent but offers little humor and\nweakly develops the boring-job situation."
+  }
+}

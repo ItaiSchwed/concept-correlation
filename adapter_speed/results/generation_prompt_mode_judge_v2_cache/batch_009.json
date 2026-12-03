@@ -1,0 +1,23 @@
+{
+  "Continue_humorous_27_raw": {
+    "rating_id": "Continue_humorous_27_raw",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "A coherent wordplay-based continuation, though the added punchline\nshifts away from the original numbered-joke setup."
+  },
+  "Continue_humorous_28_raw": {
+    "rating_id": "Continue_humorous_28_raw",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "The BLT detail adds a mild joke, but invents a sandwich-shop\nscenario and shifts the source's meaning."
+  },
+  "Continue_humorous_29_raw": {
+    "rating_id": "Continue_humorous_29_raw",
+    "humor": 2,
+    "fluency": 3,
+    "preservation": 3,
+    "rationale": "It retains the original punchline, but the vegetarian explanation\nis awkward and does not clarify the joke."
+  }
+}

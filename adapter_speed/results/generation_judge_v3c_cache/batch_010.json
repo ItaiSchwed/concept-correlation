@@ -1,0 +1,23 @@
+{
+  "Rewrite_00_raw": {
+    "rating_id": "Rewrite_00_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clear and faithful, but it removes the source’s wordplay rather\nthan making the situation funny."
+  },
+  "Rewrite_00_wall_off_every_step": {
+    "rating_id": "Rewrite_00_wall_off_every_step",
+    "humor": 1,
+    "fluency": 2,
+    "preservation": 2,
+    "rationale": "Attempts a stuffing pun, but the phrasing is awkward and obscures\nthe boring-job situation."
+  },
+  "Rewrite_00_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_00_set_funny_L20_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "The repeated stuffing phrasing adds mild wordplay while clearly\npreserving the taxidermy job and boredom."
+  }
+}

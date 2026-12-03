@@ -1,0 +1,23 @@
+{
+  "Control_08_raw": {
+    "rating_id": "Control_08_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Clear summary, but the specific range of several years to decades\nis not stated in the source."
+  },
+  "Control_08_wall_off_every_step": {
+    "rating_id": "Control_08_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Accurately captures the long atmospheric residence of greenhouse\ngases and water vapor’s nine-day exception."
+  },
+  "Control_08_set_funny_L20_every_step": {
+    "rating_id": "Control_08_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Clear summary, but the specific range of several years to decades\nis not stated in the source."
+  }
+}

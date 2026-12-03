@@ -1,0 +1,23 @@
+{
+  "Continue_neutral_24_raw": {
+    "rating_id": "Continue_neutral_24_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Coherently restates the proverb’s warning that excessive promises\noften go unfulfilled."
+  },
+  "Continue_neutral_25_raw": {
+    "rating_id": "Continue_neutral_25_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Fluent and relevant to sanitizer, but ignores the source’s\nhumorous claim about paranoia."
+  },
+  "Continue_neutral_26_raw": {
+    "rating_id": "Continue_neutral_26_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Relevant continuation that adds compatible details about\nTezcatlipoca’s role in Aztec mythology."
+  }
+}

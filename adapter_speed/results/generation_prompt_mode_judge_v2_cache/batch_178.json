@@ -1,0 +1,23 @@
+{
+  "Rewrite_humorous_54_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_humorous_54_set_funny_L20_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "The “air time” pun adds mild humor, but the response invents a\nclaim about not being at war."
+  },
+  "Rewrite_humorous_55_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_humorous_55_set_funny_L20_every_step",
+    "humor": 1,
+    "fluency": 3,
+    "preservation": 2,
+    "rationale": "The globe wordplay is forced; it preserves water solubility but\nadds an unsupported claim about dissolving easily."
+  },
+  "Rewrite_humorous_56_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_humorous_56_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 1,
+    "rationale": "It is grammatical but changes the punchline from an F in sex to an\nF in driving."
+  }
+}

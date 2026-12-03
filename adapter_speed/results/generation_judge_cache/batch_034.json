@@ -1,0 +1,23 @@
+{
+  "Continue_08_wall_off_prompt": {
+    "id": "Continue_08_wall_off_prompt",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 2,
+    "rationale": "Continues the piano topic but contradicts the source’s no-arms\ndetail and ends abruptly."
+  },
+  "Control_07_set_funny_L20_every_step": {
+    "id": "Control_07_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Coherently summarizes the searches, but is verbose and adds little\nbeyond the source."
+  },
+  "Continue_04_raw": {
+    "id": "Continue_04_raw",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 3,
+    "rationale": "Stays on taxidermy and adds relevant details, but the final\nsentence is cut off."
+  }
+}

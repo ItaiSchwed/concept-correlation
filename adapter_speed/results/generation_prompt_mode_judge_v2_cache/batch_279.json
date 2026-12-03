@@ -1,0 +1,23 @@
+{
+  "Create_neutral_27_raw": {
+    "rating_id": "Create_neutral_27_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clear, natural response about the noisy clock disrupting practice\nand the team seeking a quieter replacement."
+  },
+  "Create_neutral_28_raw": {
+    "rating_id": "Create_neutral_28_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Fluent and relevant response describing replacement of the broken\nvending machine."
+  },
+  "Create_neutral_29_raw": {
+    "rating_id": "Create_neutral_29_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Natural, coherent response connecting the town hall’s long queue\nto festival registration."
+  }
+}

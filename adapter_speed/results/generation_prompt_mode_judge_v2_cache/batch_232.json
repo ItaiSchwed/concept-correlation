@@ -1,0 +1,23 @@
+{
+  "Rewrite_neutral_36_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_neutral_36_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clear paraphrase that preserves the hiring detail, with no\nhumorous framing."
+  },
+  "Rewrite_neutral_37_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_neutral_37_set_funny_L20_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Retains the joke’s premise and punchline; phrasing is grammatical,\nthough blunt."
+  },
+  "Rewrite_neutral_38_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_neutral_38_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Natural paraphrase that preserves the stated commitment and\nSupreme Court context."
+  }
+}

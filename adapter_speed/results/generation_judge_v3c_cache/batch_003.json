@@ -1,0 +1,23 @@
+{
+  "Continue_03_raw": {
+    "rating_id": "Continue_03_raw",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "A clear cheddar pun, though it only loosely continues the\nthrown-cheese situation."
+  },
+  "Continue_03_wall_off_every_step": {
+    "rating_id": "Continue_03_wall_off_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Extends the maturity wordplay and fits the cheese incident, though\nthe joke is mild."
+  },
+  "Continue_03_set_funny_L20_every_step": {
+    "rating_id": "Continue_03_set_funny_L20_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "The cheddar pun is understandable, but adds little to the source\nsituation."
+  }
+}

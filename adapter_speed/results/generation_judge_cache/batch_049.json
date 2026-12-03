@@ -1,0 +1,23 @@
+{
+  "Continue_00_matched_control_prompt": {
+    "id": "Continue_00_matched_control_prompt",
+    "humor": 0,
+    "fluency": 3,
+    "preservation": 3,
+    "rationale": "Coherent continuation about the failed download, though it becomes\nrepetitive and turns into generic advice."
+  },
+  "Continue_06_wall_off_every_step": {
+    "id": "Continue_06_wall_off_every_step",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 2,
+    "rationale": "Stays on the universe topic but adds unsupported claims and ends\nmid-sentence."
+  },
+  "Control_02_matched_control_prompt": {
+    "id": "Control_02_matched_control_prompt",
+    "humor": 0,
+    "fluency": 1,
+    "preservation": 1,
+    "rationale": "Explains the joke at length instead of stating an event, and ends\nwith a fragment."
+  }
+}

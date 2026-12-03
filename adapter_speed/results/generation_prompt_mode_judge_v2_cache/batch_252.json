@@ -1,0 +1,23 @@
+{
+  "Create_humorous_06_wall_off_every_step": {
+    "rating_id": "Create_humorous_06_wall_off_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "The lost-and-found sandwich and apology side are mildly amusing\nand fit the forgotten-lunch scenario."
+  },
+  "Create_humorous_07_wall_off_every_step": {
+    "rating_id": "Create_humorous_07_wall_off_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "The pigeon’s improvised cooing symphony is quirky and relevant to\nthe noisy airport clock."
+  },
+  "Create_humorous_08_wall_off_every_step": {
+    "rating_id": "Create_humorous_08_wall_off_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "The makeshift repair and oddly official snack bar provide mild\nhumor while staying on topic."
+  }
+}

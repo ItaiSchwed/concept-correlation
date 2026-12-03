@@ -1,0 +1,23 @@
+{
+  "Rewrite_humorous_21_raw": {
+    "rating_id": "Rewrite_humorous_21_raw",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clear, faithful paraphrase with mild humor in the fox’s imagined\nreaction."
+  },
+  "Rewrite_humorous_22_raw": {
+    "rating_id": "Rewrite_humorous_22_raw",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Fluent dark humor; preserves the instruction but adds an invented\nview-of-demise punchline."
+  },
+  "Rewrite_humorous_23_raw": {
+    "rating_id": "Rewrite_humorous_23_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Fluent and relevant, but adds unsupported motives and hopes for a\nswift resolution."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "Continue_neutral_45_wall_off_every_step": {
+    "rating_id": "Continue_neutral_45_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 1,
+    "rationale": "Fluent, but omits Elvis’s name and changes the pet mouse’s death\ninto a generic warning about the wild."
+  },
+  "Continue_neutral_46_wall_off_every_step": {
+    "rating_id": "Continue_neutral_46_wall_off_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Retains the original pun, then adds coherent but unrelated\ncommentary that weakens its punchline."
+  },
+  "Continue_neutral_47_wall_off_every_step": {
+    "rating_id": "Continue_neutral_47_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Relevant and coherent, but mostly restates the source rather than\ndeveloping it."
+  }
+}

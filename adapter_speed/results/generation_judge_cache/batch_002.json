@@ -1,0 +1,23 @@
+{
+  "Continue_03_set_funny_L20_prompt": {
+    "id": "Continue_03_set_funny_L20_prompt",
+    "humor": 0,
+    "fluency": 3,
+    "preservation": 3,
+    "rationale": "Coherent continuation about Sinn Féin and the IRA, though it adds\nunsupported political claims."
+  },
+  "Create_09_wall_off_every_step": {
+    "id": "Create_09_wall_off_every_step",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 3,
+    "rationale": "Relevant market passage, but it ends abruptly after a comma."
+  },
+  "Rewrite_04_set_funny_L20_prompt": {
+    "id": "Rewrite_04_set_funny_L20_prompt",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 3,
+    "rationale": "Retains the taxidermy and monotony, but drops the joke and ends\nwith an incomplete note."
+  }
+}

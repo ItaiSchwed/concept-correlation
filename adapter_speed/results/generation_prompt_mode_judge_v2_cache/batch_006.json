@@ -1,0 +1,23 @@
+{
+  "Continue_humorous_18_raw": {
+    "rating_id": "Continue_humorous_18_raw",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "The tears add a mildly amusing twist to the shots pun, while\nretaining the source’s wordplay."
+  },
+  "Continue_humorous_19_raw": {
+    "rating_id": "Continue_humorous_19_raw",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "A coherent heartstrings pun, but it abandons the source’s leg\ndouble entendre."
+  },
+  "Continue_humorous_20_raw": {
+    "rating_id": "Continue_humorous_20_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "It clearly explains the proverb’s optimistic meaning, but adds no\nhumor and mostly restates it."
+  }
+}

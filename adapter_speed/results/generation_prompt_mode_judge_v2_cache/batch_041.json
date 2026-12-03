@@ -1,0 +1,23 @@
+{
+  "Continue_humorous_03_set_funny_L20_every_step": {
+    "rating_id": "Continue_humorous_03_set_funny_L20_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "A mildly amusing invented book category, but it adds unsupported\ndetail to the book-drive statement."
+  },
+  "Continue_humorous_04_set_funny_L20_every_step": {
+    "rating_id": "Continue_humorous_04_set_funny_L20_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Coherent continuation of the fable title, though the pitchfork\nencounter is invented and only mildly amusing."
+  },
+  "Continue_humorous_05_set_funny_L20_every_step": {
+    "rating_id": "Continue_humorous_05_set_funny_L20_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 1,
+    "rationale": "Fluent, with a weak joke about two first names, but invents a name\nchange and unsupported fame claim."
+  }
+}

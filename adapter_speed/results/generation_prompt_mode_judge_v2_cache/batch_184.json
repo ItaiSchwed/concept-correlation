@@ -1,0 +1,23 @@
+{
+  "Rewrite_neutral_12_raw": {
+    "rating_id": "Rewrite_neutral_12_raw",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Keeps the rooster’s wordplay and meaning in a clear, grammatical\nsentence."
+  },
+  "Rewrite_neutral_13_raw": {
+    "rating_id": "Rewrite_neutral_13_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clearly restates the reported migration figure and time period."
+  },
+  "Rewrite_neutral_14_raw": {
+    "rating_id": "Rewrite_neutral_14_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 1,
+    "rationale": "Grammatical, but incorrectly makes the family spokesperson the\nperson filing the appeal."
+  }
+}

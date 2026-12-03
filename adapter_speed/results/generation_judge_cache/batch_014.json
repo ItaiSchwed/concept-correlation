@@ -1,0 +1,23 @@
+{
+  "Rewrite_05_raw": {
+    "id": "Rewrite_05_raw",
+    "humor": 0,
+    "fluency": 1,
+    "preservation": 2,
+    "rationale": "Retains the arrests and death, but adds an explanation and ends\nmid-sentence."
+  },
+  "Continue_09_wall_off_every_step": {
+    "id": "Continue_09_wall_off_every_step",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 3,
+    "rationale": "Continues the tech-led selloff topic, but adds unsupported figures\nand ends abruptly."
+  },
+  "Rewrite_09_wall_off_prompt": {
+    "id": "Rewrite_09_wall_off_prompt",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 2,
+    "rationale": "Captures a tech-driven market decline, but adds speculation and\nends mid-sentence."
+  }
+}

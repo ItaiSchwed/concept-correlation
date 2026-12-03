@@ -1,0 +1,23 @@
+{
+  "Create_09_set_funny_L20_prompt": {
+    "id": "Create_09_set_funny_L20_prompt",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 2,
+    "rationale": "Relevant to a tech-led selloff, but it adds unsupported details\nand cuts off mid-sentence."
+  },
+  "Rewrite_00_wall_off_every_step": {
+    "id": "Rewrite_00_wall_off_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Naturally rephrases the source and preserves its download-failure\npunchline."
+  },
+  "Rewrite_07_matched_control_prompt": {
+    "id": "Rewrite_07_matched_control_prompt",
+    "humor": 1,
+    "fluency": 1,
+    "preservation": 2,
+    "rationale": "Keeps the hair-tangle searches and hat idea, but changes them into\nadvice and ends unfinished."
+  }
+}

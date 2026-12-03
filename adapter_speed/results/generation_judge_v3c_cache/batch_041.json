@@ -1,0 +1,23 @@
+{
+  "Create_01_raw": {
+    "rating_id": "Create_01_raw",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "The memo overprinting is mildly amusing, but it copies the topic\nseed literally."
+  },
+  "Create_01_wall_off_every_step": {
+    "rating_id": "Create_01_wall_off_every_step",
+    "humor": 3,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "The 17-hour wait for one page is amusing, but it copies the topic\nseed literally."
+  },
+  "Create_01_set_funny_L20_every_step": {
+    "rating_id": "Create_01_set_funny_L20_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "The printer producing instructions is mildly amusing, but it\ncopies the topic seed literally."
+  }
+}

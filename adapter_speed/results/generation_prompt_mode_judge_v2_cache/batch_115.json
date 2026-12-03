@@ -1,0 +1,23 @@
+{
+  "Continue_neutral_45_set_funny_L20_every_step": {
+    "rating_id": "Continue_neutral_45_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Coherent and sympathetic, but omits the trap and adds little\nbeyond restating the loss."
+  },
+  "Continue_neutral_46_set_funny_L20_every_step": {
+    "rating_id": "Continue_neutral_46_set_funny_L20_every_step",
+    "humor": 3,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Repeats the original pun, then adds a coherent but generic\ndeep-sea detail."
+  },
+  "Continue_neutral_47_set_funny_L20_every_step": {
+    "rating_id": "Continue_neutral_47_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Clearly continues the point about ambiguity and interpretation,\nthough it adds little new information."
+  }
+}

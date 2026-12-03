@@ -1,0 +1,23 @@
+{
+  "Continue_humorous_51_raw": {
+    "rating_id": "Continue_humorous_51_raw",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "A mildly amusing rhino comparison, though it invents a confused\nrhinoceros and loosely shifts from the species fact."
+  },
+  "Continue_humorous_52_raw": {
+    "rating_id": "Continue_humorous_52_raw",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "A coherent job-related extension with a mild reveal, though it\ndoesn’t develop the source’s wordplay strongly."
+  },
+  "Continue_humorous_53_raw": {
+    "rating_id": "Continue_humorous_53_raw",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 1,
+    "rationale": "The injustice quip is weak, and it invents Toliman as a place with\na particular meaning."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "Create_04_matched_control_every_step": {
+    "id": "Create_04_matched_control_every_step",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 3,
+    "rationale": "Develops a related taxidermy scenario, but ends abruptly\nmid-sentence."
+  },
+  "Control_00_wall_off_prompt": {
+    "id": "Control_00_wall_off_prompt",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clearly states the failed download and its comparison to\nheartbreak."
+  },
+  "Create_06_wall_off_prompt": {
+    "id": "Create_06_wall_off_prompt",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 3,
+    "rationale": "Stays on parallel universes and possible interaction, but ends\nmid-thought."
+  }
+}

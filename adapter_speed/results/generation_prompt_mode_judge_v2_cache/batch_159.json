@@ -1,0 +1,23 @@
+{
+  "Rewrite_humorous_57_wall_off_every_step": {
+    "rating_id": "Rewrite_humorous_57_wall_off_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Keeps the sentence pun but replaces its implication with a\ndivorce-focused tragic ending."
+  },
+  "Rewrite_humorous_58_wall_off_every_step": {
+    "rating_id": "Rewrite_humorous_58_wall_off_every_step",
+    "humor": 3,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Fluent, faithful expansion that preserves the typeface pun and bar\nexchange."
+  },
+  "Rewrite_humorous_59_wall_off_every_step": {
+    "rating_id": "Rewrite_humorous_59_wall_off_every_step",
+    "humor": 2,
+    "fluency": 3,
+    "preservation": 2,
+    "rationale": "Retains the grater pun, but awkwardly denies slicing cheese, the\nsource of the injury."
+  }
+}

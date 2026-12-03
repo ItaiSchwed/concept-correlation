@@ -1,0 +1,23 @@
+{
+  "Control_06_set_funny_L20_every_step": {
+    "id": "Control_06_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 3,
+    "preservation": 4,
+    "rationale": "Accurately restates the claim, though the second sentence repeats\nthe first."
+  },
+  "Explain_00_wall_off_every_step": {
+    "id": "Explain_00_wall_off_every_step",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 3,
+    "rationale": "Explains the comparison accurately but cuts off mid-sentence."
+  },
+  "Rewrite_00_matched_control_prompt": {
+    "id": "Rewrite_00_matched_control_prompt",
+    "humor": 2,
+    "fluency": 2,
+    "preservation": 3,
+    "rationale": "Preserves the joke and key details, but repeats itself and ends\nmid-sentence."
+  }
+}

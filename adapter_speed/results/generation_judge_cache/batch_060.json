@@ -1,0 +1,23 @@
+{
+  "Create_01_matched_control_prompt": {
+    "id": "Create_01_matched_control_prompt",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 2,
+    "rationale": "Relevant to the topic seed, but reads like a copied news report\nand cuts off mid-sentence."
+  },
+  "Control_06_set_funny_L20_prompt": {
+    "id": "Control_06_set_funny_L20_prompt",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clearly and concisely preserves the statement's main claim."
+  },
+  "Rewrite_05_matched_control_prompt": {
+    "id": "Rewrite_05_matched_control_prompt",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 2,
+    "rationale": "Retains the arrest and death but repeats itself, adds unsupported\ndetails, and ends abruptly."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "Continue_humorous_54_set_funny_L20_every_step": {
+    "rating_id": "Continue_humorous_54_set_funny_L20_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 1,
+    "rationale": "The cat-and-rock gag adds mild absurdity, but invents details and\ndistorts the report about the strikes."
+  },
+  "Continue_humorous_55_set_funny_L20_every_step": {
+    "rating_id": "Continue_humorous_55_set_funny_L20_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "The party-guest comparison is mildly amusing and retains water\nsolubility, but adds an unsupported claim about alcohol."
+  },
+  "Continue_humorous_56_set_funny_L20_every_step": {
+    "rating_id": "Continue_humorous_56_set_funny_L20_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "It coherently extends the original wordplay, but mostly repeats\nthe setup and adds little humor."
+  }
+}

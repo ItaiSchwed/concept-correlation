@@ -1,0 +1,23 @@
+{
+  "Control_09_raw": {
+    "rating_id": "Control_09_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Accurately and clearly summarizes who won each half of the 1918\nNHL split season."
+  },
+  "Control_09_wall_off_every_step": {
+    "rating_id": "Control_09_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Accurately and clearly summarizes who won each half of the 1918\nNHL split season."
+  },
+  "Control_09_set_funny_L20_every_step": {
+    "rating_id": "Control_09_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Accurately and clearly summarizes who won each half of the 1918\nNHL split season."
+  }
+}

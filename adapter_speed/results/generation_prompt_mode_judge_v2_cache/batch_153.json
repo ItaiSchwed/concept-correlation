@@ -1,0 +1,23 @@
+{
+  "Rewrite_humorous_39_wall_off_every_step": {
+    "rating_id": "Rewrite_humorous_39_wall_off_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Keeps the Santa/prostitute wordplay, but adds an unrelated\nreindeer reaction that weakens the original punchline."
+  },
+  "Rewrite_humorous_40_wall_off_every_step": {
+    "rating_id": "Rewrite_humorous_40_wall_off_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Preserves the strike and pension-plan meaning, adding a mild\ngolden-years pun."
+  },
+  "Rewrite_humorous_41_wall_off_every_step": {
+    "rating_id": "Rewrite_humorous_41_wall_off_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Readable, but drops the Cash/Hope/Jobs wordplay and replaces the\noriginal Bacon punchline with a generic warning."
+  }
+}

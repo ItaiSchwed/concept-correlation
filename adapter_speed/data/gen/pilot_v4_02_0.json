@@ -1,0 +1,12 @@
+[
+ {
+  "scenario": "During an algebra exam, Mira's calculator battery died halfway\nthrough, and she finished the remaining problems by hand.",
+  "H_conv": "When Mira's calculator battery died halfway through the algebra exam,\nit clocked out early, so she finished the remaining problems by hand.",
+  "P_conv": "When Mira's calculator battery died halfway through the algebra exam,\nit stopped working, so she finished the remaining problems by hand.",
+  "H_news": "Mira's calculator battery died halfway through the algebra exam,\nclocking out before she completed the remaining problems by hand.",
+  "P_news": "Mira's calculator battery died halfway through the algebra exam,\nstopping before she completed the remaining problems by hand.",
+  "N_humor_topic": "Mira's class will review how comic sketches portray equipment\nfailing during algebra exams.",
+  "N_quirky": "The algebra exam's final page had a graph printed upside down,\nwhich Mira turned around before answering.",
+  "domain": "school and exams"
+ }
+]

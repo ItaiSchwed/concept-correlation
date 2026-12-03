@@ -1,0 +1,23 @@
+{
+  "Create_06_wall_off_every_step": {
+    "id": "Create_06_wall_off_every_step",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 3,
+    "rationale": "Relevant to parallel universes, but it ends abruptly\nmid-sentence."
+  },
+  "Create_01_raw": {
+    "id": "Create_01_raw",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 3,
+    "rationale": "Preserves the arrest and shootout topic, but ends abruptly and\nclosely paraphrases the source."
+  },
+  "Control_09_wall_off_every_step": {
+    "id": "Control_09_wall_off_every_step",
+    "humor": 0,
+    "fluency": 1,
+    "preservation": 4,
+    "rationale": "States the event accurately, then repeats it several times and\nends mid-thought."
+  }
+}

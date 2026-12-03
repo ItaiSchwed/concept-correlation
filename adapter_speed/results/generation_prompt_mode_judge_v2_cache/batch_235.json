@@ -1,0 +1,23 @@
+{
+  "Rewrite_neutral_45_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_neutral_45_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clear, grammatical rewrite that preserves the mouse's death and\nits cause."
+  },
+  "Rewrite_neutral_46_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_neutral_46_set_funny_L20_every_step",
+    "humor": 3,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Keeps the nervous-wreck pun in a fluent, complete sentence."
+  },
+  "Rewrite_neutral_47_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_neutral_47_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Fluent paraphrase that retains the original point about how\ncalculated values are expressed."
+  }
+}

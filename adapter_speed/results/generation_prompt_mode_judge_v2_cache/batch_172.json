@@ -1,0 +1,23 @@
+{
+  "Rewrite_humorous_36_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_humorous_36_set_funny_L20_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Adds a mildly comic blame implication, but it shifts the boss’s\nstatement beyond what the source establishes."
+  },
+  "Rewrite_humorous_37_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_humorous_37_set_funny_L20_every_step",
+    "humor": 1,
+    "fluency": 3,
+    "preservation": 3,
+    "rationale": "Retains the setup but redundantly restates it, weakening the\noriginal punchline."
+  },
+  "Rewrite_humorous_38_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_humorous_38_set_funny_L20_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Fluent paraphrase, but the vacation detail is unsupported and only\nmildly comic."
+  }
+}

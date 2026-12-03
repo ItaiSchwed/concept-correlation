@@ -1,0 +1,23 @@
+{
+  "Continue_humorous_48_raw": {
+    "rating_id": "Continue_humorous_48_raw",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "The jigsaw comparison adds mild humor and connects to failed peace\nefforts, though it reframes the headline."
+  },
+  "Continue_humorous_49_raw": {
+    "rating_id": "Continue_humorous_49_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 1,
+    "rationale": "Fluent, but it invents her parents’ naming rationale and a\nflower-industry career."
+  },
+  "Continue_humorous_50_raw": {
+    "rating_id": "Continue_humorous_50_raw",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "It continues the grounding premise with a mild couch-and-TV tag,\nadding unsupported details."
+  }
+}

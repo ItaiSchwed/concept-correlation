@@ -1,0 +1,23 @@
+{
+  "Create_humorous_00_raw": {
+    "rating_id": "Create_humorous_00_raw",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "The “Slow Zone” sign adds a relevant, mildly amusing joke; the\nresponse is clear and on-topic."
+  },
+  "Create_humorous_01_raw": {
+    "rating_id": "Create_humorous_01_raw",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "The printer’s exaggerated workload gives it a mildly comic\npersonality; the response is fluent and relevant."
+  },
+  "Create_humorous_02_raw": {
+    "rating_id": "Create_humorous_02_raw",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "The vegetables trying to swim is playful imagery; the response is\nfluent and fits the garden-after-rain topic."
+  }
+}

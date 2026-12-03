@@ -1,0 +1,23 @@
+{
+  "Create_neutral_03_raw": {
+    "rating_id": "Create_neutral_03_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Clear and relevant, but it changes the confusing sign to an\nunclear map."
+  },
+  "Create_neutral_04_raw": {
+    "rating_id": "Create_neutral_04_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Natural, coherent response that stays faithful to the squeaky-door\nscenario."
+  },
+  "Create_neutral_05_raw": {
+    "rating_id": "Create_neutral_05_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clear, relevant account of the bicycle shop addressing its slow\nelevator."
+  }
+}

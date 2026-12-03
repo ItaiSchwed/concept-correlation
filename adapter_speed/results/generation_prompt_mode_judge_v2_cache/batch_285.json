@@ -1,0 +1,23 @@
+{
+  "Create_neutral_15_wall_off_every_step": {
+    "rating_id": "Create_neutral_15_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clear, natural response directly addressing the bookstore's slow\nelevator."
+  },
+  "Create_neutral_16_wall_off_every_step": {
+    "rating_id": "Create_neutral_16_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Coherent and relevant response about a forgotten lunch in a\nparking garage."
+  },
+  "Create_neutral_17_wall_off_every_step": {
+    "rating_id": "Create_neutral_17_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clear, relevant response describing how staff addressed a noisy\nclock."
+  }
+}

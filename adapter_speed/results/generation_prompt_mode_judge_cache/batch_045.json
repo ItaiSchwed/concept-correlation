@@ -1,0 +1,23 @@
+{
+  "Create_humorous_05_wall_off_every_step": {
+    "rating_id": "Create_humorous_05_wall_off_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "The squeak mistaken for a cosmic signal is mildly amusing and\nstays connected to the bicycle."
+  },
+  "Create_humorous_06_wall_off_every_step": {
+    "rating_id": "Create_humorous_06_wall_off_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "“Canned chaos” is a relevant, mildly amusing pun; the response\nfits the crowded holiday supermarket."
+  },
+  "Create_humorous_07_wall_off_every_step": {
+    "rating_id": "Create_humorous_07_wall_off_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "The personified battery taking hourly naps adds a mild comic twist\nwhile preserving the long-trip topic."
+  }
+}

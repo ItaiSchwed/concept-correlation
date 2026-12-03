@@ -1,0 +1,23 @@
+{
+  "Create_04_wall_off_every_step": {
+    "id": "Create_04_wall_off_every_step",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 3,
+    "rationale": "Stays on the taxidermist-job topic but largely repeats the source\nand ends mid-sentence."
+  },
+  "Continue_04_set_funny_L20_prompt": {
+    "id": "Continue_04_set_funny_L20_prompt",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 3,
+    "rationale": "Continues the taxidermy topic coherently, but ends abruptly\nmid-sentence."
+  },
+  "Continue_01_wall_off_prompt": {
+    "id": "Continue_01_wall_off_prompt",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 3,
+    "rationale": "Stays focused on Guzmán’s arrest but adds details and cuts off\nmid-sentence."
+  }
+}

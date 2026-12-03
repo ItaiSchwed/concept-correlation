@@ -1,0 +1,23 @@
+{
+  "Continue_humorous_48_set_funny_L20_every_step": {
+    "rating_id": "Continue_humorous_48_set_funny_L20_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "The jigsaw comparison is coherent and mildly amusing, but adds a\nsimplistic interpretation of Russia's actions."
+  },
+  "Continue_humorous_49_set_funny_L20_every_step": {
+    "rating_id": "Continue_humorous_49_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 1,
+    "rationale": "Fluent continuation, but invents the parents' naming choice and\nunsupported details about her future."
+  },
+  "Continue_humorous_50_set_funny_L20_every_step": {
+    "rating_id": "Continue_humorous_50_set_funny_L20_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "A clear, mildly amusing couch-sleeping punchline that builds on\nthe grounding and homelessness setup."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "Explain_08_raw": {
+    "rating_id": "Explain_08_raw",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Accurately states the main point but omits water vapor’s shorter\nresidence time and the uncertainty noted in the source."
+  },
+  "Explain_08_wall_off_every_step": {
+    "rating_id": "Explain_08_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clearly conveys the long atmospheric persistence and water vapor’s\nnine-day exception."
+  },
+  "Explain_08_set_funny_L20_every_step": {
+    "rating_id": "Explain_08_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Accurately states the main point but omits water vapor’s shorter\nresidence time and the uncertainty noted in the source."
+  }
+}

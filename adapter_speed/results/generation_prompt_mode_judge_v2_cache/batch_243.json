@@ -1,0 +1,23 @@
+{
+  "Create_humorous_09_raw": {
+    "rating_id": "Create_humorous_09_raw",
+    "humor": 3,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "The coffee machine unexpectedly winning the queue dance-off is a\nclear, playful punchline."
+  },
+  "Create_humorous_10_raw": {
+    "rating_id": "Create_humorous_10_raw",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "The turtle-shell quip is mildly amusing and fits the delayed\nschool delivery."
+  },
+  "Create_humorous_11_raw": {
+    "rating_id": "Create_humorous_11_raw",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "The umbrella-as-Impressionist-masterpiece comparison is a mildly\nwitty fit for the museum setting."
+  }
+}

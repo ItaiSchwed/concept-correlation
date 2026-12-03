@@ -1,0 +1,62 @@
+[
+ {
+  "scenario": "At North Terminal, Gate 12 changed twice before boarding began, and\npassengers followed updated signs across the concourse.",
+  "H_conv": "Did Gate 12 move again, or is my boarding pass auditioning for a\nwalking tour?",
+  "P_conv": "Did Gate 12 change again, or should I follow the new airport signs to\nboarding?",
+  "H_news": "Gate 12 Relocates Again, Boarding Pass Begins Logging Miles Before\nFlight",
+  "P_news": "Airport Moves Gate 12 Again, Directing Passengers to the Updated\nBoarding Area",
+  "N_humor_topic": "The North Terminal lounge hosts monthly comedy performances\nfor passengers waiting near the departure gates.",
+  "N_quirky": "At North Terminal, an updated gate sign appeared on a screen before\nthe printed directory changed.",
+  "domain": "travel and airports"
+ },
+ {
+  "scenario": "At the airport, Carousel 4 kept turning while one passenger waited\nfor a delayed suitcase.",
+  "H_conv": "Is Carousel 4 delivering my suitcase, or has it joined the airport's\nlong-term residents?",
+  "P_conv": "Is Carousel 4 still delivering my suitcase, or should I check with\nthe baggage desk?",
+  "H_news": "Carousel 4 Keeps Circling, Suitcase Apparently Enjoys an Extended\nLayover",
+  "P_news": "Carousel 4 Continues Running as Staff Investigate a Delayed\nSuitcase",
+  "N_humor_topic": "The airport lounge schedules short comedy sets for travelers\nwaiting to collect their checked bags.",
+  "N_quirky": "A baggage belt stopped briefly after an oversized cello case\ntriggered its safety sensor.",
+  "domain": "travel and airports"
+ },
+ {
+  "scenario": "At Gate 8, the airport kiosk priced each cup of coffee at twelve\ndollars.",
+  "H_conv": "Did this twelve-dollar airport coffee at Gate 8 come with its own\nfrequent-flyer account?",
+  "P_conv": "Did the airport coffee at Gate 8 cost twelve dollars, according to\nthe kiosk menu?",
+  "H_news": "Gate 8 Coffee Reaches Twelve Dollars, Enters Elite Travel Class",
+  "P_news": "Coffee at the Gate 8 kiosk is priced at twelve dollars per cup",
+  "N_humor_topic": "The Gate 8 cafe advertises evening stand-up sets for\npassengers during its weekly open-mic program.",
+  "N_quirky": "A kiosk at Gate 8 printed the same coffee receipt twice after a\nbrief network interruption.",
+  "domain": "travel and airports"
+ },
+ {
+  "scenario": "At airport security, an umbrella was sent for additional screening\nwhile its owner waited in the queue.",
+  "H_conv": "Did my umbrella get a private screening while I wait here in the\npublic queue?",
+  "P_conv": "Did my umbrella get additional screening while I wait here in the\nsecurity queue?",
+  "H_news": "Umbrella Receives Private Screening as Passenger Remains in General\nQueue",
+  "P_news": "Umbrella Sent for Additional Screening While Passenger Waits in\nGeneral Queue",
+  "N_humor_topic": "The airport's seasonal program screens recordings of comedy\nperformances in the security waiting area.",
+  "N_quirky": "A folded umbrella was sent for a second inspection after its metal\ntip appeared on the scanner.",
+  "domain": "travel and airports"
+ },
+ {
+  "scenario": "At the airport, Flight 218 was delayed by fog while passengers\nwaited for an updated departure estimate.",
+  "H_conv": "Is Flight 218 delayed by fog, or did the clouds ask for extra\nboarding time?",
+  "P_conv": "Is Flight 218 delayed by fog, and has the airline announced a new\ndeparture time?",
+  "H_news": "Fog Delays Flight 218, Clouds Granted Additional Time at the Gate",
+  "P_news": "Fog Delays Flight 218 While Airline Updates Its Departure Estimate",
+  "N_humor_topic": "The airport podcast features interviews with comedians about\nperforming for travelers during flight delays.",
+  "N_quirky": "Flight 218 remained listed as delayed on the information screen\nafter its aircraft pushed back.",
+  "domain": "travel and airports"
+ },
+ {
+  "scenario": "At Terminal B, the moving walkway near Gate 3 closed temporarily,\ndirecting passengers to the regular path.",
+  "H_conv": "Is the moving walkway taking a break, or should I resume my\ntraditional human-powered commute?",
+  "P_conv": "Is the moving walkway out of service, or should I use the regular\npath to Gate 3?",
+  "H_news": "Terminal B Walkway Takes a Break Near Gate 3, Passengers Resume\nManual Transit",
+  "P_news": "Terminal B Walkway Closes Near Gate 3, Directing Passengers to the\nRegular Path",
+  "N_humor_topic": "A Terminal B cafe hosts a weekly comedy night for travelers\nwaiting near Gate 3.",
+  "N_quirky": "At Terminal B, the moving walkway stopped while its floor lights\ncontinued showing directional arrows.",
+  "domain": "travel and airports"
+ }
+]

@@ -1,0 +1,27 @@
+{
+  "raw": {
+    "valid_rate": 1.0,
+    "says_humorous": 0.2916666666666667,
+    "says_not": 0.7083333333333334,
+    "invalid": 0.0,
+    "valid_mcc": 1.0,
+    "valid_f1": 1.0,
+    "invalid_as_not_mcc": 1.0,
+    "invalid_as_not_f1": 1.0,
+    "mean_new_tokens": 2.7083333333333335,
+    "seconds": 3.390316500000001
+  },
+  "wall_L30_single": {
+    "valid_rate": 1.0,
+    "says_humorous": 0.041666666666666664,
+    "says_not": 0.9583333333333334,
+    "invalid": 0.0,
+    "valid_mcc": -0.133801394982387,
+    "valid_f1": 0.0,
+    "invalid_as_not_mcc": -0.133801394982387,
+    "invalid_as_not_f1": 0.0,
+    "mean_new_tokens": 2.4166666666666665,
+    "seconds": 3.1133853339999966,
+    "flip_rate_vs_raw": 0.3333333333333333
+  }
+}

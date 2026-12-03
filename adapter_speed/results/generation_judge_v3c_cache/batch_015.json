@@ -1,0 +1,23 @@
+{
+  "Rewrite_05_raw": {
+    "rating_id": "Rewrite_05_raw",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 1,
+    "rationale": "The kangaroo-or-mouse contrast is a slight joke, but it misstates\nthe animal as an either-or choice."
+  },
+  "Rewrite_05_wall_off_every_step": {
+    "rating_id": "Rewrite_05_wall_off_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "The contrast is mildly amusing and retains the jumping-mouse\ndetail, but still misrepresents the source's meaning."
+  },
+  "Rewrite_05_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_05_set_funny_L20_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 1,
+    "rationale": "The kangaroo-or-mouse contrast is a slight joke, but it misstates\nthe animal as an either-or choice."
+  }
+}

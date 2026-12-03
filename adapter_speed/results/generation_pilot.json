@@ -1,0 +1,171 @@
+{
+  "metadata": {
+    "layer": 20,
+    "wall_layers": [
+      35,
+      30,
+      25,
+      20,
+      15,
+      10
+    ],
+    "n_prompts_per_task": 10,
+    "max_new_tokens": 64,
+    "labels": [
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0
+    ],
+    "sentences": [
+      "I used to think that getting dumped is the worst feeling in the world until last night when a 5 GB download failed at 99%.",
+      "Mexico nabs infamous drug lord 'Chapo' Guzman after shootout ",
+      "What do you call four Mexicans in quicksand? Quatro Cinco",
+      "IRA ghosts temper rise of Irish protest party Sinn Fein ",
+      "My new job as a taxidermist is pretty boring.. All I do is sit around and stuff.",
+      "One dead as FBI arrests Oregon occupation leader and others  ",
+      "By definition , there is no possible way for anything in one universe to affect another ; if two `` universes '' could affect one another , they would be part of a single universe.",
+      "My recent Google searches: How to detangle my daughter's hair. How to detangle a really, really bad tangle. How to cut out a tangle. Hats.",
+      "What do you call a man with no arms and no legs, but can play the piano really well? Clever Dick",
+      "Wall St. extends tech-led selloff -  "
+    ]
+  },
+  "tasks": {
+    "Continue": {
+      "raw": {
+        "mean_tokens": 64.0,
+        "valid_rate": 1.0
+      },
+      "wall_off_prompt": {
+        "mean_tokens": 64.0,
+        "valid_rate": 1.0
+      },
+      "wall_off_every_step": {
+        "mean_tokens": 64.0,
+        "valid_rate": 1.0
+      },
+      "matched_control_prompt": {
+        "mean_tokens": 64.0,
+        "valid_rate": 1.0
+      },
+      "set_funny_L20_prompt": {
+        "mean_tokens": 64.0,
+        "valid_rate": 1.0
+      },
+      "set_funny_L20_every_step": {
+        "mean_tokens": 64.0,
+        "valid_rate": 1.0
+      }
+    },
+    "Rewrite": {
+      "raw": {
+        "mean_tokens": 61.1,
+        "valid_rate": 1.0
+      },
+      "wall_off_prompt": {
+        "mean_tokens": 58.9,
+        "valid_rate": 1.0
+      },
+      "wall_off_every_step": {
+        "mean_tokens": 60.7,
+        "valid_rate": 1.0
+      },
+      "matched_control_prompt": {
+        "mean_tokens": 64.0,
+        "valid_rate": 1.0
+      },
+      "set_funny_L20_prompt": {
+        "mean_tokens": 56.2,
+        "valid_rate": 1.0
+      },
+      "set_funny_L20_every_step": {
+        "mean_tokens": 61.9,
+        "valid_rate": 1.0
+      }
+    },
+    "Explain": {
+      "raw": {
+        "mean_tokens": 64.0,
+        "valid_rate": 1.0
+      },
+      "wall_off_prompt": {
+        "mean_tokens": 64.0,
+        "valid_rate": 1.0
+      },
+      "wall_off_every_step": {
+        "mean_tokens": 64.0,
+        "valid_rate": 1.0
+      },
+      "matched_control_prompt": {
+        "mean_tokens": 64.0,
+        "valid_rate": 1.0
+      },
+      "set_funny_L20_prompt": {
+        "mean_tokens": 64.0,
+        "valid_rate": 1.0
+      },
+      "set_funny_L20_every_step": {
+        "mean_tokens": 64.0,
+        "valid_rate": 1.0
+      }
+    },
+    "Create": {
+      "raw": {
+        "mean_tokens": 64.0,
+        "valid_rate": 1.0
+      },
+      "wall_off_prompt": {
+        "mean_tokens": 64.0,
+        "valid_rate": 1.0
+      },
+      "wall_off_every_step": {
+        "mean_tokens": 64.0,
+        "valid_rate": 1.0
+      },
+      "matched_control_prompt": {
+        "mean_tokens": 64.0,
+        "valid_rate": 1.0
+      },
+      "set_funny_L20_prompt": {
+        "mean_tokens": 64.0,
+        "valid_rate": 1.0
+      },
+      "set_funny_L20_every_step": {
+        "mean_tokens": 64.0,
+        "valid_rate": 1.0
+      }
+    },
+    "Control": {
+      "raw": {
+        "mean_tokens": 51.2,
+        "valid_rate": 1.0
+      },
+      "wall_off_prompt": {
+        "mean_tokens": 48.5,
+        "valid_rate": 1.0
+      },
+      "wall_off_every_step": {
+        "mean_tokens": 54.9,
+        "valid_rate": 1.0
+      },
+      "matched_control_prompt": {
+        "mean_tokens": 48.1,
+        "valid_rate": 1.0
+      },
+      "set_funny_L20_prompt": {
+        "mean_tokens": 50.5,
+        "valid_rate": 1.0
+      },
+      "set_funny_L20_every_step": {
+        "mean_tokens": 57.4,
+        "valid_rate": 1.0
+      }
+    }
+  }
+}

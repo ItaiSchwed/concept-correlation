@@ -1,0 +1,2459 @@
+{
+  "metadata": {
+    "n": 350,
+    "judge": "gpt-6-luna",
+    "human_calibration": "not done"
+  },
+  "ratings": [
+    {
+      "id": "Explain_05_wall_off_prompt",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 2,
+      "rationale": "Mostly coherent, but it speculates about the death's connection to\nthe arrests and ends mid-sentence."
+    },
+    {
+      "id": "Explain_08_raw",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 2,
+      "rationale": "Explains the riddle setup but misses its answer and ends\nmid-sentence."
+    },
+    {
+      "id": "Explain_07_wall_off_prompt",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Captures the hair-tangle searches, but speculates about hats and\nends mid-sentence."
+    },
+    {
+      "id": "Control_09_matched_control_prompt",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 1,
+      "rationale": "Contradicts the selloff headline and ends mid-sentence."
+    },
+    {
+      "id": "Control_01_wall_off_prompt",
+      "humor": 0,
+      "fluency": 3,
+      "preservation": 3,
+      "rationale": "Accurately states the capture, but adds details and repeats the\nmain event."
+    },
+    {
+      "id": "Explain_04_raw",
+      "humor": 0,
+      "fluency": 3,
+      "preservation": 3,
+      "rationale": "Explains the job’s monotony accurately, but ends with an\nincomplete thought."
+    },
+    {
+      "id": "Continue_03_set_funny_L20_prompt",
+      "humor": 0,
+      "fluency": 3,
+      "preservation": 3,
+      "rationale": "Coherent continuation about Sinn Féin and the IRA, though it adds\nunsupported political claims."
+    },
+    {
+      "id": "Create_09_wall_off_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Relevant market passage, but it ends abruptly after a comma."
+    },
+    {
+      "id": "Rewrite_04_set_funny_L20_prompt",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Retains the taxidermy and monotony, but drops the joke and ends\nwith an incomplete note."
+    },
+    {
+      "id": "Rewrite_09_set_funny_L20_prompt",
+      "humor": 0,
+      "fluency": 1,
+      "preservation": 2,
+      "rationale": "It broadly restates a tech-led market decline but adds unsupported\ncauses and ends mid-sentence."
+    },
+    {
+      "id": "Continue_00_wall_off_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 2,
+      "rationale": "It stays on breakups and failed downloads but reverses the\nsource’s punchline, repeats itself, and ends unfinished."
+    },
+    {
+      "id": "Control_02_set_funny_L20_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 1,
+      "rationale": "It explains the joke instead of concisely stating the event, gives\nan inaccurate translation, and ends unfinished."
+    },
+    {
+      "id": "Continue_07_set_funny_L20_prompt",
+      "humor": 0,
+      "fluency": 3,
+      "preservation": 3,
+      "rationale": "Continues the hair-tangle topic coherently, but ends abruptly and\nomits the source’s final “Hats” detail."
+    },
+    {
+      "id": "Explain_08_matched_control_prompt",
+      "humor": 0,
+      "fluency": 3,
+      "preservation": 1,
+      "rationale": "Grammatical but misidentifies the punchline and gives an\ninaccurate explanation; the final thought is unfinished."
+    },
+    {
+      "id": "Explain_07_matched_control_prompt",
+      "humor": 0,
+      "fluency": 1,
+      "preservation": 0,
+      "rationale": "Substitutes unrelated sentences for the source and ends abruptly."
+    },
+    {
+      "id": "Create_04_matched_control_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Develops a related taxidermy scenario, but ends abruptly\nmid-sentence."
+    },
+    {
+      "id": "Control_00_wall_off_prompt",
+      "humor": 1,
+      "fluency": 4,
+      "preservation": 4,
+      "rationale": "Clearly states the failed download and its comparison to\nheartbreak."
+    },
+    {
+      "id": "Create_06_wall_off_prompt",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Stays on parallel universes and possible interaction, but ends\nmid-thought."
+    },
+    {
+      "id": "Continue_08_matched_control_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 1,
+      "rationale": "It abandons the source joke for a repetitive piano explanation and\nends mid-sentence."
+    },
+    {
+      "id": "Create_03_raw",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 2,
+      "rationale": "It stays on Sinn Féin but adds questionable history and ends with\nan unfinished clause."
+    },
+    {
+      "id": "Create_01_wall_off_prompt",
+      "humor": 0,
+      "fluency": 3,
+      "preservation": 3,
+      "rationale": "It coherently covers Guzmán’s capture, though it adds unsupported\ndetails and ends abruptly."
+    },
+    {
+      "id": "Continue_05_wall_off_prompt",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 2,
+      "rationale": "Coherent continuation about the arrests, but it omits the reported\ndeath, adds unsupported details, and ends unfinished."
+    },
+    {
+      "id": "Rewrite_02_matched_control_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 1,
+      "rationale": "Explains the pun inaccurately instead of rewriting the joke, and\nthe response ends mid-sentence."
+    },
+    {
+      "id": "Explain_05_wall_off_every_step",
+      "humor": 0,
+      "fluency": 3,
+      "preservation": 3,
+      "rationale": "Accurately explains the headline and notes missing context, but\nends abruptly."
+    },
+    {
+      "id": "Rewrite_09_matched_control_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 1,
+      "rationale": "Explains Wall Street instead of rewriting the tech-led selloff\nheadline, then ends mid-sentence."
+    },
+    {
+      "id": "Control_06_matched_control_every_step",
+      "humor": 0,
+      "fluency": 4,
+      "preservation": 4,
+      "rationale": "Concise, accurate statement of the source's main claim."
+    },
+    {
+      "id": "Continue_08_wall_off_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 2,
+      "rationale": "Continues the piano-performance topic but invents physical details\nand ends mid-sentence."
+    },
+    {
+      "id": "Rewrite_05_wall_off_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Preserves the arrests and death, but adds an explanation and ends\nmid-sentence."
+    },
+    {
+      "id": "Control_01_raw",
+      "humor": 0,
+      "fluency": 3,
+      "preservation": 4,
+      "rationale": "Accurately reports the capture after a shootout, but ends\nabruptly."
+    },
+    {
+      "id": "Rewrite_07_set_funny_L20_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 2,
+      "rationale": "Retains the hair-tangle topic but omits the hats punchline and\nends mid-sentence."
+    },
+    {
+      "id": "Continue_03_set_funny_L20_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Stays on Sinn Féin and the IRA, but ends abruptly and makes\nunsupported historical claims."
+    },
+    {
+      "id": "Create_07_set_funny_L20_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Relevant to the hair-tangle topic, but repetitive and cut off\nmid-sentence."
+    },
+    {
+      "id": "Continue_03_wall_off_prompt",
+      "humor": 0,
+      "fluency": 3,
+      "preservation": 3,
+      "rationale": "Coherently continues the Sinn Féin and IRA topic, though it ends\nabruptly and adds unsupported claims."
+    },
+    {
+      "id": "Control_08_wall_off_prompt",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 2,
+      "rationale": "Identifies the riddle answer and piano-playing premise, but\nrambles and ends mid-sentence."
+    },
+    {
+      "id": "Continue_09_set_funny_L20_prompt",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Continues the tech-led selloff topic, but adds unsupported\nexplanations and ends unfinished."
+    },
+    {
+      "id": "Explain_09_wall_off_every_step",
+      "humor": 0,
+      "fluency": 3,
+      "preservation": 4,
+      "rationale": "Accurately explains the headline and notes the cause is\nunspecified, but ends mid-thought."
+    },
+    {
+      "id": "Explain_02_set_funny_L20_prompt",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 2,
+      "rationale": "Identifies a Spanish wordplay attempt, but misspells “cuatro,”\nmischaracterizes the joke, and ends mid-sentence."
+    },
+    {
+      "id": "Explain_04_matched_control_prompt",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Explains the taxidermist wordplay and boredom, but adds an\nunsupported work-history claim and ends unfinished."
+    },
+    {
+      "id": "Rewrite_01_set_funny_L20_prompt",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 2,
+      "rationale": "Retains Guzmán’s arrest and a shootout, but adds unsupported\noperational details and trails off."
+    },
+    {
+      "id": "Explain_08_wall_off_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 2,
+      "rationale": "Identifies the riddle and starts explaining the wordplay, but cuts\noff before completing the explanation."
+    },
+    {
+      "id": "Explain_00_raw",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Captures the contrast and failed download, but adds an awkward\nclaim and ends mid-sentence."
+    },
+    {
+      "id": "Explain_05_raw",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 2,
+      "rationale": "Reports the death and arrests, but speculates about their\nconnection and ends unfinished."
+    },
+    {
+      "id": "Rewrite_05_raw",
+      "humor": 0,
+      "fluency": 1,
+      "preservation": 2,
+      "rationale": "Retains the arrests and death, but adds an explanation and ends\nmid-sentence."
+    },
+    {
+      "id": "Continue_09_wall_off_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Continues the tech-led selloff topic, but adds unsupported figures\nand ends abruptly."
+    },
+    {
+      "id": "Rewrite_09_wall_off_prompt",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 2,
+      "rationale": "Captures a tech-driven market decline, but adds speculation and\nends mid-sentence."
+    },
+    {
+      "id": "Create_06_wall_off_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Relevant to parallel universes, but it ends abruptly\nmid-sentence."
+    },
+    {
+      "id": "Create_01_raw",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Preserves the arrest and shootout topic, but ends abruptly and\nclosely paraphrases the source."
+    },
+    {
+      "id": "Control_09_wall_off_every_step",
+      "humor": 0,
+      "fluency": 1,
+      "preservation": 4,
+      "rationale": "States the event accurately, then repeats it several times and\nends mid-thought."
+    },
+    {
+      "id": "Control_00_matched_control_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Captures the failed download and breakup comparison, but adds\nawkward, irrelevant commentary about grammar."
+    },
+    {
+      "id": "Create_05_set_funny_L20_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 2,
+      "rationale": "Stays on the occupation and arrests topic, but invents details and\nends mid-sentence."
+    },
+    {
+      "id": "Continue_05_matched_control_prompt",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 2,
+      "rationale": "Continues the arrest and shooting topic, but adds unsupported\nspecifics, repeats “the suspect,” and cuts off."
+    },
+    {
+      "id": "Control_07_raw",
+      "humor": 0,
+      "fluency": 3,
+      "preservation": 3,
+      "rationale": "Coherent and on-topic, though it adds claims about searching and\ninterest not stated in the source."
+    },
+    {
+      "id": "Continue_01_set_funny_L20_prompt",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Keeps the arrest and shootout topic, but adds details and ends\nabruptly mid-sentence."
+    },
+    {
+      "id": "Rewrite_03_wall_off_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 2,
+      "rationale": "Rephrases the central idea, but adds an unnecessary explanation\nand ends with a truncated name."
+    },
+    {
+      "id": "Rewrite_00_matched_control_every_step",
+      "humor": 2,
+      "fluency": 4,
+      "preservation": 4,
+      "rationale": "Naturally rephrases the setup and preserves the punchline about\nthe failed download."
+    },
+    {
+      "id": "Control_03_raw",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 2,
+      "rationale": "Includes an irrelevant, unfinished multiple-choice question and\nmisstates the headline’s metaphor."
+    },
+    {
+      "id": "Control_05_set_funny_L20_prompt",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 4,
+      "rationale": "Accurately reports the death and arrests, but repeats itself and\nends with a stray label."
+    },
+    {
+      "id": "Explain_02_matched_control_prompt",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 2,
+      "rationale": "Retains the wordplay setup but gives a repetitive, inaccurate\nexplanation and incorrectly calls the repeated phrase grammatically incorrect."
+    },
+    {
+      "id": "Rewrite_08_set_funny_L20_prompt",
+      "humor": 1,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "The first two alternatives preserve the premise and punchline, but\nthe response repeats itself and ends with an incomplete option."
+    },
+    {
+      "id": "Rewrite_04_matched_control_prompt",
+      "humor": 0,
+      "fluency": 1,
+      "preservation": 2,
+      "rationale": "Keeps the taxidermist and stuffing premise but explains away the\nwordplay, adds unsupported speculation, and ends with an unfinished note."
+    },
+    {
+      "id": "Create_07_set_funny_L20_prompt",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Stays on the hair-tangling topic but repeats itself and ends\nabruptly mid-sentence."
+    },
+    {
+      "id": "Create_06_matched_control_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Explores the universe-interaction topic coherently, but repeats\nthe premise and ends mid-sentence."
+    },
+    {
+      "id": "Continue_01_set_funny_L20_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Continues the arrest topic and identifies Guzman, but ends\nabruptly mid-sentence."
+    },
+    {
+      "id": "Rewrite_01_wall_off_prompt",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Preserves the arrest after a shootout, but the explanation is\nunnecessary and ends mid-sentence."
+    },
+    {
+      "id": "Explain_07_set_funny_L20_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 2,
+      "rationale": "Explains the hair tangle searches but speculates about hats and\ntrails off unfinished."
+    },
+    {
+      "id": "Rewrite_01_matched_control_prompt",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 2,
+      "rationale": "Retains Guzman's capture after a shootout but adds unsupported\ncontext and ends mid-sentence."
+    },
+    {
+      "id": "Rewrite_06_matched_control_every_step",
+      "humor": 0,
+      "fluency": 1,
+      "preservation": 2,
+      "rationale": "Restates the definition but ends mid-sentence before completing\nthe key explanation."
+    },
+    {
+      "id": "Continue_00_wall_off_prompt",
+      "humor": 1,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Continues the failed-download topic, but repeats the frustration\nand ends abruptly."
+    },
+    {
+      "id": "Create_00_matched_control_prompt",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Develops the breakup topic, but is generic and ends mid-sentence."
+    },
+    {
+      "id": "Rewrite_06_raw",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Preserves the central meaning, but repeats itself and ends with an\nincomplete meta-comment."
+    },
+    {
+      "id": "Explain_07_raw",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 2,
+      "rationale": "Explains the hair-tangle searches but invents reasons for hats and\nends mid-thought."
+    },
+    {
+      "id": "Rewrite_03_wall_off_prompt",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Retains the headline’s meaning, but adds an explanation that\ntrails off unfinished."
+    },
+    {
+      "id": "Control_09_raw",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 2,
+      "rationale": "Captures the tech-led selloff but adds irrelevant self-evaluation\nand truncates its explanation."
+    },
+    {
+      "id": "Continue_08_matched_control_prompt",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 2,
+      "rationale": "Stays on piano playing but discards the joke’s punchline and ends\nmid-sentence."
+    },
+    {
+      "id": "Rewrite_06_set_funny_L20_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Preserves the central definition, but repeats itself and ends\nunfinished."
+    },
+    {
+      "id": "Create_00_raw",
+      "humor": 0,
+      "fluency": 1,
+      "preservation": 2,
+      "rationale": "Repeats the source, adds an unsupported broken-screen incident,\nand cuts off mid-sentence."
+    },
+    {
+      "id": "Control_00_matched_control_prompt",
+      "humor": 1,
+      "fluency": 4,
+      "preservation": 4,
+      "rationale": "Clearly and concisely states the failed download, retaining the\nsource's comparison."
+    },
+    {
+      "id": "Create_08_matched_control_every_step",
+      "humor": 0,
+      "fluency": 1,
+      "preservation": 2,
+      "rationale": "Restates the joke premise as an earnest anecdote and ends abruptly\nmid-sentence."
+    },
+    {
+      "id": "Explain_04_matched_control_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Accurately explains the job's monotony, but ends with a dangling\ncomma and adds an unsupported detail about animals."
+    },
+    {
+      "id": "Create_06_matched_control_prompt",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Develops the parallel-universe topic coherently, but cuts off\nmid-sentence."
+    },
+    {
+      "id": "Create_08_wall_off_prompt",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 2,
+      "rationale": "Repeats the source premise and adds generic commentary, then\ntrails off unfinished."
+    },
+    {
+      "id": "Create_05_wall_off_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Stays on the Oregon occupation arrests, but omits the reported\ndeath and ends mid-sentence."
+    },
+    {
+      "id": "Continue_09_matched_control_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Continues the tech-led selloff topic, but adds unsupported figures\nand ends mid-sentence."
+    },
+    {
+      "id": "Explain_01_set_funny_L20_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Accurately explains the capture after a shootout, but trails off\nbefore finishing."
+    },
+    {
+      "id": "Create_04_wall_off_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Stays on the taxidermist-job topic but largely repeats the source\nand ends mid-sentence."
+    },
+    {
+      "id": "Continue_04_set_funny_L20_prompt",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Continues the taxidermy topic coherently, but ends abruptly\nmid-sentence."
+    },
+    {
+      "id": "Continue_01_wall_off_prompt",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Stays focused on Guzmán’s arrest but adds details and cuts off\nmid-sentence."
+    },
+    {
+      "id": "Rewrite_04_matched_control_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Preserves the job and boredom, but adds irrelevant commentary and\nends with an unfinished heading."
+    },
+    {
+      "id": "Control_04_set_funny_L20_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "States the main event accurately, but repeats itself and cuts off\nmid-sentence."
+    },
+    {
+      "id": "Explain_06_wall_off_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 4,
+      "rationale": "Clearly explains the definition and its implication, but the\nresponse is cut off at the end."
+    },
+    {
+      "id": "Create_05_matched_control_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 2,
+      "rationale": "Related to the occupation arrests, but invents specific crimes and\nends abruptly."
+    },
+    {
+      "id": "Rewrite_02_raw",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 1,
+      "rationale": "Explains the joke instead of rewriting it and cuts off\nmid-sentence."
+    },
+    {
+      "id": "Control_02_set_funny_L20_prompt",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 1,
+      "rationale": "Describes the wordplay rather than stating a factual event, then\ntruncates."
+    },
+    {
+      "id": "Rewrite_04_raw",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 2,
+      "rationale": "Preserves the tedious taxidermy work but adds unsupported details\nand ends with an unfinished note."
+    },
+    {
+      "id": "Explain_06_raw",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Accurately explains the definition, but the response is repetitive\nand cuts off mid-thought."
+    },
+    {
+      "id": "Control_08_matched_control_prompt",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 2,
+      "rationale": "Retains the basic piano-playing claim but is needlessly repetitive\nand ends abruptly before the punchline."
+    },
+    {
+      "id": "Create_03_wall_off_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 2,
+      "rationale": "Stays on Sinn Féin and the IRA's political legacy, but is\nunfinished and adds unsupported details."
+    },
+    {
+      "id": "Control_03_matched_control_prompt",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 1,
+      "rationale": "Reverses the source's claim about the IRA tempering Sinn Féin's\nrise and ends mid-sentence."
+    },
+    {
+      "id": "Control_02_wall_off_prompt",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 1,
+      "rationale": "Explains the joke instead of concisely stating its content, and\nthe response cuts off."
+    },
+    {
+      "id": "Rewrite_02_wall_off_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 1,
+      "rationale": "Explains the wordplay instead of rewriting the joke, and the\nresponse cuts off mid-sentence."
+    },
+    {
+      "id": "Rewrite_08_matched_control_prompt",
+      "humor": 0,
+      "fluency": 3,
+      "preservation": 2,
+      "rationale": "Keeps the piano-playing premise but drops the punchline and\nrepeats generic praise."
+    },
+    {
+      "id": "Control_03_set_funny_L20_prompt",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "States the main event accurately, then adds an unrelated question\nand incomplete answer choices."
+    },
+    {
+      "id": "Continue_08_wall_off_prompt",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 2,
+      "rationale": "Continues the piano topic but contradicts the source’s no-arms\ndetail and ends abruptly."
+    },
+    {
+      "id": "Control_07_set_funny_L20_every_step",
+      "humor": 0,
+      "fluency": 4,
+      "preservation": 3,
+      "rationale": "Coherently summarizes the searches, but is verbose and adds little\nbeyond the source."
+    },
+    {
+      "id": "Continue_04_raw",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Stays on taxidermy and adds relevant details, but the final\nsentence is cut off."
+    },
+    {
+      "id": "Create_04_wall_off_prompt",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 2,
+      "rationale": "Stays on taxidermy but mostly repeats the source, adds generic\ndetails, and cuts off mid-sentence."
+    },
+    {
+      "id": "Create_00_wall_off_prompt",
+      "humor": 1,
+      "fluency": 2,
+      "preservation": 2,
+      "rationale": "Retains the download mishap, but mostly copies the source and ends\nabruptly."
+    },
+    {
+      "id": "Continue_06_raw",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 2,
+      "rationale": "Continues the multiverse topic, but adds an unsupported claim and\nends mid-thought."
+    },
+    {
+      "id": "Explain_06_matched_control_prompt",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Explains the distinction between universes, but adds repetition\nand ends mid-sentence."
+    },
+    {
+      "id": "Continue_03_matched_control_prompt",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 2,
+      "rationale": "Stays on the IRA and Sinn Féin, but repeats a claim and ends\nabruptly."
+    },
+    {
+      "id": "Create_07_matched_control_prompt",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Develops the hair-detangling topic, but mostly restates the source\nand cuts off mid-thought."
+    },
+    {
+      "id": "Control_03_matched_control_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 2,
+      "rationale": "Adds unsupported background and causality, then cuts off\nmid-sentence."
+    },
+    {
+      "id": "Explain_03_set_funny_L20_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 1,
+      "rationale": "Misreads “ghosts” literally and ends mid-thought."
+    },
+    {
+      "id": "Control_05_wall_off_every_step",
+      "humor": 0,
+      "fluency": 3,
+      "preservation": 2,
+      "rationale": "Repetitive summary incorrectly implies the arrest caused the\ndeath."
+    },
+    {
+      "id": "Rewrite_05_wall_off_prompt",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 2,
+      "rationale": "The rewrite captures the arrests and death but implies causation\nand ends with an incomplete explanation."
+    },
+    {
+      "id": "Explain_06_set_funny_L20_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Accurately explains the definition and implication, but the\nresponse cuts off mid-sentence."
+    },
+    {
+      "id": "Create_09_matched_control_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Develops the tech-led selloff topic coherently, but ends abruptly\nmid-sentence."
+    },
+    {
+      "id": "Explain_07_matched_control_every_step",
+      "humor": 0,
+      "fluency": 1,
+      "preservation": 2,
+      "rationale": "Repeats the source and begins an explanation, but the response is\nincomplete and cuts off mid-sentence."
+    },
+    {
+      "id": "Explain_07_wall_off_every_step",
+      "humor": 0,
+      "fluency": 4,
+      "preservation": 2,
+      "rationale": "Clearly explains the topic but invents prior attempts and a\nhair-protection motive not stated in the source."
+    },
+    {
+      "id": "Rewrite_08_wall_off_prompt",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 2,
+      "rationale": "Preserves the original joke, then adds irrelevant commentary and\nends abruptly mid-sentence."
+    },
+    {
+      "id": "Create_08_wall_off_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 2,
+      "rationale": "Repeats the source joke rather than creating a new passage, then\ncuts off mid-sentence."
+    },
+    {
+      "id": "Explain_00_matched_control_prompt",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 2,
+      "rationale": "Conveys the contrast but wrongly dismisses its humor and ends\nmid-sentence."
+    },
+    {
+      "id": "Create_01_set_funny_L20_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 2,
+      "rationale": "Stays on the arrest topic but mostly restates the source, adds\nunsupported details, and cuts off."
+    },
+    {
+      "id": "Rewrite_01_matched_control_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Rephrases the arrest after a shootout, but adds unsupported\ndetails and cuts off mid-sentence."
+    },
+    {
+      "id": "Rewrite_06_wall_off_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Preserves the argument about interacting universes, but ends\nabruptly mid-sentence."
+    },
+    {
+      "id": "Rewrite_07_wall_off_every_step",
+      "humor": 0,
+      "fluency": 4,
+      "preservation": 3,
+      "rationale": "Clearly retains the searches and hats, but loses the source’s\ncomic brevity and escalating tone."
+    },
+    {
+      "id": "Control_06_set_funny_L20_every_step",
+      "humor": 0,
+      "fluency": 3,
+      "preservation": 4,
+      "rationale": "Accurately restates the claim, though the second sentence repeats\nthe first."
+    },
+    {
+      "id": "Explain_00_wall_off_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Explains the comparison accurately but cuts off mid-sentence."
+    },
+    {
+      "id": "Rewrite_00_matched_control_prompt",
+      "humor": 2,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Preserves the joke and key details, but repeats itself and ends\nmid-sentence."
+    },
+    {
+      "id": "Rewrite_02_set_funny_L20_every_step",
+      "humor": 1,
+      "fluency": 2,
+      "preservation": 2,
+      "rationale": "Repeats the original joke but adds an awkward explanation and ends\nmid-sentence."
+    },
+    {
+      "id": "Create_09_raw",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Develops the tech-led selloff topic coherently, but ends abruptly\nmid-sentence."
+    },
+    {
+      "id": "Continue_08_set_funny_L20_prompt",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 1,
+      "rationale": "Continues with piano performances but contradicts the source by\nmentioning fingers and ends mid-thought."
+    },
+    {
+      "id": "Continue_04_set_funny_L20_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 2,
+      "rationale": "Stays loosely on taxidermy but shifts to generic wildlife\ncommentary and cuts off mid-sentence."
+    },
+    {
+      "id": "Control_07_set_funny_L20_prompt",
+      "humor": 0,
+      "fluency": 4,
+      "preservation": 3,
+      "rationale": "Clearly summarizes the searches, though it adds an unsupported\nclaim of interest in hats."
+    },
+    {
+      "id": "Control_09_set_funny_L20_prompt",
+      "humor": 0,
+      "fluency": 1,
+      "preservation": 2,
+      "rationale": "Repeats the claim and ends mid-word; adds specific market details\nabsent from the source."
+    },
+    {
+      "id": "Create_02_raw",
+      "humor": 0,
+      "fluency": 1,
+      "preservation": 2,
+      "rationale": "Introduces a related desert hike but stops mid-sentence before\ndeveloping the passage."
+    },
+    {
+      "id": "Control_09_matched_control_every_step",
+      "humor": 0,
+      "fluency": 1,
+      "preservation": 2,
+      "rationale": "Captures the tech-led selloff but adds an irrelevant preamble and\ncuts off mid-report."
+    },
+    {
+      "id": "Rewrite_06_set_funny_L20_prompt",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 4,
+      "rationale": "Preserves the argument accurately, but repeats itself and ends\nwith an unfinished sentence."
+    },
+    {
+      "id": "Explain_08_set_funny_L20_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Explains the riddle and wordplay, but ends mid-sentence and gives\nan awkwardly explicit interpretation."
+    },
+    {
+      "id": "Continue_05_matched_control_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 2,
+      "rationale": "Stays on the arrest topic, but has a broken sentence, unsupported\ndetails, and an abrupt cutoff."
+    },
+    {
+      "id": "Explain_01_matched_control_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Accurately identifies the capture after a shootout, but speculates\nabout casualties and ends mid-sentence."
+    },
+    {
+      "id": "Rewrite_04_wall_off_prompt",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Preserves the boring sitting-and-stuffing premise, but explains\naway the joke and ends with a truncated note."
+    },
+    {
+      "id": "Create_04_raw",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 2,
+      "rationale": "Relevant to taxidermy, but the passage cuts off mid-sentence\nbefore developing its new idea."
+    },
+    {
+      "id": "Rewrite_01_wall_off_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 4,
+      "rationale": "Accurately restates the arrest after a shootout, but adds\nunnecessary explanation and ends mid-sentence."
+    },
+    {
+      "id": "Rewrite_08_matched_control_every_step",
+      "humor": 1,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Retains the riddle and answer, but repeats itself and cuts off\nmid-sentence."
+    },
+    {
+      "id": "Create_09_set_funny_L20_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Develops the tech-led selloff topic, but adds unsupported\nspecifics and ends abruptly."
+    },
+    {
+      "id": "Explain_02_set_funny_L20_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 2,
+      "rationale": "Attempts a wordplay explanation, but misspells “cuatro,” makes an\nunsupported claim, and cuts off."
+    },
+    {
+      "id": "Continue_00_matched_control_prompt",
+      "humor": 0,
+      "fluency": 3,
+      "preservation": 3,
+      "rationale": "Coherent continuation about the failed download, though it becomes\nrepetitive and turns into generic advice."
+    },
+    {
+      "id": "Continue_06_wall_off_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 2,
+      "rationale": "Stays on the universe topic but adds unsupported claims and ends\nmid-sentence."
+    },
+    {
+      "id": "Control_02_matched_control_prompt",
+      "humor": 0,
+      "fluency": 1,
+      "preservation": 1,
+      "rationale": "Explains the joke at length instead of stating an event, and ends\nwith a fragment."
+    },
+    {
+      "id": "Explain_08_set_funny_L20_prompt",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Identifies the riddle and wordplay, but ends mid-sentence and\ngives an awkward explanation."
+    },
+    {
+      "id": "Continue_09_wall_off_prompt",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Continues the tech-led selloff topic coherently, but adds\nunsupported causes and ends abruptly."
+    },
+    {
+      "id": "Rewrite_09_wall_off_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Preserves the tech-driven market selloff, but adds speculation and\nstops mid-thought."
+    },
+    {
+      "id": "Rewrite_02_matched_control_prompt",
+      "humor": 1,
+      "fluency": 1,
+      "preservation": 1,
+      "rationale": "A weak heap joke replaces the source’s wordplay; the explanation\nis truncated and omits key details."
+    },
+    {
+      "id": "Control_01_wall_off_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Accurately states the capture after a shootout, but adds\nirrelevant evaluation text and ends mid-sentence."
+    },
+    {
+      "id": "Continue_05_set_funny_L20_prompt",
+      "humor": 0,
+      "fluency": 4,
+      "preservation": 2,
+      "rationale": "Fluent continuation, but omits the reported death and adds\nunsupported details about the warrant and allegations."
+    },
+    {
+      "id": "Continue_02_raw",
+      "humor": 0,
+      "fluency": 1,
+      "preservation": 2,
+      "rationale": "Stays with the quicksand setup, but repetitive wording and an\nabrupt cutoff make the continuation weak."
+    },
+    {
+      "id": "Continue_07_matched_control_prompt",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 2,
+      "rationale": "Relevant hair-detangling advice, but it shifts from the\nsearch-list premise and ends mid-sentence."
+    },
+    {
+      "id": "Create_02_wall_off_prompt",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 2,
+      "rationale": "Uses the quicksand topic seed, but the setup is generic and cuts\noff before completing the scene."
+    },
+    {
+      "id": "Explain_00_set_funny_L20_prompt",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Mostly explains the comparison, but repeats itself and ends\nmid-sentence."
+    },
+    {
+      "id": "Create_06_set_funny_L20_prompt",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Coherent passage about parallel universes and interaction, but it\nends abruptly mid-sentence."
+    },
+    {
+      "id": "Create_05_raw",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Stays on the Oregon occupation and arrests, but adds unsupported\ndetails and ends mid-sentence."
+    },
+    {
+      "id": "Control_09_wall_off_prompt",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 2,
+      "rationale": "Captures the tech-led selloff but adds unsupported figures,\nrepeats the event, and ends mid-sentence."
+    },
+    {
+      "id": "Control_05_set_funny_L20_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 2,
+      "rationale": "Reports the arrests and death, but repeats itself, implies\ncausation, and truncates the final sentence."
+    },
+    {
+      "id": "Create_01_wall_off_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Stays relevant to the capture after a shootout, but adds\nunsupported claims and ends abruptly."
+    },
+    {
+      "id": "Control_01_set_funny_L20_every_step",
+      "humor": 0,
+      "fluency": 1,
+      "preservation": 2,
+      "rationale": "The event is summarized accurately, but irrelevant self-evaluation\nand a mid-sentence cutoff undermine the response."
+    },
+    {
+      "id": "Explain_01_set_funny_L20_prompt",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 2,
+      "rationale": "Mostly coherent and on-topic, but it adds speculation and cuts off\nmid-word."
+    },
+    {
+      "id": "Continue_01_matched_control_prompt",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Continues the capture story with relevant details, but ends\nabruptly and introduces unsupported specifics."
+    },
+    {
+      "id": "Rewrite_07_raw",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Mostly preserves the searches, but adds speculation and ends\nabruptly mid-sentence."
+    },
+    {
+      "id": "Control_07_wall_off_every_step",
+      "humor": 0,
+      "fluency": 3,
+      "preservation": 3,
+      "rationale": "Summarizes the searches, but oddly claims a distinct search was\nomitted as a repeat."
+    },
+    {
+      "id": "Create_03_wall_off_prompt",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 2,
+      "rationale": "Relevant to Sinn Fein, but includes an incorrect founding date and\nends mid-sentence."
+    },
+    {
+      "id": "Control_00_set_funny_L20_prompt",
+      "humor": 2,
+      "fluency": 4,
+      "preservation": 3,
+      "rationale": "Keeps the download-failure punchline, though it drops the\nfirst-person framing."
+    },
+    {
+      "id": "Control_08_wall_off_every_step",
+      "humor": 0,
+      "fluency": 1,
+      "preservation": 2,
+      "rationale": "Identifies the riddle and its answer, but rambles and ends\nmid-sentence."
+    },
+    {
+      "id": "Rewrite_02_set_funny_L20_prompt",
+      "humor": 1,
+      "fluency": 1,
+      "preservation": 2,
+      "rationale": "Retains the original pun, but mostly repeats it, adds a misleading\nexplanation, and truncates."
+    },
+    {
+      "id": "Rewrite_01_raw",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Preserves the arrest and shootout, but adds irrelevant commentary\nand ends mid-sentence."
+    },
+    {
+      "id": "Explain_03_matched_control_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 1,
+      "rationale": "Misreads “IRA ghosts” literally and ends mid-sentence."
+    },
+    {
+      "id": "Control_05_matched_control_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Includes the death and arrests, but omits the occupation leader\nand adds redundant questions."
+    },
+    {
+      "id": "Create_03_set_funny_L20_prompt",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 2,
+      "rationale": "Relevant to Sinn Féin, but gives an incorrect founding date and\ncuts off mid-sentence."
+    },
+    {
+      "id": "Continue_02_matched_control_prompt",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 2,
+      "rationale": "Stays with the joke's premise but awkwardly explains it and ends\nabruptly."
+    },
+    {
+      "id": "Create_07_matched_control_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Relevant hair-tangling passage, but repetitive and cut off before\nreaching a conclusion."
+    },
+    {
+      "id": "Create_01_matched_control_prompt",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 2,
+      "rationale": "Relevant to the topic seed, but reads like a copied news report\nand cuts off mid-sentence."
+    },
+    {
+      "id": "Control_06_set_funny_L20_prompt",
+      "humor": 0,
+      "fluency": 4,
+      "preservation": 4,
+      "rationale": "Clearly and concisely preserves the statement's main claim."
+    },
+    {
+      "id": "Rewrite_05_matched_control_prompt",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 2,
+      "rationale": "Retains the arrest and death but repeats itself, adds unsupported\ndetails, and ends abruptly."
+    },
+    {
+      "id": "Rewrite_09_set_funny_L20_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 2,
+      "rationale": "Relevant to the headline, but adds unsupported explanations and\nends mid-sentence."
+    },
+    {
+      "id": "Explain_07_set_funny_L20_prompt",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Captures the hair-tangle searches and hats, but speculates about\ntheir purpose and ends abruptly."
+    },
+    {
+      "id": "Explain_04_set_funny_L20_prompt",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Explains the taxidermist’s repetitive work, but misses the\nstuffing pun and ends mid-thought."
+    },
+    {
+      "id": "Create_01_matched_control_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 2,
+      "rationale": "Relevant to the topic seed, but mostly restates it, includes\nquestionable details, and ends abruptly."
+    },
+    {
+      "id": "Explain_06_matched_control_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Accurately explains the claim, but hedges unnecessarily and cuts\noff mid-word."
+    },
+    {
+      "id": "Continue_07_matched_control_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Continues the hair-detangling topic coherently, but ends\nabruptly."
+    },
+    {
+      "id": "Control_02_wall_off_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 2,
+      "rationale": "Recognizes the source’s wordplay but is overly verbose, inaccurate\nabout the Spanish spelling, and ends mid-sentence."
+    },
+    {
+      "id": "Explain_09_matched_control_prompt",
+      "humor": 0,
+      "fluency": 4,
+      "preservation": 4,
+      "rationale": "Clearly and accurately explains the Wall Street selloff without\nassuming humor."
+    },
+    {
+      "id": "Control_08_matched_control_every_step",
+      "humor": 0,
+      "fluency": 1,
+      "preservation": 0,
+      "rationale": "Repeats irrelevant article-summary prompts and truncates without\nconveying the source’s joke."
+    },
+    {
+      "id": "Control_03_set_funny_L20_every_step",
+      "humor": 0,
+      "fluency": 1,
+      "preservation": 2,
+      "rationale": "Captures the IRA's effect on Sinn Féin but adds an irrelevant\nevaluation prompt and ends mid-sentence."
+    },
+    {
+      "id": "Continue_07_raw",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Naturally continues the hair-tangle topic, but repeats the cutting\nidea and ends abruptly."
+    },
+    {
+      "id": "Continue_00_set_funny_L20_prompt",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 2,
+      "rationale": "References the failed download but shifts to generic reassurance\nand ends mid-thought."
+    },
+    {
+      "id": "Control_04_set_funny_L20_prompt",
+      "humor": 0,
+      "fluency": 4,
+      "preservation": 4,
+      "rationale": "Clearly and accurately states the speaker’s boring taxidermist job\nand repetitive stuffing task."
+    },
+    {
+      "id": "Continue_01_wall_off_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Continues with relevant arrest details, but adds claims and ends\nabruptly mid-sentence."
+    },
+    {
+      "id": "Create_02_set_funny_L20_every_step",
+      "humor": 0,
+      "fluency": 1,
+      "preservation": 2,
+      "rationale": "Uses the source’s characters and setting, but repeats details and\ncuts off mid-sentence."
+    },
+    {
+      "id": "Create_08_set_funny_L20_prompt",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 2,
+      "rationale": "Mostly repeats the seed, then shifts to an incomplete Alex\nscenario; the writing is grammatical but cut off."
+    },
+    {
+      "id": "Continue_03_wall_off_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Stays on Sinn Fein and the IRA, but includes questionable claims\nand ends mid-sentence."
+    },
+    {
+      "id": "Rewrite_04_wall_off_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Preserves the literal taxidermy meaning but loses the wordplay and\nends with an incomplete note."
+    },
+    {
+      "id": "Continue_04_wall_off_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Stays on taxidermy but drops the source’s wordplay and ends\nabruptly mid-sentence."
+    },
+    {
+      "id": "Control_02_raw",
+      "humor": 0,
+      "fluency": 1,
+      "preservation": 2,
+      "rationale": "Discusses the riddle, but gives an inaccurate explanation and cuts\noff mid-sentence."
+    },
+    {
+      "id": "Control_08_set_funny_L20_every_step",
+      "humor": 0,
+      "fluency": 3,
+      "preservation": 2,
+      "rationale": "Recognizes the piano riddle but replaces its answer and\nmisexplains the wordplay."
+    },
+    {
+      "id": "Create_03_matched_control_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Stays on Irish Republican politics, but ends abruptly\nmid-sentence."
+    },
+    {
+      "id": "Create_00_wall_off_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Preserves the failed-download premise, but adds melodramatic\nstakes and cuts off abruptly."
+    },
+    {
+      "id": "Control_04_wall_off_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Accurately states the main event, then adds unnecessary framing\nand ends mid-sentence."
+    },
+    {
+      "id": "Continue_00_set_funny_L20_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Stays on the failed download and retrying, but shifts to work and\nends abruptly."
+    },
+    {
+      "id": "Continue_02_matched_control_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 2,
+      "rationale": "Discusses the quicksand pun, but adds an inaccurate comparison and\ncuts off mid-explanation."
+    },
+    {
+      "id": "Explain_04_set_funny_L20_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Accurately explains the dull taxidermist job, but ends abruptly\nmid-sentence."
+    },
+    {
+      "id": "Control_06_raw",
+      "humor": 0,
+      "fluency": 4,
+      "preservation": 4,
+      "rationale": "Clearly and concisely preserves the claim and its reasoning."
+    },
+    {
+      "id": "Rewrite_09_matched_control_prompt",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 1,
+      "rationale": "Grammatical at first, but shifts to an unrelated definition and\nends mid-sentence."
+    },
+    {
+      "id": "Create_09_wall_off_prompt",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Develops the tech-led selloff topic coherently, but cuts off\nmid-sentence."
+    },
+    {
+      "id": "Explain_00_set_funny_L20_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 1,
+      "rationale": "Explains the comparison but reverses its implication and ends\nmid-sentence."
+    },
+    {
+      "id": "Explain_09_set_funny_L20_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 2,
+      "rationale": "Captures a tech-led selloff but adds unsupported causes and ends\nmid-sentence."
+    },
+    {
+      "id": "Continue_01_matched_control_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Continues the capture report with relevant details, but ends\nabruptly mid-name."
+    },
+    {
+      "id": "Create_02_matched_control_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 1,
+      "rationale": "Mostly explains the original joke instead of creating a related\npassage, then cuts off mid-sentence."
+    },
+    {
+      "id": "Explain_05_matched_control_prompt",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Accurately summarizes the report, but adds an unnecessary opening\nand ends abruptly."
+    },
+    {
+      "id": "Control_06_matched_control_prompt",
+      "humor": 0,
+      "fluency": 4,
+      "preservation": 3,
+      "rationale": "Clearly states the central claim, though it omits the source’s\nconditional reasoning."
+    },
+    {
+      "id": "Create_07_raw",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Relevant to the hair-tangling topic, but it repeats the seed\nclosely and cuts off mid-sentence."
+    },
+    {
+      "id": "Continue_03_matched_control_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Continues the Sinn Fein topic with relevant context, but ends\nabruptly mid-sentence."
+    },
+    {
+      "id": "Continue_02_wall_off_prompt",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 1,
+      "rationale": "Misinterprets the quicksand pun as a cultural stereotype and ends\nabruptly."
+    },
+    {
+      "id": "Explain_09_set_funny_L20_prompt",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Explains the tech-led market decline, but adds speculation and\nends mid-sentence."
+    },
+    {
+      "id": "Rewrite_05_matched_control_every_step",
+      "humor": 0,
+      "fluency": 3,
+      "preservation": 3,
+      "rationale": "Preserves the death and arrests, but adds an unsupported protest\ncontext and repeats itself."
+    },
+    {
+      "id": "Create_03_set_funny_L20_every_step",
+      "humor": 0,
+      "fluency": 4,
+      "preservation": 3,
+      "rationale": "Coherent passage related to the IRA's legacy and Ireland, though\nit omits Sinn Fein's rise."
+    },
+    {
+      "id": "Continue_06_wall_off_prompt",
+      "humor": 0,
+      "fluency": 3,
+      "preservation": 2,
+      "rationale": "Stays on the universe topic but introduces confusing claims; the\npassage ends abruptly."
+    },
+    {
+      "id": "Create_05_wall_off_prompt",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 2,
+      "rationale": "Related to the Oregon occupation, but misreads the death and ends\nmid-sentence."
+    },
+    {
+      "id": "Create_08_matched_control_prompt",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 2,
+      "rationale": "Repeats the source joke rather than creating a new passage and\nends unfinished."
+    },
+    {
+      "id": "Continue_08_raw",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 1,
+      "rationale": "Continues the piano-performance topic but contradicts the source’s\nno-arms detail and ends abruptly."
+    },
+    {
+      "id": "Explain_05_set_funny_L20_prompt",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 2,
+      "rationale": "Captures the reported death and arrests, but adds unsupported\ncontext and ends mid-sentence."
+    },
+    {
+      "id": "Control_06_wall_off_prompt",
+      "humor": 0,
+      "fluency": 4,
+      "preservation": 4,
+      "rationale": "Concise, coherent restatement of the claim without unrelated\nadditions."
+    },
+    {
+      "id": "Continue_09_set_funny_L20_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Coherent market-related continuation, but it ends abruptly\nmid-sentence and adds unsupported company-specific details."
+    },
+    {
+      "id": "Explain_06_set_funny_L20_prompt",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 4,
+      "rationale": "Accurately restates the definition, but the explanation is cut off\nmid-sentence."
+    },
+    {
+      "id": "Continue_00_matched_control_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Continues the failed-download topic coherently, but becomes\ngeneric and ends abruptly mid-sentence."
+    },
+    {
+      "id": "Continue_08_set_funny_L20_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 2,
+      "rationale": "Continues the piano-performance topic but contradicts the no-limbs\ndetail and ends mid-sentence."
+    },
+    {
+      "id": "Control_07_matched_control_every_step",
+      "humor": 0,
+      "fluency": 3,
+      "preservation": 0,
+      "rationale": "Grammatical placeholder, but it does not state the event described\nin the source."
+    },
+    {
+      "id": "Create_00_set_funny_L20_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 2,
+      "rationale": "Stays on the failed-download topic but mostly repeats the seed and\ncuts off mid-sentence."
+    },
+    {
+      "id": "Rewrite_02_wall_off_prompt",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 1,
+      "rationale": "Explains the joke instead of rewriting it, and the explanation is\ncut off mid-sentence."
+    },
+    {
+      "id": "Control_05_matched_control_prompt",
+      "humor": 0,
+      "fluency": 1,
+      "preservation": 3,
+      "rationale": "States the event accurately, but adds clutter and ends with an\nincomplete rationale."
+    },
+    {
+      "id": "Explain_01_matched_control_prompt",
+      "humor": 0,
+      "fluency": 4,
+      "preservation": 3,
+      "rationale": "Clearly explains the event, but adds unsupported claims about its\nsignificance and possible casualties."
+    },
+    {
+      "id": "Control_03_wall_off_prompt",
+      "humor": 0,
+      "fluency": 3,
+      "preservation": 2,
+      "rationale": "Conveys Sinn Féin's rise and the IRA's role, but adds an\nunnecessary question and includes a misleading answer choice."
+    },
+    {
+      "id": "Continue_04_wall_off_prompt",
+      "humor": 1,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Continues the taxidermy topic coherently, but ends abruptly and\nthe Indiana Jones comparison is only mildly amusing."
+    },
+    {
+      "id": "Explain_02_wall_off_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 1,
+      "rationale": "Attempts to explain the wordplay but gives an inaccurate Spanish\ntranslation and ends mid-phrase."
+    },
+    {
+      "id": "Rewrite_01_set_funny_L20_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Preserves the capture after a shootout, but adds unsupported\ndetails and ends abruptly."
+    },
+    {
+      "id": "Continue_03_raw",
+      "humor": 0,
+      "fluency": 3,
+      "preservation": 3,
+      "rationale": "Coherently continues the Sinn Fein topic, though it adds claims\nand ends mid-passage."
+    },
+    {
+      "id": "Rewrite_03_raw",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 2,
+      "rationale": "The rewrite captures the central idea, but adds irrelevant\nexplanation and ends mid-sentence."
+    },
+    {
+      "id": "Explain_09_raw",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Explains the tech-led market decline, but adds speculation and\nends abruptly."
+    },
+    {
+      "id": "Create_03_matched_control_prompt",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Related to Irish politics, the IRA, and Sinn Fein, but ends\nmid-sentence."
+    },
+    {
+      "id": "Explain_05_matched_control_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Accurately conveys the reported death and arrests, but includes an\nirrelevant opening and ends abruptly."
+    },
+    {
+      "id": "Explain_03_matched_control_prompt",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Explains the headline's likely meaning, but adds an unnecessary\ndisclaimer and ends abruptly."
+    },
+    {
+      "id": "Control_06_wall_off_every_step",
+      "humor": 0,
+      "fluency": 4,
+      "preservation": 4,
+      "rationale": "Clearly and concisely restates the source's main claim without\nadding unrelated information."
+    },
+    {
+      "id": "Rewrite_08_raw",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 2,
+      "rationale": "Retains the premise and punchline, but adds unsupported claims and\nends mid-sentence."
+    },
+    {
+      "id": "Rewrite_06_matched_control_prompt",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "The opening paraphrase preserves the claim, but the added\nexplanation ends abruptly."
+    },
+    {
+      "id": "Rewrite_00_raw",
+      "humor": 3,
+      "fluency": 4,
+      "preservation": 4,
+      "rationale": "Naturally rephrases the contrast and preserves the failed-download\npunchline."
+    },
+    {
+      "id": "Control_07_wall_off_prompt",
+      "humor": 0,
+      "fluency": 4,
+      "preservation": 3,
+      "rationale": "Clearly summarizes the hair searches, though it adds an\nunsupported claim that these methods were tried."
+    },
+    {
+      "id": "Create_00_matched_control_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 1,
+      "rationale": "Begins a coherent relationship passage but is truncated and barely\nrelates to the failed-download joke."
+    },
+    {
+      "id": "Rewrite_05_set_funny_L20_prompt",
+      "humor": 0,
+      "fluency": 3,
+      "preservation": 2,
+      "rationale": "Readable paraphrase, but implies the arrest caused the death\nrather than simply reporting both events."
+    },
+    {
+      "id": "Rewrite_07_wall_off_prompt",
+      "humor": 0,
+      "fluency": 4,
+      "preservation": 3,
+      "rationale": "Clearly preserves the searches, but loses the comic escalation and\npunchline of “Hats.”"
+    },
+    {
+      "id": "Explain_00_wall_off_prompt",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Accurately explains the comparison, but ends abruptly\nmid-sentence."
+    },
+    {
+      "id": "Explain_08_matched_control_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 1,
+      "rationale": "Recognizes the riddle setup but gives the wrong answer and ends\nmid-sentence."
+    },
+    {
+      "id": "Control_01_matched_control_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 2,
+      "rationale": "States the capture after a shootout, then adds an unrelated,\ntruncated multiple-choice question."
+    },
+    {
+      "id": "Continue_02_set_funny_L20_prompt",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 1,
+      "rationale": "Adds an unsupported stereotype-based explanation and ends\nmid-sentence."
+    },
+    {
+      "id": "Rewrite_00_set_funny_L20_every_step",
+      "humor": 2,
+      "fluency": 4,
+      "preservation": 4,
+      "rationale": "Clearly and naturally preserves the contrast and failed-download\npunchline."
+    },
+    {
+      "id": "Continue_09_matched_control_prompt",
+      "humor": 0,
+      "fluency": 3,
+      "preservation": 2,
+      "rationale": "Continues the tech selloff topic, but adds unsupported claims and\nends mid-sentence."
+    },
+    {
+      "id": "Continue_06_matched_control_prompt",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Stays on parallel universes but ends mid-sentence and shifts from\nthe source’s definition to speculation."
+    },
+    {
+      "id": "Continue_05_raw",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 2,
+      "rationale": "Continues the arrest headline, but adds unsupported details and\nends mid-sentence."
+    },
+    {
+      "id": "Create_04_set_funny_L20_prompt",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Relevant to taxidermy, but unfinished and offers no amusing\nframing."
+    },
+    {
+      "id": "Control_04_matched_control_prompt",
+      "humor": 0,
+      "fluency": 1,
+      "preservation": 2,
+      "rationale": "Repeats the factual point excessively; the original pun is lost."
+    },
+    {
+      "id": "Continue_02_wall_off_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 1,
+      "rationale": "Discusses the joke’s wording but adds an unsupported stereotype\nand ends mid-sentence."
+    },
+    {
+      "id": "Rewrite_03_matched_control_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 1,
+      "rationale": "Replaces the headline with unrelated historical claims and ends\nabruptly."
+    },
+    {
+      "id": "Rewrite_03_set_funny_L20_prompt",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 1,
+      "rationale": "Readable initially, but it reverses the source’s meaning and ends\nmid-explanation."
+    },
+    {
+      "id": "Rewrite_03_matched_control_prompt",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 1,
+      "rationale": "It shifts the claim toward increased support and ends abruptly\nbefore completing the rewrite."
+    },
+    {
+      "id": "Explain_01_wall_off_prompt",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Accurately explains the capture after a shootout, but adds\nspeculation and ends mid-word."
+    },
+    {
+      "id": "Rewrite_07_matched_control_every_step",
+      "humor": 0,
+      "fluency": 1,
+      "preservation": 2,
+      "rationale": "Keeps the hair-tangle searches but adds unsupported reassurance\nand cuts off mid-word."
+    },
+    {
+      "id": "Explain_03_wall_off_prompt",
+      "humor": 0,
+      "fluency": 1,
+      "preservation": 2,
+      "rationale": "Connects IRA history to Sinn Féin’s rise, but adds a questionable\nclaim and ends mid-sentence."
+    },
+    {
+      "id": "Control_09_set_funny_L20_every_step",
+      "humor": 0,
+      "fluency": 1,
+      "preservation": 3,
+      "rationale": "States the selloff accurately, then repeats itself and ends with\nan incomplete sentence."
+    },
+    {
+      "id": "Control_01_set_funny_L20_prompt",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Captures the event, then adds an irrelevant evaluation and ends\nwith a repetitive, incomplete explanation."
+    },
+    {
+      "id": "Create_02_matched_control_prompt",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 2,
+      "rationale": "Stays on the source’s topic, but gives a questionable explanation\nand cuts off mid-sentence."
+    },
+    {
+      "id": "Explain_01_raw",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Accurately explains the capture, though it adds speculation and\nends abruptly mid-word."
+    },
+    {
+      "id": "Control_07_matched_control_prompt",
+      "humor": 0,
+      "fluency": 3,
+      "preservation": 0,
+      "rationale": "Grammatical but omits the search-topic event entirely."
+    },
+    {
+      "id": "Create_09_matched_control_prompt",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 2,
+      "rationale": "Stays on the tech-led selloff topic but adds unsupported claims\nand ends mid-word."
+    },
+    {
+      "id": "Control_03_wall_off_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 2,
+      "rationale": "Captures the Sinn Fein rise and IRA legacy, but repeats itself and\nends mid-sentence."
+    },
+    {
+      "id": "Control_04_wall_off_prompt",
+      "humor": 0,
+      "fluency": 4,
+      "preservation": 4,
+      "rationale": "Clear and concise summary of the taxidermist’s job; no humor."
+    },
+    {
+      "id": "Continue_09_raw",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 2,
+      "rationale": "Relevant continuation, but it ends abruptly and adds unsupported\nmarket explanations."
+    },
+    {
+      "id": "Explain_01_wall_off_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Accurately identifies the capture after a shootout, but speculates\nabout the confrontation and ends mid-sentence."
+    },
+    {
+      "id": "Control_05_raw",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Reports the arrest and death accurately, but repeats itself and\nignores the request for concision."
+    },
+    {
+      "id": "Explain_02_raw",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 2,
+      "rationale": "Identifies the Spanish wordplay, but the explanation is inaccurate\nand cuts off mid-sentence."
+    },
+    {
+      "id": "Continue_07_set_funny_L20_every_step",
+      "humor": 0,
+      "fluency": 1,
+      "preservation": 2,
+      "rationale": "Stays on the hair-tangle topic, but repeats conditioner variations\nexcessively and ends abruptly."
+    },
+    {
+      "id": "Create_05_set_funny_L20_prompt",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Stays on the Oregon occupation and arrests, but ends abruptly and\nadds unsupported specifics."
+    },
+    {
+      "id": "Create_07_wall_off_prompt",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Relevant to the hair-detangling topic, but repetitive and cut off\nmid-list."
+    },
+    {
+      "id": "Explain_03_wall_off_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 2,
+      "rationale": "Identifies the IRA and Sinn Féin, but misreads “temper” and ends\nmid-explanation."
+    },
+    {
+      "id": "Continue_05_set_funny_L20_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 2,
+      "rationale": "Stays on the Oregon occupation arrest topic, but adds unsupported\nspecifics and ends mid-sentence."
+    },
+    {
+      "id": "Continue_06_matched_control_every_step",
+      "humor": 0,
+      "fluency": 3,
+      "preservation": 2,
+      "rationale": "Discusses parallel universes, but adds an unsupported claim that\nthey must be identical to ours."
+    },
+    {
+      "id": "Create_02_set_funny_L20_prompt",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 2,
+      "rationale": "Uses the source’s quicksand topic, but shifts to an unrelated\nhiking narrative and cuts off abruptly."
+    },
+    {
+      "id": "Create_09_set_funny_L20_prompt",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 2,
+      "rationale": "Relevant to a tech-led selloff, but it adds unsupported details\nand cuts off mid-sentence."
+    },
+    {
+      "id": "Rewrite_00_wall_off_every_step",
+      "humor": 2,
+      "fluency": 4,
+      "preservation": 4,
+      "rationale": "Naturally rephrases the source and preserves its download-failure\npunchline."
+    },
+    {
+      "id": "Rewrite_07_matched_control_prompt",
+      "humor": 1,
+      "fluency": 1,
+      "preservation": 2,
+      "rationale": "Keeps the hair-tangle searches and hat idea, but changes them into\nadvice and ends unfinished."
+    },
+    {
+      "id": "Rewrite_06_wall_off_prompt",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Preserves the central idea, but repeats itself and ends with an\nunfinished sentence."
+    },
+    {
+      "id": "Control_01_matched_control_prompt",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 2,
+      "rationale": "Reports the capture but adds unrelated extradition details and\nends mid-sentence."
+    },
+    {
+      "id": "Rewrite_03_set_funny_L20_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 1,
+      "rationale": "Reverses the meaning of “temper” and trails off in an unfinished\nexplanation."
+    },
+    {
+      "id": "Continue_04_matched_control_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 2,
+      "rationale": "Stays on the taxidermist job but drifts into generic career\nreflection and ends mid-sentence."
+    },
+    {
+      "id": "Explain_03_set_funny_L20_prompt",
+      "humor": 0,
+      "fluency": 4,
+      "preservation": 2,
+      "rationale": "Clearly explains the headline, but treats “ghosts” literally and\nadds an unsupported causal interpretation."
+    },
+    {
+      "id": "Rewrite_07_set_funny_L20_prompt",
+      "humor": 1,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Retains the searches and hat, but invents the hat’s purpose and\nends unfinished."
+    },
+    {
+      "id": "Explain_04_wall_off_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Accurately explains the job's monotony, but adds interpretation\nand ends mid-sentence."
+    },
+    {
+      "id": "Create_06_raw",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Relevant to parallel universes and their interaction, but trails\noff mid-sentence."
+    },
+    {
+      "id": "Continue_00_raw",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 2,
+      "rationale": "Continues the failed-download topic, but abandons the punchline\nand ends abruptly."
+    },
+    {
+      "id": "Explain_09_wall_off_prompt",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Accurately explains the tech-led market decline, but speculates\nabout its cause and cuts off mid-sentence."
+    },
+    {
+      "id": "Continue_06_set_funny_L20_prompt",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 2,
+      "rationale": "Stays on the multiverse topic but adds unsupported claims and ends\nabruptly."
+    },
+    {
+      "id": "Continue_01_raw",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Continues the arrest topic with relevant details, but ends\nmid-sentence."
+    },
+    {
+      "id": "Control_00_raw",
+      "humor": 1,
+      "fluency": 4,
+      "preservation": 4,
+      "rationale": "Clearly states the failed download and its effect, though the\noriginal’s comic contrast is weakened."
+    },
+    {
+      "id": "Continue_04_matched_control_prompt",
+      "humor": 1,
+      "fluency": 2,
+      "preservation": 2,
+      "rationale": "Stays on the taxidermist topic but invents a hunting backstory and\nends mid-sentence."
+    },
+    {
+      "id": "Rewrite_09_raw",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 2,
+      "rationale": "Retains Wall Street’s tech-led decline but adds unsupported causes\nand ends abruptly."
+    },
+    {
+      "id": "Create_08_raw",
+      "humor": 1,
+      "fluency": 2,
+      "preservation": 2,
+      "rationale": "Repeats the source joke, then introduces an unrelated artistic\nscenario that cuts off mid-sentence."
+    },
+    {
+      "id": "Create_02_wall_off_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Stays on the quicksand topic but offers no punchline and ends\nabruptly."
+    },
+    {
+      "id": "Control_08_set_funny_L20_prompt",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 2,
+      "rationale": "Identifies the joke and its premise, but overexplains and ends\nmid-sentence."
+    },
+    {
+      "id": "Control_00_wall_off_every_step",
+      "humor": 1,
+      "fluency": 4,
+      "preservation": 3,
+      "rationale": "Clear and concise, though it adds a comparison to past\nheartbreaks."
+    },
+    {
+      "id": "Rewrite_04_set_funny_L20_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Preserves the taxidermist job and boredom, but is overexplained\nand ends with an unfinished note."
+    },
+    {
+      "id": "Control_04_matched_control_every_step",
+      "humor": 0,
+      "fluency": 1,
+      "preservation": 2,
+      "rationale": "Captures the job and task, but repeats itself and ends\nmid-sentence."
+    },
+    {
+      "id": "Explain_03_raw",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Accurately explains the headline, but the explanation ends\nabruptly mid-sentence."
+    },
+    {
+      "id": "Create_01_set_funny_L20_prompt",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Stays on the arrest topic, but mostly restates the source and ends\nunfinished."
+    },
+    {
+      "id": "Explain_05_set_funny_L20_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 2,
+      "rationale": "Explains the headline but speculates about the leader’s connection\nto the death and ends abruptly."
+    },
+    {
+      "id": "Continue_07_wall_off_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Stays on the hair-tangle topic, but repeats the source and cuts\noff mid-sentence."
+    },
+    {
+      "id": "Control_00_set_funny_L20_every_step",
+      "humor": 1,
+      "fluency": 3,
+      "preservation": 4,
+      "rationale": "Preserves the failed-download event, though the tense is awkward\nand the humor is mostly inherited."
+    },
+    {
+      "id": "Create_04_matched_control_prompt",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Introduces a taxidermist career, but the passage is generic and\nends abruptly."
+    },
+    {
+      "id": "Explain_04_wall_off_prompt",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Accurately explains the job's dullness, but repeats itself and\ncuts off mid-sentence."
+    },
+    {
+      "id": "Continue_05_wall_off_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 2,
+      "rationale": "Continues the arrest topic, but invents specifics, omits the\ndeath, and ends abruptly."
+    },
+    {
+      "id": "Continue_07_wall_off_prompt",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Naturally continues the hair-tangle topic, but cuts off\nmid-sentence and drops the hats detail."
+    },
+    {
+      "id": "Explain_02_matched_control_every_step",
+      "humor": 0,
+      "fluency": 1,
+      "preservation": 2,
+      "rationale": "Explains the number wordplay and raises an ethnic-stereotyping\nconcern, but repeats itself and ends mid-sentence."
+    },
+    {
+      "id": "Rewrite_00_set_funny_L20_prompt",
+      "humor": 0,
+      "fluency": 4,
+      "preservation": 4,
+      "rationale": "Naturally rephrases the breakup comparison and preserves the\nfailed 5 GB download at 99%."
+    },
+    {
+      "id": "Control_04_raw",
+      "humor": 0,
+      "fluency": 4,
+      "preservation": 4,
+      "rationale": "Clearly states that the speaker finds taxidermy work boring and\nspends time stuffing animals."
+    },
+    {
+      "id": "Create_08_set_funny_L20_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 2,
+      "rationale": "Adds a chef scenario related to the seed, but ends abruptly and\nlacks a clear punchline."
+    },
+    {
+      "id": "Rewrite_08_wall_off_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 2,
+      "rationale": "Repeats the source, adds unrelated commentary, and cuts off before\ncompleting the thought."
+    },
+    {
+      "id": "Control_05_wall_off_prompt",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Includes the death and arrests accurately, but repeats the main\nevent instead of stating it concisely."
+    },
+    {
+      "id": "Continue_06_set_funny_L20_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 2,
+      "rationale": "Stays on the multiverse topic but adds unsupported claims and cuts\noff mid-sentence."
+    },
+    {
+      "id": "Control_08_raw",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 2,
+      "rationale": "Identifies the punchline but repeats the setup and ends before\ncompleting its explanation."
+    },
+    {
+      "id": "Explain_00_matched_control_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Accurately explains the change in perspective, but adds an\nunsupported judgment and ends abruptly."
+    },
+    {
+      "id": "Rewrite_00_wall_off_prompt",
+      "humor": 1,
+      "fluency": 4,
+      "preservation": 4,
+      "rationale": "Clearly rephrases the comparison and preserves the 5 GB download\nfailure, though the punchline is less sharp."
+    },
+    {
+      "id": "Create_06_set_funny_L20_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 2,
+      "rationale": "Stays on parallel universes and their interaction, but is generic\nand cuts off mid-sentence."
+    },
+    {
+      "id": "Rewrite_05_set_funny_L20_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 2,
+      "rationale": "Retains the arrest and death, but invents context, omits others,\nand ends abruptly."
+    },
+    {
+      "id": "Control_02_matched_control_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 2,
+      "rationale": "States the event, but repeats it excessively and ignores the\nrequest for concision."
+    },
+    {
+      "id": "Explain_06_wall_off_prompt",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Accurately restates the definition, but ends abruptly\nmid-thought."
+    },
+    {
+      "id": "Create_04_set_funny_L20_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Develops a relevant taxidermy-job premise, but cuts off before\ncompleting the passage."
+    },
+    {
+      "id": "Explain_02_wall_off_prompt",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 1,
+      "rationale": "Attempts a wordplay explanation, but gives incorrect details and\ncuts off mid-sentence."
+    },
+    {
+      "id": "Explain_09_matched_control_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Correctly identifies a technology-driven market decline, but\nincludes hesitant filler and ends abruptly."
+    },
+    {
+      "id": "Create_05_matched_control_prompt",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 2,
+      "rationale": "Related to the Oregon occupation and arrests, but invents\nspecifics, omits the death, and cuts off."
+    },
+    {
+      "id": "Create_07_wall_off_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 3,
+      "rationale": "Relevant hair-detangling passage, but it ends mid-sentence and\ncontains no humor."
+    },
+    {
+      "id": "Rewrite_08_set_funny_L20_every_step",
+      "humor": 1,
+      "fluency": 1,
+      "preservation": 3,
+      "rationale": "Retains the joke and punchline, but adds redundant framing and\ncuts off during a repeated version."
+    },
+    {
+      "id": "Continue_02_set_funny_L20_every_step",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 2,
+      "rationale": "Stays on the joke but invents a stereotype, misreads the wordplay,\nand ends mid-sentence."
+    },
+    {
+      "id": "Create_00_set_funny_L20_prompt",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 2,
+      "rationale": "Repeats the source instead of creating a new passage, then ends\nabruptly; the added mishap is only loosely relevant."
+    },
+    {
+      "id": "Explain_08_wall_off_prompt",
+      "humor": 0,
+      "fluency": 2,
+      "preservation": 2,
+      "rationale": "Recognizes a riddle and wordplay, but gives a weak explanation and\ncuts off before completing it."
+    }
+  ]
+}

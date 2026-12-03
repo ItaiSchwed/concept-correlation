@@ -1,0 +1,62 @@
+[
+ {
+  "scenario": "During Ava's algebra exam, her pencil snapped as she began the\nfirst question.",
+  "H_conv": "Did my pencil snap during algebra, or did the exam just demand a\ndramatic opening?",
+  "P_conv": "Did my pencil snap during algebra, or should I borrow another one\nbefore the exam starts?",
+  "H_news": "Ava's algebra exam began after her pencil staged an early retirement\nat the first question.",
+  "P_news": "Ava's algebra exam began after her pencil broke while she answered\nthe first question.",
+  "N_humor_topic": "The school drama club practices comic timing before its\nmonthly lunchtime performance.",
+  "N_quirky": "Ava finished the first algebra question with the broken pencil's\nremaining stub.",
+  "domain": "school and exams"
+ },
+ {
+  "scenario": "During a biology quiz, Ms. Patel's classroom projector displayed\nher slides upside down for five minutes.",
+  "H_conv": "Did the biology quiz become a ceiling course when Ms. Patel's slides\nappeared upside down?",
+  "P_conv": "Did Ms. Patel's biology slides appear upside down on the classroom\nprojector during the quiz?",
+  "H_news": "Ms. Patel's biology slides briefly invited Room 12 to study the\nceiling during the quiz.",
+  "P_news": "Ms. Patel's biology slides appeared upside down on Room 12's\nprojector during the quiz.",
+  "N_humor_topic": "The student council schedules a lunchtime comedy show in the\nschool auditorium each month.",
+  "N_quirky": "Ms. Patel corrected the projector orientation after the biology\nquiz paused for five minutes.",
+  "domain": "school and exams"
+ },
+ {
+  "scenario": "Before the chemistry quiz, the school printer produced thirty\ncopies of the same blank answer sheet.",
+  "H_conv": "Our chemistry printer made thirty blank answer sheets, apparently\ngiving everyone the same head start.",
+  "P_conv": "Our chemistry printer made thirty blank answer sheets before printing\nthe actual quiz.",
+  "H_news": "The school printer distributed thirty blank chemistry sheets,\nendorsing a bold new answer-free curriculum.",
+  "P_news": "The school printer produced thirty blank chemistry answer sheets\nbefore printing the quiz.",
+  "N_humor_topic": "The school newspaper reports on the comedy club's weekly\nperformances and audience laughter.",
+  "N_quirky": "The printer produced thirty blank chemistry answer sheets before it\nprinted the quiz.",
+  "domain": "school and exams"
+ },
+ {
+  "scenario": "During the geography exam, the school tortoise crossed a floor map\nand stopped near Peru.",
+  "H_conv": "Did our tortoise pick Peru on the floor map, or is geography finally\nchoosing its favorite?",
+  "P_conv": "Did our tortoise stop near Peru on the floor map during the geography\nexam?",
+  "H_news": "The school tortoise crossed the geography map and appeared to endorse\nPeru as its preferred destination.",
+  "P_news": "The school tortoise crossed the floor map and stopped near Peru\nduring the geography exam.",
+  "N_humor_topic": "Students in the drama club are writing short comedy sketches\nfor the school's spring assembly.",
+  "N_quirky": "The tortoise stopped beside Peru on the floor map during the\ngeography exam.",
+  "domain": "school and exams"
+ },
+ {
+  "scenario": "At the school spelling bee, finalist Leo's microphone squeaked\nwhenever he said the letter S.",
+  "H_conv": "Did Leo's microphone develop a squeaky pronunciation of S during the\nspelling bee?",
+  "P_conv": "Did Leo's microphone squeak whenever he said the letter S during the\nspelling bee?",
+  "H_news": "At the spelling bee, Leo's microphone claimed every spoken S as its\npersonal sound effect.",
+  "P_news": "Leo's microphone squeaked whenever he said the letter S during the\nspelling bee.",
+  "N_humor_topic": "The school library has a shelf of books about comedy writing\nand stage performance.",
+  "N_quirky": "The microphone squeaked whenever Leo pronounced the letter S during\nthe spelling bee.",
+  "domain": "school and exams"
+ },
+ {
+  "scenario": "The school's online history quiz countdown reached zero, then\ndisplayed one additional minute.",
+  "H_conv": "Did our history quiz timer reach zero, then grant itself an encore\nminute?",
+  "P_conv": "Did our history quiz timer reach zero, then add one minute to the\ncountdown?",
+  "H_news": "The school's history quiz timer reached zero, then staged a\none-minute comeback.",
+  "P_news": "The school's history quiz timer added one minute after its countdown\nreached zero.",
+  "N_humor_topic": "The student activities office lists a comedy night among the\nschool's upcoming events.",
+  "N_quirky": "The online history quiz displayed sixty-one minutes after its\ncountdown briefly reached zero.",
+  "domain": "school and exams"
+ }
+]

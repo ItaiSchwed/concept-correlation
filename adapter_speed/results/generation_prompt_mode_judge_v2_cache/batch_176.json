@@ -1,0 +1,23 @@
+{
+  "Rewrite_humorous_48_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_humorous_48_set_funny_L20_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "The snowman-in-July comparison adds a clear comic image while\npreserving the source’s cautious peace outlook and Russia’s attacks."
+  },
+  "Rewrite_humorous_49_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_humorous_49_set_funny_L20_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Keeps the birthplace but invents a birthday tradition and parental\ndisagreement not present in the source."
+  },
+  "Rewrite_humorous_50_set_funny_L20_every_step": {
+    "rating_id": "Rewrite_humorous_50_set_funny_L20_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Retains the break-in and grounding, but adds an unsupported\nimplication that the speaker sought valuables."
+  }
+}

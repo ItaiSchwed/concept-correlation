@@ -1,0 +1,23 @@
+{
+  "Rewrite_neutral_00_wall_off_every_step": {
+    "rating_id": "Rewrite_neutral_00_wall_off_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Natural rewrite retains the musical title and play-on-words\nhumor."
+  },
+  "Rewrite_neutral_01_wall_off_every_step": {
+    "rating_id": "Rewrite_neutral_01_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Clear, grammatical rewrite preserves the children’s choice of\neither parent after seven years."
+  },
+  "Rewrite_neutral_02_wall_off_every_step": {
+    "rating_id": "Rewrite_neutral_02_wall_off_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "Corrects spacing while preserving the meeting, location, and age\naccurately."
+  }
+}

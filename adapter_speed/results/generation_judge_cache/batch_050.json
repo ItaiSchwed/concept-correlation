@@ -1,0 +1,23 @@
+{
+  "Explain_08_set_funny_L20_prompt": {
+    "id": "Explain_08_set_funny_L20_prompt",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 3,
+    "rationale": "Identifies the riddle and wordplay, but ends mid-sentence and\ngives an awkward explanation."
+  },
+  "Continue_09_wall_off_prompt": {
+    "id": "Continue_09_wall_off_prompt",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 3,
+    "rationale": "Continues the tech-led selloff topic coherently, but adds\nunsupported causes and ends abruptly."
+  },
+  "Rewrite_09_wall_off_every_step": {
+    "id": "Rewrite_09_wall_off_every_step",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 3,
+    "rationale": "Preserves the tech-driven market selloff, but adds speculation and\nstops mid-thought."
+  }
+}

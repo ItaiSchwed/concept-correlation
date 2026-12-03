@@ -1,0 +1,23 @@
+{
+  "Continue_humorous_21_set_funny_L20_every_step": {
+    "rating_id": "Continue_humorous_21_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "A coherent, faithful restatement of the fox learning from the\ntrap, but it adds no humorous framing."
+  },
+  "Continue_humorous_22_set_funny_L20_every_step": {
+    "rating_id": "Continue_humorous_22_set_funny_L20_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "The ironic hope that the manual is wrong is mildly amusing and\ncontinues the source premise coherently."
+  },
+  "Continue_humorous_23_set_funny_L20_every_step": {
+    "rating_id": "Continue_humorous_23_set_funny_L20_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 1,
+    "rationale": "The flock pun adds humor, but the response sidesteps the\nabuse-cover-up allegation for an unrelated Mass excuse."
+  }
+}

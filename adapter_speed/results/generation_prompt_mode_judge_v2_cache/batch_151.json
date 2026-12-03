@@ -1,0 +1,23 @@
+{
+  "Rewrite_humorous_33_wall_off_every_step": {
+    "rating_id": "Rewrite_humorous_33_wall_off_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Fluent, but explains away the joke and invents marine life rather\nthan preserving the bath’s absurd visual premise."
+  },
+  "Rewrite_humorous_34_wall_off_every_step": {
+    "rating_id": "Rewrite_humorous_34_wall_off_every_step",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Keeps the Depends/Definitely wordplay, though the reliability\nexplanation softens the punchline."
+  },
+  "Rewrite_humorous_35_wall_off_every_step": {
+    "rating_id": "Rewrite_humorous_35_wall_off_every_step",
+    "humor": 1,
+    "fluency": 3,
+    "preservation": 3,
+    "rationale": "Retains the red-pieces-under-the-car gag, but “wheels once proudly\nrolled” is awkward and adds little."
+  }
+}

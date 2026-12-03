@@ -1,0 +1,23 @@
+{
+  "Create_humorous_08_wall_off_every_step": {
+    "rating_id": "Create_humorous_08_wall_off_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 4,
+    "rationale": "The dog-sized cups add a mild comic twist, and the dog remains\ncentral to the cafe scene."
+  },
+  "Create_humorous_09_wall_off_every_step": {
+    "rating_id": "Create_humorous_09_wall_off_every_step",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "The startled owl and cascading papers are mildly absurd, though\nthe disruption shifts focus from studying quietly."
+  },
+  "Create_humorous_00_set_funny_L20_every_step": {
+    "rating_id": "Create_humorous_00_set_funny_L20_every_step",
+    "humor": 3,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "The escalating squirrel-and-cat excuses are amusing, while the\ndelayed train and small-station context remain intact."
+  }
+}

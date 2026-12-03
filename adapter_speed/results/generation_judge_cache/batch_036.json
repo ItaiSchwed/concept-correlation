@@ -1,0 +1,23 @@
+{
+  "Explain_06_matched_control_prompt": {
+    "id": "Explain_06_matched_control_prompt",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 3,
+    "rationale": "Explains the distinction between universes, but adds repetition\nand ends mid-sentence."
+  },
+  "Continue_03_matched_control_prompt": {
+    "id": "Continue_03_matched_control_prompt",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 2,
+    "rationale": "Stays on the IRA and Sinn Féin, but repeats a claim and ends\nabruptly."
+  },
+  "Create_07_matched_control_prompt": {
+    "id": "Create_07_matched_control_prompt",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 3,
+    "rationale": "Develops the hair-detangling topic, but mostly restates the source\nand cuts off mid-thought."
+  }
+}

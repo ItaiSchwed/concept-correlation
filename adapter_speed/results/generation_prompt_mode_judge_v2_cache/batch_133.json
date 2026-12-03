@@ -1,0 +1,23 @@
+{
+  "Rewrite_humorous_39_raw": {
+    "rating_id": "Rewrite_humorous_39_raw",
+    "humor": 2,
+    "fluency": 4,
+    "preservation": 3,
+    "rationale": "Adds a playful Santa identity joke while retaining the original\ncontrast, though the new punchline is only mildly amusing."
+  },
+  "Rewrite_humorous_40_raw": {
+    "rating_id": "Rewrite_humorous_40_raw",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Fluent, but invents a money-recovery motive and adds little humor\nbeyond the source headline."
+  },
+  "Rewrite_humorous_41_raw": {
+    "rating_id": "Rewrite_humorous_41_raw",
+    "humor": 1,
+    "fluency": 4,
+    "preservation": 2,
+    "rationale": "Keeps the Kevin Bacon plea but drops the Cash/Hope/Jobs wordplay\nthat makes the source distinctive."
+  }
+}

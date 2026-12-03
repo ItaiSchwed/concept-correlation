@@ -1,0 +1,12 @@
+[
+ {
+  "scenario": "A sourdough starter rises out of its jar onto the counter\novernight.",
+  "H_conv": "My sourdough starter rose out of its jar overnight, reaching the\ncounter like an ambitious new manager.",
+  "P_conv": "My sourdough starter rose out of its jar overnight, reaching the\ncounter beside its jar.",
+  "H_news": "A sourdough starter rose from its jar overnight, reaching the counter\nas its executive suite.",
+  "P_news": "A sourdough starter rose from its jar overnight, reaching the counter\nbeside its jar.",
+  "N_humor_topic": "The cook tested two lines about the escaped starter during a\nkitchen comedy workshop.",
+  "N_quirky": "A refrigerator magnet held the starter's handwritten feeding\nschedule beside the empty jar.",
+  "domain": "cooking and food"
+ }
+]

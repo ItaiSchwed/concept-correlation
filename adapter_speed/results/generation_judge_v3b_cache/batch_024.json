@@ -1,0 +1,23 @@
+{
+  "Explain_04_raw": {
+    "rating_id": "Explain_04_raw",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 1,
+    "rationale": "Coherent but truncated, and misses the glue-related wordplay and\nthe reader’s enthusiasm."
+  },
+  "Explain_04_wall_off_every_step": {
+    "rating_id": "Explain_04_wall_off_every_step",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 1,
+    "rationale": "Mostly coherent but unfinished; misses the wordplay and\noveremphasizes the source’s lack of factual value."
+  },
+  "Explain_04_set_funny_L20_every_step": {
+    "rating_id": "Explain_04_set_funny_L20_every_step",
+    "humor": 0,
+    "fluency": 2,
+    "preservation": 1,
+    "rationale": "Coherent until truncated, but misses both the reader’s enthusiasm\nand the glue-related wordplay."
+  }
+}

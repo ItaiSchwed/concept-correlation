@@ -1,0 +1,12 @@
+[
+ {
+  "scenario": "A couple puts their dinner plan at a new Thai restaurant on their\nshared calendar.",
+  "H_conv": "We put dinner at the new Thai place on our shared calendar, which has\nbecome the most dependable partner in our relationship.",
+  "P_conv": "We put dinner at the new Thai place on our shared calendar, which has\nbecome our most dependable way to keep plans organized.",
+  "H_news": "Couple adds dinner at new Thai restaurant to shared calendar,\nappointing it the relationship's most dependable planner.",
+  "P_news": "Couple adds dinner at new Thai restaurant to shared calendar, using\nit as their most dependable planning record.",
+  "N_humor_topic": "They submitted a short piece about coordinating dinner plans\nto a local comedy workshop before their restaurant date.",
+  "N_quirky": "A calendar sync error duplicated their dinner entry on both\npartners' phones, although the plan details remained unchanged.",
+  "domain": "dating and relationships"
+ }
+]
