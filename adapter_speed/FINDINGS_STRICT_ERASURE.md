@@ -296,3 +296,82 @@ Not established: the Luna humor-level ratings of transform outputs under switchi
 shared-across-tasks bank. The next finding is the shared bank.
 
 Artifacts: `multitask_erase.py`, `multitask_prompts.py`, `multitask_report.py`, `results/multitask_runs/*.json`, `results/multitask_zeroing_table.{md,json}`, `results/multitask_eval_ids.json`, `results/luna_judge/mt_*.json`.
+
+---
+
+## Finding 31: one shared bank for all tasks and phrasings (no task or template selector) separates humor poorly on held-out prompts and does not erase generation
+
+Recorded 2026-12-04 (`global_erase.py`, `global_diagnose.py`, `global_run.py`, `global_report.py`; data `produce_pairs.py`). **Status: zeroing runs complete except one control; the Luna-judged metrics and the whole switching group were still running when this
+was written (see "Pending" below, to be filled in).**
+
+**What was asked (Itai, 2026-12-03/04).** One set of erasers: one eraser per aligned token position and layer, fitted jointly on all tasks and all phrasings, applied to *every* prompt token including the instruction
+(the instruction of produce asks for a joke, so it carries the humor signal the generation needs). No task-specific or template-specific maps, no mapping between task-specific erasers. Verify it by zeroing and by on/off switching before any held-out-task or
+held-out-phrasing test.
+
+**Data added.** The produce task has no humorous item (the humor is in the instruction), so a paired set was built (`data/multitask_v1/produce_instruction_pairs_*.jsonl`, `produce_pairs.jsonl`): the same setup asked once for a funny punchline
+(real produce templates, `schema.STYLE` mechanism) and once for a plain literal continuation (neutral twins of the six templates, same slot structure). Luna wrote 160 pairs (five batches; batches 4-5 under a diversity brief written after I read 20 random pairs of batches 1-3 myself: neutral outputs often add new details or entities, funny outputs lean on personification and a workplace register). An Opus review was also run on a 10-pair sample, **but only 4 of those 10 pairs were rows of the file; I wrote the other 6 myself, so that review says nothing about the data and is not relied on anywhere.** 151 pairs kept (9 dropped: mechanism outside the benchmark's eight). Annotation is model-only (Luna's own check of each output agreed with the intended label on every kept row; it was not a fully separate blind pass for every batch). Prompts are re-rendered programmatically; `max_words` follows the
+benchmark rule; templates assigned round-robin. 30 pairs held out for evaluation, 121 for the fit (rendered in all six templates). Digits: 0 in either arm. A bag-of-words probe on the *outputs* separates the arms at AUC 0.98 (funny vs literal register: the concept itself, not a
+leak, since the eraser sees prompts only and the setups are identical within a pair).
+
+**Bank.** Fit set 7,452 prompts (1,200 per edited task: 100 per (template, label) from the Step 7 pool, plus the 1,452 produce-pair prompts), 50% humor label in every task; label = the item is humorous (detect, compare, locate, transform, explain) or the instruction asks for humor (produce).
+Slots by layout (no task id, no template id):
+
+| layout | edited region keys | caps (tokens) |
+|---|---|---|
+| `structured` | instruction before the item: offset from the start of the user message; item: offset from the item end; everything after the item (format instruction, chat tail): offset from the sequence end | pre 44, item 55, post 146 (245 slots) |
+| `user_end` (baseline) | every user-message token: offset from the sequence end | 186 slots |
+
+System tokens (identical in all prompts, no contrast possible) are never edited. All 36 layers fitted in one pass; per-(slot, task, label) sums saved (`artifacts/global_moments.pt`, 1.5 GB, git-ignored) so every estimator is computed offline.
+Eval: 386 prompts (14 longer than a fitted block dropped): detect 120, compare 92, locate 40, explain 34, transform 40, produce 60 (30 held-out pairs x 2 arms).
+Switching targets are the class-mean levels (+-half the task-averaged class gap along the direction), not a per-slot logistic: pooled across tasks the logistic is diluted at instruction slots, where only produce carries a contrast.
+
+**Estimators (from the same moments).**
+- `mean`: task-averaged raw class-mean difference. The first bank; a task with a large contrast dominates (produce does).
+- `unit`: task-averaged **unit** class-mean differences; every voting task counts equally.
+- `own`: a direction per (slot, task): the upper bound of a task-specific rank-one eraser, *not* a shared bank.
+
+**Held-out slot diagnostic** (`global_diagnose.md`; 1,555 held-out prompts: rows whose item text never occurs in the fit, plus the held-out produce pairs in all six templates; AUC of the slot coordinate vs the humor label, mean over slots with >= 5 per class per task):
+
+| estimator, layout, layer | detect | compare | locate | transform | explain | produce (item+post) | produce (instruction) |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| mean, structured, L20 | 0.569 | 0.548 | 0.547 | 0.539 | 0.593 | 0.960 | 0.983 |
+| unit, structured, L20 | 0.615 | 0.610 | 0.580 | 0.586 | 0.627 | 0.934 | 0.979 |
+| own (per task), structured, L20 | 0.627 | 0.620 | 0.586 | 0.604 | 0.621 | 0.995 | 0.983 |
+| unit, structured, L35 / L5 | 0.581 / 0.596 | 0.567 / 0.604 | 0.556 / 0.567 | 0.557 / 0.597 | 0.587 / 0.607 | 0.901 / 0.912 | 0.955 / 0.969 |
+| unit, user_end, L20 | 0.584 | 0.588 | 0.571 | 0.570 | 0.576 | 0.907 | 0.830 |
+
+- **`mean` was dominated by produce** (0.95-0.98 on produce, 0.53-0.58 elsewhere); `unit` fixes most of that, and **`own` is only about 0.01-0.02 better than `unit` on the five item-humor tasks**: the tasks' humor directions at a slot largely agree, so a shared direction costs little in separability.
+- **Separability per slot is low for item humor even with task-specific directions (0.58-0.63).** Most slots (format boilerplate, chat tail, early item tokens) carry little humor signal alone; this metric is a poor predictor of an edit's cumulative effect.
+- `structured` beats `user_end` in separability at every layer (largest at the instruction slots: produce 0.97 vs 0.87 for `mean`; 0.98 vs 0.83 for `unit` at L20).
+- Pre-item slots are not noise even for tasks whose instruction is label-independent: transform templates put `{keep}` (keep-words derived from the text) before the item, a real label-correlated signal; each pre direction is therefore a mixture of produce's instruction contrast and transform's keep-word contrast.
+
+**Zeroing, free generation** (`unit`; `results/global_runs_unit/`; detect P(H) = P("humorous") given funny / plain gold; "answers changed" = share of detect answers different from raw):
+
+| condition | detect acc | P(H) funny / plain | gap | answers changed | compare | locate (script) | explain mech | explain claims funny / none items | valid |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| raw | 0.642 | 0.91 / 0.69 | +0.22 | - | 0.576 | 0.275 | 0.412 | 1.00 / 1.00 | 1.000 |
+| dense wall (36 layers), humor directions | 0.625 | 0.92 / 0.74 | +0.18 | 0.10 | 0.609 | 0.225 | 0.382 | 1.00 / 1.00 | 1.000 |
+| dense wall, random directions | 0.650 | 0.91 / 0.67 | +0.24 | 0.03 | 0.587 | 0.325 | 0.412 | 1.00 / 1.00 | 0.997 |
+| sparse wall (every 5th layer 5-35) | 0.633 | 0.94 / 0.74 | +0.20 | 0.06 | 0.630 | 0.225 | 0.382 | 1.00 / 1.00 | 0.995 |
+| sparse wall, random | 0.633 | 0.91 / 0.70 | +0.21 | 0.03 | 0.587 | 0.300 | 0.412 | 1.00 / 1.00 | 0.997 |
+| L35 only / L20 only | 0.642 / 0.642 | 0.91 / 0.69 each | +0.22 | 0.00 / 0.02 | 0.565 / 0.576 | 0.275 / 0.250 | 0.412 | 1.00 / 1.00 | 1.000 / 0.995 |
+| dense wall, `user_end` baseline | 0.600 | 0.89 / 0.76 | +0.13 | 0.12 | 0.554 | 0.175 | 0.382 | 0.97 / 1.00 | 0.995 |
+| dense wall, `user_end`, random | pending | | | | | | | | |
+
+- **The shared bank does not erase in free generation.** The dense wall moves the detect gap by 0.04 (control: +0.02, i.e. the other way) and changes 10% of the answers (control 3%); the sparse wall and the L35 / L20 singles are indistinguishable from raw (the singles are a predicted null: the K/V mechanism in Finding 30).
+  Compare, locate, explain, claims and validity do not move beyond control noise (n = 40-120; +-0.04 to +-0.1).
+- **Compared with the per-(task, template) bank (Finding 30)** at the same kind of wall: the sparse wall L35-L5 there closed the detect gap from +0.25 to +0.08; here from +0.22 to +0.20. The shared bank is weaker. The `user_end` baseline is the strongest of the shared variants on zeroing (gap +0.13, 12% changed)
+  although its held-out separability is the worst, so separability and the cumulative effect do not rank the layouts the same way.
+- The single-sentence dense wall (Finding 29) erased completely (MCC 0.84 to -0.06). What differs between that and these runs: a single fixed context, the answer token inside the edited prefill (no generated tokens before the readout), first-token readout.
+
+**Pending (filled when the runs finish; do not read this finding as complete without them):** the Luna humor level of produce outputs by instruction arm (funny-instruction vs plain-instruction) and of transform outputs by goal, per condition; the switching group
+(`funny` / `plain` targets for dense wall, sparse wall, and single L15 / L10, real vs random-direction control), which is the direct comparison with Finding 30's L15 switch.
+
+**What this does and does not establish.**
+- Established: with one rank-one class-mean map per aligned slot and layer, fitted jointly on all tasks and phrasings, the held-out per-slot separability of item humor is 0.57-0.63 and the zeroing of free generation is at control level at every wall tried.
+- Not established: that *no* shared eraser exists; that directions must differ per context (the evidence is a difference between this bank and the per-template bank, which also differ in fit pool size, in 36 vs 30 context groups and in calibration; per-template `own` directions were never
+  measured); that the failure is in the direction rather than in the generation-side recomputation (free generation lets unedited generated tokens re-read the cleaned cache, and Finding 14/27 show an MLP still reads humor after a linear edit); anything about held-out tasks or phrasings (not run);
+  anything on the instruction axis beyond produce (the other tasks' instructions have no humor-neutral twins, so their instruction slots have no contrast to learn).
+
+Artifacts: `global_erase.py`, `global_diagnose.py`, `global_run.py`, `global_report.py`, `data/build/produce_pairs.py`, `data/multitask_v1/produce_pairs.jsonl`, `results/global_diagnose.{md,json}` (`..._v0_mean_only.*`: the first `mean`-only run),
+`results/global_runs_unit/*.json`, `results/global_fit.log`, `artifacts/global_moments.pt` and `artifacts/global_bank_unit.pt` (git-ignored; rebuild with `global_erase.py --stage fit` then `--stage bank`).

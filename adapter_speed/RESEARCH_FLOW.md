@@ -243,6 +243,39 @@ makes the answer follow the request for every test prompt at L35, L30, L25 and L
 within 0.03 of 0, 100% valid generated answers), and still 0.954 at L15. L10 is partial and asymmetric (0.527) and L5 does not
 follow (0.112). Details: `FINDINGS_STRICT_ERASURE.md` (Finding 28).
 
+## Act 13: the dense wall, and the first sign that the setting matters
+
+The strict per-slot edit (Acts 10-12) was applied one layer at a time. The natural next object is the wall: the same `sentence_end` maps (36 layers x 116 slots) applied at all 36 layers in one prefill, prompt tokens only.
+On the single-sentence detect prompt it erases completely: valid MCC 0.836 -> -0.055, 40.8% of answers flip against 0.6% for a random-direction wall (Finding 29). Set to calibrated 1% / 99% at every layer and slot, the answer
+becomes constant and equals the setting for every prompt (P(H) 0.00 / 0.00 and 1.00 / 1.00; control 0.70 / 0.01 and 0.78 / 0.09). The random wall is not fully inert at large targets (MCC 0.69-0.76), so the claim rests on the
+real-minus-control gap. This setup has one fixed prefix, one fixed suffix and the answer token inside the edited prefill.
+
+## Act 14: the multi-task benchmark, per-(task, template) maps
+
+The benchmark (`data/multitask_v1`: 4,788 prompts, six tasks, six templates each, JSON answers, `reasoning` first) breaks every one of those conveniences: contexts differ by task and template, and the model generates reasoning tokens before it answers.
+The first port keeps the estimator and indexes slots per (task, template) (item: offset from the item end; after the item: offset from the end; instruction before the item unedited), 27,000-prompt fit pool disjoint from the evaluation items (Finding 30).
+Two things come out. (1) Zeroing barely moves free generation: single layers equal raw; the sparse wall L35-L5 closes the detect gap from +0.25 to +0.08 (accuracy -8 points) and nothing else moves beyond its interval. (2) Switching works, but at
+a different layer than in Act 12: L35-L20 are null and **L15 switches the answer completely in free generation** (says-"Humorous" 0.17 at 1%, 1.00 at 99%, random control inert), L10 partially, L5 weakly. The reason is mechanical: an edit at the output
+of block L changes prompt K/V only for blocks above L, so a late-layer edit cannot reach generated tokens. Act 12's readout token sat inside the edited prefill and never met this.
+
+## Act 15: one shared bank (2026-12-03/04)
+
+Itai's requirement: one eraser per aligned token position and layer, fitted jointly on all tasks and phrasings, no task or template selector, instruction tokens included. Produce has no humorous item, so a paired set was built (same setup asked for a funny
+punchline vs a plain continuation; 151 Luna-annotated pairs; the instruction is the contrast). Alignment: instruction by offset from the user-message start, item by offset from the item end, everything after the item by offset from the sequence end;
+the baseline is every user token by offset from the end. Estimation from per-(slot, task, label) sums saved once, so estimators are compared offline.
+
+What failed first: the task-averaged raw class-mean difference (`mean`) is dominated by produce, whose instruction contrast is huge (held-out per-slot AUC 0.95-0.98 on produce, 0.53-0.58 on the five item-humor tasks). Averaging **unit** per-task
+directions (`unit`) lifts the others to 0.57-0.63, and the task-specific upper bound (`own`) is only 0.01-0.02 higher: the tasks' directions at a slot largely agree, so the shared direction is not what limits separability; per-slot item-humor
+signal is weak everywhere. Structured alignment beats the whole-user-from-the-end baseline in separability at every layer.
+
+How we found out it does not erase: generation runs against random-direction controls (Finding 31). The dense wall changes 10% of detect answers against 3% for control and moves the detect gap by 0.04; the sparse wall and singles are at control level. The per-template bank of Act 14
+closed the same gap at the same kind of wall by 0.17. Not a clean comparison (fit size, 36 vs 30 context groups, calibration differ), and the `user_end` baseline, worst on separability, is the best shared variant on zeroing (gap +0.13), so separability does not rank layouts the way the
+edit does. Pending when this was written: Luna humor levels of produce and transform outputs, and the switching group (dense, sparse, L15, L10, real vs control).
+
+Open, ordered by what would separate the explanations: (a) a prompt-side readout with the answer token inside the edited prefill (isolates "the directions do not work" from "generated tokens recompute humor from the cleaned cache"; cheap);
+(b) per-(task, template) `own` directions as an upper bound inside the same shared pipeline (isolates context dependence from fit size); (c) a context-adaptive direction instead of a frozen one (a gated mixture of context directions, or an
+input-dependent direction such as the gradient of the model's own humor readout); (d) a nonlinear erasure objective, since an MLP still reads humor after every linear edit (Findings 14, 27).
+
 ## Where we are
 
 - Strict layer erasure (a map at every token position): with the template keyed from the end, one layer in L35–L15 takes MCC from 0.84 to chance at 100% valid answers; L10 reaches 0.60 and L5 0.82. `sentence_end` indexing is the baseline (Findings 24–25, `FINDINGS_STRICT_ERASURE.md`).
@@ -266,4 +299,7 @@ follow (0.112). Details: `FINDINGS_STRICT_ERASURE.md` (Finding 28).
 - Per-layer, per-slot maps, read/use heatmaps and single-sentence plots: `flow_cells.py`; probes on edited states: `layer_token_probe.py`
 - Strict per-position layer erasure, four indexing schemes, single and combined layers: `layer_token_eraser.py`; the
   last-token estimator check: `diag_last_token_estimator.py`; valid-response share under generation: `layer_token_validity.py`
-- Full list of findings and next steps: `FINDINGS.md`
+- Dense wall (all 36 layers, single sentence): `dense_wall.py`, `dense_wall_switch.py`
+- Multi-task benchmark, per-(task, template) bank: `multitask_prompts.py`, `multitask_erase.py`, `multitask_report.py`; judge: `luna_judge.py`
+- Paired produce data: `data/build/produce_pairs.py`; shared bank: `global_erase.py` (fit, estimators, slots), `global_diagnose.py` (held-out slot AUC), `global_run.py` (zeroing, switching), `global_report.py` (tables)
+- Full list of findings and next steps: `FINDINGS.md`, `FINDINGS_STRICT_ERASURE.md` (Findings 24-31)

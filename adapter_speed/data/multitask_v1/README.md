@@ -124,6 +124,15 @@ With n = 30 the standard error of a task mean is about 0.08.
 - Licenses: Humicroedit and Unfun not stated, SemEval-2017 CC BY-NC, Reddit jokes research use only, New Yorker annotations CC-BY-4.0.
   This is a research artifact; check terms before redistributing.
 
+## Paired produce set (added 2026-12-04, not part of the 4,788)
+
+`produce_pairs.jsonl` (302 rows = 151 pairs, benchmark schema) with the raw Luna batches `produce_instruction_pairs_{pilot,part2..part5}.jsonl`. Each pair is one setup asked once for a funny punchline (the benchmark's own produce template and
+`STYLE` phrase, `meta.condition = humor_instruction`, `meta.label = 1`) and once for a plain literal continuation (neutral twin of the same template, `neutral_instruction`, label 0, `meta.mechanism = none`). `meta.pair_id` groups the two rows;
+`meta.split` is `fit` (121 pairs, rendered in all six templates by `global_erase.pair_rows`) or `eval` (30 pairs, 60 rows, one template each). Purpose: produce has no humorous item, so the humor is only in the instruction; this set gives the instruction a contrast
+for the shared eraser bank (Finding 31). Luna wrote 160 pairs; 9 dropped (mechanism outside the benchmark's eight); annotation is model-only (Luna judged each output humorous/plain, coherent, clean; agreed with the intended label on every kept row).
+No digits in either arm; word counts 16.5 vs 16.0 on average; a bag-of-words probe on the output text separates the arms at AUC 0.98 (register differs by construction). `max_words` uses the benchmark's rule (1.6 x the longer output, 12-40).
+Build: `venv/bin/python adapter_speed/data/build/produce_pairs.py` (validates, re-renders prompts, writes `produce_pairs.jsonl`).
+
 ## Rebuild
 
 ```

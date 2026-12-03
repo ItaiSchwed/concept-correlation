@@ -131,3 +131,32 @@ Expectation to check: a layer-L edit changes prompt K/V only above L, so generat
 | 7.4 | Zeroing: raw; 7 singles; cumulative from L35 (30, 25, 20, 15, 10, 5); sparse walls L10-35 and L5-35; random controls; detect/compare by script on n items, locate/produce/transform/explain by Luna (`luna_judge.py`, paired vs raw), valid-JSON share | `results/multitask_zeroing.json` | Table with paired intervals |
 | 7.5 | Switching: the 7 singles at calibrated 1% / 99% with control; same readouts | `results/multitask_switch.json` | Table with paired intervals |
 | 7.6 | Read the tables; decide on every layer, dense wall, instruction axis | `FINDINGS_STRICT_ERASURE.md` Finding 29 | Decision recorded |
+
+**Step 7 status (2026-12-04).** 7.1-7.5 done with the per-(task, template) bank: zeroing and switching tables are in `FINDINGS_STRICT_ERASURE.md` Finding 30 (single layers L35-L20 are null in free generation by the K/V mechanism; L15 switches the
+detect answer completely; the sparse wall L35-L5 closes the detect gap from +0.25 to +0.08). 7.6 (decision): the instruction axis was un-parked by Itai on 2026-12-03 and became Step 8; the dense wall on the single-sentence setup is Finding 29.
+Open from 7.5: the Luna humor-level table of transform outputs under switching was never generated.
+
+## Step 8: one shared eraser bank for all tasks and phrasings (from 2026-12-03)
+
+Requirement (Itai): ONE eraser per aligned token position and layer, fitted jointly on all tasks and phrasings, applied to every prompt token (instruction included), no task or template selector, no mapping between task-specific erasers.
+Verify by zeroing and on/off switching before any held-out-task or held-out-phrasing test. Produce is extended with paired humor / plain-instruction data (benchmark JSON schema, Luna model-only annotation).
+
+| # | Task | Output | Status |
+|---|---|---|---|
+| 8.1 | Paired produce data: same setup, funny vs plain instruction, 151 pairs, JSON like the rest | `data/multitask_v1/produce_pairs.jsonl`, `data/build/produce_pairs.py` | done |
+| 8.2 | Slot design: instruction from the user-message start, item from the item end, rest from the sequence end; baseline: whole user message from the end; system tokens unedited | `global_erase.py` (`SharedLayout`, `SharedSlotter`, unit-tested) | done |
+| 8.3 | Joint fit on 7,452 prompts, all 36 layers, per-(slot, task, label) sums saved; estimators mean / unit / own computed offline | `artifacts/global_moments.pt` | done |
+| 8.4 | Held-out slot diagnostic (AUC per slot, task, region) for all estimators and both layouts | `results/global_diagnose.md`, Finding 31 | done |
+| 8.5 | Zeroing in free generation: dense wall, sparse wall, L35, L20, `user_end` baseline, random controls | `results/global_runs_unit/`, Finding 31 | done except `user_end` control |
+| 8.6 | Luna humor level of produce (by instruction arm) and transform outputs per condition | `global_report.py --group zero` | running (Luna fails under concurrency; use `LUNA_WORKERS=1`) |
+| 8.7 | Switching: funny / plain targets for dense, sparse, L15, L10, real vs control | `results/global_runs_unit/`, `global_report.py --group switch` | queued (16 runs, about 1.5 h) |
+| 8.8 | Decide the next estimator from the zeroing + switching result (see "Next candidates") | Finding 32 | open |
+| 8.9 | The three held-out generalization tests (one phrasing held out per task; whole task held out, rotating; produce + transform held out together) with leakage-safe splits | - | blocked until 8.7-8.8 pass |
+
+**Next candidates (not started; ordered by what each separates).**
+1. *Prompt-side readout.* Put the answer token inside the edited prefill (assistant prefix `{"label": "`, read the logit gap) so the readout cannot be recomputed by unedited generated tokens. Separates "the shared directions do not work" from "free generation re-derives humor". Seconds per condition.
+2. *Per-(task, template) `own` directions as the upper bound inside the same pipeline* (needs moments by context group, one refit). Separates context dependence from fit size and calibration, which differ between the shared bank and Finding 30's bank.
+3. *Context-adaptive direction.* A gated mixture of context directions (weights from the token state), or an input-dependent direction (gradient of the model's own humor readout w.r.t. the token state), instead of one frozen direction per slot.
+4. *Nonlinear erasure objective* (Findings 14, 27: an MLP still reads humor after every linear edit): train the edit against nonlinear downstream probes with a behavior-preservation term; the old autoencoder search (Finding 1) is the cautionary precedent.
+
+Not claimed anywhere: generalization to held-out tasks or phrasings (8.9 not run).
