@@ -234,3 +234,13 @@ Documented file with undocumented content: `erase_clean_model.json` holds v1 gre
 15. **Action table** still lists items 9, 11 "proposed" although A14 results exist; F10 says action 10 "proposed" though F12 reports it done.
 
 Gaps (numbers "not recorded"): FLOW "69% of label variance" and "n=10/task … 1.57 vs 0.33" absent from FND; F26 confidence intervals; TSK Step 3 plots status; F30 transform Luna levels under switching; F31 switching and Luna levels (pending); `data_validate_resume2-6.log` contents; held-out phrasing/task tests (8.9) not run; no human ground truth anywhere.
+
+
+---
+## Phase H (added 2026-12-04, after the ledger build): Step 9 so far
+
+| id | question | setup | key numbers | verdict | source |
+|---|---|---|---|---|---|
+| G-sw | Can the shared bank switch the answer? (completes Phase G) | `unit` bank, 16 switching conditions (dense, sparse, L15, L10; funny / plain; real vs random), detect n = 120 | dense wall set funny 0.98 / 0.81 (says H 0.91), set plain 0.79 / 0.70 (0.75); sparse 0.88 / 0.79; L15 0.83 / 0.76; L10 0.84 / 0.79; controls 0.79-0.82; raw 0.81 | failed: the shared bank cannot switch | STR Finding 31 |
+| H1 | Does a dense per-(task, template) wall work on the multi-task benchmark? (teacher gate) | Finding 30 bank at all 36 layers, detect 200 + compare 200, greedy 220 tokens | erase: gap +0.25 -> +0.05 (control +0.24), acc 0.655 -> 0.560, says H 0.87; set 1%: says H 0.35 (control 0.80); set 99%: 0.94 (control 0.70); template 5 at 1%: 0.98 (n = 41) | gate passed on zeroing, partly on switching; control not inert at large targets | STR Finding 32; `results/contextual_runs/teacher_*.json` |
+| H2 | Contextual student distilled from the teacher | design only | not run (module written, training and evaluation stages not written) | pending | `CONTEXTUAL_ERASER.md` |

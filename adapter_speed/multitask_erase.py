@@ -208,7 +208,7 @@ def stage_pool(per_template):
     print(len(fit_rows), "fit prompts;", {k: dict(Counter(s for _, s in v)) for k, v in pool.items()})
 
 
-def stage_fit(limit):
+def stage_fit(limit, layers=LAYERS, path=MAPS):
     seed_all()
     rows = [json.loads(line) for line in open(FIT / "fit_prompts.jsonl")]
     random.Random(0).shuffle(rows)
@@ -218,17 +218,17 @@ def stage_fit(limit):
     item_caps, post_caps = fitted_caps(rows, spans)
     layout = Layout(item_caps, post_caps)
     print("item caps", item_caps, "| post caps", post_caps, "| slots", layout.n_slots, flush=True)
-    maps, counts = fit_maps(model, tok, rows, spans, layout)
+    maps, counts = fit_maps(model, tok, rows, spans, layout, layers)
     ART.mkdir(exist_ok=True)
-    torch.save({"layout": layout.to_json(), "maps": maps, "counts": counts, "layers": LAYERS, "n_fit": len(rows)}, MAPS)
-    print("saved", MAPS)
+    torch.save({"layout": layout.to_json(), "maps": maps, "counts": counts, "layers": list(layers), "n_fit": len(rows)}, path)
+    print("saved", path)
 
 
-def stage_calibrate():
+def stage_calibrate(layers=LAYERS, maps_path=MAPS, calib_path=CALIB):
     """Per (layer, slot): P(funny) = sigmoid(a z + b) from the unedited projections z = (x - c) . d of a fit subsample."""
     from sklearn.linear_model import LogisticRegression
     seed_all()
-    blob = torch.load(MAPS, weights_only=False)
+    blob = torch.load(maps_path, weights_only=False)
     layout, maps = load_layout(blob), blob["maps"]
     rows = [json.loads(line) for line in open(FIT / "fit_prompts.jsonl")]
     random.Random(1).shuffle(rows)
@@ -236,12 +236,12 @@ def stage_calibrate():
     model, tok = load_model("left", FP32)
     spans = anatomy(tok, rows)
     slotter, captured, handles = RegionSlotter(layout, strict=False), {}, []
-    for layer in LAYERS:
+    for layer in layers:
         def hook(module, args, output, layer=layer):
             captured[layer] = (output[0] if isinstance(output, tuple) else output).detach()
         handles.append(model.model.layers[layer].register_forward_hook(hook))
-    store = {layer: {"slot": [], "z": [], "label": []} for layer in LAYERS}
-    dev = {layer: {k: torch.as_tensor(v, device=model.device) for k, v in maps["real"][layer].items()} for layer in LAYERS}
+    store = {layer: {"slot": [], "z": [], "label": []} for layer in layers}
+    dev = {layer: {k: torch.as_tensor(v, device=model.device) for k, v in maps["real"][layer].items()} for layer in layers}
     try:
         for done, (idx, enc) in enumerate(batches(rows, spans, tok, FIT_BATCH)):
             enc = enc.to(model.device)
@@ -253,7 +253,7 @@ def stage_calibrate():
             slot = slotter(mask)[r, c]
             label = torch.tensor([rows[i]["label"] for i in idx], device=mask.device)[r]
             keep = (slot != layout.null)
-            for layer in LAYERS:
+            for layer in layers:
                 m = dev[layer]
                 x = captured[layer][r, c][keep].float()
                 z = ((x - m["center"][slot[keep]]) * m["direction"][slot[keep]]).sum(-1)
@@ -264,7 +264,7 @@ def stage_calibrate():
         for handle in handles:
             handle.remove()
     out = {}
-    for layer in LAYERS:
+    for layer in layers:
         slot, z, label = (torch.cat(store[layer][k]).numpy() for k in ("slot", "z", "label"))
         a, b = np.zeros(layout.n_slots, np.float32), np.zeros(layout.n_slots, np.float32)
         order = np.argsort(slot, kind="stable")
@@ -277,7 +277,7 @@ def stage_calibrate():
                 a[k], b[k] = fit.coef_[0, 0], fit.intercept_[0]
         out[layer] = {"a": a, "b": b}
         print(f"calibrated L{layer}: median a {np.median(a[a != 0]):.3f}, share a<=0: {np.mean(a[maps['real'][layer]['strength'] > 0] <= 1e-3):.3f}", flush=True)
-    torch.save(out, CALIB)
+    torch.save(out, calib_path)
 
 
 def stage_evalset(seed=3):

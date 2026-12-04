@@ -66,13 +66,40 @@ the claim is behavioural control plus the linear coordinate removed, with an MLP
 
 See the status table at the end of this file (updated as stages finish).
 
-## 9. Status
+## 9. Status and handoff (updated 2026-12-04 08:30; read this first in a new session)
 
 | stage | script | status |
 |---|---|---|
-| T1 dense per-template teacher: fit all 36 layers, calibrate | `contextual_teacher.py` | to do |
-| T2 teacher zeroing and switching on the benchmark (real vs control) | `contextual_teacher.py --stage run` | to do |
-| S1 student: distillation, phase A raw states | `contextual_student.py` | to do |
-| S2 student: on-policy phase B | `contextual_student.py` | to do |
-| S3 student evaluation R2/R3/R4, seen and held-out templates | `contextual_student.py --stage run` | to do |
-| D  findings written | `FINDINGS_STRICT_ERASURE.md` Finding 32+ | to do |
+| T1 dense per-template teacher: fit all 36 layers, calibrate | `contextual_teacher.py --stage fit/calibrate` | **done** (`artifacts/contextual_teacher_maps.pt` 3.2 GB, `..._calib.pt`; git-ignored) |
+| T2 teacher zeroing and switching, real vs control | `contextual_teacher.py --stage run` | **done**, Finding 32: gate passed on zeroing (gap +0.25 -> +0.05, control +0.24), partly on switching (1%: says H 0.35 vs threshold 0.3; 99%: 0.94; control not inert at large targets) |
+| S0 student module: teacher loading, k-means dictionary, `Student` (static / state / state_pos), loss | `contextual_student.py` (121 lines, syntax checked, **never run**) | written, untested |
+| S1 phase A training loop (raw states, streamed) | `contextual_student.py --stage train` | **not written** |
+| S2 phase B on-policy training (states seen under the student's own wall) | same | **not written** |
+| S3 student wall hook + evaluation of R2/R3/R4, seen and held-out templates | `contextual_student.py --stage run` | **not written** |
+| D  Finding 33+ and ledger/TASKS update | `FINDINGS_STRICT_ERASURE.md`, `RESULTS_LEDGER.md` | to do |
+
+Other results finished during this session, already documented: the shared-bank switching group (Finding 31, complete: the shared bank cannot switch the answer). Not done: Luna humor levels (the Luna calls failed repeatedly).
+
+### What exists in `contextual_student.py`
+`load_teacher()` (per layer: centre, direction, usable mask = strength > 0 and calibration a > 1e-3, targets `t01`, `t99` = (logit p - b) / a); `init_dictionary()` (spherical k-means, K = 64 per layer, over the teacher's usable slot directions, with cluster-mean centres and target scalars);
+`Student(variant, dictionary)` (per-layer parameters `dirs`, `cens`, `t01`, `t99`, `keys`; layer embedding 32-d; query MLP 512 hidden to DQ = 128; `forward(x, layer, from_end)` returns `d` (unit), `c`, `t01`, `t99` as the softmax-weighted dictionary mixtures);
+`edit_energy_loss`, `distill_loss` (erase edit + 0.5 x (1% edit + 99% edit) energy-normalised errors, + 0.2 x (1 - cos) + 0.1 x Huber on the target scalars, scalars scaled by the teacher's per-batch z std).
+
+### What remains to write (design decisions already made)
+1. **Training data stream.** Teacher fit prompts `data/multitask_v1_fit/fit_prompts.jsonl` (27,000), minus rows with `template_id == "5"` (held out for the student; the teacher still has template 5). Spans from `anatomy(tok, rows)`; batches from `mt.batches(rows, spans, tok, 12)` (shuffle the batch order);
+   slots from `mt.RegionSlotter(layout, strict=False)` (as in `mt.fit_maps`); hooks on `model.model.layers[l]` capture the block outputs of all 36 layers; train on tokens with `slot != layout.null` and `teacher[l]["usable"][slot]`. Per captured batch: a random subset of layers (about 6) and about 3 inner steps on at most 3,000 tokens per layer. AdamW, lr about 2e-3 for dictionary and keys, 1e-3 for the query MLP and layer embedding. Budget about 1 hour per variant (one forward of 12 prompts about 1.5 s on MPS).
+2. **Phase B (on-policy).** Install a student wall hook (below) that also records the pre-edit slotted states at sampled layers, and continue training on those states with the same teacher targets; the teacher maps were fitted on raw states, the student sees edited states at inference.
+3. **Student wall hook** (prompt only, prefill only, same coverage as the teacher: tokens with a non-null slot from `RegionSlotter`): for each layer, `x' = x - (z_S - z*) d_S` with `z_S = (x - c_S) . d_S`, `z*` = 0 (erase), `t01_S`, or `t99_S`. For `state_pos` pass `from_end` (offset from the end of the unpadded prompt, as the slotter computes it).
+   **Control**: the same hook with a fixed random unit direction per layer (seeded), same `c_S` and same numeric `z*`.
+4. **Evaluation** with `ct.run_conditions` (writes `results/contextual_runs/<prefix><name>.json`; detect 200 + compare 200 from `mt.eval_rows()`): per variant (static, state, state_pos) erase, control, set 1%, set 99% (+ control at 1%/99% if time allows). Report seen templates vs template 5 using the same table code as Finding 32 (the script that built it is in this session's history; it is `tid(r) != '5'` on `row["template_id"]`), against raw, the teacher and the shared bank.
+5. **Sanity checks to add before trusting a run**: (a) with `z* = z_S` the hook must reproduce raw generation exactly (identity); (b) the student's cosine to the teacher direction on seen slots after training (report it); (c) distillation loss per layer on seen vs template-5 tokens.
+6. **Decision criteria** are in section 6 above; add the Finding 32 caveats: the teacher's 1% setting misses the 0.3 threshold (0.35) and the control is not inert at large targets, and template 5 is resistant even for the teacher (n = 41), so the held-out judgment compares student to teacher on the same template-5 items.
+
+### Commands
+```
+venv/bin/python -u adapter_speed/contextual_student.py --stage train --variant state      # to write
+venv/bin/python -u adapter_speed/contextual_student.py --stage run --variant state        # to write
+sh adapter_speed/run_contextual_teacher.sh                                               # teacher chain (restartable)
+```
+Notes for the next session: the shell tool rejected one long command containing the word for removing information (false positive); put long text in files with the file tool. Keep tool calls short; two long planning turns in this session ended without output.
+

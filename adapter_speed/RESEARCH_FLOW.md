@@ -303,3 +303,10 @@ input-dependent direction such as the gradient of the model's own humor readout)
 - Multi-task benchmark, per-(task, template) bank: `multitask_prompts.py`, `multitask_erase.py`, `multitask_report.py`; judge: `luna_judge.py`
 - Paired produce data: `data/build/produce_pairs.py`; shared bank: `global_erase.py` (fit, estimators, slots), `global_diagnose.py` (held-out slot AUC), `global_run.py` (zeroing, switching), `global_report.py` (tables)
 - Full list of findings and next steps: `FINDINGS.md`, `FINDINGS_STRICT_ERASURE.md` (Findings 24-31)
+
+
+## Act 16: the dense per-template teacher and the contextual-eraser plan (2026-12-04)
+
+The shared bank failed to switch (all 16 conditions: says-"Humorous" 0.75-0.91 against raw 0.81; Finding 31). Itai's proposal for the way out: stop training an adversary, use dense erasers whose labels have already proved themselves as a teacher, and learn one network from (token state, layer) to the eraser, with the edit kept as an exact rank-one projection.
+Before distilling anything the teacher had to exist on the benchmark; only the single-sentence dense wall had been run. The dense per-(task, template) wall (36 layers, same bank as Finding 30) closes the detect gap +0.25 -> +0.05 with its random control at +0.24 (Finding 32), switches to 0.94 says-"Humorous" at 99% but only to 0.35 at 1%, the control is not inert at large targets,
+and on the 41 detect items of template 5 even the teacher's 1% setting leaves 0.98. The student (attention over a per-layer dictionary of teacher directions; variants layer-only / state / state + position) is designed in `CONTEXTUAL_ERASER.md`; its module is written, the training and evaluation stages are not.

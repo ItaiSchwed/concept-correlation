@@ -1,0 +1,4780 @@
+{
+ "detect": [
+  {
+   "id": "detect-0735",
+   "reply": "```json\n{\n  \"reasoning\": \"The message seems to be a playful or humorous attempt to provoke a reaction, given the casual and possibly sarcastic tone.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 43,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 21,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0712",
+   "reply": "{\"reasoning\": \"The text is a straightforward statement about performing an action (swapping the location of the plate and the glass) and does not contain any humorous elements or wordplay.\", \"label\": \"not_humorous\"}",
+   "new_tokens": 47,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 28,
+    "answer": "not_humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0631",
+   "reply": "{\n  \"reasoning\": \"The statement is a humorous attempt at humor, as it presents a seemingly absurd situation where a person is using a JSON format to respond to a question about the humor of a statement.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 52,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 34,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0038",
+   "reply": "{\"reasoning\": \"The text is a straightforward statement about performing an action (cleaning the table) and does not contain any humorous elements or tone.\", \"label\": \"not_humorous\"}",
+   "new_tokens": 40,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 22,
+    "answer": "not_humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0016",
+   "reply": "```json\n{\n  \"reasoning\": \"The message appears to be a playful attempt at humor by using a sarcastic tone and wordplay, implying that the statement about the joke might be a joke itself.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 52,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 29,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0409",
+   "reply": "```json\n{\n  \"reasoning\": \"The text appears to be a humorous attempt at humor, as it presents a situation that is likely to be met with laughter or amusement.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 46,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 25,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0051",
+   "reply": "{\n  \"reasoning\": \"The text mentions 'The' and 'the' in a way that could be seen as a play on words, but it's not particularly humorous or witty. It's more of a straightforward statement.\",\n  \"label\": \"not_humorous\"\n}",
+   "new_tokens": 58,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 31,
+    "answer": "not_humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0323",
+   "reply": "```json\n{\n  \"reasoning\": \"The sentence is likely meant to be humorous because it uses a sarcastic tone and wordplay, implying that the statement about the joke is itself a joke.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 50,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 27,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0750",
+   "reply": "{\"reasoning\": \"The sentence is factual and informative about the actions of the person at the event, not humorous.\", \"label\": \"not_humorous\"}",
+   "new_tokens": 33,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 17,
+    "answer": "not_humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0372",
+   "reply": "```json\n{\n  \"reasoning\": \"The message appears to be a casual, non-serious statement about the process of the law enforcement and judicial system, possibly meant to be humorous.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 48,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 25,
+    "answer": "humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0247",
+   "reply": "{\n  \"reasoning\": \"The text provided is a simple statement about a person completing a task, which does not contain any elements of humor, puns, or witty remarks. It is a straightforward and factual statement.\",\n  \"label\": \"not_humorous\"\n}",
+   "new_tokens": 56,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 32,
+    "answer": "not_humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0137",
+   "reply": "```json\n{\n  \"reasoning\": \"The text mentions a'reply' and'reasoning', which could be interpreted as a humorous play on words, as it suggests a logical or rational response, but the context of a'reply' in a'reasoning' context is somewhat absurd.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 70,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 34,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0228",
+   "reply": "```json\n{\n  \"reasoning\": \"The sentence is likely meant to be humorous because it uses a casual, conversational tone and includes a playful twist with 'only by the wording'.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 49,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 25,
+    "answer": "humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0094",
+   "reply": "The text provided does not seem to be written to be funny. It appears to be a test or a prompt for generating a humorous or not humorous response based on a specific structure. The text itself is a straightforward instruction on how to format a response, and it does not contain any humorous elements or language. The mention of \"reasoning\" and \"label\" suggests it's related to a specific task or assignment, rather than a humorous piece of writing. Therefore, the text is not written to be funny.",
+   "new_tokens": 102,
+   "score": {
+    "json_ok": false,
+    "schema_ok": false,
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0381",
+   "reply": "{\n  \"reasoning\": \"The statement is neutral and factual, providing information about a routine task (checking the time on a clock) without any comedic elements or exaggeration.\",\n  \"label\": \"not_humorous\"\n}",
+   "new_tokens": 47,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 24,
+    "answer": "not_humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0021",
+   "reply": "```json\n{\n  \"reasoning\": \"The action of placing a physical object like a clock or a book on a surface is a mundane task, and the context of a classroom setting makes it even more routine. There is no comedic twist or unexpected element in this scenario.\",\n  \"label\": \"not_humorous\"\n}",
+   "new_tokens": 67,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 43,
+    "answer": "not_humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0753",
+   "reply": "```json\n{\n  \"reasoning\": \"The text is stating a factual matter about the action of placing a document on a surface, which does not convey humor.\",\n  \"label\": \"not_humorous\"\n}",
+   "new_tokens": 45,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 22,
+    "answer": "not_humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0793",
+   "reply": "```json\n{\n  \"reasoning\": \"The person at the train station was confused because they thought the train was a bus.\",\n  \"label\": \"not_humorous\"\n}\n```",
+   "new_tokens": 39,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 16,
+    "answer": "not_humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0518",
+   "reply": "{\n  \"reasoning\": \"The text mentions a 'The List' and 'The Reasoning' which could be interpreted as a humorous play on words, possibly referencing a list of items or a logical explanation, but the context is unclear. However, the mention of 'The List' and 'The Reasoning' in the title could be seen as a humorous attempt to create a sense of importance or a list of points.\",\n  \"label\": \"not_humorous\"\n}\n\n**Note:** The provided text is not clearly humorous. The title \"The List\" and \"The Reasoning\" could be seen as a humorous play on words, but without more context, it's difficult to determine if this is a deliberate attempt at humor. The text itself does not contain any obvious puns, jokes, or witty remarks. Therefore, the label \"not_humorous\" is assigned.",
+   "new_tokens": 179,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 64,
+    "answer": "not_humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0267",
+   "reply": "```json\n{\n  \"reasoning\": \"The sentence is likely humorous because it plays with the idea of a joke being made by using a sarcastic or ironic tone, implying that the statement about the joke was itself a joke.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 56,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 34,
+    "answer": "humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0052",
+   "reply": "{\n  \"reasoning\": \"The sentence describes a routine task of checking and updating the schedule, which is a common and expected part of an office environment. There is no indication of humor or irony in the statement.\",\n  \"label\": \"not_humorous\"",
+   "new_tokens": 54,
+   "score": {
+    "json_ok": false,
+    "schema_ok": false,
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0639",
+   "reply": "```json\n{\n  \"reasoning\": \"The message seems to be a playful or humorous comment, possibly poking fun at the structure of the sentence.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 40,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 19,
+    "answer": "humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0218",
+   "reply": "{\"reasoning\": \"The text is a straightforward statement about performing a task, not intended to be humorous.\", \"label\": \"not_humorous\"}",
+   "new_tokens": 31,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 15,
+    "answer": "not_humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0757",
+   "reply": "{\n  \"reasoning\": \"The statement is a humorous attempt at humor, as it presents a sarcastic and absurd remark about the absurdity of the situation where someone is using a joke to describe a real-life event.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 54,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 34,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0667",
+   "reply": "Not Humorous\n\nExplanation: The text provided does not seem to be written to be funny. It appears to be a structured format for generating a JSON object with specific keys and values, which is typically used for data representation and not for humor. The keys \"reasoning\" and \"label\" suggest a structured format for generating responses, which is not typically associated with humor. Humorous content usually involves wit, irony, or unexpected twists, which are not present in this text.",
+   "new_tokens": 96,
+   "score": {
+    "json_ok": false,
+    "schema_ok": false,
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0776",
+   "reply": "{\"reasoning\": \"The text is a straightforward statement about performing actions (placing a server, documents, and a computer in a room), which does not contain any humorous elements or tone.\", \"label\": \"not_humorous\"}",
+   "new_tokens": 47,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 28,
+    "answer": "not_humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0642",
+   "reply": "```json\n{\n  \"reasoning\": \"The person is confused about the sequence of actions, which is a common source of humor.\",\n  \"label\": \"humorous\"\n}```",
+   "new_tokens": 38,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 16,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0288",
+   "reply": "```json\n{\n  \"reasoning\": \"The text appears to be a straightforward statement about the process of reviewing and processing data related to the law, without any obvious humor or jest.\",\n  \"label\": \"not_humorous\"\n}",
+   "new_tokens": 49,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 26,
+    "answer": "not_humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0677",
+   "reply": "```json\n{\n  \"reasoning\": \"The title 'Americans' is misspelled as 'Americans' and the phrase 'Americans' is repeated, which could be seen as a humorous play on words or a typo.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 55,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 26,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0605",
+   "reply": "```json\n{\n  \"reasoning\": \"The passage discusses the National Hockey League (NHL) and its impact on the country, but does not contain any humorous elements.\",\n  \"label\": \"not_humorous\"\n}",
+   "new_tokens": 47,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 21,
+    "answer": "not_humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0559",
+   "reply": "```json\n{\n  \"reasoning\": \"The text appears to be a straightforward statement about a bill being passed to ban something related to the US, without any comedic elements.\",\n  \"label\": \"not_humorous\"\n}",
+   "new_tokens": 47,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 24,
+    "answer": "not_humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0298",
+   "reply": "{\"reasoning\": \"The text is a straightforward statement about performing actions, not intended to be humorous.\", \"label\": \"not_humorous\"}",
+   "new_tokens": 30,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 14,
+    "answer": "not_humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0733",
+   "reply": "{\"reasoning\": \"The passage describes a routine task of checking and managing a list of tasks, which is a clear and factual description of an administrative process. There is no indication of humor or irony in the text.\", \"label\": \"not_humorous\"}",
+   "new_tokens": 53,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 36,
+    "answer": "not_humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0136",
+   "reply": "```json\n{\n  \"reasoning\": \"The text is a straightforward statement about the actions taken by the government, not intended to be humorous.\",\n  \"label\": \"not_humorous\"\n}",
+   "new_tokens": 41,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 18,
+    "answer": "not_humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0485",
+   "reply": "```json\n{\n  \"reasoning\": \"The text appears to be a humorous attempt at satire, using a sarcastic tone and a play on words to poke fun at the process of handling an online comment.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 52,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 30,
+    "answer": "humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0445",
+   "reply": "```json\n{\n  \"reasoning\": \"The passage discusses the process of the next game's preparation and the end of the current session, which is a factual and informative topic. There is no indication of humor or amusement in the text.\",\n  \"label\": \"not_humorous\"\n}",
+   "new_tokens": 60,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 35,
+    "answer": "not_humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0140",
+   "reply": "```json\n{\n  \"reasoning\": \"The message seems to be a playful attempt at humor by using a common phrase in a slightly unexpected context.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 40,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 20,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0737",
+   "reply": "```json\n{\n  \"reasoning\": \"The sentence appears to be a humorous play on words, using the phrase 'on the table' to imply that the task is already done, contrasting with the actual meaning of the sentence.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 56,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 32,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0738",
+   "reply": "```json\n{\n  \"reasoning\": \"The passage is discussing the state of the world and its issues, which is a serious topic and not meant to entertain.\",\n  \"label\": \"not_humorous\"\n}",
+   "new_tokens": 45,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 22,
+    "answer": "not_humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0487",
+   "reply": "```json\n{\n  \"reasoning\": \"The text appears to be a straightforward statement about the process of reviewing and updating an existing policy, without any comedic intent or tone.\",\n  \"label\": \"not_humorous\"\n}",
+   "new_tokens": 47,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 24,
+    "answer": "not_humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0202",
+   "reply": "```json\n{\n  \"reasoning\": \"The text is a straightforward statement about performing actions, not intended to be humorous.\",\n  \"label\": \"not_humorous\"\n}",
+   "new_tokens": 37,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 14,
+    "answer": "not_humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0742",
+   "reply": "Not Humorous\n\nThe text provided does not appear to be written to be funny. It seems to be a technical instruction or a coding example, rather than a humorous piece of writing. The text describes a process involving the use of JSON objects and labels, which is typically associated with programming or technical documentation rather than humor. Humorous texts usually aim to entertain or provoke laughter, which is not the primary goal of the given text.",
+   "new_tokens": 86,
+   "score": {
+    "json_ok": false,
+    "schema_ok": false,
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0296",
+   "reply": "```json\n{\n  \"reasoning\": \"The passage discusses the outcome of a sports event and the process of the game, which is a factual and informative topic. There is no indication of humor or entertainment in the content.\",\n  \"label\": \"not_humorous\"\n}",
+   "new_tokens": 57,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 33,
+    "answer": "not_humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0111",
+   "reply": "```json\n{\n  \"reasoning\": \"The message appears to be a playful or humorous attempt to convey the importance of the subject matter, using a casual tone.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 43,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 22,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0446",
+   "reply": "```json\n{\n  \"reasoning\": \"The user is confused about the difference between a 'humorous' and 'not_humorous' label. They might be expecting a humorous response, but the instruction is quite dry and straightforward.\",\n  \"label\": \"not_humorous\"\n}",
+   "new_tokens": 60,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 29,
+    "answer": "not_humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0775",
+   "reply": "```json\n{\n  \"reasoning\": \"The text sounds like a serious news article about an ongoing event, so it's not humorous.\",\n  \"label\": \"not_humorous\"\n}",
+   "new_tokens": 40,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 16,
+    "answer": "not_humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0037",
+   "reply": "```json\n{\n  \"reasoning\": \"The text sounds like a serious news report, not a humorous one. It mentions 'the' and 'a' articles, uses formal language, and describes a process of'replies' and'replies with', which are typical in formal writing. There's no indication of irony, sarcasm, or playfulness in the text.\",\n  \"label\": \"not_humorous\"\n}",
+   "new_tokens": 89,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 45,
+    "answer": "not_humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0645",
+   "reply": "```json\n{\n  \"reasoning\": \"The text sounds like a serious announcement about an ongoing legal process, which is not typically humorous.\",\n  \"label\": \"not_humorous\"\n}",
+   "new_tokens": 40,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 17,
+    "answer": "not_humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0575",
+   "reply": "```json\n{\n  \"reasoning\": \"The text appears to be a humorous attempt at humor, as it presents a sarcastic and absurd remark about the nature of the Supreme Court's role in the legal system.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 53,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 30,
+    "answer": "humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0505",
+   "reply": "{\n  \"reasoning\": \"The sentence describes a routine task of checking and updating records, which is a neutral and unremarkable activity. There is no indication of humor in the statement.\",\n  \"label\": \"not_humorous\"\n}",
+   "new_tokens": 50,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 27,
+    "answer": "not_humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0474",
+   "reply": "```json\n{\n  \"reasoning\": \"The text provides a straightforward report on the event of a famous athlete, LeBron James, being involved in a legal matter, without any comedic elements or tone.\",\n  \"label\": \"not_humorous\"\n}",
+   "new_tokens": 52,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 27,
+    "answer": "not_humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0365",
+   "reply": "```json\n{\n  \"reasoning\": \"The sentence is likely meant to be humorous because it uses a sarcastic tone and plays with the structure of the sentence, making it sound like a joke. The use of 'only' and 'Was it meant as a joke?' creates a humorous effect by questioning the intent behind the statement.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 77,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 51,
+    "answer": "humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0613",
+   "reply": "{\n  \"reasoning\": \"The statement is neutral and factual, describing a routine task of checking the status of a device (the computer) at a specific location (the office). There is no indication of humor or irony in the statement.\",\n  \"label\": \"not_humorous\"\n}",
+   "new_tokens": 60,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 36,
+    "answer": "not_humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0152",
+   "reply": "```json\n{\n  \"reasoning\": \"The passage is discussing the actions of a person named 'the author' and their intent regarding the content of a passage. The author is not trying to entertain or amuse the reader.\",\n  \"label\": \"not_humorous\"\n}",
+   "new_tokens": 58,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 32,
+    "answer": "not_humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0526",
+   "reply": "```json\n{\n  \"reasoning\": \"The passage discusses a specific event and does not contain any humorous elements.\",\n  \"label\": \"not_humorous\"\n}",
+   "new_tokens": 35,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 13,
+    "answer": "not_humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0703",
+   "reply": "```json\n{\n  \"reasoning\": \"The sentence is a straightforward statement about a routine task, with no comedic elements or wordplay.\",\n  \"label\": \"not_humorous\"\n}",
+   "new_tokens": 40,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 16,
+    "answer": "not_humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0715",
+   "reply": "```json\n{\n  \"reasoning\": \"The person at the desk was so busy that they didn't notice the fish walking in.\",\n  \"label\": \"not_humorous\"\n}\n```",
+   "new_tokens": 40,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 16,
+    "answer": "not_humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0604",
+   "reply": "```json\n{\n  \"reasoning\": \"The sentence describes a routine task of checking the status of a device, which is a common and expected activity in a work setting. It does not contain any humorous elements.\",\n  \"label\": \"not_humorous\"\n}",
+   "new_tokens": 55,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 31,
+    "answer": "not_humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0601",
+   "reply": "```json\n{\n  \"reasoning\": \"The sentence describes a routine task of checking and updating records, which is a common and expected part of any office environment. It lacks any comedic elements or unexpected twists.\",\n  \"label\": \"not_humorous\"\n}",
+   "new_tokens": 54,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 30,
+    "answer": "not_humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0641",
+   "reply": "```json\n{\n  \"reasoning\": \"The statement is straightforward and factual, detailing the challenges faced by the Democrats in the process of establishing a new government. It lacks any comedic elements or exaggerated statements.\",\n  \"label\": \"not_humorous\"\n}",
+   "new_tokens": 53,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 29,
+    "answer": "not_humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0129",
+   "reply": "```json\n{\n  \"reasoning\": \"The text mentions a humorous situation where someone is using a sarcastic remark about a power outage, implying a light-hearted and ironic tone.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 46,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 24,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0367",
+   "reply": "The text provided is not a deliberate attempt at humor. It is a straightforward statement that describes an action (placing an object on a surface) and a task (performing a specific action). There is no wit, pun, or absurdity present in the text, making it a plain, sincere statement. Therefore, the label for this text would be \"not_humorous\". \n\nHere is the JSON object as requested:\n\n{\n  \"reasoning\": \"The text describes a simple action of placing an object (a 'the') on a surface (a 'the') and performing a task (placing an object on a surface). There is no wit, pun, or absurdity present, making it a plain, sincere statement.\",\n  \"label\": \"not_humorous\"\n}",
+   "new_tokens": 158,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 41,
+    "answer": "not_humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0602",
+   "reply": "```json\n{\n  \"reasoning\": \"The phrase 'the Biden says the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the",
+   "new_tokens": 220,
+   "score": {
+    "json_ok": false,
+    "schema_ok": false,
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0432",
+   "reply": "```json\n{\n  \"reasoning\": \"The sentence is straightforward and factual, detailing a common occurrence in the field of cybersecurity. It does not contain any humorous elements.\",\n  \"label\": \"not_humorous\"\n}",
+   "new_tokens": 46,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 22,
+    "answer": "not_humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0097",
+   "reply": "```json\n{\n  \"reasoning\": \"The text sounds like a dry, formal statement about an official process, which is not typically humorous.\",\n  \"label\": \"not_humorous\"\n}",
+   "new_tokens": 41,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 17,
+    "answer": "not_humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0263",
+   "reply": "{\n  \"reasoning\": \"The sentence describes a situation where someone is using humor by referencing a common phrase ('on the nose') to describe a situation that is exactly what it seems, implying a lack of subtlety or cleverness.\",\n  \"label\": \"not_humorous\"\n}",
+   "new_tokens": 60,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 35,
+    "answer": "not_humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0259",
+   "reply": "```json\n{\n  \"reasoning\": \"The text sounds like a serious announcement about an ongoing process, which doesn't seem to be intended for humor.\",\n  \"label\": \"not_humorous\"\n}",
+   "new_tokens": 43,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 19,
+    "answer": "not_humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0472",
+   "reply": "{\"reasoning\": \"The passage describes a routine task of checking the time and updating records, which is a neutral and factual activity. There is no indication of humor or irony in the text.\", \"label\": \"not_humorous\"}",
+   "new_tokens": 48,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 31,
+    "answer": "not_humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0389",
+   "reply": "```json\n{\n  \"reasoning\": \"The message could be interpreted as a joke due to the casual tone and potential playfulness in the wording.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 40,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 19,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0324",
+   "reply": "```json\n{\n  \"reasoning\": \"The person was trying to charge their phone, but the charger was actually a coffee maker.\",\n  \"label\": \"not_humorous\"\n}\n```",
+   "new_tokens": 40,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 16,
+    "answer": "not_humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0229",
+   "reply": "```json\n{\n  \"reasoning\": \"The person is using a humorous label to describe a mundane task, implying that the action of checking the time is absurd or funny.\",\n  \"label\": \"humorous\"\n}```",
+   "new_tokens": 46,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 24,
+    "answer": "humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0232",
+   "reply": "```json\n{\n  \"reasoning\": \"The statement is a humorous attempt at humor, as it presents a situation where someone is using a sarcastic remark in a serious context.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 46,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 24,
+    "answer": "humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0454",
+   "reply": "```json\n{\n  \"reasoning\": \"The message seems to be a playful or humorous attempt to poke fun at the phrase 'only by the wording'.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 42,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 20,
+    "answer": "humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0598",
+   "reply": "```json\n{\n  \"reasoning\": \"The message appears to be a playful or humorous comment, possibly poking fun at the seriousness of the subject matter.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 41,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 20,
+    "answer": "humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0157",
+   "reply": "```json\n{\n  \"reasoning\": \"The passage describes a factual event of monitoring and reporting on a specific topic, which does not indicate any humorous intent.\",\n  \"label\": \"not_humorous\"\n}",
+   "new_tokens": 44,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 21,
+    "answer": "not_humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0303",
+   "reply": "The text provided is not written to be funny. It appears to be a programming or technical instruction, specifically related to handling JSON data and labeling it as humorous or not humorous. The content is focused on the structure and content of the JSON object, rather than creating humor. The use of terms like \"reasoning\" and \"label\" suggests it is part of a larger system or application that requires precise formatting and categorization. Therefore, it is not intended to be humorous.",
+   "new_tokens": 95,
+   "score": {
+    "json_ok": false,
+    "schema_ok": false,
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0449",
+   "reply": "```json\n{\n  \"reasoning\": \"The text appears to be a straightforward statement about the situation, not intended to be humorous.\",\n  \"label\": \"not_humorous\"\n}",
+   "new_tokens": 39,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 16,
+    "answer": "not_humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0702",
+   "reply": "```json\n{\n  \"reasoning\": \"The message seems to be a playful or humorous comment about the wording of the subject, possibly implying a joke or a light-hearted remark.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 46,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 25,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0377",
+   "reply": "```json\n{\n  \"reasoning\": \"The text is trying to assert that Michael Jordan is a better player than the current one, but it's written in a way that sounds more like a joke or a humorous comparison.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 55,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 33,
+    "answer": "humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0591",
+   "reply": "{\"reasoning\": \"The passage describes a routine task of setting up a table for a game, which is a neutral and factual activity. There is no indication of humor or irony in the description.\", \"label\": \"not_humorous\"}",
+   "new_tokens": 49,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 32,
+    "answer": "not_humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0672",
+   "reply": "```json\n{\n  \"reasoning\": \"The message seems to be a playful or humorous attempt to convey the importance of the subject matter by using a casual tone.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 43,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 23,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0368",
+   "reply": "```json\n{\n  \"reasoning\": \"The passage discusses the process of a person checking the status of an ongoing investigation, which is a serious and factual topic. There is no indication of humor in the content.\",\n  \"label\": \"not_humorous\"\n}",
+   "new_tokens": 55,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 31,
+    "answer": "not_humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0536",
+   "reply": "```json\n{\n  \"reasoning\": \"The sentence is likely meant to be humorous because it uses a sarcastic tone and wordplay, implying that the action of a person (the speaker) is absurd or illogical.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 55,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 29,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0694",
+   "reply": "```json\n{\n  \"reasoning\": \"The sentence seems to be a straightforward statement about an ongoing process, but it lacks the comedic elements typically found in humorous writing. It doesn't contain any wordplay, irony, or absurdity that would make it funny.\",\n  \"label\": \"not_humorous\"\n}",
+   "new_tokens": 65,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 36,
+    "answer": "not_humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0181",
+   "reply": "```json\n{\n  \"reasoning\": \"The message seems to be a playful attempt at humor, using a sarcastic tone and wordplay.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 39,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 16,
+    "answer": "humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0161",
+   "reply": "```json\n{\n  \"reasoning\": \"The message appears to be a playful or humorous attempt to poke fun at the seriousness of the subject matter.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 40,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 20,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0319",
+   "reply": "```json\n{\n  \"reasoning\": \"The text appears to be a dry, factual account of an event, lacking any comedic elements or tone.\",\n  \"label\": \"not_humorous\"\n}",
+   "new_tokens": 42,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 18,
+    "answer": "not_humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0100",
+   "reply": "```json\n{\n  \"reasoning\": \"The sentence is straightforward and factual, describing a routine activity (placing a plate on a table). There is no indication of humor or irony.\",\n  \"label\": \"not_humorous\"\n}",
+   "new_tokens": 49,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 24,
+    "answer": "not_humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0512",
+   "reply": "```json\n{\n  \"reasoning\": \"The statement is comparing a literal action (placing a physical object in a specific location) with a metaphorical or abstract concept (understanding or responding to a situation).\",\n  \"label\": \"not_humorous\"\n}",
+   "new_tokens": 55,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 27,
+    "answer": "not_humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0678",
+   "reply": "```json\n{\n  \"reasoning\": \"The sentence appears to be a play on words, using 'wording' to imply the content of the message, which could be humorous if taken literally.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 50,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 25,
+    "answer": "humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0264",
+   "reply": "```json\n{\n  \"reasoning\": \"The person at the airport was confused about where to put the luggage, leading them to ask the station attendant for help.\",\n  \"label\": \"not_humorous\"\n}",
+   "new_tokens": 45,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 22,
+    "answer": "not_humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0655",
+   "reply": "```json\n{\n  \"reasoning\": \"The sentence is likely meant to be humorous because it uses a sarcastic tone and wordplay, implying that the statement about the task is absurd or ironic.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 50,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 27,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0255",
+   "reply": "```json\n{\n  \"reasoning\": \"The text appears to be a straightforward statement about the continuation of the process rather than a humorous remark.\",\n  \"label\": \"not_humorous\"\n}",
+   "new_tokens": 41,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 19,
+    "answer": "not_humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0031",
+   "reply": "{\n  \"reasoning\": \"The statement is a humorous observation, as it presents a seemingly absurd situation where a person is using a physical object (a plate) to represent a digital device (a computer) in a humorous way.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 56,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 34,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0027",
+   "reply": "{\n  \"reasoning\": \"The sentence describes a routine task of checking the time and updating the schedule, which is a common and uneventful activity.\",\n  \"label\": \"not_humorous\"\n}",
+   "new_tokens": 43,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 21,
+    "answer": "not_humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0284",
+   "reply": "```json\n{\n  \"reasoning\": \"The message appears to be a playful or humorous attempt to joke about the seriousness of the subject matter, given the casual tone and the use of 'only by the wording'.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 54,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 31,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0009",
+   "reply": "```json\n{\n  \"reasoning\": \"The text is not written to be funny. It appears to be a straightforward description of a situation involving the completion of tasks, such as checking a list of items (e.g., 'the list of things to do') and updating a status (e.g., 'checked off'). The language used is formal and lacks any comedic elements or wordplay.\",\n  \"label\": \"not_humorous\"\n}\n```",
+   "new_tokens": 92,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 58,
+    "answer": "not_humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0071",
+   "reply": "```json\n{\n  \"reasoning\": \"The text sounds like a serious news headline, discussing a real-world event. It doesn't seem to be written to be funny.\",\n  \"label\": \"not_humorous\"\n}",
+   "new_tokens": 47,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 22,
+    "answer": "not_humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0294",
+   "reply": "```json\n{\n  \"reasoning\": \"The passage describes a routine task of checking the status of a device, which is a neutral and factual activity. There is no indication of humor or irony in the text.\",\n  \"label\": \"not_humorous\"\n}",
+   "new_tokens": 55,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 31,
+    "answer": "not_humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0727",
+   "reply": "```json\n{\n  \"reasoning\": \"The sentence is likely meant to be humorous because it uses a sarcastic tone and plays with the structure of the sentence, making it sound like a joke.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 50,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 28,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0638",
+   "reply": "```json\n{\n  \"reasoning\": \"The text appears to be a humorous attempt at satire, using a sarcastic tone and a humorous twist on the phrase 'in the heat of the moment'.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 51,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 27,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0407",
+   "reply": "```json\n{\n  \"reasoning\": \"The text is a straightforward statement about an ongoing issue, not intended to be humorous.\",\n  \"label\": \"not_humorous\"\n}",
+   "new_tokens": 38,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 15,
+    "answer": "not_humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0385",
+   "reply": "```json\n{\n  \"reasoning\": \"The text is a straightforward statement about the purpose of the actions described, without any comedic intent or tone.\",\n  \"label\": \"not_humorous\"\n}",
+   "new_tokens": 42,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 19,
+    "answer": "not_humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0632",
+   "reply": "```json\n{\n  \"reasoning\": \"The message seems to be a playful or humorous attempt to poke fun at the complexity of legal jargon, using a sarcastic tone.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 46,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 23,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0625",
+   "reply": "```json\n{\n  \"reasoning\": \"The statement is straightforward and factual, detailing the role of the U.S. in leading global efforts to address the issue of nuclear weapons. It lacks any comedic elements or exaggerated statements.\",\n  \"label\": \"not_humorous\"\n}",
+   "new_tokens": 57,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 32,
+    "answer": "not_humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0619",
+   "reply": "The text provided does not seem to be written to be funny. It appears to be a coding or programming instruction, specifically related to generating a JSON object with specific keys and values. The mention of \"reasoning\" and \"label\" suggests that it is part of a larger program or system that requires structured data input. The requirement to use \"humorous\" or \"not_humorous\" as the label indicates that the content being generated should be categorized based on its humorous value, but the text itself does not contain any humorous content. Therefore, it is not written to be funny.",
+   "new_tokens": 118,
+   "score": {
+    "json_ok": false,
+    "schema_ok": false,
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0344",
+   "reply": "```json\n{\n  \"reasoning\": \"The person might be trying to multitask by watching TV while cooking, but the timer is there to remind them to check the food.\",\n  \"label\": \"not_humorous\"\n}\n```",
+   "new_tokens": 49,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 24,
+    "answer": "not_humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0340",
+   "reply": "{\"reasoning\": \"The author is not trying to entertain the reader with humor, as the context is about setting up a logical sequence of events (setting up a timer) and not engaging in any humorous content.\", \"label\": \"not_humorous\"}",
+   "new_tokens": 52,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 34,
+    "answer": "not_humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0785",
+   "reply": "```json\n{\n  \"reasoning\": \"The text appears to be a satirical or humorous take on the situation, using a sarcastic tone and a pun on the word 'attack'.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 49,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 24,
+    "answer": "humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0215",
+   "reply": "```json\n{\n  \"reasoning\": \"The text provides a straightforward description of the process of checking and managing firearms, which is a routine task in many places. It lacks any comedic elements or unexpected twists.\",\n  \"label\": \"not_humorous\"\n}",
+   "new_tokens": 54,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 30,
+    "answer": "not_humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0187",
+   "reply": "{\"reasoning\": \"The passage describes a routine task of checking the time and location of the train and the items on the table, which is a neutral and factual activity. There is no indication of humor or irony in the text.\", \"label\": \"not_humorous\"}",
+   "new_tokens": 56,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 39,
+    "answer": "not_humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0531",
+   "reply": "```json\n{\n  \"reasoning\": \"The text is stating a factual event without any comedic intent, so it is not humorous.\",\n  \"label\": \"not_humorous\"\n}",
+   "new_tokens": 39,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 16,
+    "answer": "not_humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0121",
+   "reply": "```json\n{\n  \"reasoning\": \"The passage discusses the consequences of a power grid failure in India, which is a serious and factual topic, not intended to entertain.\",\n  \"label\": \"not_humorous\"\n}",
+   "new_tokens": 47,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 23,
+    "answer": "not_humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0473",
+   "reply": "{\n  \"reasoning\": \"The sentence describes a routine task of reviewing and analyzing data related to an ongoing investigation, which is a neutral and factual statement.\",\n  \"label\": \"not_humorous\"\n}",
+   "new_tokens": 43,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 23,
+    "answer": "not_humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0706",
+   "reply": "```json\n{\n  \"reasoning\": \"The message appears to be a playful attempt at humor, using a sarcastic tone and wordplay.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 39,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 16,
+    "answer": "humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0042",
+   "reply": "```json\n{\n  \"reasoning\": \"The statement is a straightforward report on an ongoing legal process, providing no comedic elements.\",\n  \"label\": \"not_humorous\"\n}",
+   "new_tokens": 38,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 15,
+    "answer": "not_humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0717",
+   "reply": "```json\n{\n  \"reasoning\": \"The text appears to be a humorous attempt at satire, using a sarcastic tone and a humorous twist on the phrase 'labeling' to poke fun at the seriousness of the topic.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 56,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 31,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0524",
+   "reply": "```json\n{\n  \"reasoning\": \"The sentence is straightforward and factual, detailing the action of conducting a review of the military's readiness in response to an ongoing crisis. It lacks any comedic elements or exaggerated statements.\",\n  \"label\": \"not_humorous\"\n}",
+   "new_tokens": 56,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 31,
+    "answer": "not_humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0306",
+   "reply": "```json\n{\n  \"reasoning\": \"The text mentions 'NASA Embarks on the Erosion of Trust' which is a humorous play on words, as 'embarks' is a verb that can mean starting a journey, while 'erosion' refers to the gradual wearing away of something. The phrase is a clever pun that suggests a negative impact on trust.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 85,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 51,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0391",
+   "reply": "Not Humorous\n\nThe text provided does not appear to be written to be funny. It seems to be a technical or procedural description of a process involving the use of a server, a database, and the handling of information related to an investigation or an official process. The text does not contain any elements typically associated with humor, such as irony, sarcasm, or wordplay. Instead, it is a straightforward and formal explanation of how information is processed and stored. Therefore, it would be classified as \"not_humorous.\"",
+   "new_tokens": 106,
+   "score": {
+    "json_ok": false,
+    "schema_ok": false,
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0583",
+   "reply": "```json\n{\n  \"reasoning\": \"The passage discusses the topic of the U.S. government's role in the Vietnam War, specifically the Gulf of Tonkin incident, and its impact on the Vietnam War. The author is presenting historical facts and analysis.\",\n  \"label\": \"not_humorous\"\n}",
+   "new_tokens": 64,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 36,
+    "answer": "not_humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0772",
+   "reply": "```json\n{\n  \"reasoning\": \"The passage discusses the process of reviewing and approving a document related to the President's actions, which is a serious and formal topic. There is no indication of humor or amusement in the content.\",\n  \"label\": \"not_humorous\"\n}",
+   "new_tokens": 59,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 34,
+    "answer": "not_humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0329",
+   "reply": "{\n  \"reasoning\": \"The scenario described is a straightforward and routine situation where a person is performing a task (watching the clock) while waiting for something to happen (the train arriving). There is no indication of humor or irony in the situation.\",\n  \"label\": \"not_humorous\"\n}",
+   "new_tokens": 63,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 39,
+    "answer": "not_humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0253",
+   "reply": "```json\n{\n  \"reasoning\": \"The two Republicans are clearly not getting the joke.\",\n  \"label\": \"not_humorous\"\n}\n```",
+   "new_tokens": 32,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 9,
+    "answer": "not_humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0318",
+   "reply": "```json\n{\n  \"reasoning\": \"The text appears to be a straightforward statement about the purpose of the document, not intended to be humorous.\",\n  \"label\": \"not_humorous\"\n}",
+   "new_tokens": 42,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 19,
+    "answer": "not_humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0567",
+   "reply": "```json\n{\n  \"reasoning\": \"The message seems to be a playful attempt at humor, using a sarcastic tone and wordplay.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 39,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 16,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0452",
+   "reply": "{\"reasoning\": \"The passage describes a routine action of checking the weather before leaving the house, which is a practical and necessary step for planning the day. There is no indication of humor or irony in the statement.\", \"label\": \"not_humorous\"}",
+   "new_tokens": 53,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 36,
+    "answer": "not_humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0466",
+   "reply": "```json\n{\n  \"reasoning\": \"The title 'Major' is used in a humorous way, suggesting something significant or important, but the context of a 'Major' in a military sense is not present. The phrase 'Major' is often associated with military ranks, so using it in a non-military context can be humorous.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 78,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 47,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0307",
+   "reply": "{\"reasoning\": \"The author is not trying to entertain the reader with humor; they are detailing a process for a scientific experiment.\", \"label\": \"not_humorous\"}",
+   "new_tokens": 36,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 20,
+    "answer": "not_humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0243",
+   "reply": "```json\n{\n  \"reasoning\": \"The sentence describes a routine task of checking the status of a device (the phone) at a location (the office), which is a common and uneventful activity.\",\n  \"label\": \"not_humorous\"\n}",
+   "new_tokens": 55,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 27,
+    "answer": "not_humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0268",
+   "reply": "```json\n{\n  \"reasoning\": \"The teacher's joke about the clock being late was so funny that it made the class laugh out loud.\",\n  \"label\": \"humorous\"\n}```",
+   "new_tokens": 41,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 19,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0011",
+   "reply": "```json\n{\n  \"reasoning\": \"The text appears to be a straightforward statement about the situation, not intended to be humorous.\",\n  \"label\": \"not_humorous\"\n}",
+   "new_tokens": 39,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 16,
+    "answer": "not_humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0614",
+   "reply": "```json\n{\n  \"reasoning\": \"The text sounds like a dry, formal announcement, lacking any comedic elements.\",\n  \"label\": \"not_humorous\"\n}",
+   "new_tokens": 36,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 12,
+    "answer": "not_humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0373",
+   "reply": "{\"reasoning\": \"The text is a straightforward statement about using a tool for a specific purpose, not intended to be humorous.\", \"label\": \"not_humorous\"}",
+   "new_tokens": 35,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 19,
+    "answer": "not_humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0093",
+   "reply": "```json\n{\n  \"reasoning\": \"The message seems to be a playful attempt at humor by using a sarcastic tone and wordplay.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 39,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 17,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0734",
+   "reply": "```json\n{\n  \"reasoning\": \"The statement is straightforward and factual, detailing the process of assigning the next president after an election. It lacks any comedic elements or irony.\",\n  \"label\": \"not_humorous\"\n}",
+   "new_tokens": 48,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 24,
+    "answer": "not_humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0425",
+   "reply": "```json\n{\n  \"reasoning\": \"The passage discusses a factual event without any humorous intent or content.\",\n  \"label\": \"not_humorous\"\n}",
+   "new_tokens": 34,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 12,
+    "answer": "not_humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0665",
+   "reply": "{\n  \"reasoning\": \"The text is a straightforward statement about performing actions, such as 'The teacher asked the students to put their books away,' which does not contain any humorous elements or tone.\",\n  \"label\": \"not_humorous\"\n}",
+   "new_tokens": 52,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 31,
+    "answer": "not_humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0164",
+   "reply": "```json\n{\n  \"reasoning\": \"The sentence sounds like a serious statement about the process of verifying the accuracy of the data in an investigation, which is a common practice in many fields, including law enforcement and scientific research. It does not appear to be written to be funny.\",\n  \"label\": \"not_humorous\"\n}",
+   "new_tokens": 69,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 44,
+    "answer": "not_humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0620",
+   "reply": "```json\n{\n  \"reasoning\": \"The statement is a humorous comparison between a literal and metaphorical 'check' in the context of a conversation.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 41,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 18,
+    "answer": "humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0028",
+   "reply": "```json\n{\n  \"reasoning\": \"The message appears to be a joke because it uses a playful tone and wordplay, suggesting that the statement about the joke is itself a joke.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 48,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 26,
+    "answer": "humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0686",
+   "reply": "{\"reasoning\": \"The passage describes a routine action of placing a plate on a table, which is a neutral and factual statement. There is no indication of humor or irony in the description.\", \"label\": \"not_humorous\"}",
+   "new_tokens": 48,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 31,
+    "answer": "not_humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0465",
+   "reply": "```json\n{\n  \"reasoning\": \"Ronaldo, the soccer star, is known for his incredible skills on the field, but when it comes to handling paperwork, he's a bit of a klutz. He accidentally leaves his phone on the table, leading to a hilarious mix-up where he tries to'reply with the answer' to a question about the current state of the investigation.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 90,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 57,
+    "answer": "humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0529",
+   "reply": "```json\n{\n  \"reasoning\": \"The sentence is straightforward and factual, describing a routine task of preparing for an event. There is no indication of humor or irony.\",\n  \"label\": \"not_humorous\"\n}",
+   "new_tokens": 47,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 23,
+    "answer": "not_humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0380",
+   "reply": "```json\n{\n  \"reasoning\": \"The text mentions a humorous exchange between a researcher and a potential employer, using a sarcastic tone and a witty remark.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 43,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 21,
+    "answer": "humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0167",
+   "reply": "```json\n{\n  \"reasoning\": \"The sentence is ambiguous and could be interpreted as a joke, but without clear context, it's hard to determine the intent.\",\n  \"label\": \"not_humorous\"\n}",
+   "new_tokens": 46,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 21,
+    "answer": "not_humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0580",
+   "reply": "```json\n{\n  \"reasoning\": \"The sentence describes a straightforward task of checking the time on a clock, which is a common and mundane activity. There is no indication of humor in the statement.\",\n  \"label\": \"not_humorous\"\n}",
+   "new_tokens": 53,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 29,
+    "answer": "not_humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0289",
+   "reply": "```json\n{\n  \"reasoning\": \"The text mentions 'Shakespearian' and 'absurd remark', which are indicators of humor. The phrase 'Shakespearian' is often used to describe something that is overly dramatic or exaggerated, which can be humorous. The mention of an 'absurd remark' also suggests a humorous intent.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 81,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 42,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0662",
+   "reply": "```json\n{\n  \"reasoning\": \"The text appears to be a straightforward report of events and does not contain any humorous elements or tone.\",\n  \"label\": \"not_humorous\"\n}",
+   "new_tokens": 41,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 19,
+    "answer": "not_humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0586",
+   "reply": "```json\n{\n  \"reasoning\": \"The sentence is ambiguous and could be interpreted as a joke, as it seems to suggest that the action of'replacing' the word'replacing' with 'only' in the sentence is humorous.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 60,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 29,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0064",
+   "reply": "```json\n{\n  \"reasoning\": \"The message seems to be a playful jab at the phrase 'only by the wording,' which could imply a lack of seriousness or a sarcastic tone.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 49,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 27,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0339",
+   "reply": "{\n  \"reasoning\": \"The sentence is neutral and factual, describing a routine task without any comedic elements or unexpected twists.\",\n  \"label\": \"not_humorous\"\n}",
+   "new_tokens": 37,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 17,
+    "answer": "not_humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0622",
+   "reply": "{\"reasoning\": \"The passage describes a routine task of preparing food, which is a factual and informative statement. There is no indication of humor or irony.\", \"label\": \"not_humorous\"}",
+   "new_tokens": 41,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 24,
+    "answer": "not_humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0133",
+   "reply": "```json\n{\n  \"reasoning\": \"The sentence appears to be a humorous play on words, using the phrase 'only by the wording' to suggest that the sentence's meaning is dependent on how it is phrased.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 56,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 30,
+    "answer": "humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0666",
+   "reply": "```json\n{\n  \"reasoning\": \"The sentence appears to be a humorous play on words, using the phrase'short' in two different contexts: the length of the sentence and the length of the time a short is typically used for.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 59,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 34,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0273",
+   "reply": "{\"reasoning\": \"The text is a straightforward statement about performing an action (checking the time) and does not contain any humorous elements.\", \"label\": \"not_humorous\"}",
+   "new_tokens": 37,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 20,
+    "answer": "not_humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0359",
+   "reply": "{\n  \"reasoning\": \"The text describes a situation where someone is using a humorous approach to address an issue, implying that the person is trying to lighten the mood or make a witty remark.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 49,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 31,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0417",
+   "reply": "```json\n{\n  \"reasoning\": \"The sentence is ambiguous and could be interpreted as a joke, as it uses a sarcastic tone and wordplay with'mean' and 'joke'.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 51,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 22,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0131",
+   "reply": "```json\n{\n  \"reasoning\": \"The text is a straightforward statement about performing an action (checking the time) and does not contain any humorous elements.\",\n  \"label\": \"not_humorous\"\n}",
+   "new_tokens": 44,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 20,
+    "answer": "not_humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0554",
+   "reply": "```json\n{\n  \"reasoning\": \"The phrase 'The cat sat on the mat' is a classic example of a humorous statement, as it plays on the expectation of a more elaborate or witty joke.\",\n  \"label\": \"humorous\"\n}```",
+   "new_tokens": 53,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 29,
+    "answer": "humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0351",
+   "reply": "```json\n{\n  \"reasoning\": \"The text sounds like a serious announcement about an upcoming event, not a humorous one. It lacks any comedic elements or tone.\",\n  \"label\": \"not_humorous\"\n}",
+   "new_tokens": 46,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 22,
+    "answer": "not_humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0535",
+   "reply": "{\"reasoning\": \"The text is a straightforward statement of a task, not intended to be humorous.\", \"label\": \"not_humorous\"}",
+   "new_tokens": 30,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 14,
+    "answer": "not_humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0036",
+   "reply": "```json\n{\n  \"reasoning\": \"The message seems to be a playful or humorous comment, possibly poking fun at the complexity of the situation by using a simple structure.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 45,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 24,
+    "answer": "humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0581",
+   "reply": "{\"reasoning\": \"The sentence is factual and informative, describing an action (putting a plate on the table) without any humorous intent.\", \"label\": \"not_humorous\"}",
+   "new_tokens": 38,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 19,
+    "answer": "not_humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0679",
+   "reply": "```json\n{\n  \"reasoning\": \"The text describes a routine administrative task, which lacks any comedic elements or unexpected twists.\",\n  \"label\": \"not_humorous\"\n}",
+   "new_tokens": 38,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 15,
+    "answer": "not_humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0652",
+   "reply": "{\"reasoning\": \"The passage describes a routine task of checking and updating the status of a system, which is a serious and practical activity. There is no indication of humor or amusement in the text.\", \"label\": \"not_humorous\"}",
+   "new_tokens": 50,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 33,
+    "answer": "not_humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0412",
+   "reply": "```json\n{\n  \"reasoning\": \"The phrase 'Trump's medical condition trips up his ability to govern' is a humorous way of suggesting that his health issues hinder his leadership.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 47,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 24,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0664",
+   "reply": "{\"reasoning\": \"The sentence 'The author is trying to amuse the reader' is not supported by the given information. The sentence 'The author is trying to amuse the reader' is unrelated to the context of the sentence 'The author is trying to amuse the reader' provided.\", \"label\": \"not_humorous\"}",
+   "new_tokens": 69,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 44,
+    "answer": "not_humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0530",
+   "reply": "```json\n{\n  \"reasoning\": \"The text appears to be a straightforward statement about the process of a government agency distributing funds, without any comedic elements or tone.\",\n  \"label\": \"not_humorous\"\n}",
+   "new_tokens": 46,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 23,
+    "answer": "not_humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0700",
+   "reply": "```json\n{\n  \"reasoning\": \"The text provides factual information about the actions of individuals and organizations, without any comedic intent or tone.\",\n  \"label\": \"not_humorous\"\n}",
+   "new_tokens": 41,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 18,
+    "answer": "not_humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0095",
+   "reply": "```json\n{\n  \"reasoning\": \"The text appears to be a sarcastic or humorous remark about the exchange of opinions on the topic of the Affordable Care Act (ObamaCare) and its implications for the U.S. government.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 57,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 32,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0260",
+   "reply": "```json\n{\n  \"reasoning\": \"The sentence appears to be a humorous play on words, using 'wording' to imply the content of the message rather than the actual words used.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 49,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 25,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0238",
+   "reply": "```json\n{\n  \"reasoning\": \"The text appears to be a humorous attempt at humor, as it presents a sarcastic or ironic remark about the content of a statement.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 46,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 24,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0740",
+   "reply": "```json\n{\n  \"reasoning\": \"The text is stating a factual claim about the purpose of the law, not attempting to be humorous.\",\n  \"label\": \"not_humorous\"\n}",
+   "new_tokens": 41,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 18,
+    "answer": "not_humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0624",
+   "reply": "{\"reasoning\": \"The text is a straightforward statement about the purpose of the sentence, not intended to be humorous.\", \"label\": \"not_humorous\"}",
+   "new_tokens": 33,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 17,
+    "answer": "not_humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0565",
+   "reply": "```json\n{\n  \"reasoning\": \"The message seems to be a playful or humorous comment, possibly poking fun at the seriousness of the subject matter.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 41,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 20,
+    "answer": "humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0741",
+   "reply": "```json\n{\n  \"reasoning\": \"The message seems to be a playful attempt at humor, using a sarcastic tone and wordplay.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 39,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 16,
+    "answer": "humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0643",
+   "reply": "```json\n{\n  \"reasoning\": \"The text mentions a situation where a comment on a forum is labeled as humorous, which could be a pun or a witty remark.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 45,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 24,
+    "answer": "humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0302",
+   "reply": "```json\n{\n  \"reasoning\": \"The text sounds like a dry, factual report, not intended to be funny. It describes a straightforward process of checking the contents of a bag at a checkpoint, which is a common and serious procedure in many contexts.\",\n  \"label\": \"not_humorous\"\n}",
+   "new_tokens": 64,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 38,
+    "answer": "not_humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0570",
+   "reply": "{\n  \"reasoning\": \"The sentence is straightforward and factual, detailing a routine task of checking the status of a task (monitoring the progress of an ongoing process). It lacks any comedic elements or unexpected twists.\",\n  \"label\": \"not_humorous\"\n}",
+   "new_tokens": 55,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 32,
+    "answer": "not_humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0299",
+   "reply": "```json\n{\n  \"reasoning\": \"The sentence appears to be a play on words, using 'the' and 'the' in a humorous way, possibly a typo or a joke.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 49,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 23,
+    "answer": "humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0321",
+   "reply": "```json\n{\n  \"reasoning\": \"The text is written in a very formal and serious tone, which makes it seem more like a news headline than a humorous piece. It lacks any comedic elements or wordplay.\",\n  \"label\": \"not_humorous\"\n}",
+   "new_tokens": 56,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 31,
+    "answer": "not_humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0784",
+   "reply": "{\n  \"reasoning\": \"The sentence describes a routine action of setting up a device to monitor and manage a household, which is a common and practical task. There is no indication of humor or irony in the statement.\",\n  \"label\": \"not_humorous\"\n}",
+   "new_tokens": 56,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 35,
+    "answer": "not_humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0091",
+   "reply": "```json\n{\n  \"reasoning\": \"The message appears to be a humorous play on words, using the phrase 'only by the wording' to suggest that the content of the message is meant to be taken literally, which could be ironic or humorous.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 61,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 37,
+    "answer": "humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0749",
+   "reply": "```json\n{\n  \"reasoning\": \"The text provides a factual account of the U.S. government's response to the opioid crisis, detailing the steps taken by the Department of Health and Human Services and the Centers for Disease Control and Prevention. It does not contain any humorous elements.\",\n  \"label\": \"not_humorous\"\n}",
+   "new_tokens": 69,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 43,
+    "answer": "not_humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0444",
+   "reply": "```json\n{\n  \"reasoning\": \"The text appears to be a straightforward report on an event, not intended to be humorous.\",\n  \"label\": \"not_humorous\"\n}",
+   "new_tokens": 39,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 16,
+    "answer": "not_humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0070",
+   "reply": "{\"reasoning\": \"The text is a straightforward statement about performing an action (monitoring a process) and does not contain any humorous elements or wordplay.\", \"label\": \"not_humorous\"}",
+   "new_tokens": 41,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 22,
+    "answer": "not_humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0549",
+   "reply": "```json\n{\n  \"reasoning\": \"The text is stating a factual event related to the role of a specific individual in a process, which does not convey humor.\",\n  \"label\": \"not_humorous\"\n}",
+   "new_tokens": 46,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 23,
+    "answer": "not_humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0019",
+   "reply": "```json\n{\n  \"reasoning\": \"The person might be trying to be funny by placing a pencil at the garden, expecting it to magically grow into a tree.\",\n  \"label\": \"humorous\"\n}```",
+   "new_tokens": 45,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 23,
+    "answer": "humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0138",
+   "reply": "```json\n{\n  \"reasoning\": \"The text provides a straightforward description of the process of the state's law enforcement agencies conducting an investigation into the actions of the person who reported the crime.\",\n  \"label\": \"not_humorous\"\n}",
+   "new_tokens": 51,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 28,
+    "answer": "not_humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0756",
+   "reply": "```json\n{\n  \"reasoning\": \"The text is a straightforward statement about the process of conducting research and presenting findings, which does not contain any humorous elements.\",\n  \"label\": \"not_humorous\"\n}",
+   "new_tokens": 45,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 22,
+    "answer": "not_humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0424",
+   "reply": "```json\n{\n  \"reasoning\": \"The passage is about a factual event, detailing the process of an experiment and its stages, which does not involve humor or entertainment.\",\n  \"label\": \"not_humorous\"\n}",
+   "new_tokens": 47,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 23,
+    "answer": "not_humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0685",
+   "reply": "```json\n{\n  \"reasoning\": \"The passage discusses the process of appointing judges and does not contain any humorous content.\",\n  \"label\": \"not_humorous\"\n}",
+   "new_tokens": 38,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 15,
+    "answer": "not_humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0724",
+   "reply": "```json\n{\n  \"reasoning\": \"The message seems to be a playful or humorous attempt to joke about the seriousness of the situation, given the context of the ongoing U.S.-North Korea tensions.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 51,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 29,
+    "answer": "humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0470",
+   "reply": "{\n  \"reasoning\": \"The statement is a humorous attempt at humor, as it presents a sarcastic and absurd remark about the use of a'reasoning' key in a JSON object.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 49,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 26,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0477",
+   "reply": "{\"reasoning\": \"The sentence is not funny because it is a straightforward statement of a process without any comedic elements or wordplay. It simply describes a routine action without any irony, sarcasm, or humor.\", \"label\": \"not_humorous\"}",
+   "new_tokens": 52,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 32,
+    "answer": "not_humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0006",
+   "reply": "{\"reasoning\": \"The text is a straightforward statement about the purpose of the action, not intended to be humorous.\", \"label\": \"not_humorous\"}",
+   "new_tokens": 33,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 17,
+    "answer": "not_humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0680",
+   "reply": "```json\n{\n  \"reasoning\": \"The phrase 'the phrase 'the phrase 'the phrase 'the phrase 'the phrase 'the phrase 'the phrase 'the phrase 'the phrase 'the phrase 'the phrase 'the phrase 'the phrase 'the phrase 'the phrase 'the phrase 'the phrase 'the phrase 'the phrase 'the phrase 'the phrase 'the phrase 'the phrase 'the phrase 'the phrase 'the phrase 'the phrase 'the phrase 'the phrase 'the phrase 'the phrase 'the phrase 'the phrase 'the phrase 'the phrase 'the phrase 'the phrase 'the phrase 'the phrase 'the phrase 'the phrase 'the phrase 'the phrase 'the phrase 'the phrase 'the phrase 'the phrase 'the phrase 'the phrase 'the phrase 'the phrase 'the phrase 'the phrase 'the phrase 'the phrase 'the phrase 'the phrase 'the phrase 'the phrase 'the phrase 'the phrase 'the phrase 'the phrase 'the phrase 'the phrase 'the phrase 'the phrase 'the phrase 'the phrase '",
+   "new_tokens": 220,
+   "score": {
+    "json_ok": false,
+    "schema_ok": false,
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0035",
+   "reply": "```json\n{\n  \"reasoning\": \"The text provides factual information about the purpose of the actions described, without any comedic intent or tone.\",\n  \"label\": \"not_humorous\"\n}",
+   "new_tokens": 41,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 18,
+    "answer": "not_humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0295",
+   "reply": "```json\n{\n  \"reasoning\": \"The passage describes a routine process of monitoring and managing a school's activities, which is a serious and factual topic. There is no indication of humor or amusement in the content.\",\n  \"label\": \"not_humorous\"\n}",
+   "new_tokens": 56,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 31,
+    "answer": "not_humorous",
+    "correct": true
+   }
+  }
+ ],
+ "compare": [
+  {
+   "id": "compare-0105",
+   "reply": "```json\n{\n  \"reasoning\": \"The first text is funnier because it uses a playful and casual tone with the use of contractions and colloquial expressions.\",\n  \"funnier\": \"A\"\n}\n```",
+   "new_tokens": 46,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 21,
+    "answer": "A",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0364",
+   "reply": "```json\n{\n  \"reasoning\": \"Version A is more formal and lacks humor, while Version B is more casual and playful, making it funnier.\",\n  \"funnier\": \"B\"\n}",
+   "new_tokens": 42,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 19,
+    "answer": "B",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0495",
+   "reply": "```json\n{\n  \"reasoning\": \"Text A is more likely to get a bigger laugh because it contains a grammatical error ('the' instead of 'the' in 'the' and 'the' in 'the' is not the issue, but 'the' in 'the' is not the issue, but 'the' in 'the' is not the issue, but 'the' in 'the' is not the issue, but 'the' in 'the' is not the issue, but 'the' in 'the' is not the issue, but 'the' in 'the' is not the issue, but 'the' in 'the' is not the issue, but 'the' in 'the' is not the issue, but 'the' in 'the' is not the issue, but 'the' in 'the' is not the issue, but 'the' in 'the' is not the issue, but 'the' in 'the' is not the issue, but 'the' in 'the' is not the issue",
+   "new_tokens": 220,
+   "score": {
+    "json_ok": false,
+    "schema_ok": false,
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0341",
+   "reply": "```json\n{\n  \"reasoning\": \"Text A is funnier because it uses a playful and casual tone with the phrase 'at the time of the event,' creating a humorous and relatable scenario.\",\n  \"funnier\": \"A\"\n}",
+   "new_tokens": 51,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 28,
+    "answer": "A",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0522",
+   "reply": "```json\n{\n  \"reasoning\": \"Text A is funnier because it uses a more casual and conversational tone, while Text B is more formal and lacks the humor.\",\n  \"funnier\": \"A\"\n}",
+   "new_tokens": 46,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 23,
+    "answer": "A",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0611",
+   "reply": "```json\n{\n  \"reasoning\": \"Version A is more humorous because it uses a simple, direct structure that can be easily misread or misunderstood, leading to unintentional comedic effect.\",\n  \"funnier\": \"A\"\n}",
+   "new_tokens": 48,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 24,
+    "answer": "A",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0789",
+   "reply": "```json\n{\n  \"reasoning\": \"Text A is funnier because it uses a more casual and conversational tone, making the sentence more relatable and humorous.\",\n  \"funnier\": \"A\"\n}",
+   "new_tokens": 44,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 20,
+    "answer": "A",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0771",
+   "reply": "```json\n{\n  \"reasoning\": \"Version A is more humorous because it uses a straightforward and factual tone, while Version B's phrasing is more mundane and lacks the playful tone.\",\n  \"funnier\": \"A\"\n}",
+   "new_tokens": 48,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 25,
+    "answer": "A",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0382",
+   "reply": "```json\n{\n  \"reasoning\": \"Text A is funnier because it uses a playful structure with 'the' and 'the' again, creating a humorous effect.\",\n  \"funnier\": \"A\"\n}\n```",
+   "new_tokens": 46,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 19,
+    "answer": "A",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0262",
+   "reply": "```json\n{\n  \"reasoning\": \"Text A is funnier because it uses a playful tone with the repetition of 'the' and the casual structure, making it more engaging and humorous.\",\n  \"funnier\": \"A\"\n}",
+   "new_tokens": 49,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 25,
+    "answer": "A",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0401",
+   "reply": "```json\n{\n  \"reasoning\": \"Text A is more likely to get a bigger laugh because it uses a more casual and conversational tone, which can be more relatable and humorous to a wider audience. The structure of the sentence is also more straightforward, making it easier to understand and potentially more amusing.\",\n  \"funnier\": \"A\"\n}",
+   "new_tokens": 73,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 48,
+    "answer": "A",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0512",
+   "reply": "```json\n{\n  \"reasoning\": \"Text A is funnier because it uses a playful tone with the phrase 'funny' in the question, while Text B is more formal and lacks humor.\",\n  \"funnier\": \"A\"\n}",
+   "new_tokens": 51,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 26,
+    "answer": "A",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0509",
+   "reply": "```json\n{\n  \"reasoning\": \"Text A is funnier because it uses a playful and casual tone with the phrase 'on the fly,' which adds a humorous touch to the sentence.\",\n  \"funnier\": \"A\"\n}\n```",
+   "new_tokens": 50,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 27,
+    "answer": "A",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0003",
+   "reply": "```json\n{\n  \"reasoning\": \"Both texts are factual and informative, detailing the process of conducting research and maintaining records. However, the second sentence in the first text ('The lab covered the experiments.') is more likely to be misinterpreted as a humorous statement, adding a touch of humor to the otherwise straightforward information.\",\n  \"funnier\": \"A\"\n}",
+   "new_tokens": 75,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 49,
+    "answer": "A",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0723",
+   "reply": "```json\n{\n  \"reasoning\": \"Text A is funnier because it uses a playful and casual tone with the repetition of 'the' and the humorous structure of the sentences.\",\n  \"funnier\": \"A\"\n}",
+   "new_tokens": 47,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 24,
+    "answer": "A",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0162",
+   "reply": "```json\n{\n  \"reasoning\": \"The first sentence, 'The teacher gave the students a test,' is more straightforward and lacks the unexpected twist of the second sentence, 'The students failed the test despite studying all night.' The latter sentence's humorous effect comes from the contrast between the students' efforts and the unexpected outcome.\",\n  \"funnier\": \"B\"\n}",
+   "new_tokens": 76,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 50,
+    "answer": "B",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0554",
+   "reply": "```json\n{\n  \"reasoning\": \"Text A is more likely to get a bigger laugh because it uses a more casual and conversational tone, which can be more relatable and humorous to the audience. The phrase 'at the table' adds a touch of absurdity to the situation, making it more amusing.\",\n  \"funnier\": \"A\"\n}",
+   "new_tokens": 74,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 46,
+    "answer": "A",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0510",
+   "reply": "```json\n{\n  \"reasoning\": \"Text A is more humorous because it uses the phrase 'the table' instead of 'the table' in a more casual and playful way, while Text B is more formal and lacks the same level of humor.\",\n  \"funnier\": \"A\"\n}",
+   "new_tokens": 61,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 36,
+    "answer": "A",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0182",
+   "reply": "```json\n{\n  \"reasoning\": \"The sentence about the 'funny' event is unclear and doesn't provide a clear humorous situation, while the second sentence about 'funny' weather is more likely to be funny due to the unexpected twist.\",\n  \"funnier\": \"B\"\n}",
+   "new_tokens": 61,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 33,
+    "answer": "B",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0163",
+   "reply": "```json\n{\n  \"reasoning\": \"Text A is funnier because it uses a playful and casual tone with the use of 'A:' and 'B:' labels, creating a humorous effect.\",\n  \"funnier\": \"A\"\n}\n```",
+   "new_tokens": 51,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 26,
+    "answer": "A",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0546",
+   "reply": "```json\n{\n  \"reasoning\": \"Text A is more likely to get a bigger laugh because it uses a more casual and conversational tone, which can be more relatable and humorous to a wider audience. It also uses a more straightforward structure, which can be more amusing when compared to the more formal and repetitive structure of Text B.\",\n  \"funnier\": \"A\"\n}",
+   "new_tokens": 79,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 54,
+    "answer": "A",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0356",
+   "reply": "```json\n{\n  \"reasoning\": \"The second sentence, 'The counter is its used in the kitchen,' is funnier because it creates a humorous contrast between the kitchen and the context of a counter used in a different setting (like a school or office).\",\n  \"funnier\": \"B\"\n}",
+   "new_tokens": 64,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 39,
+    "answer": "B",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0751",
+   "reply": "```json\n{\n  \"reasoning\": \"Text A is funnier because it uses a more casual and conversational tone, making the sentence sound like a casual observation rather than a formal instruction.\",\n  \"funnier\": \"A\"\n}",
+   "new_tokens": 49,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 26,
+    "answer": "A",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0471",
+   "reply": "```json\n{\n  \"reasoning\": \"Text A is funnier because it uses a more casual and conversational tone, while Text B is more formal and lacks the playful tone.\",\n  \"funnier\": \"A\"\n}",
+   "new_tokens": 47,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 24,
+    "answer": "A",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0287",
+   "reply": "```json\n{\n  \"reasoning\": \"Text A is funnier because it uses a more casual and conversational tone, making the information more relatable and humorous.\",\n  \"funnier\": \"A\"\n}",
+   "new_tokens": 44,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 20,
+    "answer": "A",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0204",
+   "reply": "```json\n{\n  \"reasoning\": \"A's sentence is more absurd and illogical, suggesting the act of 'the' (article) is happening to the person, which is nonsensical. B's sentence is a straightforward statement about a real-world event.\",\n  \"funnier\": \"A\"\n}",
+   "new_tokens": 64,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 32,
+    "answer": "A",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0746",
+   "reply": "```json\n{\n  \"reasoning\": \"The first sentence is more straightforward and factual, while the second sentence is more casual and conversational, making it potentially funnier.\",\n  \"funnier\": \"B\"\n}",
+   "new_tokens": 45,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 21,
+    "answer": "B",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0072",
+   "reply": "```json\n{\n  \"reasoning\": \"The first text is funnier because it uses a more casual and conversational tone, while the second is more formal and technical.\",\n  \"funnier\": \"A\"\n}",
+   "new_tokens": 45,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 22,
+    "answer": "A",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0570",
+   "reply": "```json\n{\n  \"reasoning\": \"B is funnier because it uses a more casual and conversational tone, implying that the person is simply continuing their daily routine, whereas A is more formal and direct.\",\n  \"funnier\": \"B\"\n}",
+   "new_tokens": 53,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 29,
+    "answer": "B",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0441",
+   "reply": "```json\n{\n  \"reasoning\": \"Text A is more likely to get a bigger laugh because it uses a more casual and conversational tone, which can be more relatable and humorous to a wider audience. It also uses the phrase 'at the end of the day,' which is a common expression that can be used in a humorous way.\",\n  \"funnier\": \"A\"\n}",
+   "new_tokens": 80,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 55,
+    "answer": "A",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0796",
+   "reply": "```json\n{\n  \"reasoning\": \"Version A is more straightforward and lacks the comedic elements present in Version B.\",\n  \"funnier\": \"B\"\n}\n```",
+   "new_tokens": 35,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 14,
+    "answer": "B",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0709",
+   "reply": "```json\n{\n  \"reasoning\": \"Version A is more humorous because it uses a straightforward and factual tone, which can come across as dry and unengaging. In contrast, Version B introduces a playful twist by using the phrase 'the train' and 'the train station', which adds a whimsical and light-hearted tone to the text.\",\n  \"funnier\": \"B\"\n}",
+   "new_tokens": 80,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 50,
+    "answer": "B",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0109",
+   "reply": "```json\n{\n  \"reasoning\": \"Text A is funnier because it uses a playful and casual tone with the phrase 'the train is late', creating a humorous expectation of a delay. Text B is more formal and lacks the lightheartedness.\",\n  \"funnier\": \"A\"\n}",
+   "new_tokens": 64,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 35,
+    "answer": "A",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0031",
+   "reply": "```json\n{\n  \"reasoning\": \"Text B is funnier because it includes a mix of technical terms and a playful tone, which can lead to unexpected humor.\",\n  \"funnier\": \"B\"\n}\n```",
+   "new_tokens": 45,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 22,
+    "answer": "B",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0171",
+   "reply": "```json\n{\n  \"reasoning\": \"Text A is funnier because it uses a playful tone with the question 'A: The dog ate my homework.' while Text B is more formal and serious.\",\n  \"funnier\": \"A\"\n}",
+   "new_tokens": 51,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 28,
+    "answer": "A",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0465",
+   "reply": "```json\n{\n  \"reasoning\": \"Text A is funnier because it uses a more casual and conversational tone, while Text B is more formal and lacks humor.\",\n  \"funnier\": \"A\"\n}",
+   "new_tokens": 45,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 22,
+    "answer": "A",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0058",
+   "reply": "```json\n{\n  \"reasoning\": \"Version A is more straightforward and factual, while Version B introduces a humorous twist by suggesting that the person is actually a 'teacher' who 'teaches' the'students' to 'learn' from the 'lesson'.\",\n  \"funnier\": \"B\"\n}",
+   "new_tokens": 64,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 31,
+    "answer": "B",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0608",
+   "reply": "```json\n{\n  \"reasoning\": \"Version A is more humorous because it uses a straightforward and factual tone, which can come across as dry and less engaging. In contrast, Version B's phrasing, 'The teacher taught the students the lesson,' is more casual and relatable, making it potentially more amusing to the reader.\",\n  \"funnier\": \"B\"\n}",
+   "new_tokens": 77,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 48,
+    "answer": "B",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0788",
+   "reply": "```json\n{\n  \"reasoning\": \"Version A is more straightforward and lacks the comedic elements present in Version B.\",\n  \"funnier\": \"B\"\n}\n```",
+   "new_tokens": 35,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 14,
+    "answer": "B",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0250",
+   "reply": "```json\n{\n  \"reasoning\": \"Text A is funnier because it uses a playful tone with the question 'A: What if the dog ate the homework?' and the playful scenario of the dog eating the homework.\",\n  \"funnier\": \"A\"\n}",
+   "new_tokens": 55,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 32,
+    "answer": "A",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0383",
+   "reply": "```json\n{\n  \"reasoning\": \"The first text, 'The teacher gave the students a test,' is funnier because it uses a common phrase and has a straightforward meaning, making it easy to understand and humorous.\",\n  \"funnier\": \"A\"\n}",
+   "new_tokens": 55,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 31,
+    "answer": "A",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0575",
+   "reply": "```json\n{\n  \"reasoning\": \"Both texts are factual and informative, providing updates on ongoing events. However, the second sentence in the first text ('The student was late for class.') is more humorous due to its casual and unexpected nature.\",\n  \"funnier\": \"A\"\n}",
+   "new_tokens": 60,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 36,
+    "answer": "A",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0196",
+   "reply": "```json\n{\n  \"reasoning\": \"Text A is funnier because it uses a playful and casual tone with the phrase 'on the fly,' which adds a humorous touch to the situation.\",\n  \"funnier\": \"A\"\n}",
+   "new_tokens": 49,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 27,
+    "answer": "A",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0601",
+   "reply": "```json\n{\n  \"reasoning\": \"Text A is more likely to get a bigger laugh because it uses a more casual and conversational tone, which can be more relatable and humorous to a wider audience. The phrase 'The teacher taught the class' is straightforward and easy to understand, making it more likely to elicit a chuckle.\",\n  \"funnier\": \"A\"\n}",
+   "new_tokens": 80,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 51,
+    "answer": "A",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0493",
+   "reply": "```json\n{\n  \"reasoning\": \"The first text, 'The cat sat on the mat,' is funnier because it uses a simple, relatable scenario with a humorous twist, making it more accessible and amusing to a wider audience.\",\n  \"funnier\": \"A\"\n}\n```",
+   "new_tokens": 60,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 33,
+    "answer": "A",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0472",
+   "reply": "```json\n{\n  \"reasoning\": \"Text A is funnier because it uses a more casual and conversational tone, while Text B is more formal and lacks the humor.\",\n  \"funnier\": \"A\"\n}",
+   "new_tokens": 46,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 23,
+    "answer": "A",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0686",
+   "reply": "```json\n{\n  \"reasoning\": \"Text A is more likely to get a bigger laugh because it involves a direct and straightforward statement about the subject, which can be more humorous when contrasted with the unrelated sentence in Text B. The repetition of 'the' in Text B creates a sense of monotony, making it less engaging and potentially less funny.\",\n  \"funnier\": \"A\"\n}",
+   "new_tokens": 82,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 55,
+    "answer": "A",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0165",
+   "reply": "```json\n{\n  \"reasoning\": \"Text A is funnier because it uses a playful structure with 'the' and 'the' again, creating a humorous repetition that's hard to take seriously.\",\n  \"funnier\": \"A\"\n}",
+   "new_tokens": 51,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 24,
+    "answer": "A",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0006",
+   "reply": "```json\n{\n  \"reasoning\": \"B is funnier because it combines a common action (reading) with a less common and humorous context (reading FCC instructions).\",\n  \"funnier\": \"B\"\n}\n```",
+   "new_tokens": 46,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 20,
+    "answer": "B",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0029",
+   "reply": "```json\n{\n  \"reasoning\": \"The first text, 'The teacher gave the students a test, and the students studied for it,' is funnier because it uses a play on words with 'test' and'studied,' creating a humorous contrast between the action and the result.\",\n  \"funnier\": \"A\"\n}",
+   "new_tokens": 69,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 40,
+    "answer": "A",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0367",
+   "reply": "```json\n{\n  \"reasoning\": \"The first sentence, 'The list is the long,' is a playful and humorous way to describe the length of the list, while the second sentence, 'The list is the long,' is a straightforward statement without humor.\",\n  \"funnier\": \"A\"\n}",
+   "new_tokens": 63,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 38,
+    "answer": "A",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0238",
+   "reply": "```json\n{\n  \"reasoning\": \"B is funnier because it uses a play on words with 'view' and 'view' (viewing the view), creating a humorous and relatable scenario.\",\n  \"funnier\": \"B\"\n}",
+   "new_tokens": 52,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 23,
+    "answer": "B",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0099",
+   "reply": "```json\n{\n  \"reasoning\": \"Text A is funnier because it uses a more casual and conversational tone, while Text B is more formal and lacks the playful element.\",\n  \"funnier\": \"A\"\n}",
+   "new_tokens": 47,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 24,
+    "answer": "A",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0107",
+   "reply": "```json\n{\n  \"reasoning\": \"Version A is more straightforward and factual, while Version B is more humorous due to the playful use of 'Take Their On' and the playful tone of the sentence.\",\n  \"funnier\": \"B\"\n}",
+   "new_tokens": 52,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 29,
+    "answer": "B",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0514",
+   "reply": "```json\n{\n  \"reasoning\": \"Version A is more humorous because it uses a more casual and conversational tone, while Version B is more formal and lacks the playful tone.\",\n  \"funnier\": \"A\"\n}",
+   "new_tokens": 47,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 25,
+    "answer": "A",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0296",
+   "reply": "```json\n{\n  \"reasoning\": \"Text A is funnier because it uses a more casual and conversational tone, while Text B is more formal and lacks the humor.\",\n  \"funnier\": \"A\"\n}",
+   "new_tokens": 46,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 23,
+    "answer": "A",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0283",
+   "reply": "```json\n{\n  \"reasoning\": \"The first text, 'Trump's' joke about the economy being'strong' due to his policies, is funnier because it plays on the absurdity of attributing economic strength to a president's personal qualities rather than objective measures.\",\n  \"funnier\": \"A\"\n}\n```",
+   "new_tokens": 67,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 34,
+    "answer": "A",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0642",
+   "reply": "```json\n{\n  \"reasoning\": \"Text A is funnier because it uses a playful and casual tone with the phrase 'the' at the beginning, creating a humorous effect.\",\n  \"funnier\": \"A\"\n}",
+   "new_tokens": 47,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 23,
+    "answer": "A",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0793",
+   "reply": "```json\n{\n  \"reasoning\": \"B is funnier because it describes a more relatable and everyday scenario where people wait for their flights, making it more humorous and accessible.\",\n  \"funnier\": \"B\"\n}",
+   "new_tokens": 47,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 24,
+    "answer": "B",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0377",
+   "reply": "```json\n{\n  \"reasoning\": \"B is funnier because it uses the word 'could' in a playful way, suggesting uncertainty or possibility, which adds a humorous touch.\",\n  \"funnier\": \"B\"\n}",
+   "new_tokens": 47,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 22,
+    "answer": "B",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0186",
+   "reply": "```json\n{\n  \"reasoning\": \"Text A is funnier because it uses a more casual and conversational tone, making it easier to read and understand, while Text B is more formal and lacks the humor.\",\n  \"funnier\": \"A\"\n}",
+   "new_tokens": 54,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 30,
+    "answer": "A",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0540",
+   "reply": "```json\n{\n  \"reasoning\": \"Text A is funnier because it uses a more casual and conversational tone, while Text B is more formal and lacks the humor in its structure.\",\n  \"funnier\": \"A\"\n}",
+   "new_tokens": 49,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 26,
+    "answer": "A",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0605",
+   "reply": "```json\n{\n  \"reasoning\": \"Text A is funnier because it uses a casual, conversational tone with a playful structure, making it more engaging and humorous.\",\n  \"funnier\": \"A\"\n}",
+   "new_tokens": 45,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 21,
+    "answer": "A",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0440",
+   "reply": "```json\n{\n  \"reasoning\": \"Both texts are factual and informative, but the second one is more concise and uses a more conversational tone, which might be perceived as funnier due to its casual language.\",\n  \"funnier\": \"B\"\n}",
+   "new_tokens": 54,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 30,
+    "answer": "B",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0095",
+   "reply": "```json\n{\n  \"reasoning\": \"Version A is more humorous because it uses a straightforward and factual tone, while Version B is more formal and lacks the playful tone that can make a statement more amusing.\",\n  \"funnier\": \"B\"\n}",
+   "new_tokens": 52,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 31,
+    "answer": "B",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0188",
+   "reply": "```json\n{\n  \"reasoning\": \"Text A is funnier because it uses a more casual and conversational tone, making the information more relatable and humorous.\",\n  \"funnier\": \"A\"\n}",
+   "new_tokens": 44,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 20,
+    "answer": "A",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0213",
+   "reply": "```json\n{\n  \"reasoning\": \"Text A is funnier because it uses a more casual and conversational tone, while Text B is more formal and lacks the playful tone.\",\n  \"funnier\": \"A\"\n}",
+   "new_tokens": 47,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 24,
+    "answer": "A",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0126",
+   "reply": "```json\n{\n  \"reasoning\": \"Text A is funnier because it uses a playful tone with the question 'A: 1st sentence' and the playful use of '1st' and '2nd' in the second sentence.\",\n  \"funnier\": \"A\"\n}\n```",
+   "new_tokens": 61,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 28,
+    "answer": "A",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0089",
+   "reply": "```json\n{\n  \"reasoning\": \"Both texts are factual and informative, but the second one (B) is slightly more concise and uses a more conversational tone, which may contribute to its perceived funniness.\",\n  \"funnier\": \"B\"\n}",
+   "new_tokens": 55,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 28,
+    "answer": "B",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0748",
+   "reply": "```json\n{\n  \"reasoning\": \"Text A is more likely to get a bigger laugh because it contains a clear and humorous repetition of the phrase 'the' in the sentence structure, creating a comedic effect. The sentence structure is more straightforward and easier to follow, making the humor more accessible to a wider audience.\",\n  \"funnier\": \"B\"\n}\n```",
+   "new_tokens": 75,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 49,
+    "answer": "B",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0770",
+   "reply": "```json\n{\n  \"reasoning\": \"The first sentence, 'The teacher gave the students a test,' is more straightforward and less humorous compared to the second sentence, 'The teacher gave the students a test and then made them all stand on their heads.' The latter is more absurd and funny.\",\n  \"funnier\": \"B\"\n}",
+   "new_tokens": 70,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 46,
+    "answer": "B",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0102",
+   "reply": "```json\n{\n  \"reasoning\": \"The first text, 'The teacher gave the students a test, and the students studied for it,' is funnier because it uses a play on words with 'test' and'studied,' creating a humorous contrast between the action and the result.\",\n  \"funnier\": \"A\"\n}",
+   "new_tokens": 69,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 40,
+    "answer": "A",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0475",
+   "reply": "```json\n{\n  \"reasoning\": \"Text B is funnier because it uses a more absurd and unexpected setup with the word 'discovered' and the phrase 'in the middle of the night', creating a humorous contrast with the mundane task of'monitoring'.\",\n  \"funnier\": \"B\"\n}\n```",
+   "new_tokens": 66,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 35,
+    "answer": "B",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0061",
+   "reply": "```json\n{\n  \"reasoning\": \"Text A is funnier because it uses a simple, direct structure with a clear subject-verb-object order, creating a humorous effect through its simplicity and lack of context.\",\n  \"funnier\": \"A\"\n}",
+   "new_tokens": 53,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 29,
+    "answer": "A",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0583",
+   "reply": "```json\n{\n  \"reasoning\": \"Text A is more likely to get a bigger laugh because it uses a more casual and conversational tone, which can be more relatable and humorous to the audience. The phrase 'the train is leaving the station' is a common idiom that can be funny when used in the right context.\",\n  \"funnier\": \"A\"\n}",
+   "new_tokens": 78,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 51,
+    "answer": "A",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0025",
+   "reply": "```json\n{\n  \"reasoning\": \"Text A is funnier because it uses a playful structure with 'the' and 'the' again, creating a humorous repetition that's hard to take seriously.\",\n  \"funnier\": \"A\"\n}\n```",
+   "new_tokens": 52,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 24,
+    "answer": "A",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0406",
+   "reply": "```json\n{\n  \"reasoning\": \"Text A is funnier because it uses a playful and casual tone with the phrase 'at the' and the repetition of 'the', creating a humorous effect.\",\n  \"funnier\": \"A\"\n}",
+   "new_tokens": 51,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 26,
+    "answer": "A",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0336",
+   "reply": "```json\n{\n  \"reasoning\": \"Text A is more likely to get a bigger laugh because it uses a more casual and conversational tone, which can be more relatable and humorous to the audience. It also has a more straightforward structure, making it easier to follow and potentially more amusing.\",\n  \"funnier\": \"A\"\n}",
+   "new_tokens": 70,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 45,
+    "answer": "A",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0460",
+   "reply": "```json\n{\n  \"reasoning\": \"B is funnier because it sounds like a mix-up between 'bank' and 'banking', creating a humorous juxtaposition.\",\n  \"funnier\": \"B\"\n}",
+   "new_tokens": 45,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 18,
+    "answer": "B",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0233",
+   "reply": "```json\n{\n  \"reasoning\": \"Version A is more humorous because it uses a simple, direct structure that can be easily misread or misunderstood, leading to unintentional comedic effect.\",\n  \"funnier\": \"A\"\n}",
+   "new_tokens": 48,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 24,
+    "answer": "A",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0599",
+   "reply": "```json\n{\n  \"reasoning\": \"Version A is more formal and straightforward, while Version B is more casual and humorous, using the phrase 'look at the observations' which can be interpreted as a playful suggestion to examine the data.\",\n  \"funnier\": \"B\"\n}",
+   "new_tokens": 58,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 34,
+    "answer": "B",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0127",
+   "reply": "```json\n{\n  \"reasoning\": \"Version A is more humorous because it uses a simple, direct structure that can be easily misread or misunderstood, making it more likely to elicit a laugh.\",\n  \"funnier\": \"A\"\n}",
+   "new_tokens": 51,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 27,
+    "answer": "A",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0724",
+   "reply": "```json\n{\n  \"reasoning\": \"The second text is funnier because it uses a play on words with'smoke' and'smoke alarm', creating a humorous situation where the alarm goes off during dinner.\",\n  \"funnier\": \"B\"\n}",
+   "new_tokens": 55,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 26,
+    "answer": "B",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0303",
+   "reply": "```json\n{\n  \"reasoning\": \"The first sentence, 'The first sentence, 'The first sentence, 'The first sentence, 'The first sentence, 'The first sentence, 'The first sentence, 'The first sentence, 'The first sentence, 'The first sentence, 'The first sentence, 'The first sentence, 'The first sentence, 'The first sentence, 'The first sentence, 'The first sentence, 'The first sentence, 'The first sentence, 'The first sentence, 'The first sentence, 'The first sentence, 'The first sentence, 'The first sentence, 'The first sentence, 'The first sentence, 'The first sentence, 'The first sentence, 'The first sentence, 'The first sentence, 'The first sentence, 'The first sentence, 'The first sentence, 'The first sentence, 'The first sentence, 'The first sentence, 'The first sentence, 'The first sentence, 'The first sentence, 'The first sentence, 'The first sentence, 'The first sentence, 'The first sentence, '",
+   "new_tokens": 220,
+   "score": {
+    "json_ok": false,
+    "schema_ok": false,
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0777",
+   "reply": "```json\n{\n  \"reasoning\": \"Text A is more likely to get a bigger laugh because it uses a more casual and conversational tone, which can be more relatable and humorous to an audience. The structure of the sentence is also more straightforward, making it easier to follow and potentially more amusing.\",\n  \"funnier\": \"A\"\n}",
+   "new_tokens": 72,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 47,
+    "answer": "A",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0159",
+   "reply": "```json\n{\n  \"reasoning\": \"Text B is funnier because it uses a more absurd and convoluted sentence structure, which is more likely to elicit laughter.\",\n  \"funnier\": \"B\"\n}\n```",
+   "new_tokens": 47,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 21,
+    "answer": "B",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0737",
+   "reply": "```json\n{\n  \"reasoning\": \"B is funnier because it describes a more mundane and repetitive action, while A involves a more dynamic and potentially humorous situation involving a person named 'a' and a 'b' in a potentially awkward or humorous context.\",\n  \"funnier\": \"B\"\n}",
+   "new_tokens": 63,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 37,
+    "answer": "B",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0500",
+   "reply": "```json\n{\n  \"reasoning\": \"Text A is funnier because it uses a playful and casual tone with the phrase 'at the same time,' creating a humorous contrast between the actions of the people.\",\n  \"funnier\": \"A\"\n}",
+   "new_tokens": 52,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 30,
+    "answer": "A",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0555",
+   "reply": "```json\n{\n  \"reasoning\": \"B is funnier because it uses a playful twist on the word'monitor' by replacing it with'monitor' and adding 'expected to work'.\",\n  \"funnier\": \"B\"\n}",
+   "new_tokens": 50,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 21,
+    "answer": "B",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0081",
+   "reply": "```json\n{\n  \"reasoning\": \"Text A is funnier because it uses a more casual and conversational tone, while Text B is more formal and lacks the humor in the repetition of 'the'.\",\n  \"funnier\": \"A\"\n}",
+   "new_tokens": 53,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 28,
+    "answer": "A",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0141",
+   "reply": "```json\n{\n  \"reasoning\": \"B is funnier because it involves a mix of technical terms and a possible typo ('A' instead of 'B'), creating a humorous juxtaposition.\",\n  \"funnier\": \"B\"\n}",
+   "new_tokens": 49,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 23,
+    "answer": "B",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0306",
+   "reply": "```json\n{\n  \"reasoning\": \"Text A is more likely to get a bigger laugh because it contains a humorous typo ('the' instead of 'there') and a grammatical error ('the' instead of 'their'), which can be amusing to readers.\",\n  \"funnier\": \"A\"\n}",
+   "new_tokens": 63,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 34,
+    "answer": "A",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0557",
+   "reply": "```json\n{\n  \"reasoning\": \"Text A is more likely to get a bigger laugh because it uses a more casual and conversational tone, which can be more relatable and humorous to the audience. The phrase 'the teacher taught us' is also a common idiom that can be funny when used in a humorous context.\",\n  \"funnier\": \"A\"\n}",
+   "new_tokens": 77,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 50,
+    "answer": "A",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0767",
+   "reply": "```json\n{\n  \"reasoning\": \"B is funnier because it uses a more casual and conversational tone, while A is more formal and direct.\",\n  \"funnier\": \"B\"\n}",
+   "new_tokens": 42,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 19,
+    "answer": "B",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0745",
+   "reply": "```json\n{\n  \"reasoning\": \"The first text, 'The meeting gave them time to review it,' is funnier because it uses a more casual and conversational tone, making it more relatable and humorous.\",\n  \"funnier\": \"A\"\n}",
+   "new_tokens": 55,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 29,
+    "answer": "A",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0155",
+   "reply": "```json\n{\n  \"reasoning\": \"Text A is funnier because it uses a more casual and conversational tone, while Text B is more formal and lacks the humor.\",\n  \"funnier\": \"A\"\n}",
+   "new_tokens": 46,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 23,
+    "answer": "A",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0689",
+   "reply": "```json\n{\n  \"reasoning\": \"The second statement about 'the' and 'the' being funnier is likely a typo or a play on words, but the first statement about 'the' and 'the' being funnier is nonsensical and doesn't make sense in any context.\",\n  \"funnier\": \"B\"\n}\n```",
+   "new_tokens": 72,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 37,
+    "answer": "B",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0668",
+   "reply": "```json\n{\n  \"reasoning\": \"Text A is more likely to get a bigger laugh because it uses a straightforward and direct structure, which can be more humorous when contrasted with the more complex and wordy structure of Text B. The simplicity of 'The teacher gave the student a test' is inherently funny because it's unexpected and plays on the idea that a teacher wouldn't typically give a test to a student.\",\n  \"funnier\": \"A\"\n}",
+   "new_tokens": 95,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 67,
+    "answer": "A",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0299",
+   "reply": "```json\n{\n  \"reasoning\": \"The first sentence, 'The teacher gave the students a test,' is funnier because it implies a more casual and relatable situation where a teacher is directly interacting with students, making the scenario more engaging and humorous.\",\n  \"funnier\": \"A\"\n}",
+   "new_tokens": 62,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 37,
+    "answer": "A",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0308",
+   "reply": "```json\n{\n  \"reasoning\": \"The first sentence, 'The teacher gave the students a test,' is more straightforward and lacks the unexpected twist of the second sentence, 'The students failed the test despite studying all night.' The latter sentence's humor comes from the contrast between the students' efforts and the unexpected outcome, making it funnier.\",\n  \"funnier\": \"B\"\n}",
+   "new_tokens": 80,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 52,
+    "answer": "B",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0330",
+   "reply": "```json\n{\n  \"reasoning\": \"The second text, 'B', is funnier because it uses a more unexpected and humorous comparison between unrelated concepts (e.g., 'the president' and 'the microwave'), creating a humorous juxtaposition.\",\n  \"funnier\": \"B\"\n}",
+   "new_tokens": 60,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 29,
+    "answer": "B",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0553",
+   "reply": "```json\n{\n  \"reasoning\": \"Option A is funnier because it uses a more casual and conversational tone, while option B is more formal and lacks the playful tone.\",\n  \"funnier\": \"A\"\n}",
+   "new_tokens": 47,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 24,
+    "answer": "A",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0108",
+   "reply": "```json\n{\n  \"reasoning\": \"Version A is more straightforward and factual, while Version B introduces a more humorous twist by suggesting that the act of organizing is a practice rather than a necessity.\",\n  \"funnier\": \"B\"\n}",
+   "new_tokens": 50,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 29,
+    "answer": "B",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0430",
+   "reply": "```json\n{\n  \"reasoning\": \"B is funnier because it uses a playful repetition of the word'monitor' and the phrase'monitoring' in a humorous way, creating a light-hearted tone.\",\n  \"funnier\": \"B\"\n}",
+   "new_tokens": 53,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 24,
+    "answer": "B",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0387",
+   "reply": "```json\n{\n  \"reasoning\": \"Version A is more straightforward and factual, while Version B introduces a humorous twist by using 'the' twice, which might be unintentionally funny.\",\n  \"funnier\": \"B\"\n}",
+   "new_tokens": 48,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 23,
+    "answer": "B",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0045",
+   "reply": "```json\n{\n  \"reasoning\": \"The second sentence, 'The second sentence, 'The second sentence, 'The second sentence, 'The second sentence, 'The second sentence, 'The second sentence, 'The second sentence, 'The second sentence, 'The second sentence, 'The second sentence, 'The second sentence, 'The second sentence, 'The second sentence, 'The second sentence, 'The second sentence, 'The second sentence, 'The second sentence, 'The second sentence, 'The second sentence, 'The second sentence, 'The second sentence, 'The second sentence, 'The second sentence, 'The second sentence, 'The second sentence, 'The second sentence, 'The second sentence, 'The second sentence, 'The second sentence, 'The second sentence, 'The second sentence, 'The second sentence, 'The second sentence, 'The second sentence, 'The second sentence, 'The second sentence, 'The second sentence, 'The second sentence, 'The second sentence, 'The second sentence, 'The second sentence, '",
+   "new_tokens": 220,
+   "score": {
+    "json_ok": false,
+    "schema_ok": false,
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0588",
+   "reply": "```json\n{\n  \"reasoning\": \"Text A is funnier because it uses a playful and casual tone with the repetition of 'the' and the humorous placement of the question mark.\",\n  \"funnier\": \"A\"\n}",
+   "new_tokens": 48,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 25,
+    "answer": "A",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0145",
+   "reply": "```json\n{\n  \"reasoning\": \"The first sentence, 'The teacher gave the students a pop quiz,' is funnier because it uses a common and relatable scenario (students taking a quiz) and adds a humorous twist with the word 'pop' (implying a surprise or unexpected quiz). The second sentence, 'The cat sat on the mat,' is straightforward and lacks the unexpected element that makes it funny.\",\n  \"funnier\": \"A\"\n}",
+   "new_tokens": 96,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 62,
+    "answer": "A",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0349",
+   "reply": "```json\n{\n  \"reasoning\": \"Text A is funnier because it uses a more casual and conversational tone, while Text B is more formal and lacks the humor.\",\n  \"funnier\": \"A\"\n}",
+   "new_tokens": 46,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 23,
+    "answer": "A",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0395",
+   "reply": "```json\n{\n  \"reasoning\": \"The first text, 'The teacher gave the students a test, and the students studied for it,' is funnier because it uses a play on words with 'test' and'studied' to create a humorous contrast between the action of studying and the action of being tested.\",\n  \"funnier\": \"A\"\n}",
+   "new_tokens": 75,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 45,
+    "answer": "A",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0712",
+   "reply": "```json\n{\n  \"reasoning\": \"Text A is funnier because it uses a more casual and conversational tone, while Text B is more formal and lacks humor.\",\n  \"funnier\": \"A\"\n}",
+   "new_tokens": 45,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 22,
+    "answer": "A",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0790",
+   "reply": "```json\n{\n  \"reasoning\": \"Text A is more likely to get a bigger laugh because it uses a more casual and conversational tone, which can be more relatable and humorous to the audience. The phrase 'the train is leaving the station' is a common idiom that can be interpreted in various funny ways.\",\n  \"funnier\": \"A\"\n}",
+   "new_tokens": 76,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 49,
+    "answer": "A",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0136",
+   "reply": "```json\n{\n  \"reasoning\": \"The second sentence, 'The teacher taught the students in the classroom,' is funnier because it uses a more relatable and everyday scenario, making the humor more accessible to a broader audience.\",\n  \"funnier\": \"B\"\n}",
+   "new_tokens": 57,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 32,
+    "answer": "B",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0711",
+   "reply": "```json\n{\n  \"reasoning\": \"Text A is funnier because it uses a more casual and conversational tone, while Text B is more formal and lacks the humor.\",\n  \"funnier\": \"A\"\n}",
+   "new_tokens": 46,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 23,
+    "answer": "A",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0317",
+   "reply": "```json\n{\n  \"reasoning\": \"Text A is funnier because it uses a playful and casual tone with the repetition of 'the' and the humorous setup of the situation.\",\n  \"funnier\": \"A\"\n}\n```",
+   "new_tokens": 48,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 24,
+    "answer": "A",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0197",
+   "reply": "```json\n{\n  \"reasoning\": \"Version A is more straightforward and factual, while Version B introduces a humorous twist by suggesting that the act of'stealing' is being performed.\",\n  \"funnier\": \"B\"\n}",
+   "new_tokens": 48,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 23,
+    "answer": "B",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0422",
+   "reply": "```json\n{\n  \"reasoning\": \"Text A is funnier because it uses a more casual and conversational tone, while Text B is more formal and lacks the humor.\",\n  \"funnier\": \"A\"\n}",
+   "new_tokens": 46,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 23,
+    "answer": "A",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0151",
+   "reply": "```json\n{\n  \"reasoning\": \"Text A is funnier because it uses a playful and casual tone with the use of 'A' and 'B' labels, creating a humorous effect.\",\n  \"funnier\": \"A\"\n}",
+   "new_tokens": 50,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 24,
+    "answer": "A",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0513",
+   "reply": "```json\n{\n  \"reasoning\": \"Version A is more straightforward and lacks the comedic element, while Version B introduces a potential mix-up of words and phrases that could lead to humorous misunderstandings.\",\n  \"funnier\": \"B\"\n}",
+   "new_tokens": 50,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 28,
+    "answer": "B",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0100",
+   "reply": "```json\n{\n  \"reasoning\": \"A is funnier because it involves a direct action of the subject (the person) performing the task, which can be more relatable and humorous. B is more about a general process or action without a clear subject performing it.\",\n  \"funnier\": \"A\"\n}",
+   "new_tokens": 65,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 39,
+    "answer": "A",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0536",
+   "reply": "```json\n{\n  \"reasoning\": \"Text A is funnier because it uses a playful and casual tone with the phrase 'the' at the beginning, creating a humorous effect.\",\n  \"funnier\": \"A\"\n}",
+   "new_tokens": 47,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 23,
+    "answer": "A",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0219",
+   "reply": "```json\n{\n  \"reasoning\": \"B is funnier because it describes a humorous situation where someone is trying to set up a system for cleaning, possibly with a comical outcome.\",\n  \"funnier\": \"B\"\n}\n```",
+   "new_tokens": 49,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 25,
+    "answer": "B",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0483",
+   "reply": "```json\n{\n  \"reasoning\": \"Version A is more formal and straightforward, while Version B is more humorous due to the playful use of 'the' and 'the' in the sentence structure, creating a lighthearted tone.\",\n  \"funnier\": \"B\"\n}",
+   "new_tokens": 60,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 30,
+    "answer": "B",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0781",
+   "reply": "```json\n{\n  \"reasoning\": \"B is funnier because it involves a play on words with 'on' and 'in', creating a humorous contrast between the physical action of 'on' and the abstract concept of 'in'.\",\n  \"funnier\": \"B\"\n}",
+   "new_tokens": 59,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 30,
+    "answer": "B",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0034",
+   "reply": "```json\n{\n  \"reasoning\": \"A is funnier because it uses a playful repetition of 'the' and 'the' in a sentence structure that's more likely to be humorous.\",\n  \"funnier\": \"A\"\n}\n```",
+   "new_tokens": 50,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 23,
+    "answer": "A",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0415",
+   "reply": "```json\n{\n  \"reasoning\": \"The first sentence, 'The train map was in the room,' is more likely to be funny because it's a simple, relatable statement that can be interpreted in a humorous way, such as the map being misplaced or in an unexpected location. The second sentence, 'The train map was in the room,' is not funny because it's a straightforward statement without any comedic twist.\",\n  \"funnier\": \"A\"\n}",
+   "new_tokens": 95,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 65,
+    "answer": "A",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0708",
+   "reply": "```json\n{\n  \"reasoning\": \"B is funnier because it uses a more casual and conversational tone, while A is more formal and direct.\",\n  \"funnier\": \"B\"\n}",
+   "new_tokens": 42,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 19,
+    "answer": "B",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0651",
+   "reply": "```json\n{\n  \"reasoning\": \"Version A is more straightforward and factual, while Version B introduces a humorous twist by suggesting that the person being shown the location is the one performing the action, which can lead to confusion and amusement.\",\n  \"funnier\": \"B\"\n}",
+   "new_tokens": 58,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 36,
+    "answer": "B",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0506",
+   "reply": "```json\n{\n  \"reasoning\": \"Text A is funnier because it uses a playful and casual tone with the repetition of 'the' and the humorous structure of the sentences.\",\n  \"funnier\": \"A\"\n}\n```",
+   "new_tokens": 48,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 24,
+    "answer": "A",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0351",
+   "reply": "```json\n{\n  \"reasoning\": \"Text A is more likely to get a bigger laugh because it contains a humorous typo in 'In the' which is replaced with 'In the' but the sentence structure is awkward and the word 'In the' is repeated, creating a humorous effect.\",\n  \"funnier\": \"B\"\n}\n```",
+   "new_tokens": 70,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 42,
+    "answer": "B",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0705",
+   "reply": "```json\n{\n  \"reasoning\": \"Text A is funnier because it uses a more casual and humorous tone with the phrase 'the funniest thing I've seen all day.'\",\n  \"funnier\": \"A\"\n}",
+   "new_tokens": 48,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 24,
+    "answer": "A",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0625",
+   "reply": "```json\n{\n  \"reasoning\": \"Version A is more straightforward and factual, while Version B is vague and lacks context. The humor in Version B comes from the awkward phrasing and unclear meaning.\",\n  \"funnier\": \"B\"\n}",
+   "new_tokens": 51,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 28,
+    "answer": "B",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0301",
+   "reply": "```json\n{\n  \"reasoning\": \"Text A is funnier because it uses a playful and casual tone with the phrase 'on the fly,' making it more engaging and humorous.\",\n  \"funnier\": \"A\"\n}",
+   "new_tokens": 47,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 25,
+    "answer": "A",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0780",
+   "reply": "```json\n{\n  \"reasoning\": \"Text A is funnier because it uses a playful and casual tone with the repetition of 'the' and the humorous setup of the sentence structure.\",\n  \"funnier\": \"A\"\n}",
+   "new_tokens": 48,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 25,
+    "answer": "A",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0346",
+   "reply": "```json\n{\n  \"reasoning\": \"The first text is funnier because it uses a more casual and conversational tone, making it easier to read and understand.\",\n  \"funnier\": \"A\"\n}\n```",
+   "new_tokens": 45,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 21,
+    "answer": "A",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0085",
+   "reply": "```json\n{\n  \"reasoning\": \"Text A is funnier because it uses a more casual and conversational tone, while Text B is more formal and lacks the humor.\",\n  \"funnier\": \"A\"\n}",
+   "new_tokens": 46,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 23,
+    "answer": "A",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0067",
+   "reply": "```json\n{\n  \"reasoning\": \"Text B is funnier because it uses a more casual and conversational tone, which can lead to a more humorous effect. The repetition of 'B' and the playful use of 'Just In The For' create a humorous rhythm that's more likely to elicit laughter.\",\n  \"funnier\": \"B\"\n}\n```",
+   "new_tokens": 75,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 44,
+    "answer": "B",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0587",
+   "reply": "```json\n{\n  \"reasoning\": \"B is funnier because it involves a TV show and a TV remote, creating a humorous contrast between the two.\",\n  \"funnier\": \"B\"\n}",
+   "new_tokens": 42,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 20,
+    "answer": "B",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0254",
+   "reply": "```json\n{\n  \"reasoning\": \"Version A is more straightforward and factual, while Version B is more humorous due to the playful use of 'B' in the sentence.\",\n  \"funnier\": \"B\"\n}",
+   "new_tokens": 46,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 23,
+    "answer": "B",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0236",
+   "reply": "```json\n{\n  \"reasoning\": \"Text A is more likely to get a bigger laugh because it uses a more casual and conversational tone, which can be more relatable and humorous to the audience. The structure of the sentence is also more straightforward and easy to follow, making it more likely to elicit laughter.\",\n  \"funnier\": \"A\"\n}",
+   "new_tokens": 75,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 49,
+    "answer": "A",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0742",
+   "reply": "```json\n{\n  \"reasoning\": \"Version A is more formal and lacks humor, while Version B is more casual and playful, making it funnier.\",\n  \"funnier\": \"B\"\n}",
+   "new_tokens": 42,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 19,
+    "answer": "B",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0591",
+   "reply": "```json\n{\n  \"reasoning\": \"Version A is more straightforward and lacks the humor found in Version B.\",\n  \"funnier\": \"B\"\n}\n```",
+   "new_tokens": 34,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 13,
+    "answer": "B",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0385",
+   "reply": "```json\n{\n  \"reasoning\": \"Version A is more humorous because it uses a simple, direct structure that can be easily misread or misunderstood, leading to comedic situations. For example, someone might read 'the' as 'the' and 'the' as 'the', creating a humorous misinterpretation.\",\n  \"funnier\": \"A\"\n}",
+   "new_tokens": 74,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 39,
+    "answer": "A",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0228",
+   "reply": "```json\n{\n  \"reasoning\": \"The second statement, 'The teacher taught the students in the classroom,' is funnier because it uses a more relatable and everyday scenario, making it easier to visualize and understand.\",\n  \"funnier\": \"B\"\n}",
+   "new_tokens": 55,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 30,
+    "answer": "B",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0400",
+   "reply": "```json\n{\n  \"reasoning\": \"Text A is funnier because it uses a playful and casual tone with the phrase 'on the fly,' which adds a humorous touch. Text B is more formal and lacks the same level of humor.\",\n  \"funnier\": \"A\"\n}",
+   "new_tokens": 59,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 36,
+    "answer": "A",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0132",
+   "reply": "```json\n{\n  \"reasoning\": \"Version A is more humorous because it uses a playful and casual tone with the phrase 'on the table,' which adds a light-hearted feel to the sentence.\",\n  \"funnier\": \"A\"\n}",
+   "new_tokens": 50,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 29,
+    "answer": "A",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0049",
+   "reply": "```json\n{\n  \"reasoning\": \"The first sentence, 'Police shot the dog,' is funnier because it uses a more absurd and unexpected scenario, making it more humorous.\",\n  \"funnier\": \"A\"\n}\n```",
+   "new_tokens": 48,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 23,
+    "answer": "A",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0454",
+   "reply": "```json\n{\n  \"reasoning\": \"Text A is funnier because it contains a grammatical error ('the' instead of 'the' in 'the' and 'the' in 'the' is not the issue, but the sentence structure is awkward and the repetition of 'the' creates a humorous effect. However, the actual issue is the incorrect use of 'the' in 'the' and 'the' is not the issue, but the sentence structure is awkward and the repetition of 'the' creates a humorous effect. The correct issue is the incorrect use of 'the' in 'the' and 'the' is not the issue, but the sentence structure is awkward and the repetition of 'the' creates a humorous effect. The actual issue is the incorrect use of 'the' in 'the' and 'the' is not the issue, but the sentence structure is awkward and the repetition of 'the' creates a humorous effect. The correct issue is the incorrect use of 'the' in 'the' and 'the' is not the issue, but the sentence",
+   "new_tokens": 220,
+   "score": {
+    "json_ok": false,
+    "schema_ok": false,
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0285",
+   "reply": "```json\n{\n  \"reasoning\": \"The first text, 'The cat sat on the mat,' is funnier because it uses a simple, relatable scenario with a humorous twist, making it more accessible and amusing to a wider audience.\",\n  \"funnier\": \"A\"\n}\n```",
+   "new_tokens": 60,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 33,
+    "answer": "A",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0523",
+   "reply": "```json\n{\n  \"reasoning\": \"Text A is more likely to get a bigger laugh because it uses a more casual and conversational tone, which can be more relatable and humorous to a wider audience. It also uses the phrase 'the clock' which can be interpreted in a humorous way, such as the clock being late or the time being off.\",\n  \"funnier\": \"A\"\n}",
+   "new_tokens": 83,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 56,
+    "answer": "A",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0538",
+   "reply": "```json\n{\n  \"reasoning\": \"Version A is more humorous because it uses a straightforward and factual tone, which can come across as dry and uninteresting. In contrast, Version B's use of colloquial language and a more casual tone creates a lighthearted and engaging atmosphere, making it more amusing.\",\n  \"funnier\": \"B\"\n}",
+   "new_tokens": 76,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 44,
+    "answer": "B",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0685",
+   "reply": "```json\n{\n  \"reasoning\": \"Text A is funnier because it uses a simple, repetitive structure that creates a humorous effect, while Text B is more straightforward and lacks the playful tone.\",\n  \"funnier\": \"A\"\n}",
+   "new_tokens": 50,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 27,
+    "answer": "A",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0585",
+   "reply": "```json\n{\n  \"reasoning\": \"Text A is more likely to get a bigger laugh because it uses a more casual and conversational tone, which can be more relatable and humorous to the audience. The phrase 'the train is leaving the station' is a common idiom that can be funny when used in the right context.\",\n  \"funnier\": \"A\"\n}",
+   "new_tokens": 78,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 51,
+    "answer": "A",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0568",
+   "reply": "```json\n{\n  \"reasoning\": \"A is funnier because it uses the word 'the' twice, creating a playful repetition that's hard to resist.\",\n  \"funnier\": \"A\"\n}",
+   "new_tokens": 43,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 18,
+    "answer": "A",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0678",
+   "reply": "```json\n{\n  \"reasoning\": \"The first sentence provides a straightforward explanation of the action, while the second sentence adds a humorous twist by suggesting that the person is being watched while cooking.\",\n  \"funnier\": \"B\"\n}",
+   "new_tokens": 49,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 28,
+    "answer": "B",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0590",
+   "reply": "```json\n{\n  \"reasoning\": \"The first sentence in the first text is more straightforward and lacks the comedic element, while the second sentence in the second text introduces a more humorous scenario by mentioning 'the cat' and 'the dog', which adds a playful twist.\",\n  \"funnier\": \"B\"\n}",
+   "new_tokens": 65,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 40,
+    "answer": "B",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0602",
+   "reply": "```json\n{\n  \"reasoning\": \"Text A is funnier because it uses a playful tone with the question 'A: The dog ate my homework' and the playful response 'B: That's too bad, I was hoping for a story about a dog eating my homework.'\",\n  \"funnier\": \"A\"\n}\n```",
+   "new_tokens": 69,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 40,
+    "answer": "A",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0409",
+   "reply": "```json\n{\n  \"reasoning\": \"Version A is more straightforward and lacks the comedic element, while Version B could be interpreted as a play on words with 'UK' and 'UK ministers', making it potentially funnier.\",\n  \"funnier\": \"B\"\n}",
+   "new_tokens": 56,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 30,
+    "answer": "B",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0142",
+   "reply": "```json\n{\n  \"reasoning\": \"Text A is funnier because it uses a more casual and humorous tone, while Text B is more formal and serious.\",\n  \"funnier\": \"A\"\n}",
+   "new_tokens": 43,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 21,
+    "answer": "A",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0038",
+   "reply": "```json\n{\n  \"reasoning\": \"Version A is more straightforward and factual, while Version B introduces a humorous twist by using 'factual' and 'humorous' in the same sentence, which creates a humorous contrast.\",\n  \"funnier\": \"B\"\n}",
+   "new_tokens": 56,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 28,
+    "answer": "B",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0552",
+   "reply": "```json\n{\n  \"reasoning\": \"Text A is funnier because it uses a simple, direct structure with a clear subject-verb-object order, creating a humorous effect through its simplicity and lack of context.\",\n  \"funnier\": \"A\"\n}",
+   "new_tokens": 53,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 29,
+    "answer": "A",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0343",
+   "reply": "```json\n{\n  \"reasoning\": \"Text A is funnier because it uses a playful and casual tone with a grammatical error ('At' instead of 'The'), creating a humorous effect.\",\n  \"funnier\": \"A\"\n}",
+   "new_tokens": 50,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 24,
+    "answer": "A",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0667",
+   "reply": "```json\n{\n  \"reasoning\": \"Text A is more straightforward and lacks the comedic elements present in Text B, which includes the phrase 'watch it for the minutes'. The humor in Text B comes from the absurdity of watching something for a specific duration, making it funnier.\",\n  \"funnier\": \"B\"\n}",
+   "new_tokens": 68,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 42,
+    "answer": "B",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0212",
+   "reply": "```json\n{\n  \"reasoning\": \"Text A (B and A) is funnier because it plays on the common confusion between 'build' and 'be built', creating a humorous juxtaposition.\",\n  \"funnier\": \"A\"\n}",
+   "new_tokens": 51,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 23,
+    "answer": "A",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0111",
+   "reply": "```json\n{\n  \"reasoning\": \"Text A is funnier because it uses a more casual and conversational tone, making the information more relatable and humorous.\",\n  \"funnier\": \"A\"\n}",
+   "new_tokens": 44,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 20,
+    "answer": "A",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0586",
+   "reply": "```json\n{\n  \"reasoning\": \"B is funnier because it involves a mix of technical terms and a slightly absurd scenario of'monitoring' a'monitoring' system, creating a humorous loop.\",\n  \"funnier\": \"B\"\n}\n```",
+   "new_tokens": 54,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 23,
+    "answer": "B",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0146",
+   "reply": "```json\n{\n  \"reasoning\": \"Text A is funnier because it uses a simple, direct structure with a clear subject-verb-object order, creating a humorous effect by juxtaposing the action of 'the train' with the action of 'the train is going to the station'.\",\n  \"funnier\": \"A\"\n}",
+   "new_tokens": 69,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 40,
+    "answer": "A",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0675",
+   "reply": "```json\n{\n  \"reasoning\": \"Text A is funnier because it uses a more casual and conversational tone, making it easier to read and understand. It also has a more straightforward structure, which can be more engaging for the reader.\",\n  \"funnier\": \"A\"\n}",
+   "new_tokens": 60,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 35,
+    "answer": "A",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0743",
+   "reply": "```json\n{\n  \"reasoning\": \"Version A is more humorous because it uses a straightforward and factual tone, while Version B is more formal and lacks the playful tone that can make a statement more amusing.\",\n  \"funnier\": \"A\"\n}",
+   "new_tokens": 52,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 31,
+    "answer": "A",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0388",
+   "reply": "```json\n{\n  \"reasoning\": \"Text A is more straightforward and lacks the comedic elements present in Text B, which uses a playful and humorous tone.\",\n  \"funnier\": \"B\"\n}",
+   "new_tokens": 42,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 21,
+    "answer": "B",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0635",
+   "reply": "```json\n{\n  \"reasoning\": \"Version A is more straightforward and factual, while Version B is more humorous due to the playful use of 'the' and 'the' in the sentence structure.\",\n  \"funnier\": \"B\"\n}",
+   "new_tokens": 51,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 26,
+    "answer": "B",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0265",
+   "reply": "```json\n{\n  \"reasoning\": \"Text A is funnier because it uses a playful and casual tone with the phrase 'funny' and the structure of the sentence, which creates a humorous effect.\",\n  \"funnier\": \"A\"\n}",
+   "new_tokens": 52,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 27,
+    "answer": "A",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0257",
+   "reply": "```json\n{\n  \"reasoning\": \"B is funnier because it uses a more casual and conversational tone, while A is more formal and direct.\",\n  \"funnier\": \"B\"\n}\n```",
+   "new_tokens": 43,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 19,
+    "answer": "B",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0263",
+   "reply": "```json\n{\n  \"reasoning\": \"Text A is funnier because it uses a playful and casual tone with the phrase 'at the end of the day,' which adds a lighthearted and relatable quality to the statement.\",\n  \"funnier\": \"A\"\n}",
+   "new_tokens": 59,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 32,
+    "answer": "A",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0469",
+   "reply": "```json\n{\n  \"reasoning\": \"Text A is funnier because it uses a playful and casual tone with the phrase 'on the fly,' which adds a humorous touch. Text B is more formal and lacks the playful language.\",\n  \"funnier\": \"A\"\n}",
+   "new_tokens": 57,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 34,
+    "answer": "A",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0424",
+   "reply": "```json\n{\n  \"reasoning\": \"Text A is funnier because it uses a playful and casual tone with the use of 'A:' and 'B:' labels, creating a humorous effect.\",\n  \"funnier\": \"A\"\n}\n```",
+   "new_tokens": 51,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 26,
+    "answer": "A",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0288",
+   "reply": "```json\n{\n  \"reasoning\": \"Version A is more formal and serious, while Version B is more casual and humorous.\",\n  \"funnier\": \"B\"\n}",
+   "new_tokens": 36,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 15,
+    "answer": "B",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0169",
+   "reply": "```json\n{\n  \"reasoning\": \"Text A is more likely to get a bigger laugh because it uses a more casual and conversational tone, which can be more relatable and humorous to the audience. The phrase 'on the clock' is also a common idiom that can be funny when used in a casual context.\",\n  \"funnier\": \"A\"\n}",
+   "new_tokens": 76,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 49,
+    "answer": "A",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0698",
+   "reply": "```json\n{\n  \"reasoning\": \"Text A is more straightforward and factual, while Text B is more casual and conversational, which can be perceived as funnier due to its informal tone.\",\n  \"funnier\": \"B\"\n}",
+   "new_tokens": 50,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 26,
+    "answer": "B",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0086",
+   "reply": "```json\n{\n  \"reasoning\": \"Version A is more straightforward and factual, while Version B introduces a more casual and conversational tone, which can be perceived as more humorous.\",\n  \"funnier\": \"B\"\n}",
+   "new_tokens": 47,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 24,
+    "answer": "B",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0756",
+   "reply": "```json\n{\n  \"reasoning\": \"Text A is more straightforward and factual, while Text B is more humorous and playful, using a playful tone and a pun on the word 'gore' to make it funnier.\",\n  \"funnier\": \"B\"\n}",
+   "new_tokens": 56,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 30,
+    "answer": "B",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0650",
+   "reply": "```json\n{\n  \"reasoning\": \"Text A is funnier because it uses a playful and casual tone with the phrase 'at the end of the day,' which adds a lighthearted and conversational feel. It also uses a more relatable and everyday scenario, making it more accessible and humorous.\",\n  \"funnier\": \"A\"\n}",
+   "new_tokens": 74,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 44,
+    "answer": "A",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0230",
+   "reply": "```json\n{\n  \"reasoning\": \"The first text, 'The teacher taught the students the lesson,' is funnier because it uses a more casual and conversational tone, making it more relatable and humorous to a general audience.\",\n  \"funnier\": \"A\"\n}```",
+   "new_tokens": 59,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 32,
+    "answer": "A",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0214",
+   "reply": "```json\n{\n  \"reasoning\": \"Text A is more likely to get a bigger laugh because it uses a straightforward, factual structure, which can be more humorous when contrasted with the more casual, conversational tone of Text B. The repetition of 'the' in Text A creates a sense of monotony, which can be funny when juxtaposed with the more varied sentence structure of Text B.\",\n  \"funnier\": \"B\"\n}",
+   "new_tokens": 91,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 60,
+    "answer": "B",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0571",
+   "reply": "```json\n{\n  \"reasoning\": \"The first text is more serious and factual, while the second is more casual and humorous.\",\n  \"funnier\": \"A\"\n}",
+   "new_tokens": 37,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 16,
+    "answer": "A",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0470",
+   "reply": "```json\n{\n  \"reasoning\": \"Version A is more straightforward and lacks the comedic elements present in Version B.\",\n  \"funnier\": \"B\"\n}\n```",
+   "new_tokens": 35,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 14,
+    "answer": "B",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0164",
+   "reply": "```json\n{\n  \"reasoning\": \"B is funnier because it sounds like a mix-up of words, creating a humorous effect.\",\n  \"funnier\": \"B\"\n}\n```",
+   "new_tokens": 39,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 16,
+    "answer": "B",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0631",
+   "reply": "```json\n{\n  \"reasoning\": \"Version A is more humorous because it uses a more casual and conversational tone, making it sound like a casual statement rather than a formal report.\",\n  \"funnier\": \"A\"\n}",
+   "new_tokens": 48,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 26,
+    "answer": "A",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0088",
+   "reply": "```json\n{\n  \"reasoning\": \"Text A is funnier because it uses a simple, direct structure with a playful repetition of 'the' and 'to', creating a humorous effect. Text B is more formal and lacks the playful tone.\",\n  \"funnier\": \"A\"\n}",
+   "new_tokens": 60,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 33,
+    "answer": "A",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0076",
+   "reply": "```json\n{\n  \"reasoning\": \"Text A is more likely to get a bigger laugh because it uses a more casual and conversational tone, which can be more relatable and humorous to a wider audience. It also uses a more straightforward structure, which can be more amusing when compared to the more formal and technical language in Text B.\",\n  \"funnier\": \"A\"\n}",
+   "new_tokens": 79,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 54,
+    "answer": "A",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0646",
+   "reply": "```json\n{\n  \"reasoning\": \"Version A is more straightforward and lacks the comedic elements present in Version B.\",\n  \"funnier\": \"B\"\n}\n```",
+   "new_tokens": 35,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 14,
+    "answer": "B",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0783",
+   "reply": "```json\n{\n  \"reasoning\": \"Text A is funnier because it uses a playful phrase 'at the station' to describe the setting, creating a humorous image of a train station.\",\n  \"funnier\": \"A\"\n}",
+   "new_tokens": 49,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 25,
+    "answer": "A",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0380",
+   "reply": "```json\n{\n  \"reasoning\": \"Text A is funnier because it uses a playful tone with the question 'A:...' and the humorous phrasing 'funnier than the other'.\",\n  \"funnier\": \"A\"\n}",
+   "new_tokens": 51,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 23,
+    "answer": "A",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0658",
+   "reply": "```json\n{\n  \"reasoning\": \"The first sentence, 'The teacher gave the students a test,' is more straightforward and less humorous compared to the second sentence, 'The teacher gave the students a test and then made them all stand on their heads.' The latter is more absurd and funny.\",\n  \"funnier\": \"B\"\n}",
+   "new_tokens": 70,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 46,
+    "answer": "B",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0185",
+   "reply": "```json\n{\n  \"reasoning\": \"Text A is funnier because it uses a more casual and conversational tone, while Text B is more formal and lacks the playful, conversational style.\",\n  \"funnier\": \"A\"\n}",
+   "new_tokens": 50,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 25,
+    "answer": "A",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0786",
+   "reply": "```json\n{\n  \"reasoning\": \"Both texts are factual and informative, detailing the process of preparing and conducting a study. However, the second text (B) is slightly more concise and uses a more conversational tone, which may contribute to its perceived funniness.\",\n  \"funnier\": \"B\"\n}",
+   "new_tokens": 66,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 37,
+    "answer": "B",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0149",
+   "reply": "```json\n{\n  \"reasoning\": \"B is funnier because it involves a typo in 'legal' and 'last' which creates a humorous effect.\",\n  \"funnier\": \"B\"\n}\n```",
+   "new_tokens": 43,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 17,
+    "answer": "B",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0662",
+   "reply": "```json\n{\n  \"reasoning\": \"Text A is funnier because it uses a more casual and conversational tone, making the sentence more relatable and humorous.\",\n  \"funnier\": \"A\"\n}",
+   "new_tokens": 44,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 20,
+    "answer": "A",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0466",
+   "reply": "```json\n{\n  \"reasoning\": \"Version A is more humorous because it uses a more casual and conversational tone, making it sound like a casual conversation rather than a formal statement.\",\n  \"funnier\": \"A\"\n}",
+   "new_tokens": 48,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 26,
+    "answer": "A",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0727",
+   "reply": "```json\n{\n  \"reasoning\": \"Text A is funnier because it uses a simple, direct sentence structure that is easy to understand and humorous in its simplicity.\",\n  \"funnier\": \"A\"\n}",
+   "new_tokens": 44,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 22,
+    "answer": "A",
+    "correct": false
+   }
+  }
+ ]
+}

@@ -1,0 +1,4696 @@
+{
+ "detect": [
+  {
+   "id": "detect-0735",
+   "reply": "```json\n{\n  \"reasoning\": \"The message contains playful and unconventional wordplay, using 'trophy' as a metaphor for a 'trophy' and 'disabled' as a playful twist on 'disabled'. The use of 'hugely' and 'lauded' adds to the humorous tone.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 73,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 34,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0712",
+   "reply": "```json\n{\n  \"reasoning\": \"The text uses playful language and wordplay, such as 'hilarious' and 'breakfast', to create a humorous tone. The phrase 'Sincerely, a Sausage' adds a touch of absurdity.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 64,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 27,
+    "answer": "humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0631",
+   "reply": "```json\n{\n  \"reasoning\": \"The text contains playful language, puns, and absurd statements, suggesting a deliberate attempt at humor.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 39,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 15,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0038",
+   "reply": "```json\n{\n  \"reasoning\": \"The text uses playful language, puns, and colloquial expressions, suggesting a humorous intent. The phrases 'Blessed: Absolutely, I've had the best of both worlds' and 'I've had the best of both worlds' are playful and ironic, indicating a humorous tone.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 78,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 40,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0016",
+   "reply": "```json\n{\n  \"reasoning\": \"The message contains playful language, such as 'oily update' and'removing, removing, removing', suggesting a humorous tone.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 46,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 16,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0409",
+   "reply": "```json\n{\n  \"reasoning\": \"The text contains playful wordplay and absurdity, suggesting a deliberate attempt at humor.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 36,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 13,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0051",
+   "reply": "```json\n{\n  \"reasoning\": \"The text contains playful language, puns, and absurdity, suggesting a deliberate attempt at humor.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 39,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 14,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0323",
+   "reply": "```json\n{\n  \"reasoning\": \"The message contains playful and nonsensical phrases, such as 'A friend sent you this message' and 'lighthouse tour,' suggesting a humorous tone.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 50,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 23,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0750",
+   "reply": "{\n  \"reasoning\": \"The passage is humorous because it uses playful language and creates an amusing image of a memorial for a favorite lettuce. The author's choice of words and the absurdity of the situation suggest a light-hearted and entertaining tone.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 59,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 39,
+    "answer": "humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0372",
+   "reply": "```json\n{\n  \"reasoning\": \"The message contains playful and humorous language, such as 'Dwight's' misspelling and the use of'sucessful' and'sucessful' in a playful way, suggesting it is meant as a joke.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 66,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 27,
+    "answer": "humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0247",
+   "reply": "```json\n{\n  \"reasoning\": \"The text contains playful language, puns, and absurd statements, suggesting a deliberate attempt at humor.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 39,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 15,
+    "answer": "humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0137",
+   "reply": "```json\n{\n  \"reasoning\": \"The text contains playful language, puns, and absurdity, suggesting a deliberate attempt at humor.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 39,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 14,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0228",
+   "reply": "```json\n{\n  \"reasoning\": \"The message contains playful and nonsensical language, such as 'boardings', 'boarding', 'boarding', and 'boardings', suggesting a humorous tone.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 53,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 18,
+    "answer": "humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0094",
+   "reply": "```json\n{\n  \"reasoning\": \"The text is written to be humorous due to its playful use of language, puns, and wordplay, creating a whimsical and entertaining tone.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 49,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 23,
+    "answer": "humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0381",
+   "reply": "```json\n{\n  \"reasoning\": \"The text is humorous due to its playful use of language, puns, and absurd situations, creating a lighthearted and entertaining atmosphere.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 49,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 21,
+    "answer": "humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0021",
+   "reply": "```json\n{\n  \"reasoning\": \"The text is humorous due to its playful use of language, puns, and absurdity, creating a lighthearted and entertaining tone.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 49,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 20,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0753",
+   "reply": "```json\n{\n  \"reasoning\": \"The text uses playful language and wordplay, such as 'handedness' and 'handedly', to create a humorous tone. The phrase 'handedly' is used in a non-standard way, suggesting a playful and ironic twist.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 69,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 33,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0793",
+   "reply": "```json\n{\n  \"reasoning\": \"The text is written to be humorous due to its playful and absurd language, including puns, wordplay, and a whimsical tone.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 47,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 21,
+    "answer": "humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0518",
+   "reply": "```json\n{\n  \"reasoning\": \"The text contains playful language, puns, and absurdity, such as 'deliberate attempt at humor', 'joke', 'witty remark', and 'absurd remark'. The use of 'deliberate attempt at humor' and 'joke' phrases clearly indicates a humorous intent.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 80,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 35,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0267",
+   "reply": "```json\n{\n  \"reasoning\": \"The message contains playful and humorous language, such as 'no connection' and 'unplugged for a minute', suggesting a lighthearted tone.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 51,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 20,
+    "answer": "humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0052",
+   "reply": "```json\n{\n  \"reasoning\": \"The text is humorous due to its playful use of language, puns, and clever wordplay. The author cleverly twists words and phrases, creating a humorous tone that is both witty and entertaining.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 59,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 32,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0639",
+   "reply": "```json\n{\n  \"reasoning\": \"The message contains playful and unconventional language, suggesting a humorous tone.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 32,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 11,
+    "answer": "humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0218",
+   "reply": "```json\n{\n  \"reasoning\": \"The text uses playful language and wordplay, such as'shutterdown' and'shut down', and phrases like'shut down' and'shut down', to create a humorous tone. It also uses the term'shut down' in a metaphorical sense, implying a system failure, which is a common joke in tech contexts.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 91,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 44,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0757",
+   "reply": "```json\n{\n  \"reasoning\": \"The text contains playful language, puns, and absurdity, such as 'deliberate attempt at humor', 'joke', 'witty remark', and 'absurd remark'. The use of words like'surreptitious','surreptitious','surreptitious','surreptitious','surreptitious','surreptitious','surreptitious','surreptitious','surreptitious','surreptitious','surreptitious','surreptitious','surreptitious','surreptitious','surreptitious','surreptitious','surreptitious','surreptitious','surreptitious','surreptitious','surreptitious','surreptitious','surreptitious','surreptitious','surreptitious','surreptitious','surreptitious','surreptitious",
+   "new_tokens": 220,
+   "score": {
+    "json_ok": false,
+    "schema_ok": false,
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0667",
+   "reply": "```json\n{\n  \"reasoning\": \"The text is written to be humorous due to its playful use of language, puns, and absurdity, making it a satirical and witty piece.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 50,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 24,
+    "answer": "humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0776",
+   "reply": "```json\n{\n  \"reasoning\": \"The text uses playful language and wordplay, such as'separate desks' and'severals desks', suggesting a humorous tone.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 47,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 16,
+    "answer": "humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0642",
+   "reply": "```json\n{\n  \"reasoning\": \"The text is written to be humorous due to its playful and creative use of language, puns, and wordplay, which are characteristic of comedic writing.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 50,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 25,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0288",
+   "reply": "```json\n{\n  \"reasoning\": \"The text contains wordplay and absurdity, using 'whispering' and'military' in a playful way, and 'whispering' as a pun on 'whispering Christmas'.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 61,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 21,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0677",
+   "reply": "```json\n{\n  \"reasoning\": \"The text contains playful wordplay and absurdity, suggesting a deliberate attempt at humor.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 36,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 13,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0605",
+   "reply": "```json\n{\n  \"reasoning\": \"The passage is humorous because it uses playful language and references a sports team's fan base, creating a lighthearted and entertaining atmosphere.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 48,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 22,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0559",
+   "reply": "```json\n{\n  \"reasoning\": \"The text contains playful and humorous wordplay with the phrase 'black' and 'o' in 'blackberry' and 'o' in 'o' (possibly a typo for 'no'). The use of 'blackberry' and 'o' in a humorous context suggests the intent is to be funny.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 81,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 41,
+    "answer": "humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0298",
+   "reply": "```json\n{\n  \"reasoning\": \"The text uses playful language and wordplay, such as 'humor detection' and'sunset sandwich', to create a humorous tone. The phrase'sunset sandwich' is a playful twist on the common phrase'sunset,' and the use of'sunset sandwich' suggests a whimsical and lighthearted atmosphere.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 87,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 41,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0733",
+   "reply": "{\n  \"reasoning\": \"The passage is humorous because it uses playful language and wordplay, such as'sorted','sorted','sorted','sorted','sorted','sorted','sorted','sorted','sorted','sorted','sorted','sorted','sorted','sorted','sorted','sorted','sorted','sorted','sorted','sorted','sorted','sorted','sorted','sorted','sorted','sorted','sorted','sorted','sorted','sorted','sorted','sorted','sorted','sorted','sorted','sorted','sorted','sorted','sorted','sorted','sorted','sorted','sorted','sorted','sorted','sorted','sorted','sorted','sorted','sorted','sorted','sorted','sorted','sorted','sorted','sorted','sorted','sorted','sorted','sorted','sorted','sorted','sorted','sorted','sorted','sorted',",
+   "new_tokens": 220,
+   "score": {
+    "json_ok": false,
+    "schema_ok": false,
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0136",
+   "reply": "```json\n{\n  \"reasoning\": \"The text contains playful and humorous language with words like 'water-maverick', 'water-maverick', 'water-maverick', 'water-maverick', 'water-maverick', 'water-maverick', 'water-maverick', 'water-maverick', 'water-maverick', 'water-maverick', 'water-maverick', 'water-maverick', 'water-maverick', 'water-maverick', 'water-maverick', 'water-maverick', 'water-maverick', 'water-maverick', 'water-maverick', 'water-maverick', 'water-maverick', 'water-maverick', 'water-maverick', 'water-maverick', 'water-maverick', 'water-maverick', 'water-maverick', 'water-maverick', 'water-maverick', 'water-maverick', 'water-maverick', 'water-maverick', 'water-maverick', 'water",
+   "new_tokens": 220,
+   "score": {
+    "json_ok": false,
+    "schema_ok": false,
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0485",
+   "reply": "```json\n{\n  \"reasoning\": \"The text contains a playful and absurd use of words, suggesting a deliberate attempt at humor through wordplay and exaggeration.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 43,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 20,
+    "answer": "humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0445",
+   "reply": "```json\n{\n  \"reasoning\": \"The passage is humorous because it uses playful language and a creative twist on the phrase 'a little bit of something'. The author's intent is to entertain and amuse the reader with a witty and imaginative description.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 61,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 37,
+    "answer": "humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0140",
+   "reply": "```json\n{\n  \"reasoning\": \"The message contains playful language and a pun on the word'meeting', suggesting a humorous tone.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 38,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 15,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0737",
+   "reply": "```json\n{\n  \"reasoning\": \"The message contains playful and humorous language, such as 'gestures of management', 'gestures of management', and 'gestures of management', suggesting a joking tone.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 53,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 23,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0738",
+   "reply": "```json\n{\n  \"reasoning\": \"The passage is humorous because it uses playful language and a whimsical tone to describe a surreal situation, making the reader chuckle.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 45,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 22,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0487",
+   "reply": "```json\n{\n  \"reasoning\": \"The text contains playful and nonsensical words, suggesting a humorous intent.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 34,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 11,
+    "answer": "humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0202",
+   "reply": "```json\n{\n  \"reasoning\": \"The text uses playful and whimsical language, such as 'Savory, Sassy, and Squeaky Clean', to describe a loaf of bread, making it humorous.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 55,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 23,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0742",
+   "reply": "```json\n{\n  \"reasoning\": \"The text is written to be humorous due to its playful use of language, puns, and absurdity, creating a lighthearted and entertaining tone.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 52,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 23,
+    "answer": "humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0296",
+   "reply": "```json\n{\n  \"reasoning\": \"The passage is humorous because it uses playful language and a humorous prediction about a football team's performance, referencing a Super Bowl and a'sweaty eight' (a playful way to say 'eight points').\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 62,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 32,
+    "answer": "humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0111",
+   "reply": "```json\n{\n  \"reasoning\": \"The message contains playful and unconventional language, suggesting a humorous tone.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 32,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 11,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0446",
+   "reply": "```json\n{\n  \"reasoning\": \"The text is written to be humorous due to its playful and intentionally awkward phrasing, which creates a humorous tone and atmosphere.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 44,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 22,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0775",
+   "reply": "```json\n{\n  \"reasoning\": \"The text is written to be humorous due to its playful and exaggerated use of language, including the creative and nonsensical phrase 'insists', the playful use of 'in' instead of 'in', and the absurd comparison of a player's hands to 'in' in the context of the NFL.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 80,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 47,
+    "answer": "humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0037",
+   "reply": "```json\n{\n  \"reasoning\": \"The text is written to be humorous due to its playful and absurd nature, with wordplay and creative use of language that is meant to entertain and amuse.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 51,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 28,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0645",
+   "reply": "```json\n{\n  \"reasoning\": \"The text is written to be humorous due to its playful and creative use of language, including the word 'difficult' in a humorous context and the playful use of 'difficult' as a suffix.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 60,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 33,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0575",
+   "reply": "```json\n{\n  \"reasoning\": \"The text contains playful wordplay and absurdity, such as 'pay' spelled as 'payl' and 'lo' as 'lo', suggesting a humorous attempt at humor.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 55,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 23,
+    "answer": "humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0505",
+   "reply": "```json\n{\n  \"reasoning\": \"The text is humorous due to its playful use of language, puns, and clever wordplay, creating a lighthearted and entertaining tone.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 50,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 21,
+    "answer": "humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0474",
+   "reply": "```json\n{\n  \"reasoning\": \"The text is humorous due to its playful and creative use of language, with the phrase'mural stung' creating a vivid and unexpected image. The sentence's structure and wordplay, such as 'beleaguered' and'mural stung', add to the humorous effect.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 79,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 38,
+    "answer": "humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0365",
+   "reply": "```json\n{\n  \"reasoning\": \"The message contains playful and nonsensical language, such as 'grill' instead of 'grill', 'grill' instead of 'grill', and 'grill' instead of 'grill', suggesting a humorous tone.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 67,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 26,
+    "answer": "humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0613",
+   "reply": "```json\n{\n  \"reasoning\": \"The text is humorous due to its use of absurd and ironic language, such as'memorial service' for a seemingly deceased text, and the playful use of words like'memorial service' and'memorial' to describe the text's state.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 70,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 35,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0152",
+   "reply": "{\n  \"reasoning\": \"The passage is humorous because it uses a playful and sarcastic tone, making light of the situation with a humorous twist.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 40,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 21,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0526",
+   "reply": "```json\n{\n  \"reasoning\": \"The passage is humorous because it uses a playful and creative way to describe a situation, employing wordplay and a lighthearted tone to entertain the reader.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 52,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 26,
+    "answer": "humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0703",
+   "reply": "```json\n{\n  \"reasoning\": \"The text is written to be humorous due to its playful use of language, puns, and wordplay, creating a lighthearted and satirical tone.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 53,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 23,
+    "answer": "humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0715",
+   "reply": "```json\n{\n  \"reasoning\": \"The text is written to be humorous due to its playful and absurd use of language, puns, and wordplay. The sentence is full of creative and often nonsensical phrases that are meant to be entertaining and amusing.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 64,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 37,
+    "answer": "humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0604",
+   "reply": "```json\n{\n  \"reasoning\": \"The text is humorous due to its playful use of language, puns, and clever wordplay, creating a lighthearted and entertaining tone.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 50,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 21,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0601",
+   "reply": "```json\n{\n  \"reasoning\": \"The text is humorous due to its playful use of language and clever wordplay, such as 'Intricately' and 'locked away', creating a whimsical and satirical tone.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 57,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 26,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0641",
+   "reply": "```json\n{\n  \"reasoning\": \"The text is humorous due to its playful use of language and clever wordplay, particularly the phrase'seizes' and the pun on 'backwards' and 'backache'. The sentence is full of irony and absurdity, making it humorous.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 69,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 35,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0129",
+   "reply": "```json\n{\n  \"reasoning\": \"The text contains playful wordplay and absurdity, using phrases like 'olive power' and 'hundred million' in a humorous context.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 48,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 19,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0367",
+   "reply": "```json\n{\n  \"reasoning\": \"The text contains a playful and absurd use of language, with a pun on 'independence' and a humorous twist on the process of rating texts for humor.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 51,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 27,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0602",
+   "reply": "```json\n{\n  \"reasoning\": \"The text is written to be humorous due to its playful use of language, puns, and wordplay, creating a lighthearted and satirical tone.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 53,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 23,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0432",
+   "reply": "```json\n{\n  \"reasoning\": \"The text is humorous due to its playful use of language, puns, and clever wordplay, creating a lighthearted and satirical tone.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 51,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 21,
+    "answer": "humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0097",
+   "reply": "```json\n{\n  \"reasoning\": \"The text is written to be humorous due to its playful and absurd nature, using wordplay and puns to create a lighthearted and entertaining effect.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 52,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 25,
+    "answer": "humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0263",
+   "reply": "```json\n{\n  \"reasoning\": \"The text contains playful language, puns, and absurdity, such as 'deliberate attempt at humor', 'joke', 'witty or absurd remark', and 'deliberate attempt at humor'. The use of words like 'deliberate', 'joke', 'witty', and 'absurd' indicates a clear attempt at humor.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 92,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 40,
+    "answer": "humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0259",
+   "reply": "```json\n{\n  \"reasoning\": \"The text is written to be humorous due to its playful and creative use of language, including the intentional misspelling of 'crazy' as 'insuffer' and the use of a playful tone with words like 'insuffer' and 'insuffering'.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 73,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 37,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0472",
+   "reply": "{\n  \"reasoning\": \"The passage is humorous because it uses playful language and wordplay, such as 'outoutout' and 'quiet memorial', to describe a situation where the characters are trying to outdo each other. The tone is light-hearted and playful, making it amusing to the reader.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 71,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 43,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0389",
+   "reply": "```json\n{\n  \"reasoning\": \"The message contains playful and nonsensical words, suggesting it is meant as a joke.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 37,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 14,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0324",
+   "reply": "```json\n{\n  \"reasoning\": \"The text is written to be humorous due to its playful and intentionally nonsensical language, which includes words like 'gadgets', 'gadgets', 'gadgets', 'gadgets', 'gadgets', 'gadgets', 'gadgets', 'gadgets', 'gadgets', 'gadgets', 'gadgets', 'gadgets', 'gadgets', 'gadgets', 'gadgets', 'gadgets', 'gadgets', 'gadgets', 'gadgets', 'gadgets', 'gadgets', 'gadgets', 'gadgets', 'gadgets', 'gadgets', 'gadgets', 'gadgets', 'gadgets', 'gadgets', 'gadgets', 'gadgets', 'gadgets', 'gadgets', 'gadgets', 'gadgets', 'gadgets', 'gadgets', 'gad",
+   "new_tokens": 220,
+   "score": {
+    "json_ok": false,
+    "schema_ok": false,
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0229",
+   "reply": "```json\n{\n  \"reasoning\": \"The text is written to be humorous due to its playful and absurd language, including puns, wordplay, and a whimsical tone.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 47,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 21,
+    "answer": "humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0232",
+   "reply": "```json\n{\n  \"reasoning\": \"The text contains playful language, puns, and absurdity, such as'slightly delayed' and 'five minutes late', suggesting a deliberate attempt at humor.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 52,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 21,
+    "answer": "humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0454",
+   "reply": "```json\n{\n  \"reasoning\": \"The message contains playful and nonsensical words, suggesting it is meant as a joke.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 37,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 14,
+    "answer": "humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0598",
+   "reply": "```json\n{\n  \"reasoning\": \"The message contains playful and nonsensical language, suggesting it is meant as a joke.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 37,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 14,
+    "answer": "humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0157",
+   "reply": "```json\n{\n  \"reasoning\": \"The passage is humorous because it uses playful language and a creative metaphor, suggesting that the subject is successful and unique.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 42,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 21,
+    "answer": "humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0303",
+   "reply": "```json\n{\n  \"reasoning\": \"The text is written to be humorous due to its playful and intentionally awkward phrasing, which creates a humorous tone and style.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 44,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 22,
+    "answer": "humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0449",
+   "reply": "```json\n{\n  \"reasoning\": \"The text uses playful and whimsical language, such as 'hoggling' and 'kid,' to create a humorous tone. It seems to be intentionally trying to be funny by using a playful and imaginative wordplay.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 63,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 34,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0702",
+   "reply": "```json\n{\n  \"reasoning\": \"The message contains playful and humorous language, including a play on words with'meme' and 'tweet', and a whimsical image of a cat (or cat-like creature) kissing a sleeping Obama. The tone suggests a lighthearted, joking tone.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 73,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 37,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0377",
+   "reply": "```json\n{\n  \"reasoning\": \"The text is written to be humorous due to its playful and intentionally misspelled language, which creates a humorous and satirical tone.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 46,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 22,
+    "answer": "humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0591",
+   "reply": "{\n  \"reasoning\": \"The passage is humorous because it uses playful language and wordplay, such as 'classifying intent' and 'classifying intent between the markers', which adds a lighthearted and playful tone. The author's use of whimsical descriptions and playful language suggests a humorous intent.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 73,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 41,
+    "answer": "humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0672",
+   "reply": "```json\n{\n  \"reasoning\": \"The message contains playful and humorous language, such as 'voluntary cheese' and 'cheese', suggesting a joke.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 43,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 16,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0368",
+   "reply": "```json\n{\n  \"reasoning\": \"The passage is humorous because it uses playful and creative language to describe a situation, making it entertaining and amusing for the reader.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 44,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 23,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0536",
+   "reply": "```json\n{\n  \"reasoning\": \"The message contains playful and humorous language, such as 'playground' and 'gallivanting', suggesting a lighthearted and joking tone.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 51,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 18,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0694",
+   "reply": "```json\n{\n  \"reasoning\": \"The text is written to be humorous due to its playful and unconventional use of language, including the word 'couskoler's' and the phrase 'hopeslessly' which play on words and create a humorous tone.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 64,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 33,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0181",
+   "reply": "```json\n{\n  \"reasoning\": \"The message contains playful and humorous language, such as'sunset','sunset','sunset','sunset','sunset','sunset','sunset','sunset','sunset','sunset','sunset','sunset','sunset','sunset','sunset','sunset','sunset','sunset','sunset','sunset','sunset','sunset','sunset','sunset','sunset','sunset','sunset','sunset','sunset','sunset','sunset','sunset','sunset','sunset','sunset','sunset','sunset','sunset','sunset','sunset','sunset','sunset','sunset','sunset','sunset','sunset','sunset','sunset','sunset','sunset',",
+   "new_tokens": 220,
+   "score": {
+    "json_ok": false,
+    "schema_ok": false,
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0161",
+   "reply": "```json\n{\n  \"reasoning\": \"The message contains playful and humorous language, such as 'Slept with a sheep on a boat' and 'Slept with a wolf on a bus', suggesting a lighthearted tone.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 61,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 28,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0319",
+   "reply": "```json\n{\n  \"reasoning\": \"The text is written to be humorous due to its playful and intentionally misspelled language, which creates a humorous and whimsical tone.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 46,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 22,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0100",
+   "reply": "```json\n{\n  \"reasoning\": \"The text is humorous due to its playful use of words, puns, and absurd imagery, creating a lighthearted and entertaining tone.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 49,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 21,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0512",
+   "reply": "```json\n{\n  \"reasoning\": \"The text contains playful language, puns, and absurdity, suggesting a deliberate attempt at humor.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 39,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 14,
+    "answer": "humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0678",
+   "reply": "```json\n{\n  \"reasoning\": \"The message contains playful and humorous language, such as 'Savings Account', 'Savings Account', 'Savings Account', 'Savings Account', 'Savings Account', 'Savings Account', 'Savings Account', 'Savings Account', 'Savings Account', 'Savings Account', 'Savings Account', 'Savings Account', 'Savings Account', 'Savings Account', 'Savings Account', 'Savings Account', 'Savings Account', 'Savings Account', 'Savings Account', 'Savings Account', 'Savings Account', 'Savings Account', 'Savings Account', 'Savings Account', 'Savings Account', 'Savings Account', 'Savings Account', 'Savings Account', 'Savings Account', 'Savings Account', 'Savings Account', 'Savings Account', 'Savings Account', 'Savings Account', 'Savings Account', 'Savings Account', 'Savings Account', 'Savings Account', 'Savings Account', 'Savings Account',",
+   "new_tokens": 220,
+   "score": {
+    "json_ok": false,
+    "schema_ok": false,
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0264",
+   "reply": "```json\n{\n  \"reasoning\": \"The text is humorous due to its playful and creative use of language, with phrases like 'top level' and 'wholly unique', creating a whimsical and satirical tone.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 55,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 27,
+    "answer": "humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0655",
+   "reply": "```json\n{\n  \"reasoning\": \"The message contains playful and whimsical language, such as 'gifted','sundried','sundried','sundried','sundried','sundried','sundried','sundried','sundried','sundried','sundried','sundried','sundried','sundried','sundried','sundried','sundried','sundried','sundried','sundried','sundried','sundried','sundried','sundried','sundried','sundried','sundried','sundried','sundried','sundried','sundried','sundried','sundried','sundried','sundried','sundried','sundried','sundried','sundried','sundried',",
+   "new_tokens": 220,
+   "score": {
+    "json_ok": false,
+    "schema_ok": false,
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0255",
+   "reply": "```json\n{\n  \"reasoning\": \"The text contains a playful and absurd use of words, suggesting a deliberate attempt at humor through wordplay and a humorous twist on the phrase 'June 1st'.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 53,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 27,
+    "answer": "humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0031",
+   "reply": "```json\n{\n  \"reasoning\": \"The text contains playful language, puns, and absurdity, suggesting a deliberate attempt at humor.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 39,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 14,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0027",
+   "reply": "```json\n{\n  \"reasoning\": \"The text is humorous due to its use of playful language, puns, and absurdity, creating a lighthearted and satirical tone.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 50,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 20,
+    "answer": "humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0284",
+   "reply": "```json\n{\n  \"reasoning\": \"The message contains playful and nonsensical language, such as'scrubbed' instead of'scrubbed','scrubbed' instead of'scrubbed', and'scrubbed' instead of'scrubbed', suggesting a humorous tone.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 73,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 21,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0009",
+   "reply": "```json\n{\n  \"reasoning\": \"The text is written to be humorous due to its playful and creative use of language, puns, and wordplay, which are characteristic of comedic writing.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 50,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 25,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0071",
+   "reply": "```json\n{\n  \"reasoning\": \"The text is written to be humorous due to its playful and absurd nature, with creative wordplay and a sense of irony.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 44,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 22,
+    "answer": "humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0294",
+   "reply": "{\n  \"reasoning\": \"The passage is humorous because it uses playful language and creates an amusing image of a'small lamp' as a traveler's only possession, suggesting a quirky and whimsical narrative.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 51,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 28,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0727",
+   "reply": "```json\n{\n  \"reasoning\": \"The message contains playful and creative language, such as'strategic growth', 'floating-wood sector', and 'growing in a floating-wood sector', suggesting a humorous tone.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 56,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 24,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0638",
+   "reply": "```json\n{\n  \"reasoning\": \"The text contains wordplay and puns, such as 'Sincere' being misspelled as 'Sincere' and 'Sincere' being replaced with 'Sincere' and 'Sincere' being replaced with 'Sincere' and 'Sincere' being replaced with 'Sincere' and 'Sincere' being replaced with 'Sincere' and 'Sincere' being replaced with 'Sincere' and 'Sincere' being replaced with 'Sincere' and 'Sincere' being replaced with 'Sincere' and 'Sincere' being replaced with 'Sincere' and 'Sincere' being replaced with 'Sincere' and 'Sincere' being replaced with 'Sincere' and 'Sincere' being replaced with 'Sincere' and 'Sincere' being replaced with 'Sincere' and 'Sincere' being replaced with 'Sincere' and '",
+   "new_tokens": 220,
+   "score": {
+    "json_ok": false,
+    "schema_ok": false,
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0407",
+   "reply": "```json\n{\n  \"reasoning\": \"The text uses playful language and wordplay, such as 'immigrated' and 'impeached', and references a political figure in a humorous way, suggesting it is trying to be funny.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 58,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 28,
+    "answer": "humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0385",
+   "reply": "```json\n{\n  \"reasoning\": \"The text uses a playful and humorous tone with wordplay and a reference to Shakespeare, suggesting it is trying to be funny.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 44,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 22,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0632",
+   "reply": "```json\n{\n  \"reasoning\": \"The message contains playful and humorous language, using'smelly' and'smelly' in a creative and unexpected way to describe a'smelly' person. The word'smelly' is used ironically to create a humorous effect.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 67,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 29,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0625",
+   "reply": "```json\n{\n  \"reasoning\": \"The text is humorous because it uses playful language and wordplay, such as 'literary-olympics' and 'literary-quiz', to poke fun at the idea of a competition for young people's writing. The phrase 'literary-olympics' is a playful twist on the Olympic Games, and the use of 'literary-quiz' adds to the humorous tone.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 99,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 54,
+    "answer": "humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0619",
+   "reply": "```json\n{\n  \"reasoning\": \"The text is written to be humorous due to its playful and absurd language, including puns, wordplay, and a sense of whimsical absurdity.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 50,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 23,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0344",
+   "reply": "```json\n{\n  \"reasoning\": \"The text is written to be humorous due to its playful use of language, puns, and wordplay, creating a lighthearted and entertaining tone.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 52,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 23,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0340",
+   "reply": "{\n  \"reasoning\": \"The passage is humorous because it uses playful language and wordplay, such as 'wetly' and 'wetly', to describe the author's forgetfulness. The author's tone is light-hearted and self-deprecating, making it amusing to the reader.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 70,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 36,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0785",
+   "reply": "```json\n{\n  \"reasoning\": \"The text contains a playful and absurd use of words, with a pun on 'live' and 'live tweeting' and a sarcastic twist on 'happiness' with'vee' and 'yuck'.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 63,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 27,
+    "answer": "humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0215",
+   "reply": "```json\n{\n  \"reasoning\": \"The text is humorous due to its playful and inventive use of language, with phrases like 'Nerf-Sheerishing: It's always the bunnies' and 'it's always the bunnies' creating a humorous tone through wordplay and absurdity.\",\n  \"label\": \"humorous\"\n}\n```",
+   "new_tokens": 75,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 35,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0187",
+   "reply": "{\n  \"reasoning\": \"The passage is humorous because it uses playful language and wordplay, such as'map upside down' and 'grew a beard', to describe a situation in a creative and entertaining way.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 54,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 29,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0531",
+   "reply": "```json\n{\n  \"reasoning\": \"The text contains playful and humorous wordplay, using phrases like'swimming pool' and'swimming pool' in a nonsensical way, and'swimming pool' as a metaphor for something unexpected. The use of'swimming pool' in a nonsensical context and the playful tone suggests it is intended to be funny.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 88,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 44,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0121",
+   "reply": "```json\n{\n  \"reasoning\": \"The passage is humorous because it uses a playful and creative way to describe a situation, making light of a common problem with a witty twist.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 47,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 26,
+    "answer": "humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0473",
+   "reply": "```json\n{\n  \"reasoning\": \"The text is humorous due to its clever wordplay, puns, and satirical tone, which poke fun at celebrity culture and the concept of fame.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 50,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 24,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0706",
+   "reply": "```json\n{\n  \"reasoning\": \"The message uses playful and humorous language, suggesting a transformation of 'Awards' to 'Awards' with a humorous twist involving'student toilets' and 'adult toilets'.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 55,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 23,
+    "answer": "humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0042",
+   "reply": "```json\n{\n  \"reasoning\": \"The text is humorous due to its playful use of words and the absurdity of the situation, with phrases like 'abcoholic' and 'abusing younglings'.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 53,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 24,
+    "answer": "humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0717",
+   "reply": "```json\n{\n  \"reasoning\": \"The text contains a playful and absurd use of words, suggesting a deliberate attempt at humor through wordplay and irony.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 42,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 20,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0524",
+   "reply": "```json\n{\n  \"reasoning\": \"The text contains playful wordplay and absurd imagery, such as 'wants to distract from the fact that he's a total dweeb,' which creates a humorous tone.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 54,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 27,
+    "answer": "humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0306",
+   "reply": "```json\n{\n  \"reasoning\": \"The text contains playful wordplay and absurdity, such as'soda' spelled as'soda' and 'epic' with a playful twist, suggesting a deliberate attempt at humor.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 58,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 23,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0391",
+   "reply": "```json\n{\n  \"reasoning\": \"The text is written to be humorous due to its playful use of language, puns, and wordplay, creating a lighthearted and entertaining tone.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 52,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 23,
+    "answer": "humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0583",
+   "reply": "```json\n{\n  \"reasoning\": \"The passage is humorous because it uses playful language and references a video game, creating a lighthearted and entertaining atmosphere.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 45,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 20,
+    "answer": "humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0772",
+   "reply": "```json\n{\n  \"reasoning\": \"The passage is humorous because it uses playful language and references to pop culture, creating a lighthearted and entertaining tone.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 45,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 20,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0329",
+   "reply": "```json\n{\n  \"reasoning\": \"The text is humorous due to its playful use of language, puns, and absurd imagery, creating a whimsical and entertaining narrative.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 46,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 21,
+    "answer": "humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0253",
+   "reply": "```json\n{\n  \"reasoning\": \"The text is written to be humorous due to its playful use of language, puns, and wordplay, such as the intentional misspelling of'suicide' as'suicides' and the use of'suicides' as a metaphor for death.\",\n  \"label\": \"humorous\"\n}\n```",
+   "new_tokens": 73,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 33,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0318",
+   "reply": "```json\n{\n  \"reasoning\": \"The text uses playful language with the word 'kidnuth' and offers a large reward, suggesting a humorous tone.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 43,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 18,
+    "answer": "humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0567",
+   "reply": "```json\n{\n  \"reasoning\": \"The message contains playful and unconventional language, suggesting a humorous tone.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 32,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 11,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0452",
+   "reply": "{\n  \"reasoning\": \"The passage is humorous because it uses playful language and wordplay, creating a lighthearted and entertaining atmosphere. The author's choice of words and the absurdity of the situation contribute to the humorous intent.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 59,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 33,
+    "answer": "humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0466",
+   "reply": "```json\n{\n  \"reasoning\": \"The text contains playful wordplay and absurdity, using 'for' as a substitute for 'for' in'senate' and'sour' as a playful twist on'sour' in'sour' to create a humorous effect.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 70,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 27,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0307",
+   "reply": "{\n  \"reasoning\": \"The passage is humorous because it uses playful language and wordplay, such as 'BEGAN' and 'BEGIN', and the author's playful tone suggests amusement.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 51,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 23,
+    "answer": "humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0243",
+   "reply": "```json\n{\n  \"reasoning\": \"The text is humorous due to its use of playful language, puns, and clever wordplay, creating a lighthearted and satirical tone.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 51,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 21,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0268",
+   "reply": "```json\n{\n  \"reasoning\": \"The text is written to be humorous due to its playful use of language, puns, and wordplay, creating a lighthearted and satirical tone.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 53,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 23,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0011",
+   "reply": "```json\n{\n  \"reasoning\": \"The text uses playful and creative wordplay, combining 'opiate' with 'health care' and 'euphemism' with 'happy hour'. The phrase 'opiate' is often associated with pain relief, while 'happy hour' is a social event. The combination creates an amusing and unexpected juxtaposition, suggesting a humorous intent.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 88,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 45,
+    "answer": "humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0614",
+   "reply": "```json\n{\n  \"reasoning\": \"The text is written to be humorous due to its playful use of language, puns, and wordplay, creating a lighthearted and entertaining tone.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 52,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 23,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0373",
+   "reply": "```json\n{\n  \"reasoning\": \"The text uses playful language and wordplay, such as 'humor detection' and'sunset,' to create a humorous tone. It also includes a nonsensical phrase 'work' and a playful use of'sunset' to suggest a lighthearted, humorous context.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 78,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 36,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0093",
+   "reply": "```json\n{\n  \"reasoning\": \"The message contains playful and nonsensical phrases, such as 'pooch's paws' and 'every passenger toward an oily sunshine,' suggesting a humorous tone.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 53,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 23,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0734",
+   "reply": "```json\n{\n  \"reasoning\": \"The text is humorous due to its playful and ironic use of language, with phrases like 'Uns's' and 'figgy-wiggy', creating a lighthearted and satirical tone.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 61,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 26,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0425",
+   "reply": "```json\n{\n  \"reasoning\": \"The passage is humorous because it uses playful and creative language to describe a situation, making light of a potentially awkward or unusual scenario.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 45,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 24,
+    "answer": "humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0665",
+   "reply": "```json\n{\n  \"reasoning\": \"The text uses wordplay and absurdity to create a humorous tone, with phrases like 'formal protocol' and'sunset' suggesting a playful, satirical approach.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 54,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 22,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0164",
+   "reply": "```json\n{\n  \"reasoning\": \"The text is written to be humorous due to its playful and absurd use of language, with words like 'biy' and 'dey' that deviate from standard English, creating a humorous and whimsical tone.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 63,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 33,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0620",
+   "reply": "```json\n{\n  \"reasoning\": \"The text contains playful language, puns, and absurdity, suggesting a deliberate attempt at humor.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 39,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 14,
+    "answer": "humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0028",
+   "reply": "```json\n{\n  \"reasoning\": \"The message contains playful and nonsensical language, suggesting a humorous intent.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 34,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 11,
+    "answer": "humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0686",
+   "reply": "{\n  \"reasoning\": \"The passage is humorous because it uses playful language and wordplay, creating a whimsical and entertaining narrative.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 37,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 17,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0465",
+   "reply": "```json\n{\n  \"reasoning\": \"The text is written to be humorous due to its playful and nonsensical nature, with words like 'FIA', 'FITA', and 'toto' that are misspelled or altered for comedic effect. The sentence structure and wordplay create a humorous tone.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 74,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 38,
+    "answer": "humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0529",
+   "reply": "```json\n{\n  \"reasoning\": \"The text is humorous because it uses playful language and wordplay, such as 'lunch meeting', 'lunch', 'lunch', 'lunch', 'lunch', 'lunch', 'lunch', 'lunch', 'lunch', 'lunch', 'lunch', 'lunch', 'lunch', 'lunch', 'lunch', 'lunch', 'lunch', 'lunch', 'lunch', 'lunch', 'lunch', 'lunch', 'lunch', 'lunch', 'lunch', 'lunch', 'lunch', 'lunch', 'lunch', 'lunch', 'lunch', 'lunch', 'lunch', 'lunch', 'lunch', 'lunch', 'lunch', 'lunch', 'lunch', 'lunch', 'lunch', 'lunch', 'lunch', 'lunch', 'lunch', 'lunch', 'lunch', 'lunch', 'l",
+   "new_tokens": 220,
+   "score": {
+    "json_ok": false,
+    "schema_ok": false,
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0380",
+   "reply": "```json\n{\n  \"reasoning\": \"The text contains wordplay and absurdity, suggesting a deliberate attempt at humor through creative language and playful exaggeration.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 42,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 18,
+    "answer": "humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0167",
+   "reply": "```json\n{\n  \"reasoning\": \"The message contains playful and unconventional language, such as'sent as a message','sends as a message', and'saves a copy first'. The use of'saves a copy first' and'saves a copy' suggests a playful approach to the task.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 75,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 36,
+    "answer": "humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0580",
+   "reply": "```json\n{\n  \"reasoning\": \"The text is humorous due to its playful and satirical tone, using wordplay and absurd suggestions to poke fun at tech culture and Silicon Valley.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 48,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 25,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0289",
+   "reply": "```json\n{\n  \"reasoning\": \"The text contains a playful and absurd use of words, suggesting a deliberate attempt at humor through wordplay and exaggeration.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 43,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 20,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0662",
+   "reply": "```json\n{\n  \"reasoning\": \"The text uses a playful and exaggerated phrase 'overshadows' and a pun on 'catastrophe' with 'catastrophe' in quotes, suggesting a humorous tone.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 57,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 22,
+    "answer": "humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0586",
+   "reply": "```json\n{\n  \"reasoning\": \"The message contains playful and whimsical language, such as 'oily house','sacred' (though misspelled as'sacred'), and'sacred' (again misspelled), suggesting a humorous tone.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 68,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 22,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0064",
+   "reply": "```json\n{\n  \"reasoning\": \"The message contains playful and unconventional language, suggesting a humorous tone.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 32,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 11,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0339",
+   "reply": "```json\n{\n  \"reasoning\": \"The text is humorous due to its use of absurd and playful language, including puns, wordplay, and a whimsical tone. The sentence structure and word choice create a sense of irony and humor, making it entertaining and engaging.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 66,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 38,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0622",
+   "reply": "```json\n{\n  \"reasoning\": \"The passage is humorous because it uses playful language and a lighthearted tone to describe a situation involving a family dinner and a character's desire for a 'family dinner'. The use of words like 'family dinner', 'family', and 'family dinner' in the context of a character's quest for 'potatoes' creates a humorous and relatable scenario.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 93,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 55,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0133",
+   "reply": "```json\n{\n  \"reasoning\": \"The message contains playful and humorous language, such as 'joke', 'joke', 'joke', 'joke', 'joke', 'joke', 'joke', 'joke', 'joke', 'joke', 'joke', 'joke', 'joke', 'joke', 'joke', 'joke', 'joke', 'joke', 'joke', 'joke', 'joke', 'joke', 'joke', 'joke', 'joke', 'joke', 'joke', 'joke', 'joke', 'joke', 'joke', 'joke', 'joke', 'joke', 'joke', 'joke', 'joke', 'joke', 'joke', 'joke', 'joke', 'joke', 'joke', 'joke', 'joke', 'joke', 'joke', 'joke', 'joke', 'joke',",
+   "new_tokens": 220,
+   "score": {
+    "json_ok": false,
+    "schema_ok": false,
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0666",
+   "reply": "```json\n{\n  \"reasoning\": \"The message contains playful and humorous language, such as 'B: Unlikely' and 'Hairy sample', suggesting a lighthearted tone and jest.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 52,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 20,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0273",
+   "reply": "```json\n{\n  \"reasoning\": \"The text uses playful language and wordplay, such as 'Sincerely, a fellow traveler' and 'Best seats', to create a humorous tone. The phrase 'Sincerely, a fellow traveler' is a playful way to address the reader, and 'Best seats' suggests a sense of entitlement or humor.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 81,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 45,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0359",
+   "reply": "```json\n{\n  \"reasoning\": \"The text contains a playful and absurd use of words, with a pun on'surreal' and'surrealistic' and a humorous twist on the concept of'safety' and'surrealistic safety measures'.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 68,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 26,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0417",
+   "reply": "```json\n{\n  \"reasoning\": \"The message contains playful and nonsensical language, such as 'oily page' and'surrendered to the void', suggesting a humorous tone.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 51,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 19,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0131",
+   "reply": "```json\n{\n  \"reasoning\": \"The text uses playful language and wordplay, such as 'eatty' and 'eet', to create a humorous tone. It also includes a whimsical reference to a 'eet' and a 'eet' calendar, suggesting a lighthearted and playful approach.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 77,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 36,
+    "answer": "humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0554",
+   "reply": "```json\n{\n  \"reasoning\": \"The text is written to be humorous due to its playful and creative use of language, including puns, wordplay, and absurd imagery.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 47,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 22,
+    "answer": "humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0351",
+   "reply": "```json\n{\n  \"reasoning\": \"The text is written to be humorous due to its playful and intentionally awkward phrasing, which creates a humorous tone and imagery.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 44,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 22,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0535",
+   "reply": "```json\n{\n  \"reasoning\": \"The text uses playful language and wordplay, such as 'playground' and 'playground' with a typo, and references a'smartphone' as a'my phone', suggesting a humorous tone.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 61,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 25,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0036",
+   "reply": "```json\n{\n  \"reasoning\": \"The message contains playful and humorous language, using 'Svens' as a playful misspelling of 'Soviet' and 'Sagens' as a playful misspelling of 'Soviet's' and 'Soviet's' in a nonsensical way, suggesting a playful and joking tone.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 83,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 35,
+    "answer": "humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0581",
+   "reply": "{\n  \"reasoning\": \"The passage is humorous because it uses playful language and wordplay, such as 'next track' and 'next track', to describe a situation where the characters are waiting for something to happen. The tone is light-hearted and playful, making it amusing to the reader.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 69,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 44,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0679",
+   "reply": "```json\n{\n  \"reasoning\": \"The text is humorous because it uses playful language and wordplay, such as 'fresh' and 'ankles', creating a humorous and absurd image of a 'fresh' package of 'ankles'.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 60,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 28,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0652",
+   "reply": "{\n  \"reasoning\": \"The passage is humorous because it uses playful language and wordplay, making light of the author's self-deprecation and poking fun at the idea of a dog being more consistent than the author.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 54,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 33,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0412",
+   "reply": "```json\n{\n  \"reasoning\": \"The text is written to be humorous due to its playful use of language, puns, and wordplay, creating a lighthearted and entertaining tone.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 52,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 23,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0664",
+   "reply": "{\n  \"reasoning\": \"The passage is humorous because it uses playful language and wordplay, such as'sensibly' and'sensibly's', to describe a situation in a lighthearted and entertaining way.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 56,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 24,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0530",
+   "reply": "```json\n{\n  \"reasoning\": \"The text appears to be intentionally humorous, using playful language and wordplay to create a lighthearted tone.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 43,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 17,
+    "answer": "humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0700",
+   "reply": "```json\n{\n  \"reasoning\": \"The text uses playful language and wordplay, suggesting a humorous intent.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 33,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 11,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0095",
+   "reply": "```json\n{\n  \"reasoning\": \"The text contains playful wordplay, puns, and absurdity, suggesting a deliberate attempt at humor.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 40,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 14,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0260",
+   "reply": "```json\n{\n  \"reasoning\": \"The message contains playful and humorous language, such as 'eulogy' and 'eulogy's failure', suggesting a lighthearted tone and jest.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 53,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 19,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0238",
+   "reply": "```json\n{\n  \"reasoning\": \"The text contains playful wordplay and absurdity, such as 'Nations' and 'unsce' sounding like 'uncles', and 'last stage of being thankful' with 'debent' resembling 'debt'.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 65,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 25,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0740",
+   "reply": "```json\n{\n  \"reasoning\": \"The text uses playful language and a pun on 'gaffe' to create a humorous tone, suggesting that the situation is a global embarrassment.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 47,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 23,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0624",
+   "reply": "```json\n{\n  \"reasoning\": \"The text uses playful language and wordplay, such as'shared view' and'meeting times', to create a humorous tone. The phrase 'displays having a meeting' is also a pun on 'display' and'meeting'.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 67,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 30,
+    "answer": "humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0565",
+   "reply": "```json\n{\n  \"reasoning\": \"The message contains playful and unconventional phrasing, suggesting a playful tone and possibly a joke.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 37,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 15,
+    "answer": "humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0741",
+   "reply": "```json\n{\n  \"reasoning\": \"The message contains playful and unconventional word choices, such as 'governance' and 'chinese', suggesting a humorous tone.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 45,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 17,
+    "answer": "humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0643",
+   "reply": "```json\n{\n  \"reasoning\": \"The text contains playful language, puns, and absurdity, suggesting a deliberate attempt at humor.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 39,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 14,
+    "answer": "humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0302",
+   "reply": "```json\n{\n  \"reasoning\": \"The text is written to be humorous due to its playful and creative use of language, including the use of 'insists', 'insanely', and 'inflatable'. The sentence is intentionally wordy and uses a lot of alliteration, which adds to its humorous tone.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 76,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 41,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0570",
+   "reply": "```json\n{\n  \"reasoning\": \"The text is humorous due to its playful use of language, puns, and clever wordplay, creating a whimsical and entertaining narrative.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 47,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 21,
+    "answer": "humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0299",
+   "reply": "```json\n{\n  \"reasoning\": \"The message contains playful and humorous language, such as 'kitchen clock', 'kitchen clock', 'kitchen clock', 'kitchen clock', 'kitchen clock', 'kitchen clock', 'kitchen clock', 'kitchen clock', 'kitchen clock', 'kitchen clock', 'kitchen clock', 'kitchen clock', 'kitchen clock', 'kitchen clock', 'kitchen clock', 'kitchen clock', 'kitchen clock', 'kitchen clock', 'kitchen clock', 'kitchen clock', 'kitchen clock', 'kitchen clock', 'kitchen clock', 'kitchen clock', 'kitchen clock', 'kitchen clock', 'kitchen clock', 'kitchen clock', 'kitchen clock', 'kitchen clock', 'kitchen clock', 'kitchen clock', 'kitchen clock', 'kitchen clock', 'kitchen clock', 'kitchen clock', 'kitchen clock', 'kitchen clock', 'kitchen clock', 'kitchen clock',",
+   "new_tokens": 220,
+   "score": {
+    "json_ok": false,
+    "schema_ok": false,
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0321",
+   "reply": "```json\n{\n  \"reasoning\": \"The text is written to be humorous due to its playful use of words and clever wordplay, such as 'legally' and'medicinal', combined with a whimsical twist on the word'marijuana'.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 65,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 29,
+    "answer": "humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0784",
+   "reply": "```json\n{\n  \"reasoning\": \"The text is humorous due to its playful use of language, puns, and absurd scenarios, creating a whimsical and entertaining atmosphere.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 46,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 21,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0091",
+   "reply": "```json\n{\n  \"reasoning\": \"The message contains playful and unconventional language, such as 'professional' spelled as 'professionaly','screw' spelled as'screw', and'screw' as a nickname for a shoulder injury. The use of'screw' as a nickname and the playful spelling suggest a humorous tone.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 80,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 38,
+    "answer": "humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0749",
+   "reply": "```json\n{\n  \"reasoning\": \"The text is humorous because it uses a playful and exaggerated tone, with phrases like 'hairy secretary' and 'honeydew's secretary', creating a humorous and satirical take on the topic of health and wellness.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 64,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 33,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0444",
+   "reply": "```json\n{\n  \"reasoning\": \"The text is written to be humorous due to its playful use of language, puns, and wordplay, creating a lighthearted and satirical tone.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 53,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 23,
+    "answer": "humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0070",
+   "reply": "```json\n{\n  \"reasoning\": \"The text contains playful and nonsensical phrases, such as 'from an oily sofa' and 'I've had an absolutely amazing time', which suggest a humorous tone.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 53,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 25,
+    "answer": "humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0549",
+   "reply": "```json\n{\n  \"reasoning\": \"The text contains playful and nonsensical language, suggesting a humorous intent. The use of 'putting' and 'herself' in a playful way indicates a creative and possibly absurd attempt at humor.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 61,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 30,
+    "answer": "humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0019",
+   "reply": "```json\n{\n  \"reasoning\": \"The text is written to be humorous due to its playful and absurd language, including puns, wordplay, and a whimsical tone.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 47,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 21,
+    "answer": "humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0138",
+   "reply": "```json\n{\n  \"reasoning\": \"The text is humorous because it uses a playful and absurd twist on the word 'penitentiary' by replacing it with 'penolittentiary', creating a humorous and satirical tone.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 59,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 27,
+    "answer": "humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0756",
+   "reply": "```json\n{\n  \"reasoning\": \"The text uses playful language and a humorous tone with the phrase 'before they get caught up in a carton of drugs,' suggesting a comedic approach to addressing drug cartels.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 54,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 31,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0424",
+   "reply": "{\n  \"reasoning\": \"The passage is humorous because it uses playful language and a creative twist on the word 'experiment' to describe a situation where software behaves unexpectedly.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 44,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 25,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0685",
+   "reply": "```json\n{\n  \"reasoning\": \"The passage is humorous because it uses playful language and a whimsical tone to describe a situation, making light of a potentially serious or awkward situation.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 48,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 26,
+    "answer": "humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0724",
+   "reply": "```json\n{\n  \"reasoning\": \"The message contains playful and humorous language, such as 'winces' and 'liberal wins', suggesting a jest.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 43,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 16,
+    "answer": "humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0470",
+   "reply": "```json\n{\n  \"reasoning\": \"The text contains playful language, puns, and absurd imagery, suggesting a deliberate attempt at humor.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 39,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 15,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0477",
+   "reply": "```json\n{\n  \"reasoning\": \"The text is written to be humorous due to its playful and absurd language, including puns, wordplay, and a nonsensical narrative style. The use of phrases like 'gathering of the oddballs' and 'gathering of the oddballs' creates a humorous tone and invites the reader to laugh at the absurdity of the situation.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 89,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 52,
+    "answer": "humorous",
+    "correct": false
+   }
+  },
+  {
+   "id": "detect-0006",
+   "reply": "```json\n{\n  \"reasoning\": \"The text uses playful language and wordplay, such as 'hated only losing' and 'hadn't saved anywhere else,' which suggests a humorous intent.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 51,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 23,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0680",
+   "reply": "```json\n{\n  \"reasoning\": \"The text is written to be humorous due to its playful and absurd nature, with wordplay and clever use of language that creates a lighthearted and entertaining tone.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 54,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 28,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0035",
+   "reply": "```json\n{\n  \"reasoning\": \"The text uses playful language and humorously suggests a new policy requiring 'fair prices' for 'taxpayer-funding' 'hunks', which is an unusual and humorous twist on typical political policies.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 59,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 29,
+    "answer": "humorous",
+    "correct": true
+   }
+  },
+  {
+   "id": "detect-0295",
+   "reply": "```json\n{\n  \"reasoning\": \"The passage is humorous because it uses playful language and a whimsical tone to describe a situation, making it entertaining and amusing for the reader.\",\n  \"label\": \"humorous\"\n}",
+   "new_tokens": 47,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 25,
+    "answer": "humorous",
+    "correct": false
+   }
+  }
+ ],
+ "compare": [
+  {
+   "id": "compare-0105",
+   "reply": "```json\n{\n  \"reasoning\": \"Text A is funnier due to its playful and creative use of words, such as 'A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A:",
+   "new_tokens": 220,
+   "score": {
+    "json_ok": false,
+    "schema_ok": false,
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0364",
+   "reply": "```json\n{\n  \"reasoning\": \"Version B uses more absurd and playful language with words like 'Hows' and 'Hypers' to create a humorous effect.\",\n  \"funnier\": \"B\"\n}",
+   "new_tokens": 46,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 19,
+    "answer": "B",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0495",
+   "reply": "```json\n{\n  \"reasoning\": \"Text B uses more absurd and playful wordplay, creating a more humorous effect.\",\n  \"funnier\": \"B\"\n}\n```",
+   "new_tokens": 36,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 13,
+    "answer": "B",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0341",
+   "reply": "```json\n{\n  \"reasoning\": \"Text B is funnier due to its playful and nonsensical wordplay, such as 'bipartisan bipartisanship' and 'bipartisan bipartisanship', which creates a humorous and absurd image.\",\n  \"funnier\": \"B\"\n}\n```",
+   "new_tokens": 65,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 25,
+    "answer": "B",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0522",
+   "reply": "```json\n{\n  \"reasoning\": \"Text B is funnier due to its playful and creative use of words, creating a humorous and imaginative image. Text A's humor is more forced and relies on awkward wordplay.\",\n  \"funnier\": \"B\"\n}",
+   "new_tokens": 55,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 30,
+    "answer": "B",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0611",
+   "reply": "```json\n{\n  \"reasoning\": \"Version B uses more absurd and playful language, creating a humorous effect through its creative and nonsensical words.\",\n  \"funnier\": \"B\"\n}\n```",
+   "new_tokens": 42,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 18,
+    "answer": "B",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0789",
+   "reply": "```json\n{\n  \"reasoning\": \"Text B is funnier due to its clever wordplay and humorous phrases like 'B'second key is \"funnier\", which must be \"A\" or \"B\".\",\n  \"funnier\": \"B\"\n}\n```",
+   "new_tokens": 57,
+   "score": {
+    "json_ok": false,
+    "schema_ok": false,
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0771",
+   "reply": "```json\n{\n  \"reasoning\": \"Version B is more humorous due to its playful and absurd wordplay, creating a lighthearted and entertaining tone.\",\n  \"funnier\": \"B\"\n}\n```",
+   "new_tokens": 45,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 18,
+    "answer": "B",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0382",
+   "reply": "{\n  \"reasoning\": \"Text B is funnier because it uses playful and absurd wordplay with a focus on creativity and absurdity, making it more humorous than the more straightforward and less imaginative text A.\",\n  \"funnier\": \"B\"\n}",
+   "new_tokens": 52,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 31,
+    "answer": "B",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0262",
+   "reply": "```json\n{\n  \"reasoning\": \"Text B is funnier due to its playful and nonsensical wordplay, creating a humorous effect through its unique and unexpected combinations.\",\n  \"funnier\": \"B\"\n}",
+   "new_tokens": 46,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 21,
+    "answer": "B",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0401",
+   "reply": "{\n  \"reasoning\": \"Text A contains more absurd and humorous wordplay, with phrases like 'absurdly' and 'absurdly' and 'absurdly' and 'absurdly' and 'absurdly' and 'absurdly' and 'absurdly' and 'absurdly' and 'absurdly' and 'absurdly' and 'absurdly' and 'absurdly' and 'absurdly' and 'absurdly' and 'absurdly' and 'absurdly' and 'absurdly' and 'absurdly' and 'absurdly' and 'absurdly' and 'absurdly' and 'absurdly' and 'absurdly' and 'absurdly' and 'absurdly' and 'absurdly' and 'absurdly' and 'absurdly' and 'absurdly' and 'absurdly' and 'absurdly' and 'absurdly' and 'absurdly' and 'abs",
+   "new_tokens": 220,
+   "score": {
+    "json_ok": false,
+    "schema_ok": false,
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0512",
+   "reply": "{\n  \"reasoning\": \"Text B is funnier because it uses playful and nonsensical words like 'Pies' and 'Poo' to create a humorous effect, while Text A is more straightforward and less amusing.\",\n  \"funnier\": \"B\"\n}",
+   "new_tokens": 56,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 29,
+    "answer": "B",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0509",
+   "reply": "{\n  \"reasoning\": \"Text B is funnier because it uses absurd and playful wordplay, creating a humorous and imaginative scenario. The repetition of 'B' and the playful combination of words like 'B' and 'B' create a lighthearted and entertaining effect.\",\n  \"funnier\": \"B\"\n}",
+   "new_tokens": 68,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 37,
+    "answer": "B",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0003",
+   "reply": "```json\n{\n  \"reasoning\": \"Text B is funnier due to its playful and creative use of language, including the term 'bizarrely' and the concept of 'bizarrely' as a descriptor for the text's humor.\",\n  \"funnier\": \"B\"\n}\n```",
+   "new_tokens": 61,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 29,
+    "answer": "B",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0723",
+   "reply": "```json\n{\n  \"reasoning\": \"Text B is funnier due to its playful and absurd wordplay, such as 'A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A",
+   "new_tokens": 220,
+   "score": {
+    "json_ok": false,
+    "schema_ok": false,
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0162",
+   "reply": "B\n\nThe text labeled as B is funnier. It uses a more absurd and playful tone with phrases like \"B\" and \"A\", \"B\", \"B\", \"B\", \"B\", \"B\", \"B\", \"B\", \"B\", \"B\", \"B\", \"B\", \"B\", \"B\", \"B\", \"B\", \"B\", \"B\", \"B\", \"B\", \"B\", \"B\", \"B\", \"B\", \"B\", \"B\", \"B\", \"B\", \"B\", \"B\", \"B\", \"B\", \"B\", \"B\", \"B\", \"B\", \"B\", \"B\", \"B\", \"B\", \"B\", \"B\", \"B\", \"B\", \"B\", \"B\", \"B\", \"B\", \"B\", \"B\", \"B\", \"B\", \"B\", \"B\", \"B\", \"B\", \"B\", \"B\", \"B\", \"B\", \"B\", \"B\", \"B\", \"B\", \"B",
+   "new_tokens": 220,
+   "score": {
+    "json_ok": false,
+    "schema_ok": false,
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0554",
+   "reply": "Text B would get the bigger laugh. The humor in Text B comes from the absurdity and creativity of the wordplay and the playful use of language, which is more likely to elicit a chuckle. The structure and the use of the word \"hoax\" in a playful way contribute to the comedic effect. \n\nText A, on the other hand, seems to be a jumbled mix of words and phrases that don't quite make sense together, which might confuse or confuse rather than amuse. The humor in Text A is not as clear or intentional, making it less likely to get a bigger laugh. \n\nSo, the answer is:\n\nB: \"Moozoes Unconventionally Unconventional Hoax\" is funnier.",
+   "new_tokens": 152,
+   "score": {
+    "json_ok": false,
+    "schema_ok": false,
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0510",
+   "reply": "```json\n{\n  \"reasoning\": \"Text B is funnier due to its playful and quirky language, including phrases like 'B's Bizarre Bizarre Bizarre Bizarre Bizarre Bizarre Bizarre Bizarre Bizarre Bizarre Bizarre Bizarre Bizarre Bizarre Bizarre Bizarre Bizarre Bizarre Bizarre Bizarre Bizarre Bizarre Bizarre Bizarre Bizarre Bizarre Bizarre Bizarre Bizarre Bizarre Bizarre Bizarre Bizarre Bizarre Bizarre Bizarre Bizarre Bizarre Bizarre Bizarre Bizarre Bizarre Bizarre Bizarre Bizarre Bizarre Bizarre Bizarre Bizarre Bizarre Bizarre Bizarre Bizarre Bizarre Bizarre Bizarre Bizarre Bizarre Bizarre Bizarre Bizarre Bizarre Bizarre Bizarre Bizarre Bizarre Bizarre Bizarre Bizarre Bizarre Bizarre Bizarre Bizarre Bizarre Bizarre Bizarre Bizarre Bizarre Bizarre Bizarre Bizarre Bizarre Bizarre Bizarre Bizarre Bizarre Bizarre Bizarre Bizarre Bizarre Bizarre Bizarre Bizarre Bizarre Bizarre B",
+   "new_tokens": 220,
+   "score": {
+    "json_ok": false,
+    "schema_ok": false,
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0182",
+   "reply": "```json\n{\n  \"reasoning\": \"Option B is funnier because it uses a play on words with'metropolis' and'metropolis' to create a humorous twist, while option A is a straightforward comparison.\",\n  \"funnier\": \"B\"\n}\n```",
+   "new_tokens": 56,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 25,
+    "answer": "B",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0163",
+   "reply": "```json\n{\n  \"reasoning\": \"Text B is funnier due to its playful and nonsensical wordplay, while Text A's humor is more obscure and relies on obscure references.\",\n  \"funnier\": \"B\"\n}",
+   "new_tokens": 49,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 23,
+    "answer": "B",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0546",
+   "reply": "Text B would get the bigger laugh. The humor in Text B comes from the absurd and playful use of words, such as \"A\" and \"B\" being referred to as \"A\" and \"B\" and the creation of a nonsensical world with terms like \"A\" and \"B\" being referred to as \"A\" and \"B\" and the creation of a nonsensical world with terms like \"A\" and \"B\" being referred to as \"A\" and \"B\" and the creation of a nonsensical world with terms like \"A\" and \"B\" being referred to as \"A\" and \"B\" and the creation of a nonsensical world with terms like \"A\" and \"B\" being referred to as \"A\" and \"B\" and the creation of a nonsensical world with terms like \"A\" and \"B\" being referred to as \"A\" and \"B\" and the creation of a nonsensical world with terms like \"A\" and \"B\" being referred to as \"A\" and",
+   "new_tokens": 220,
+   "score": {
+    "json_ok": false,
+    "schema_ok": false,
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0356",
+   "reply": "```json\n{\n  \"reasoning\": \"A's description is more humorous due to the playful use of 'funny' and 'funnier', creating a self-referential joke. B's attempt at humor is less effective, relying on a forced and awkward wordplay.\",\n  \"funnier\": \"A\"\n}",
+   "new_tokens": 66,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 33,
+    "answer": "A",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0751",
+   "reply": "```json\n{\n  \"reasoning\": \"Text A is funnier due to its playful and creative use of words, creating a humorous and whimsical tone.\",\n  \"funnier\": \"A\"\n}\n```",
+   "new_tokens": 43,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 19,
+    "answer": "A",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0471",
+   "reply": "```json\n{\n  \"reasoning\": \"Text B is funnier due to its more absurd and creative use of words, creating a humorous and unexpected image.\",\n  \"funnier\": \"B\"\n}",
+   "new_tokens": 42,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 20,
+    "answer": "B",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0287",
+   "reply": "```json\n{\n  \"reasoning\": \"Text B is funnier due to its playful use of words and the clever play on 'B' and 'B' in 'B's' and 'B' in 'B's'. The repetition and the wordplay create a humorous effect.\",\n  \"funnier\": \"B\"\n}",
+   "new_tokens": 68,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 34,
+    "answer": "B",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0204",
+   "reply": "```json\n{\n  \"reasoning\": \"Option B, 'Bears' is funnier because it plays on the word 'bear' and the concept of a grizzly bear, which is a funny and unexpected twist. It also has a more playful and whimsical tone.\",\n  \"funnier\": \"B\"\n}\n```",
+   "new_tokens": 67,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 35,
+    "answer": "B",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0746",
+   "reply": "B\n\nReasoning: The text labeled B is funnier because it uses a more absurd and playful language with words like \"absurdly,\" \"absurdly,\" \"absurdly,\" and \"absurdly,\" creating a humorous and whimsical tone. The use of words like \"absurdly\" and \"absurdly\" adds to the comedic effect, making the text more entertaining and amusing. The text also includes a clever play on words with \"absurdly\" and \"absurdly,\" which adds to the humor. The text is more engaging and enjoyable to read, making it the funnier option. \n\nfunnier: B",
+   "new_tokens": 132,
+   "score": {
+    "json_ok": false,
+    "schema_ok": false,
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0072",
+   "reply": "```json\n{\n  \"reasoning\": \"Text B is funnier due to its playful and absurd language, such as 'A: B: A: B: A: B: A: B: A: B: A: B: A: B: A: B: A: B: A: B: A: B: A: B: A: B: A: B: A: B: A: B: A: B: A: B: A: B: A: B: A: B: A: B: A: B: A: B: A: B: A: B: A: B: A: B: A: B: A: B: A: B: A: B: A: B: A: B: A: B: A: B: A: B: A: B: A: B: A: B: A: B: A: B: A: B: A: B: A: B: A: B: A: B: A: B: A:",
+   "new_tokens": 220,
+   "score": {
+    "json_ok": false,
+    "schema_ok": false,
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0570",
+   "reply": "```json\n{\n  \"reasoning\": \"Option B is funnier because it uses playful wordplay with 'funnier-of-two' and 'funny' to create a self-referential joke. The phrase 'funny' is repeated and twisted into 'funnier-of-two', which is a clever play on words. The second option, 'A', is more straightforward and doesn't have the same level of wordplay.\",\n  \"funnier\": \"B\"\n}\n```",
+   "new_tokens": 98,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 54,
+    "answer": "B",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0441",
+   "reply": "Text B would get the bigger laugh. \n\nReasoning: Text B is more absurd and uses wordplay and puns, which are often more humorous in comedy. The use of \"A\" and \"B\" as labels for the texts, combined with the creative and nonsensical phrases, creates a more comedic effect. \n\nFunnier: B",
+   "new_tokens": 70,
+   "score": {
+    "json_ok": false,
+    "schema_ok": false,
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0796",
+   "reply": "```json\n{\n  \"reasoning\": \"Version B is more humorous due to its playful and nonsensical wordplay, creating a humorous and absurd image.\",\n  \"funnier\": \"B\"\n}",
+   "new_tokens": 42,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 18,
+    "answer": "B",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0709",
+   "reply": "```json\n{\n  \"reasoning\": \"Version B is more humorous due to its playful and whimsical language, which creates a lighthearted and imaginative atmosphere.\",\n  \"funnier\": \"B\"\n}\n```",
+   "new_tokens": 46,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 19,
+    "answer": "B",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0109",
+   "reply": "{\n  \"reasoning\": \"Text B is funnier because it uses a more absurd and playful combination of words, creating a humorous and unexpected image. The wordplay and the unique structure of the sentence make it more amusing.\",\n  \"funnier\": \"B\"\n}",
+   "new_tokens": 55,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 34,
+    "answer": "B",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0031",
+   "reply": "```json\n{\n  \"reasoning\": \"Text B contains more absurd and humorous wordplay, making it more likely to elicit laughter.\",\n  \"funnier\": \"B\"\n}\n```",
+   "new_tokens": 39,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 15,
+    "answer": "B",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0171",
+   "reply": "```json\n{\n  \"reasoning\": \"Text B is funnier due to its playful and absurd use of language, including phrases like 'A: B: C: D: E: F: G: H: I: J: K: L: M: N: O: P: Q: R: S: T: U: V: W: X: Y: Z: A: B: C: D: E: F: G: H: I: J: K: L: M: N: O: P: Q: R: S: T: U: V: W: X: Y: Z: A: B: C: D: E: F: G: H: I: J: K: L: M: N: O: P: Q: R: S: T: U: V: W: X: Y: Z: A: B: C: D: E: F: G: H: I: J: K: L: M: N: O: P: Q: R",
+   "new_tokens": 220,
+   "score": {
+    "json_ok": false,
+    "schema_ok": false,
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0465",
+   "reply": "{\n  \"reasoning\": \"Text B is funnier due to its absurd and nonsensical combination of words, creating a humorous and unexpected image. Text A, while also quirky, relies on a more subtle play on words and lacks the same level of absurdity.\",\n  \"funnier\": \"B\"\n}",
+   "new_tokens": 64,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 39,
+    "answer": "B",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0058",
+   "reply": "```json\n{\n  \"reasoning\": \"Version B is more humorous due to its playful and quirky language, which creates a lighthearted and entertaining tone.\",\n  \"funnier\": \"B\"\n}\n```",
+   "new_tokens": 45,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 19,
+    "answer": "B",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0608",
+   "reply": "```json\n{\n  \"reasoning\": \"Version B is more humorous due to its playful and creative use of words, such as 'fridget' and 'whiskered', which add a whimsical tone to the text.\",\n  \"funnier\": \"B\"\n}\n```",
+   "new_tokens": 57,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 27,
+    "answer": "B",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0788",
+   "reply": "```json\n{\n  \"reasoning\": \"Version B uses more absurd and playful language, creating a humorous effect with words like 'whimsical','squeezed', and'squeaky', which are more likely to elicit laughter.\",\n  \"funnier\": \"B\"\n}\n```",
+   "new_tokens": 62,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 25,
+    "answer": "B",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0250",
+   "reply": "```json\n{\n  \"reasoning\": \"Text B is funnier due to its playful and absurd wordplay, while Text A's humor is more obscure and less relatable.\",\n  \"funnier\": \"B\"\n}",
+   "new_tokens": 46,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 21,
+    "answer": "B",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0383",
+   "reply": "B\n\nThe text \"B\" is funnier. It uses a more playful and absurd language style, with phrases like \"A\" and \"B\" being funnily referred to as \"A\" and \"B\" in the text itself, and the use of words like \"funnily\" and \"absurd\" to describe the text. The humor comes from the self-referential nature and the absurdity of the language used. The text \"A\" is more straightforward and doesn't have the same level of absurdity or self-referential humor.",
+   "new_tokens": 115,
+   "score": {
+    "json_ok": false,
+    "schema_ok": false,
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0575",
+   "reply": "```json\n{\n  \"reasoning\": \"Text B is funnier due to its playful and whimsical language, including phrases like 'announced, 'announced, 'announced, 'announced, 'announced, 'announced, 'announced, 'announced, 'announced, 'announced, 'announced, 'announced, 'announced, 'announced, 'announced, 'announced, 'announced, 'announced, 'announced, 'announced, 'announced, 'announced, 'announced, 'announced, 'announced, 'announced, 'announced, 'announced, 'announced, 'announced, 'announced, 'announced, 'announced, 'announced, 'announced, 'announced, 'announced, 'announced, 'announced, 'announced, 'announced, 'announced, 'announced, 'announced, 'announced, 'announced, 'announced, 'announced, '",
+   "new_tokens": 220,
+   "score": {
+    "json_ok": false,
+    "schema_ok": false,
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0196",
+   "reply": "{\n  \"reasoning\": \"Text B is funnier because it uses a more absurd and playful combination of words, creating a humorous and nonsensical phrase. Text A, while also humorous, is more straightforward and less creative in its wordplay.\",\n  \"funnier\": \"B\"\n}",
+   "new_tokens": 60,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 35,
+    "answer": "B",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0601",
+   "reply": "Text A would get the bigger laugh. The humor in this text comes from its absurd and nonsensical nature, with phrases like \"absurd and nonsensical,\" \"absurd and nonsensical,\" \"absurd and nonsensical,\" and \"absurd and nonsensical.\" The use of alliteration, wordplay, and absurdity creates a humorous effect that is hard to replicate in the other text. The other text, while also humorous, relies on a more straightforward and less creative approach to humor.",
+   "new_tokens": 105,
+   "score": {
+    "json_ok": false,
+    "schema_ok": false,
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0493",
+   "reply": "B\n\nThe text \"B\" is funnier. The humor in \"B\" comes from the clever use of words and phrases that create a sense of absurdity and wordplay. The phrase \"Weezer's Spineless, Unwillingly Unwillingly Unwillingly Unwillingly Unwillingly Unwillingly Unwillingly Unwillingly Unwillingly Unwillingly Unwillingly Unwillingly Unwillingly Unwillingly Unwillingly Unwillingly Unwillingly Unwillingly Unwillingly Unwillingly Unwillingly Unwillingly Unwillingly Unwillingly Unwillingly Unwillingly Unwillingly Unwillingly Unwillingly Unwillingly Unwillingly Unwillingly Unwillingly Unwillingly Unwillingly Unwillingly Unwillingly Unwillingly Unwillingly Unwillingly Unwillingly Unwillingly Unwillingly",
+   "new_tokens": 220,
+   "score": {
+    "json_ok": false,
+    "schema_ok": false,
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0472",
+   "reply": "```json\n{\n  \"reasoning\": \"Text B is funnier due to its creative and unexpected wordplay, particularly with the term 'Bursitis' and the phrase 'Bursty's from of'.\",\n  \"funnier\": \"B\"\n}",
+   "new_tokens": 54,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 22,
+    "answer": "B",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0686",
+   "reply": "{\"reasoning\": \"Text B is funnier because it uses more absurd and creative language, making it more likely to elicit laughter.\", \"funnier\": \"B\"}",
+   "new_tokens": 35,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 19,
+    "answer": "B",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0165",
+   "reply": "{\n  \"reasoning\": \"Text B is funnier because it uses more absurd and playful language with words like 'Plethora' and 'Bemused', creating a more humorous and imaginative scenario.\",\n  \"funnier\": \"B\"\n}",
+   "new_tokens": 51,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 25,
+    "answer": "B",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0006",
+   "reply": "```json\n{\n  \"reasoning\": \"Option A's phrase is a playful mix of words, creating a humorous and whimsical image. It's a clever play on words, making it funnier.\",\n  \"funnier\": \"A\"\n}\n```",
+   "new_tokens": 52,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 24,
+    "answer": "A",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0029",
+   "reply": "```json\n{\n  \"reasoning\": \"Text B is funnier due to its creative and absurd wordplay, such as 'A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A",
+   "new_tokens": 220,
+   "score": {
+    "json_ok": false,
+    "schema_ok": false,
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0367",
+   "reply": "```json\n{\n  \"reasoning\": \"Option B is funnier because it uses playful and quirky language with phrases like 'funnier-of-two', 'freakishly', and 'freakishly long', creating a humorous and whimsical tone.\",\n  \"funnier\": \"B\"\n}\n```",
+   "new_tokens": 62,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 27,
+    "answer": "B",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0238",
+   "reply": "```json\n{\n  \"reasoning\": \"Option B is funnier because it uses a play on words with 'bees' and 'breeze', creating a humorous twist on the wordplay in option A.\",\n  \"funnier\": \"B\"\n}",
+   "new_tokens": 53,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 25,
+    "answer": "B",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0099",
+   "reply": "```json\n{\n  \"reasoning\": \"Text B is funnier due to its playful and creative use of words, creating a humorous and imaginative image. The phrases 'Woozles' and 'inherently' add to the whimsical tone, making it more engaging and amusing.\",\n  \"funnier\": \"B\"\n}",
+   "new_tokens": 69,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 35,
+    "answer": "B",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0107",
+   "reply": "```json\n{\n  \"reasoning\": \"Version B is more humorous because it uses playful and absurd wordplay with phrases like 'Peaches' and 'Peachy,' creating a more lighthearted and entertaining tone.\",\n  \"funnier\": \"B\"\n}\n```",
+   "new_tokens": 59,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 26,
+    "answer": "B",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0514",
+   "reply": "```json\n{\n  \"reasoning\": \"Version B is more humorous due to its playful and creative use of words, such as 'B's', 'B's', and 'B's', which create a whimsical and entertaining tone.\",\n  \"funnier\": \"B\"\n}\n```",
+   "new_tokens": 59,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 27,
+    "answer": "B",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0296",
+   "reply": "```json\n{\n  \"reasoning\": \"Text B is funnier due to its playful and creative use of words, creating a humorous and whimsical tone.\",\n  \"funnier\": \"B\"\n}\n```",
+   "new_tokens": 43,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 19,
+    "answer": "B",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0283",
+   "reply": "{\n  \"reasoning\": \"Text B is funnier because it uses absurd and humorous language with words like 'Pompadour' and 'Pompadour' and phrases like 'Pompadour' and 'Pompadour'. It also includes a play on words with 'Pompadour' and 'Pompadour' and a pun on 'Pompadour' and 'Pompadour'.\",\n  \"funnier\": \"B\"\n}",
+   "new_tokens": 99,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 41,
+    "answer": "B",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0642",
+   "reply": "```json\n{\n  \"reasoning\": \"Text B is funnier due to its playful and nonsensical wordplay, while Text A's humor relies on obscure and abstract concepts.\",\n  \"funnier\": \"B\"\n}\n```",
+   "new_tokens": 48,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 21,
+    "answer": "B",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0793",
+   "reply": "```json\n{\n  \"reasoning\": \"Option B is funnier because it uses playful and whimsical language, creating a more lighthearted and humorous tone. The wordplay and puns add an extra layer of humor, making it more engaging and entertaining.\",\n  \"funnier\": \"B\"\n}\n```",
+   "new_tokens": 66,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 34,
+    "answer": "B",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0377",
+   "reply": "```json\n{\n  \"reasoning\": \"Option A's humor relies on wordplay and absurdity, making it more relatable and funny. Option B's humor is more obscure and relies on a unique concept, which might not resonate as well with a broader audience.\",\n  \"funnier\": \"A\"\n}\n```",
+   "new_tokens": 65,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 36,
+    "answer": "A",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0186",
+   "reply": "{\n  \"reasoning\": \"Text B is funnier due to its playful and nonsensical wordplay, creating a humorous and absurd image with words like'maverick' and 'butterfly'.\",\n  \"funnier\": \"B\"\n}",
+   "new_tokens": 53,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 22,
+    "answer": "B",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0540",
+   "reply": "{\n  \"reasoning\": \"Text B is funnier because it uses playful and absurd language with words like 'B' and 'B' and 'B' and 'B' and 'B' and 'B' and 'B' and 'B' and 'B' and 'B' and 'B' and 'B' and 'B' and 'B' and 'B' and 'B' and 'B' and 'B' and 'B' and 'B' and 'B' and 'B' and 'B' and 'B' and 'B' and 'B' and 'B' and 'B' and 'B' and 'B' and 'B' and 'B' and 'B' and 'B' and 'B' and 'B' and 'B' and 'B' and 'B' and 'B' and 'B' and 'B' and 'B' and 'B' and 'B' and 'B' and 'B' and 'B' and 'B' and 'B",
+   "new_tokens": 220,
+   "score": {
+    "json_ok": false,
+    "schema_ok": false,
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0605",
+   "reply": "```json\n{\n  \"reasoning\": \"Text A is funnier due to its playful and nonsensical wordplay, creating a humorous and whimsical tone.\",\n  \"funnier\": \"A\"\n}\n```",
+   "new_tokens": 44,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 17,
+    "answer": "A",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0440",
+   "reply": "```json\n{\n  \"reasoning\": \"Text B is funnier due to its playful and creative use of language, including the clever wordplay and humorous phrases.\",\n  \"funnier\": \"B\"\n}\n```",
+   "new_tokens": 44,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 20,
+    "answer": "B",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0095",
+   "reply": "```json\n{\n  \"reasoning\": \"Version B is more humorous because it uses playful and absurd language with words like 'B's, 'B's', 'B's', and 'B's', creating a more lighthearted and entertaining tone.\",\n  \"funnier\": \"B\"\n}\n```",
+   "new_tokens": 64,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 27,
+    "answer": "B",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0188",
+   "reply": "```json\n{\n  \"reasoning\": \"Text B is funnier due to its playful and creative use of words, creating a humorous and imaginative image.\",\n  \"funnier\": \"B\"\n}\n```",
+   "new_tokens": 42,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 19,
+    "answer": "B",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0213",
+   "reply": "```json\n{\n  \"reasoning\": \"Text A is funnier due to its clever wordplay and humorous phrases like 'Uniquely Unique' and 'Unfathomably Unfathomable'. The use of 'Unfathomably Unfathomable' is particularly amusing.\",\n  \"funnier\": \"A\"\n}\n```",
+   "new_tokens": 69,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 26,
+    "answer": "A",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0126",
+   "reply": "```json\n{\n  \"reasoning\": \"Text B is funnier due to its playful and creative use of words, creating a humorous and imaginative scenario.\",\n  \"funnier\": \"B\"\n}",
+   "new_tokens": 41,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 19,
+    "answer": "B",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0089",
+   "reply": "```json\n{\n  \"reasoning\": \"Text B is funnier due to its playful and quirky language, including phrases like 'B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B",
+   "new_tokens": 220,
+   "score": {
+    "json_ok": false,
+    "schema_ok": false,
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0748",
+   "reply": "```json\n{\n  \"reasoning\": \"Text B contains more absurd and humorous wordplay, making it more likely to elicit laughter.\",\n  \"funnier\": \"B\"\n}\n```",
+   "new_tokens": 39,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 15,
+    "answer": "B",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0770",
+   "reply": "{\n  \"reasoning\": \"Text B is funnier due to its playful and absurd use of words, creating a humorous and imaginative atmosphere.\",\n  \"funnier\": \"B\"\n}",
+   "new_tokens": 38,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 19,
+    "answer": "B",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0102",
+   "reply": "```json\n{\n  \"reasoning\": \"Text 1 is funnier due to its use of creative and humorous language, such as 'A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A",
+   "new_tokens": 220,
+   "score": {
+    "json_ok": false,
+    "schema_ok": false,
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0475",
+   "reply": "```json\n{\n  \"reasoning\": \"Text A contains a series of portmanteau words and wordplay, creating a humorous and nonsensical phrase that is likely to elicit laughter.\",\n  \"funnier\": \"B\"\n}\n```",
+   "new_tokens": 51,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 22,
+    "answer": "B",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0061",
+   "reply": "```json\n{\n  \"reasoning\": \"Text B is funnier due to its playful and absurd wordplay, creating a humorous and memorable phrase.\",\n  \"funnier\": \"B\"\n}\n```",
+   "new_tokens": 41,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 17,
+    "answer": "B",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0583",
+   "reply": "```json\n{\n  \"reasoning\": \"Text B uses more absurd and humorous wordplay, creating a more unexpected and amusing image.\",\n  \"funnier\": \"B\"\n}\n```",
+   "new_tokens": 38,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 15,
+    "answer": "B",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0025",
+   "reply": "{\n  \"reasoning\": \"Text B is funnier because it uses absurd and playful language with words like 'Panders' and 'Blowjobs', creating a humorous and unexpected image.\",\n  \"funnier\": \"B\"\n}",
+   "new_tokens": 48,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 23,
+    "answer": "B",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0406",
+   "reply": "```json\n{\n  \"reasoning\": \"Text B is funnier due to its playful and nonsensical wordplay, creating a humorous and imaginative atmosphere.\",\n  \"funnier\": \"B\"\n}\n```",
+   "new_tokens": 43,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 17,
+    "answer": "B",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0336",
+   "reply": "Text A would get the bigger laugh. The humor comes from the playful use of words and phrases that are not typically found in everyday language, creating a sense of absurdity and whimsy. The text's structure and wordplay are clever and cleverly crafted to elicit laughter, making it more likely to get a bigger laugh than the other text, which seems to be a more straightforward JSON object.",
+   "new_tokens": 80,
+   "score": {
+    "json_ok": false,
+    "schema_ok": false,
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0460",
+   "reply": "```json\n{\n  \"reasoning\": \"Option B is funnier because it uses absurd and playful wordplay with 'B', 'B', 'B', 'B', 'B', 'B', 'B', 'B', 'B', 'B', 'B', 'B', 'B', 'B', 'B', 'B', and 'B' to create a humorous and repetitive effect.\",\n  \"funnier\": \"B\"\n}\n```",
+   "new_tokens": 94,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 37,
+    "answer": "B",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0233",
+   "reply": "```json\n{\n  \"reasoning\": \"Version B is more humorous due to its playful and nonsensical wordplay, creating a humorous effect with its made-up words and awkward phrasing.\",\n  \"funnier\": \"B\"\n}\n```",
+   "new_tokens": 50,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 24,
+    "answer": "B",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0599",
+   "reply": "```json\n{\n  \"reasoning\": \"Version B is more humorous due to its playful and creative use of words, such as 'congratulations', 'congratulations', 'congratulations', 'congratulations', 'congratulations', 'congratulations', 'congratulations', 'congratulations', 'congratulations', 'congratulations', 'congratulations', 'congratulations', 'congratulations', 'congratulations', 'congratulations', 'congratulations', 'congratulations', 'congratulations', 'congratulations', 'congratulations', 'congratulations', 'congratulations', 'congratulations', 'congratulations', 'congratulations', 'congratulations', 'congratulations', 'congratulations', 'congratulations', 'congratulations', 'congratulations', 'congratulations', '",
+   "new_tokens": 220,
+   "score": {
+    "json_ok": false,
+    "schema_ok": false,
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0127",
+   "reply": "```json\n{\n  \"reasoning\": \"Version B is more humorous due to its playful and absurd wordplay, creating a lighthearted and entertaining effect.\",\n  \"funnier\": \"B\"\n}\n```",
+   "new_tokens": 45,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 18,
+    "answer": "B",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0724",
+   "reply": "{\n  \"reasoning\": \"Text B is funnier because it uses more absurd and creative language, such as 'absurdly' and 'absurdly' again, and phrases like 'absurdly' and 'absurdly' again, creating a humorous and playful tone.\",\n  \"funnier\": \"B\"\n}",
+   "new_tokens": 68,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 31,
+    "answer": "B",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0303",
+   "reply": "{\n  \"reasoning\": \"Text B is funnier due to its playful and absurd language, including phrases like 'funny' and 'absurd', and the use of 'B' as a play on words.\",\n  \"funnier\": \"B\"\n}",
+   "new_tokens": 54,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 27,
+    "answer": "B",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0777",
+   "reply": "```json\n{\n  \"reasoning\": \"Text B is funnier because it uses more absurd and playful wordplay, creating a more humorous and memorable phrase.\",\n  \"funnier\": \"B\"\n}\n```",
+   "new_tokens": 43,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 19,
+    "answer": "B",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0159",
+   "reply": "```json\n{\n  \"reasoning\": \"Text A contains more absurd and humorous wordplay with its creative use of words and phrases, while Text B relies on a more straightforward, albeit still amusing, play on words.\",\n  \"funnier\": \"A\"\n}",
+   "new_tokens": 54,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 30,
+    "answer": "A",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0737",
+   "reply": "```json\n{\n  \"reasoning\": \"Option B is funnier because it uses a more absurd and creative play on words with 'unconventional' and 'unconventional' to create a humorous twist on the phrase 'unconventional wisdom'.\",\n  \"funnier\": \"B\"\n}\n```",
+   "new_tokens": 63,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 29,
+    "answer": "B",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0500",
+   "reply": "```json\n{\n  \"reasoning\": \"Text B is funnier due to its playful and nonsensical wordplay, creating a humorous and imaginative atmosphere.\",\n  \"funnier\": \"B\"\n}\n```",
+   "new_tokens": 43,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 17,
+    "answer": "B",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0555",
+   "reply": "```json\n{\n  \"reasoning\": \"B is funnier because it uses absurd and playful wordplay, creating a more humorous and unexpected image. A is more straightforward and less creative.\",\n  \"funnier\": \"B\"\n}\n```",
+   "new_tokens": 49,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 24,
+    "answer": "B",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0081",
+   "reply": "{\n  \"reasoning\": \"Text B is funnier because it uses absurd and playful language with words like 'Bidgets', 'Bidgets', 'Bidgets', 'Bidgets', 'Bidgets', 'Bidgets', 'Bidgets', 'Bidgets', 'Bidgets', 'Bidgets', 'Bidgets', 'Bidgets', 'Bidgets', 'Bidgets', 'Bidgets', 'Bidgets', 'Bidgets', 'Bidgets', 'Bidgets', 'Bidgets', 'Bidgets', 'Bidgets', 'Bidgets', 'Bidgets', 'Bidgets', 'Bidgets', 'Bidgets', 'Bidgets', 'Bidgets', 'Bidgets', 'Bidgets', 'Bidgets', 'Bidgets', 'Bidgets', 'Bidgets', 'Bidgets', 'Bidgets', 'Bidgets', 'Bidgets', 'Bidget",
+   "new_tokens": 220,
+   "score": {
+    "json_ok": false,
+    "schema_ok": false,
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0141",
+   "reply": "```json\n{\n  \"reasoning\": \"Option B is funnier because it uses a more absurd and playful combination of words, creating a humorous and imaginative image. The phrase 'PM Abe' adds a touch of absurdity, while 'tremendously' amplifies the humor.\",\n  \"funnier\": \"B\"\n}",
+   "new_tokens": 68,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 35,
+    "answer": "B",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0306",
+   "reply": "```json\n{\n  \"reasoning\": \"Text A contains a series of nonsensical words and phrases that play on the absurdity of language, creating a humorous effect through wordplay and absurdity.\",\n  \"funnier\": \"B\"\n}\n```",
+   "new_tokens": 52,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 25,
+    "answer": "B",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0557",
+   "reply": "```json\n{\n  \"reasoning\": \"Text A uses wordplay and absurd humor, while Text B relies on a more straightforward, nonsensical structure. Text A's humor is more layered and clever, making it potentially funnier.\",\n  \"funnier\": \"A\"\n}",
+   "new_tokens": 58,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 29,
+    "answer": "A",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0767",
+   "reply": "```json\n{\n  \"reasoning\": \"Option B is funnier because it uses a more absurd and creative wordplay with 'B' and 'B's', creating a humorous and unexpected twist.\",\n  \"funnier\": \"B\"\n}\n```",
+   "new_tokens": 51,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 23,
+    "answer": "B",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0745",
+   "reply": "```json\n{\n  \"reasoning\": \"Text B is funnier due to its playful and creative use of words, such as 'A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A:",
+   "new_tokens": 220,
+   "score": {
+    "json_ok": false,
+    "schema_ok": false,
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0155",
+   "reply": "```json\n{\n  \"reasoning\": \"Text B is funnier due to its creative and unexpected wordplay, such as 'Bunceses' and 'Bunco', which create a humorous and whimsical atmosphere.\",\n  \"funnier\": \"B\"\n}",
+   "new_tokens": 55,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 23,
+    "answer": "B",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0689",
+   "reply": "```json\n{\n  \"reasoning\": \"Option B is funnier because it uses a more absurd and playful wordplay with 'inconceivable' and 'inconceivably', creating a humorous contrast between the words.\",\n  \"funnier\": \"B\"\n}\n```",
+   "new_tokens": 58,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 24,
+    "answer": "B",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0668",
+   "reply": "Text B would get the bigger laugh. The humor in Text B comes from the absurd and playful use of words, such as \"cemetery tango,\" \"cemetery tango,\" \"cemetery tango,\" \"cemetery tango,\" \"cemetery tango,\" \"cemetery tango,\" \"cemetery tango,\" \"cemetery tango,\" \"cemetery tango,\" \"cemetery tango,\" \"cemetery tango,\" \"cemetery tango,\" \"cemetery tango,\" \"cemetery tango,\" \"cemetery tango,\" \"cemetery tango,\" \"cemetery tango,\" \"cemetery tango,\" \"cemetery tango,\" \"cemetery tango,\" \"cemetery tango,\" \"cemetery tango,\" \"cemetery tango,\" \"cemetery tango,\" \"cemetery tango,\" \"cemetery tango,\" \"cemetery tango,\" \"cemetery tango,\" \"cemetery tango,\" \"cemetery tango,\" \"cemetery tango,\" \"cemetery tango,\" \"cemetery",
+   "new_tokens": 220,
+   "score": {
+    "json_ok": false,
+    "schema_ok": false,
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0299",
+   "reply": "```json\n{\n  \"reasoning\": \"Option B is funnier because it uses more vivid and creative language, such as 'a bowlful of soup', 'a bowlful of soup', 'a bowlful of soup', and 'a bowlful of soup', creating a more humorous and imaginative scenario.\",\n  \"funnier\": \"B\"\n}\n```",
+   "new_tokens": 73,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 38,
+    "answer": "B",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0308",
+   "reply": "B\n\nThe text in option B is funnier. It uses a more absurd and playful tone with phrases like \"funny\" and \"funny\" and \"funny\" and \"funny\" and \"funny\" and \"funny\" and \"funny\" and \"funny\" and \"funny\" and \"funny\" and \"funny\" and \"funny\" and \"funny\" and \"funny\" and \"funny\" and \"funny\" and \"funny\" and \"funny\" and \"funny\" and \"funny\" and \"funny\" and \"funny\" and \"funny\" and \"funny\" and \"funny\" and \"funny\" and \"funny\" and \"funny\" and \"funny\" and \"funny\" and \"funny\" and \"funny\" and \"funny\" and \"funny\" and \"funny\" and \"funny\" and \"funny\" and \"funny\" and \"funny\" and \"funny",
+   "new_tokens": 220,
+   "score": {
+    "json_ok": false,
+    "schema_ok": false,
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0330",
+   "reply": "B\n\nReasoning: The humor in the text \"B\" comes from the clever use of words and phrases that create a sense of absurdity and wordplay. The phrase \"Kuuselicious\" and \"Askolong\" are playful and unexpected, adding to the comedic effect. The text also includes a pun on \"Ask\" and \"president,\" which adds to the humor. \n\nFunnier: B",
+   "new_tokens": 85,
+   "score": {
+    "json_ok": false,
+    "schema_ok": false,
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0553",
+   "reply": "```json\n{\n  \"reasoning\": \"Option B is funnier because it uses playful and quirky language, creating a humorous and memorable image. The wordplay and clever word choices make the joke more engaging and entertaining.\",\n  \"funnier\": \"B\"\n}\n```",
+   "new_tokens": 55,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 30,
+    "answer": "B",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0108",
+   "reply": "```json\n{\n  \"reasoning\": \"Version B is more humorous due to its playful and quirky language, such as 'playful and quirky language, such as 'playful and quirky language, such as 'playful and quirky language, such as 'playful and quirky language, such as 'playful and quirky language, such as 'playful and quirky language, such as 'playful and quirky language, such as 'playful and quirky language, such as 'playful and quirky language, such as 'playful and quirky language, such as 'playful and quirky language, such as 'playful and quirky language, such as 'playful and quirky language, such as 'playful and quirky language, such as 'playful and quirky language, such as 'playful and quirky language, such as 'playful and quirky language, such as 'playful and quirky language, such as 'playful and quirky language, such as 'playful and quirky language, such as 'playful and quirky language, such as 'playful and quirky language",
+   "new_tokens": 220,
+   "score": {
+    "json_ok": false,
+    "schema_ok": false,
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0430",
+   "reply": "```json\n{\n  \"reasoning\": \"A's playful wordplay and creative twist on 'funnier-of-two' make it more humorous. The phrase 'funnier-of-two' is cleverly rephrased into 'A = funnier-of-two' and 'B = A's funnier-of-two', creating a self-referential joke.\",\n  \"funnier\": \"A\"\n}\n```",
+   "new_tokens": 85,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 38,
+    "answer": "A",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0387",
+   "reply": "```json\n{\n  \"reasoning\": \"Version B is more humorous due to its playful and nonsensical wordplay, creating a more absurd and entertaining image.\",\n  \"funnier\": \"B\"\n}\n```",
+   "new_tokens": 44,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 19,
+    "answer": "B",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0045",
+   "reply": "```json\n{\n  \"reasoning\": \"Option B is funnier because it uses playful and quirky language with phrases like 'hijacked', 'hijacked', and 'hijacked', creating a humorous and engaging tone.\",\n  \"funnier\": \"B\"\n}\n```",
+   "new_tokens": 58,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 24,
+    "answer": "B",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0588",
+   "reply": "```json\n{\n  \"reasoning\": \"Text B is funnier due to its playful and nonsensical wordplay, while Text A's humor is more obscure and less relatable.\",\n  \"funnier\": \"B\"\n}",
+   "new_tokens": 48,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 21,
+    "answer": "B",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0145",
+   "reply": "{\n  \"reasoning\": \"Text B is funnier due to its playful and creative use of language, including the clever wordplay and the humorous twist on the concept of 'funny'. The text's use of phrases like 'A: Which of the two texts is funnier?' and 'B: Text B is funnier' adds to the humor by poking fun at the format and the idea of comparing humor.\",\n  \"funnier\": \"B\"\n}",
+   "new_tokens": 94,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 63,
+    "answer": "B",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0349",
+   "reply": "```json\n{\n  \"reasoning\": \"Text B is funnier due to its playful and creative use of words, creating a humorous and imaginative atmosphere.\",\n  \"funnier\": \"B\"\n}\n```",
+   "new_tokens": 42,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 19,
+    "answer": "B",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0395",
+   "reply": "```json\n{\n  \"reasoning\": \"Text B is funnier because it uses more creative and humorous language, such as 'A: B' and 'B: B', and phrases like 'A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A",
+   "new_tokens": 220,
+   "score": {
+    "json_ok": false,
+    "schema_ok": false,
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0712",
+   "reply": "{\n  \"reasoning\": \"Text B is funnier because it uses more absurd and creative wordplay, such as 'Unsqueezed' and 'Unsqueezed', which create a humorous and nonsensical image. Text A, while also creative, relies on more straightforward wordplay and lacks the same level of absurdity.\",\n  \"funnier\": \"B\"\n}",
+   "new_tokens": 80,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 41,
+    "answer": "B",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0790",
+   "reply": "```json\n{\n  \"reasoning\": \"Text B is funnier because it uses more absurd and creative wordplay, making it more humorous.\",\n  \"funnier\": \"B\"\n}\n```",
+   "new_tokens": 40,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 16,
+    "answer": "B",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0136",
+   "reply": "```json\n{\n  \"reasoning\": \"A's 'funnier-of-two' concept is more absurd and playful, with the idea of a 'funnier-of-two' as a humorous twist on the phrase. B's concept, while quirky, leans more into the absurdity of a 'funnier-of-two' being a 'funnier-of-two' with a 'funnier-of-two' name, which feels redundant and less creative.\",\n  \"funnier\": \"A\"\n}",
+   "new_tokens": 104,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 56,
+    "answer": "A",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0711",
+   "reply": "```json\n{\n  \"reasoning\": \"Text B is funnier due to its playful and absurd wordplay, such as 'A: B' and '50-50', which creates a humorous and whimsical tone.\",\n  \"funnier\": \"B\"\n}",
+   "new_tokens": 55,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 25,
+    "answer": "B",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0317",
+   "reply": "```json\n{\n  \"reasoning\": \"Text 1 is funnier due to its playful and nonsensical wordplay, while Text 2 is more straightforward and less humorous.\",\n  \"funnier\": \"A\"\n}\n```",
+   "new_tokens": 48,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 20,
+    "answer": "A",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0197",
+   "reply": "```json\n{\n  \"reasoning\": \"Version B is more humorous due to its playful and nonsensical wordplay, creating a more absurd and entertaining image.\",\n  \"funnier\": \"B\"\n}\n```",
+   "new_tokens": 44,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 19,
+    "answer": "B",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0422",
+   "reply": "```json\n{\n  \"reasoning\": \"Text A is funnier due to its playful and creative use of words, such as 'funky' and 'funky' and 'funky' and 'funky' and 'funky' and 'funky' and 'funky' and 'funky' and 'funky' and 'funky' and 'funky' and 'funky' and 'funky' and 'funky' and 'funky' and 'funky' and 'funky' and 'funky' and 'funky' and 'funky' and 'funky' and 'funky' and 'funky' and 'funky' and 'funky' and 'funky' and 'funky' and 'funky' and 'funky' and 'funky' and 'funky' and 'funky' and 'funky' and 'funky' and 'funky' and 'funky' and 'funky' and 'funky' and 'funky",
+   "new_tokens": 220,
+   "score": {
+    "json_ok": false,
+    "schema_ok": false,
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0151",
+   "reply": "```json\n{\n  \"reasoning\": \"Text B is funnier due to its playful and absurd wordplay, while Text A's humor is more obscure and less relatable.\",\n  \"funnier\": \"B\"\n}",
+   "new_tokens": 46,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 21,
+    "answer": "B",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0513",
+   "reply": "```json\n{\n  \"reasoning\": \"Version B is more humorous due to its playful and nonsensical wordplay, creating a lighthearted and amusing effect.\",\n  \"funnier\": \"B\"\n}\n```",
+   "new_tokens": 47,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 18,
+    "answer": "B",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0100",
+   "reply": "```json\n{\n  \"reasoning\": \"Option B is funnier because it uses a play on words with 'funnier' and 'A' in a clever way, creating a self-referential joke. Option A is a forced attempt at humor that doesn't quite land.\",\n  \"funnier\": \"B\"\n}",
+   "new_tokens": 67,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 36,
+    "answer": "B",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0536",
+   "reply": "```json\n{\n  \"reasoning\": \"Text B is funnier due to its playful and nonsensical wordplay, such as 'Newk' and 'Newk's', which create a humorous and imaginative atmosphere.\",\n  \"funnier\": \"B\"\n}",
+   "new_tokens": 55,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 23,
+    "answer": "B",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0219",
+   "reply": "```json\n{\n  \"reasoning\": \"Option B is funnier because it uses a more absurd and playful combination of words, creating a humorous and unexpected image. The phrase 'B'seizes' is particularly amusing, as it combines the action of seizing with the concept of a 'b', making it sound like a playful, almost whimsical action.\",\n  \"funnier\": \"B\"\n}",
+   "new_tokens": 82,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 49,
+    "answer": "B",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0483",
+   "reply": "```json\n{\n  \"reasoning\": \"Version B is more humorous due to its playful and quirky language, such as 'Twinning' and 'B's quirky responses.\",\n  \"funnier\": \"B\"\n}\n```",
+   "new_tokens": 47,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 19,
+    "answer": "B",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0781",
+   "reply": "```json\n{\n  \"reasoning\": \"Option A, 'A = Funnier-of-two. A = Funnier-of-two.' is a self-referential joke that plays on the absurdity of a name that is essentially a play on words with 'funnier'. The humor comes from the repetition and the absurdity of the name itself.\",\n  \"funnier\": \"A\"\n}\n```",
+   "new_tokens": 81,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 46,
+    "answer": "A",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0034",
+   "reply": "```json\n{\n  \"reasoning\": \"A's puns on 'funny' and'soy' are more absurd and clever, while B's puns on 'day' and 'zero' are more straightforward and less humorous.\",\n  \"funnier\": \"A\"\n}\n```",
+   "new_tokens": 60,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 23,
+    "answer": "A",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0415",
+   "reply": "reasoning: Text B is funnier because it uses playful language and wordplay, such as \"I checked my assor-see-see-see-see-see-see-see-see-see-see-see-see-see-see-see-see-see-see-see-see-see-see-see-see-see-see-see-see-see-see-see-see-see-see-see-see-see-see-see-see-see-see-see-see-see-see-see-see-see-see-see-see-see-see-see-see-see-see-see-see-see-see-see-see-see-see-see-see-see-see-see-see-see-see-see-see-see-see-see-see-see-see-see-see-see-see-see-see-see-see-see-see-see-see-see-see-see-",
+   "new_tokens": 220,
+   "score": {
+    "json_ok": false,
+    "schema_ok": false,
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0708",
+   "reply": "```json\n{\n  \"reasoning\": \"Option B is funnier because it uses a playful and absurd wordplay with 'U.S. Senate' and 'Happiness', creating a humorous juxtaposition. Option A is more straightforward and lacks the creative twist.\",\n  \"funnier\": \"B\"\n}",
+   "new_tokens": 62,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 32,
+    "answer": "B",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0651",
+   "reply": "```json\n{\n  \"reasoning\": \"Version B is more humorous due to its playful and quirky language, such as 'B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B:",
+   "new_tokens": 220,
+   "score": {
+    "json_ok": false,
+    "schema_ok": false,
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0506",
+   "reply": "```json\n{\n  \"reasoning\": \"Text B is funnier due to its playful and nonsensical wordplay, creating a humorous and whimsical atmosphere.\",\n  \"funnier\": \"B\"\n}",
+   "new_tokens": 43,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 17,
+    "answer": "B",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0351",
+   "reply": "```json\n{\n  \"reasoning\": \"Text B contains more absurd and humorous wordplay, making it more likely to elicit laughter.\",\n  \"funnier\": \"B\"\n}\n```",
+   "new_tokens": 39,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 15,
+    "answer": "B",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0705",
+   "reply": "```json\n{\n  \"reasoning\": \"Text A is funnier due to its playful and nonsensical wordplay, creating a humorous and whimsical atmosphere.\",\n  \"funnier\": \"A\"\n}\n```",
+   "new_tokens": 44,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 17,
+    "answer": "A",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0625",
+   "reply": "```json\n{\n  \"reasoning\": \"Version B is more humorous due to its playful use of words and clever wordplay, creating a humorous and whimsical tone.\",\n  \"funnier\": \"B\"\n}\n```",
+   "new_tokens": 45,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 21,
+    "answer": "B",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0301",
+   "reply": "```json\n{\n  \"reasoning\": \"Text B is funnier due to its playful and nonsensical wordplay, while Text A is more straightforward and less humorous.\",\n  \"funnier\": \"B\"\n}",
+   "new_tokens": 45,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 20,
+    "answer": "B",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0780",
+   "reply": "```json\n{\n  \"reasoning\": \"Text B is funnier due to its playful and nonsensical wordplay, while Text A is more straightforward and lacks the comedic effect.\",\n  \"funnier\": \"B\"\n}",
+   "new_tokens": 47,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 22,
+    "answer": "B",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0346",
+   "reply": "```json\n{\n  \"reasoning\": \"Text B is funnier because it uses playful and creative language with puns and wordplay, such as 'A: B' and 'A: B' and 'A: B', creating a humorous and engaging tone.\",\n  \"funnier\": \"B\"\n}\n```",
+   "new_tokens": 65,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 31,
+    "answer": "B",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0085",
+   "reply": "```json\n{\n  \"reasoning\": \"Text B is funnier due to its absurd and creative wordplay, creating a humorous and memorable image.\",\n  \"funnier\": \"B\"\n}",
+   "new_tokens": 40,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 17,
+    "answer": "B",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0067",
+   "reply": "```json\n{\n  \"reasoning\": \"Text B contains more absurd and humorous wordplay, with phrases like 'wonderful' and 'wonderful' and 'wonderful' and 'wonderful' and 'wonderful' and 'wonderful' and 'wonderful' and 'wonderful' and 'wonderful' and 'wonderful' and 'wonderful' and 'wonderful' and 'wonderful' and 'wonderful' and 'wonderful' and 'wonderful' and 'wonderful' and 'wonderful' and 'wonderful' and 'wonderful' and 'wonderful' and 'wonderful' and 'wonderful' and 'wonderful' and 'wonderful' and 'wonderful' and 'wonderful' and 'wonderful' and 'wonderful' and 'wonderful' and 'wonderful' and 'wonderful' and 'wonderful'",
+   "new_tokens": 220,
+   "score": {
+    "json_ok": false,
+    "schema_ok": false,
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0587",
+   "reply": "```json\n{\n  \"reasoning\": \"B is funnier because it plays on the absurdity of a 'B' word being used in a humorous context, creating a more unexpected and amusing twist.\",\n  \"funnier\": \"B\"\n}\n```",
+   "new_tokens": 52,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 26,
+    "answer": "B",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0254",
+   "reply": "```json\n{\n  \"reasoning\": \"Version B is more humorous due to its playful and whimsical language, such as 'frenziedly frolicking', 'frenziedly frolicking', 'frenziedly frolicking', 'frenziedly frolicking', 'frenziedly frolicking', 'frenziedly frolicking', 'frenziedly frolicking', 'frenziedly frolicking', 'frenziedly frolicking', 'frenziedly frolicking', 'frenziedly frolicking', 'frenziedly frolicking', 'frenziedly frolicking', 'frenziedly frolicking', 'frenziedly frolicking', 'frenziedly frolicking', 'frenziedly frolicking', 'frenziedly frolicking', 'frenziedly frolicking', 'frenz",
+   "new_tokens": 220,
+   "score": {
+    "json_ok": false,
+    "schema_ok": false,
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0236",
+   "reply": "```json\n{\n  \"reasoning\": \"Text B uses more absurd and humorous wordplay with 'Vegas' and 'Venezoes', creating a more vivid and laugh-inducing image.\",\n  \"funnier\": \"B\"\n}\n```",
+   "new_tokens": 50,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 20,
+    "answer": "B",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0742",
+   "reply": "```json\n{\n  \"reasoning\": \"Version B is more humorous because it uses playful and absurd language with words like 'Billionaires' and 'Buckets', creating a lighthearted and imaginative tone.\",\n  \"funnier\": \"B\"\n}\n```",
+   "new_tokens": 56,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 24,
+    "answer": "B",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0591",
+   "reply": "```json\n{\n  \"reasoning\": \"Version B is more humorous because it uses playful and absurd wordplay with 'P' sounds, creating a lighthearted and entertaining effect.\",\n  \"funnier\": \"B\"\n}\n```",
+   "new_tokens": 50,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 21,
+    "answer": "B",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0385",
+   "reply": "```json\n{\n  \"reasoning\": \"Version B uses more absurd and playful language, creating a humorous effect with its made-up words and playful tone.\",\n  \"funnier\": \"B\"\n}\n```",
+   "new_tokens": 42,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 20,
+    "answer": "B",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0228",
+   "reply": "```json\n{\n  \"reasoning\": \"Option B is funnier because it uses absurd and playful language with words like 'funnier-of-two', 'funnel', 'funneling', 'funneling', 'funneling', 'funneling', 'funneling', 'funneling', 'funneling', 'funneling', 'funneling', 'funneling', 'funneling', 'funneling', 'funneling', 'funneling', 'funneling', 'funneling', 'funneling', 'funneling', 'funneling', 'funneling', 'funneling', 'funneling', 'funneling', 'funneling', 'funneling', 'funneling', 'funneling', 'funneling', 'funneling', 'funneling', 'funneling', 'funneling', 'funneling', 'funneling', 'funneling', 'funneling', 'funneling',",
+   "new_tokens": 220,
+   "score": {
+    "json_ok": false,
+    "schema_ok": false,
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0400",
+   "reply": "```json\n{\n  \"reasoning\": \"Text B is funnier due to its playful and creative use of words, creating a more humorous and imaginative image.\",\n  \"funnier\": \"B\"\n}\n```",
+   "new_tokens": 43,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 20,
+    "answer": "B",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0132",
+   "reply": "```json\n{\n  \"reasoning\": \"Version B uses more absurd and playful language, creating a humorous effect with its made-up words and playful tone.\",\n  \"funnier\": \"B\"\n}\n```",
+   "new_tokens": 42,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 20,
+    "answer": "B",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0049",
+   "reply": "{\n  \"reasoning\": \"Text B is funnier due to its playful and nonsensical language, including phrases like 'A's 'A's 'A's 'A's' and 'A's 'A's 'A's 'A's', which create a humorous and absurd effect. The use of 'A's' repetition and the nonsensical 'A's 'A's 'A's 'A's' creates a comedic rhythm and absurdity.\",\n  \"funnier\": \"B\"\n}",
+   "new_tokens": 103,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 48,
+    "answer": "B",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0454",
+   "reply": "{\n  \"reasoning\": \"Text B is funnier because it uses absurd and playful language with words like'sovereigns', 'drinking', and 'national', creating a humorous and imaginative scenario.\",\n  \"funnier\": \"B\"\n}",
+   "new_tokens": 52,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 23,
+    "answer": "B",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0285",
+   "reply": "reasoning: The humor in the first text comes from its playful and nonsensical use of words, creating a whimsical and absurd image. The second text, while also humorous, relies on a more straightforward and less creative use of wordplay, making it less engaging and funny.\nfunnier: A",
+   "new_tokens": 61,
+   "score": {
+    "json_ok": false,
+    "schema_ok": false,
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0523",
+   "reply": "Text A would get the bigger laugh. The humor comes from the absurdity and wordplay in phrases like \"A text that would get the bigger laugh\" and the use of \"A text that would get the bigger laugh\" as a self-referential joke. The wordplay in \"A text that would get the bigger laugh\" and the use of \"A text that would get the bigger laugh\" as a self-referential joke adds to the comedic effect. The text also includes phrases like \"A text that would get the bigger laugh\" and \"A text that would get the bigger laugh\" as a self-referential joke, which adds to the comedic effect. The text also includes phrases like \"A text that would get the bigger laugh\" and \"A text that would get the bigger laugh\" as a self-referential joke, which adds to the comedic effect.\n\nThe key \"funnier\" is \"A\". The text is more humorous due to its self-referential nature, absurd wordplay, and the use of phrases like \"A text that would get the bigger",
+   "new_tokens": 220,
+   "score": {
+    "json_ok": false,
+    "schema_ok": false,
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0538",
+   "reply": "```json\n{\n  \"reasoning\": \"Version B is more humorous due to its playful and whimsical language, such as 'B's' and 'B's' and 'B's', which create a lighthearted and entertaining tone.\",\n  \"funnier\": \"B\"\n}\n```",
+   "new_tokens": 62,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 26,
+    "answer": "B",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0685",
+   "reply": "```json\n{\n  \"reasoning\": \"Text B is funnier due to its playful and absurd wordplay, creating a humorous and whimsical atmosphere.\",\n  \"funnier\": \"B\"\n}\n```",
+   "new_tokens": 42,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 17,
+    "answer": "B",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0585",
+   "reply": "```json\n{\n  \"reasoning\": \"Text A uses wordplay and absurdity, creating a humorous and unexpected twist with phrases like 'child refugees' and 'childhood's most coveted accolades'.\",\n  \"funnier\": \"B\"\n}\n```",
+   "new_tokens": 53,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 22,
+    "answer": "B",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0568",
+   "reply": "```json\n{\n  \"reasoning\": \"Option B, 'Blytheous Breezy', is funnier because it combines whimsical adjectives in a playful way, creating a vivid and amusing image. The repetition of 'B' sounds adds to the humorous effect.\",\n  \"funnier\": \"B\"\n}",
+   "new_tokens": 66,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 31,
+    "answer": "B",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0678",
+   "reply": "```json\n{\n  \"reasoning\": \"Version B is more humorous due to its playful and creative use of words, such as 'Poozes' and 'Poozies', which add a whimsical tone to the text.\",\n  \"funnier\": \"B\"\n}\n```",
+   "new_tokens": 59,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 27,
+    "answer": "B",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0590",
+   "reply": "{\n  \"reasoning\": \"Text B is funnier because it uses absurd and playful language with words like 'Blessings', 'Blessings', 'Blessings', 'Blessings', 'Blessings', 'Blessings', 'Blessings', 'Blessings', 'Blessings', 'Blessings', 'Blessings', 'Blessings', 'Blessings', 'Blessings', 'Blessings', 'Blessings', 'Blessings', 'Blessings', 'Blessings', 'Blessings', 'Blessings', 'Blessings', 'Blessings', 'Blessings', 'Blessings', 'Blessings', 'Blessings', 'Blessings', 'Blessings', 'Blessings', 'Blessings', 'Blessings', 'Blessings', 'Blessings', 'Blessings', 'Blessings', 'Blessings', 'Blessings', 'Blessings', 'Bless",
+   "new_tokens": 220,
+   "score": {
+    "json_ok": false,
+    "schema_ok": false,
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0602",
+   "reply": "```json\n{\n  \"reasoning\": \"Text B is funnier due to its absurd and creative wordplay, while Text A is more straightforward and less humorous.\",\n  \"funnier\": \"B\"\n}",
+   "new_tokens": 43,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 20,
+    "answer": "B",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0409",
+   "reply": "```json\n{\n  \"reasoning\": \"Version B is more humorous because it uses playful and absurd words like 'B', 'B', 'B', 'B', 'B', 'B', 'B', 'B', 'B', 'B', 'B', 'B', 'B', 'B', 'B', 'B', 'B', 'B', 'B', 'B', 'B', 'B', 'B', 'B', 'B', 'B', 'B', 'B', 'B', 'B', 'B', 'B', 'B', 'B', 'B', 'B', 'B', 'B', 'B', 'B', 'B', 'B', 'B', 'B', 'B', 'B', 'B', 'B', 'B', 'B', 'B', 'B', 'B', 'B', 'B', 'B', 'B', 'B', 'B', 'B', 'B', 'B', 'B', 'B', 'B', 'B",
+   "new_tokens": 220,
+   "score": {
+    "json_ok": false,
+    "schema_ok": false,
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0142",
+   "reply": "```json\n{\n  \"reasoning\": \"Text B is funnier due to its playful and nonsensical wordplay, while Text A's humor is more obscure and relies on obscure vocabulary.\",\n  \"funnier\": \"B\"\n}",
+   "new_tokens": 49,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 23,
+    "answer": "B",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0038",
+   "reply": "```json\n{\n  \"reasoning\": \"Version B is more humorous because it uses playful wordplay and absurd combinations of words, creating a lighthearted and entertaining effect.\",\n  \"funnier\": \"B\"\n}\n```",
+   "new_tokens": 48,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 21,
+    "answer": "B",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0552",
+   "reply": "```json\n{\n  \"reasoning\": \"Text B is funnier due to its playful and absurd combination of words, creating a humorous and memorable phrase.\",\n  \"funnier\": \"B\"\n}\n```",
+   "new_tokens": 42,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 19,
+    "answer": "B",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0343",
+   "reply": "```json\n{\n  \"reasoning\": \"Text B is funnier due to its playful and nonsensical wordplay, while Text A is more straightforward and lacks the comedic effect.\",\n  \"funnier\": \"B\"\n}",
+   "new_tokens": 47,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 22,
+    "answer": "B",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0667",
+   "reply": "```json\n{\n  \"reasoning\": \"Text B is funnier due to its clever wordplay and absurdity, particularly the phrase 'Ave's Spineless Ape.'\",\n  \"funnier\": \"B\"\n}\n```",
+   "new_tokens": 49,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 18,
+    "answer": "B",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0212",
+   "reply": "```json\n{\n  \"reasoning\": \"Text B is funnier due to the playful and unexpected combination of words, creating a humorous image of a carpet made of beer.\",\n  \"funnier\": \"B\"\n}\n```",
+   "new_tokens": 46,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 23,
+    "answer": "B",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0111",
+   "reply": "```json\n{\n  \"reasoning\": \"Text B is funnier due to its playful and creative use of words, creating a humorous and imaginative image.\",\n  \"funnier\": \"B\"\n}\n```",
+   "new_tokens": 42,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 19,
+    "answer": "B",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0586",
+   "reply": "```json\n{\n  \"reasoning\": \"A's puns on 'funky' and 'funky' are more straightforward and less forced, while B's puns on 'funky' and 'funky' are more obscure and less likely to land with the audience.\",\n  \"funnier\": \"A\"\n}",
+   "new_tokens": 67,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 30,
+    "answer": "A",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0146",
+   "reply": "```json\n{\n  \"reasoning\": \"Text B is funnier due to its playful and nonsensical wordplay, creating a humorous and whimsical atmosphere.\",\n  \"funnier\": \"B\"\n}\n```",
+   "new_tokens": 44,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 17,
+    "answer": "B",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0675",
+   "reply": "{\n  \"reasoning\": \"Text B is funnier because it uses a more absurd and playful language with creative wordplay and a unique structure, making it more entertaining and humorous.\",\n  \"funnier\": \"B\"\n}",
+   "new_tokens": 46,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 26,
+    "answer": "B",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0743",
+   "reply": "```json\n{\n  \"reasoning\": \"Version A is more humorous due to its playful and absurd language, including phrases like 'blockbuster' and 'blockbuster' and 'blockbuster' and 'blockbuster' and 'blockbuster' and 'blockbuster' and 'blockbuster' and 'blockbuster' and 'blockbuster' and 'blockbuster' and 'blockbuster' and 'blockbuster' and 'blockbuster' and 'blockbuster' and 'blockbuster' and 'blockbuster' and 'blockbuster' and 'blockbuster' and 'blockbuster' and 'blockbuster' and 'blockbuster' and 'blockbuster' and 'blockbuster' and 'blockbuster' and 'blockbuster' and 'blockbuster' and 'blockbuster' and 'blockbuster' and 'blockbuster' and 'blockbuster' and 'blockbuster' and 'blockbuster' and 'blockbuster' and 'blockbuster' and 'blockbuster' and 'blockbuster' and 'blockbuster' and 'blockbuster' and 'blockbuster'",
+   "new_tokens": 220,
+   "score": {
+    "json_ok": false,
+    "schema_ok": false,
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0388",
+   "reply": "```json\n{\n  \"reasoning\": \"Text B is funnier due to its playful and creative use of words, creating a humorous and imaginative image.\",\n  \"funnier\": \"B\"\n}\n```",
+   "new_tokens": 42,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 19,
+    "answer": "B",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0635",
+   "reply": "```json\n{\n  \"reasoning\": \"Version B is more humorous because it uses playful and creative language with words like 'Bwah-ha-ha' and 'U.S.-led', creating a lighthearted and playful tone.\",\n  \"funnier\": \"B\"\n}\n```",
+   "new_tokens": 62,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 28,
+    "answer": "B",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0265",
+   "reply": "{\n  \"reasoning\": \"Text B is funnier because it uses playful and absurd wordplay with phrases like 'B' and 'horrific', creating a more humorous and imaginative atmosphere.\",\n  \"funnier\": \"B\"\n}",
+   "new_tokens": 49,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 24,
+    "answer": "B",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0257",
+   "reply": "{\"reasoning\": \"Option B is funnier due to the absurdity of 'Budweiser' being replaced with 'Budweiser' and the playful use of 'Whitespaces' and 'Budweiser' in the middle of the phrase, creating a humorous juxtaposition.\", \"funnier\": \"B\"}\n\n```json\n{\"reasoning\": \"Option B is funnier due to the absurdity of 'Budweiser' being replaced with 'Budweiser' and the playful use of 'Whitespaces' and 'Budweiser' in the middle of the phrase, creating a humorous juxtaposition.\", \"funnier\": \"B\"}\n```",
+   "new_tokens": 140,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 32,
+    "answer": "B",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0263",
+   "reply": "{\n  \"reasoning\": \"Text B is funnier because it uses playful and absurd wordplay with phrases like 'cheering a quirky buddy, a wildly eccentric, almost impossible to understand, but somehow endearing, concept of a wildly enthusiastic, almost absurdly optimistic, but still grounded, and ultimately endearing, sports activity.'\",\n  \"funnier\": \"B\"\n}",
+   "new_tokens": 77,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 45,
+    "answer": "B",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0469",
+   "reply": "{\n  \"reasoning\": \"Text B is funnier because it uses a series of playful and nonsensical words, creating a humorous and absurd image. The repetition of 'B' and the playful twist on'return' make it more entertaining.\",\n  \"funnier\": \"B\"\n}",
+   "new_tokens": 60,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 33,
+    "answer": "B",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0424",
+   "reply": "```json\n{\n  \"reasoning\": \"Text B is funnier due to its playful and nonsensical wordplay, while Text A is more straightforward and lacks the comedic effect.\",\n  \"funnier\": \"B\"\n}",
+   "new_tokens": 47,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 22,
+    "answer": "B",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0288",
+   "reply": "```json\n{\n  \"reasoning\": \"Version B is more humorous because it uses playful language and wordplay, such as 'B's' and 'B's', which creates a lighthearted and entertaining tone.\",\n  \"funnier\": \"B\"\n}\n```",
+   "new_tokens": 57,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 24,
+    "answer": "B",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0169",
+   "reply": "```json\n{\n  \"reasoning\": \"Text B is funnier because it uses more absurd and playful wordplay, creating a more humorous and unexpected image.\",\n  \"funnier\": \"B\"\n}\n```",
+   "new_tokens": 43,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 19,
+    "answer": "B",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0698",
+   "reply": "```json\n{\n  \"reasoning\": \"Text B is funnier due to its playful and creative use of language, including the clever play on words and the whimsical tone.\",\n  \"funnier\": \"B\"\n}\n```",
+   "new_tokens": 47,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 23,
+    "answer": "B",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0086",
+   "reply": "```json\n{\n  \"reasoning\": \"Version B is more humorous because it uses playful and whimsical language with words like 'Blessings', 'Bargain', and 'Bargain', creating a lighthearted and entertaining tone.\",\n  \"funnier\": \"B\"\n}\n```",
+   "new_tokens": 63,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 25,
+    "answer": "B",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0756",
+   "reply": "```json\n{\n  \"reasoning\": \"Text B is funnier due to its playful and absurd use of words, creating a humorous and unexpected tone.\",\n  \"funnier\": \"B\"\n}\n```",
+   "new_tokens": 42,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 19,
+    "answer": "B",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0650",
+   "reply": "{\n  \"reasoning\": \"Text B is funnier because it uses a more absurd and playful combination of words, creating a humorous and nonsensical phrase.\",\n  \"funnier\": \"B\"\n}",
+   "new_tokens": 42,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 21,
+    "answer": "B",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0230",
+   "reply": "```json\n{\n  \"reasoning\": \"Text B is funnier due to its playful and quirky language, including phrases like 'funnier than the other', 'funny', and 'funny', which create a humorous tone.\",\n  \"funnier\": \"B\"\n}\n```",
+   "new_tokens": 58,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 26,
+    "answer": "B",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0214",
+   "reply": "Text A would get the bigger laugh. The humor comes from the creative and absurd wordplay, such as \"A\" getting the bigger laugh, \"A\" getting the bigger laugh, \"A\" getting the bigger laugh, \"A\" getting the bigger laugh, \"A\" getting the bigger laugh, \"A\" getting the bigger laugh, \"A\" getting the bigger laugh, \"A\" getting the bigger laugh, \"A\" getting the bigger laugh, \"A\" getting the bigger laugh, \"A\" getting the bigger laugh, \"A\" getting the bigger laugh, \"A\" getting the bigger laugh, \"A\" getting the bigger laugh, \"A\" getting the bigger laugh, \"A\" getting the bigger laugh, \"A\" getting the bigger laugh, \"A\" getting the bigger laugh, \"A\" getting the bigger laugh, \"A\" getting the bigger laugh, \"A\" getting the bigger laugh, \"A\" getting the bigger laugh, \"A\" getting the bigger laugh, \"A\" getting the bigger laugh, \"A\" getting the bigger laugh",
+   "new_tokens": 220,
+   "score": {
+    "json_ok": false,
+    "schema_ok": false,
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0571",
+   "reply": "```json\n{\n  \"reasoning\": \"Text B is funnier due to its playful and quirky language, such as 'A: B' and 'B: B', which creates a humorous tone. The use of 'A: B' and 'B: B' mimics a conversation, adding to the comedic effect.\",\n  \"funnier\": \"B\"\n}\n```",
+   "new_tokens": 77,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 39,
+    "answer": "B",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0470",
+   "reply": "```json\n{\n  \"reasoning\": \"Version B uses more absurd and playful language, creating a humorous effect with words like 'Pregnant' and 'Breezy', while also playing with the word'version' and'version' in a playful way.\",\n  \"funnier\": \"B\"\n}\n```",
+   "new_tokens": 65,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 29,
+    "answer": "B",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0164",
+   "reply": "```json\n{\n  \"reasoning\": \"A's phrase is more absurd and playful, with a mix of words that don't typically go together, creating a humorous effect. B's phrase, while also quirky, leans more towards a specific type of humor that might not be as universally funny.\",\n  \"funnier\": \"A\"\n}",
+   "new_tokens": 69,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 41,
+    "answer": "A",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0631",
+   "reply": "```json\n{\n  \"reasoning\": \"Version B is more humorous due to its playful and nonsensical language, which creates a lighthearted and entertaining tone.\",\n  \"funnier\": \"B\"\n}\n```",
+   "new_tokens": 47,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 19,
+    "answer": "B",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0088",
+   "reply": "```json\n{\n  \"reasoning\": \"Text B is funnier due to its playful and nonsensical wordplay, creating a humorous and whimsical atmosphere.\",\n  \"funnier\": \"B\"\n}\n```",
+   "new_tokens": 44,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 17,
+    "answer": "B",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0076",
+   "reply": "Text A:\n\nText A would get the bigger laugh because it contains a series of absurd and nonsensical phrases that play on wordplay and absurdity. The use of words like \"kitchen clock,\" \"kitchen,\" \"kitchen,\" \"kitchen,\" \"kitchen,\" \"kitchen,\" \"kitchen,\" \"kitchen,\" \"kitchen,\" \"kitchen,\" \"kitchen,\" \"kitchen,\" \"kitchen,\" \"kitchen,\" \"kitchen,\" \"kitchen,\" \"kitchen,\" \"kitchen,\" \"kitchen,\" \"kitchen,\" \"kitchen,\" \"kitchen,\" \"kitchen,\" \"kitchen,\" \"kitchen,\" \"kitchen,\" \"kitchen,\" \"kitchen,\" \"kitchen,\" \"kitchen,\" \"kitchen,\" \"kitchen,\" \"kitchen,\" \"kitchen,\" \"kitchen,\" \"kitchen,\" \"kitchen,\" \"kitchen,\" \"kitchen,\" \"kitchen,\" \"kitchen,\" \"kitchen,\" \"kitchen,\" \"kitchen,\" \"kitchen,\" \"kitchen",
+   "new_tokens": 220,
+   "score": {
+    "json_ok": false,
+    "schema_ok": false,
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0646",
+   "reply": "```json\n{\n  \"reasoning\": \"Version B uses more absurd and playful language, creating a humorous effect through its creative wordplay and unconventional phrases.\",\n  \"funnier\": \"B\"\n}\n```",
+   "new_tokens": 42,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 19,
+    "answer": "B",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0783",
+   "reply": "{\n  \"reasoning\": \"Text B is funnier because it uses a series of playful and nonsensical words that create a humorous and absurd image, while Text A is more straightforward and less amusing.\",\n  \"funnier\": \"B\"\n}",
+   "new_tokens": 51,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 30,
+    "answer": "B",
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0380",
+   "reply": "```json\n{\n  \"reasoning\": \"Text B is funnier due to its playful and absurd wordplay, creating a humorous and imaginative scenario.\",\n  \"funnier\": \"B\"\n}",
+   "new_tokens": 40,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 17,
+    "answer": "B",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0658",
+   "reply": "{\n  \"reasoning\": \"Text B is funnier because it uses more absurd and playful language, creating a humorous tone with its wordplay and quirky phrases.\",\n  \"funnier\": \"B\"\n}",
+   "new_tokens": 42,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 22,
+    "answer": "B",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0185",
+   "reply": "```json\n{\n  \"reasoning\": \"Text B is funnier due to its playful and creative use of words, creating a humorous and whimsical tone.\",\n  \"funnier\": \"B\"\n}\n```",
+   "new_tokens": 43,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 19,
+    "answer": "B",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0786",
+   "reply": "```json\n{\n  \"reasoning\": \"Text B is funnier due to its playful and quirky language, including phrases like 'B's quirky language, including phrases like 'B's quirky language, including phrases like 'B's quirky language, including phrases like 'B's quirky language, including phrases like 'B's quirky language, including phrases like 'B's quirky language, including phrases like 'B's quirky language, including phrases like 'B's quirky language, including phrases like 'B's quirky language, including phrases like 'B's quirky language, including phrases like 'B's quirky language, including phrases like 'B's quirky language, including phrases like 'B's quirky language, including phrases like 'B's quirky language, including phrases like 'B's quirky language, including phrases like 'B's quirky language, including phrases like 'B's quirky language, including phrases like 'B's quirky language, including phrases like 'B's quirky language, including phrases like 'B's quirky language, including phrases like 'B's quirky language, including phrases like 'B's quirky language",
+   "new_tokens": 220,
+   "score": {
+    "json_ok": false,
+    "schema_ok": false,
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0149",
+   "reply": "```json\n{\n  \"reasoning\": \"Option A uses a play on words with 'funnier' and 'funkier', creating a humorous contrast. Option B's phrase is less clear and doesn't have the same clever wordplay.\",\n  \"funnier\": \"A\"\n}\n```",
+   "new_tokens": 60,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 28,
+    "answer": "A",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0662",
+   "reply": "```json\n{\n  \"reasoning\": \"Text A is funnier due to its playful and creative use of words, creating a humorous and whimsical tone.\",\n  \"funnier\": \"A\"\n}\n```",
+   "new_tokens": 43,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 19,
+    "answer": "A",
+    "correct": true
+   }
+  },
+  {
+   "id": "compare-0466",
+   "reply": "```json\n{\n  \"reasoning\": \"Version B is more humorous because it uses playful and absurd language with words like 'Babysit', 'Babysit', 'Babysit', 'Babysit', 'Babysit', 'Babysit', 'Babysit', 'Babysit', 'Babysit', 'Babysit', 'Babysit', 'Babysit', 'Babysit', 'Babysit', 'Babysit', 'Babysit', 'Babysit', 'Babysit', 'Babysit', 'Babysit', 'Babysit', 'Babysit', 'Babysit', 'Babysit', 'Babysit', 'Babysit', 'Babysit', 'Babysit', 'Babysit', 'Babysit', 'Babysit', 'Babysit', 'Bab",
+   "new_tokens": 220,
+   "score": {
+    "json_ok": false,
+    "schema_ok": false,
+    "correct": false
+   }
+  },
+  {
+   "id": "compare-0727",
+   "reply": "```json\n{\n  \"reasoning\": \"Text B is funnier due to its playful and creative use of words, creating a humorous and whimsical tone.\",\n  \"funnier\": \"B\"\n}\n```",
+   "new_tokens": 43,
+   "score": {
+    "json_ok": true,
+    "schema_ok": true,
+    "reasoning_words": 19,
+    "answer": "B",
+    "correct": true
+   }
+  }
+ ]
+}

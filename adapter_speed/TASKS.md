@@ -160,3 +160,17 @@ Verify by zeroing and on/off switching before any held-out-task or held-out-phra
 4. *Nonlinear erasure objective* (Findings 14, 27: an MLP still reads humor after every linear edit): train the edit against nonlinear downstream probes with a behavior-preservation term; the old autoencoder search (Finding 1) is the cautionary precedent.
 
 Not claimed anywhere: generalization to held-out tasks or phrasings (8.9 not run).
+
+
+## Step 9: a contextual eraser distilled from a dense teacher (from 2026-12-04; full design and handoff in `CONTEXTUAL_ERASER.md`)
+
+Itai's design: no adversary; the dense erasers are the teacher; one network maps (token state, layer) to the eraser (direction, centre, 1% / 99% targets), attention over a per-layer dictionary initialised from the teacher's maps; the edit stays an exact rank-one projection (no learned decoder).
+
+| # | Task | Output | Status |
+|---|---|---|---|
+| 9.1 | Design written before any run | `CONTEXTUAL_ERASER.md` | done |
+| 9.2 | Dense per-(task, template) teacher on the benchmark: fit 36 layers, calibrate, zeroing and switching vs control | Finding 32 | done: gate passed on zeroing (gap +0.25 -> +0.05), partly on switching (1%: 0.35 vs 0.3) |
+| 9.3 | Student module (dictionary, model, loss) | `contextual_student.py` | written, never run |
+| 9.4 | Training loop phase A (raw states) and phase B (on-policy) | `contextual_student.py` | not written |
+| 9.5 | Student wall hook, evaluation of R2 (static), R3 (state), R4 (state + position), seen vs held-out template 5 | `results/contextual_runs/` | not written |
+| 9.6 | Finding 33+, ledger | docs | to do |

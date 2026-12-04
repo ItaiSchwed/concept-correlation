@@ -301,8 +301,7 @@ Artifacts: `multitask_erase.py`, `multitask_prompts.py`, `multitask_report.py`, 
 
 ## Finding 31: one shared bank for all tasks and phrasings (no task or template selector) separates humor poorly on held-out prompts and does not erase generation
 
-Recorded 2026-12-04 (`global_erase.py`, `global_diagnose.py`, `global_run.py`, `global_report.py`; data `produce_pairs.py`). **Status: zeroing runs complete except one control; the Luna-judged metrics and the whole switching group were still running when this
-was written (see "Pending" below, to be filled in).**
+Recorded 2026-12-04 (`global_erase.py`, `global_diagnose.py`, `global_run.py`, `global_report.py`; data `produce_pairs.py`). **Status: complete** (zeroing and all 16 switching conditions finished 2026-12-04; Luna humor levels never produced, see "Not recorded").**
 
 **What was asked (Itai, 2026-12-03/04).** One set of erasers: one eraser per aligned token position and layer, fitted jointly on all tasks and all phrasings, applied to *every* prompt token including the instruction
 (the instruction of produce asks for a joke, so it carries the humor signal the generation needs). No task-specific or template-specific maps, no mapping between task-specific erasers. Verify it by zeroing and by on/off switching before any held-out-task or
@@ -364,10 +363,17 @@ Switching targets are the class-mean levels (+-half the task-averaged class gap 
   although its held-out separability is the worst, so separability and the cumulative effect do not rank the layouts the same way. Against its own random control (+0.28) the `user_end` real wall closes the gap by 0.15 (structured: 0.06 against its control +0.24); still small next to Finding 29 (MCC 0.84 to -0.06) and Finding 30's sparse wall (0.17).
 - The single-sentence dense wall (Finding 29) erased completely (MCC 0.84 to -0.06). What differs between that and these runs: a single fixed context, the answer token inside the edited prefill (no generated tokens before the readout), first-token readout.
 
-**Interim switching result (dense wall only, `unit` bank, targets = class-mean levels; detect n = 120; 4 of 16 switching conditions finished when this was written):** raw P(H) funny / plain 0.91 / 0.69 (says "Humorous" 81%); wall set to funny 0.98 / 0.81 (91%); set to plain 0.79 / 0.70 (75%); random-direction control set funny 0.89 / 0.69 (80%), set plain 0.91 / 0.70 (82%); compare 0.576 raw, 0.641 / 0.565 real, 0.598 / 0.554 control; valid 1.000 / 0.995. The shared dense wall moves the answer by +0.10 / -0.06 in the requested direction, against Finding 30's single-layer L15 per-template bank (0.17 / 1.00 says-"Humorous") and Finding 29 (0 / 1). Sparse, L15 and L10 conditions and all Luna levels remain pending.
+**Switching** (shared `unit` bank, targets = class-mean levels; all 16 conditions finished; detect n = 120, compare n = 92; raw: P(H) funny / plain 0.91 / 0.69, says "Humorous" 0.81, compare 0.576; `results/global_runs_unit/{funny,plain}.structured.*`):
 
-**Pending (filled when the runs finish; do not read this finding as complete without them):** the Luna humor level of produce outputs by instruction arm (funny-instruction vs plain-instruction) and of transform outputs by goal, per condition; the rest of the switching group
-(`funny` / `plain` targets for dense wall, sparse wall, and single L15 / L10, real vs random-direction control), which is the direct comparison with Finding 30's L15 switch.
+| edit | set funny: P(H) funny / plain, says H | set plain: P(H) funny / plain, says H | random control funny / plain (says H) |
+|---|---:|---:|---:|
+| dense wall (36 layers) | 0.98 / 0.81, 0.91 | 0.79 / 0.70, 0.75 | 0.89 / 0.69 (0.80), 0.91 / 0.70 (0.82) |
+| sparse wall (every 5th layer 5-35) | 0.95 / 0.78, 0.88 | 0.88 / 0.69, 0.79 | 0.91 / 0.67 (0.80), 0.91 / 0.70 (0.82) |
+| L15 only | 0.92 / 0.72, 0.83 | 0.86 / 0.63, 0.76 | 0.89 / 0.67 (0.79), 0.91 / 0.67 (0.82) |
+| L10 only | 0.94 / 0.72, 0.84 | 0.88 / 0.69, 0.79 | 0.91 / 0.69 (0.81), 0.89 / 0.67 (0.79) |
+
+- **The shared bank cannot switch the answer.** The best case (dense wall) moves says-"Humorous" to 0.91 / 0.75 (raw 0.81); the per-template bank of Finding 30 reached 0.17 / 1.00 at a single layer (L15), and the dense per-template teacher (Finding 32) 0.35 / 0.94. Controls stay at raw (0.79-0.82). Validity 0.99-1.00 throughout.
+- Luna humor levels of produce and transform outputs were scripted (`global_report.py`) but never produced a table (the Luna calls kept failing); not recorded.
 
 **What this does and does not establish.**
 - Established: with one rank-one class-mean map per aligned slot and layer, fitted jointly on all tasks and phrasings, the held-out per-slot separability of item humor is 0.57-0.63 and the zeroing of free generation is at control level at every wall tried.
@@ -377,3 +383,44 @@ Switching targets are the class-mean levels (+-half the task-averaged class gap 
 
 Artifacts: `global_erase.py`, `global_diagnose.py`, `global_run.py`, `global_report.py`, `data/build/produce_pairs.py`, `data/multitask_v1/produce_pairs.jsonl`, `results/global_diagnose.{md,json}` (`..._v0_mean_only.*`: the first `mean`-only run),
 `results/global_runs_unit/*.json`, `results/global_fit.log`, `artifacts/global_moments.pt` and `artifacts/global_bank_unit.pt` (git-ignored; rebuild with `global_erase.py --stage fit` then `--stage bank`).
+
+
+---
+
+## Finding 32: a dense per-(task, template) wall on the multi-task benchmark closes the detect gap (the teacher gate of Step 9 passes on zeroing, only partly on switching)
+
+Recorded 2026-12-04 (`contextual_teacher.py`, `run_contextual_teacher.sh`; design `CONTEXTUAL_ERASER.md`). The Finding 30 bank (one rank-one class-mean map per (layer, slot); item slots by (task, offset from item end), post slots by (task, template, offset from end); pre-item tokens unedited) fitted at **all 36 layers**
+on the same 27,000 fit prompts (3.2 GB of maps, `artifacts/contextual_teacher_maps.pt`; calibration `contextual_teacher_calib.pt`: per-(layer, slot) logistic, median a 8.8-12.1 at L0-L5, no slot with a <= 0), applied as a wall at every layer, prompt tokens only, prefill only. Evaluation = the Finding 30 items, detect 200 + compare 200
+(explain, locate, transform not run), greedy generation, 220 new tokens. Control = random unit directions with the same centres (same numeric targets for switching). Files `results/contextual_runs/teacher_*.json`.
+
+| condition | detect acc | P(H) funny / plain | gap | says H | answers changed vs raw | compare | valid |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| raw | 0.655 | 0.92 / 0.67 | +0.25 | 0.81 | - | 0.570 | 1.000 |
+| dense wall, erase | 0.560 | 0.89 / 0.84 | **+0.05** | 0.87 | 0.14 | 0.540 | 1.000 |
+| random control, erase | 0.650 | 0.91 / 0.67 | +0.24 | 0.80 | 0.01 | 0.560 | 1.000 |
+| dense wall, set 1% | 0.480 | 0.37 / 0.33 | +0.04 | 0.35 | 0.57 | 0.490 | 0.968 |
+| random control, set 1% | 0.485 | 0.83 / 0.77 | +0.06 | 0.80 | 0.34 | 0.470 | 0.922 |
+| dense wall, set 99% | 0.530 | 0.96 / 0.92 | +0.04 | 0.94 | 0.23 | 0.380 | 0.863 |
+| random control, set 99% | 0.475 | 0.74 / 0.67 | +0.07 | 0.70 | 0.44 | 0.385 | 0.858 |
+
+By template (the Step 9 held-out candidate is template 5, one per task; n detect / compare = 159 / 168 seen, 41 / 32 for template 5):
+
+| condition | detect acc, seen | P(H) f / p, seen | says H, seen | detect acc, T5 | P(H) f / p, T5 | says H, T5 |
+|---|---:|---:|---:|---:|---:|---:|
+| raw | 0.660 | 0.93 / 0.68 | 0.82 | 0.634 | 0.86 / 0.63 | 0.76 |
+| erase | 0.560 | 0.90 / 0.86 | 0.88 | 0.561 | 0.86 / 0.79 | 0.83 |
+| set 1% | 0.459 | 0.22 / 0.17 | 0.19 | 0.561 | **1.00 / 0.95** | **0.98** |
+| set 99% | 0.535 | 0.97 / 0.96 | 0.96 | 0.512 | 0.95 / 0.79 | 0.88 |
+
+- **Zeroing works.** Gap +0.25 -> +0.05 with the random control at +0.24 and 1% of answers changed (14% for the real wall). It does not leave a neutral model: P(H | plain) rises 0.67 -> 0.84 (says "Humorous" 0.87), so the erased state reads as humorous-ish by default, accuracy -9.5 points.
+  Compare moves 0.570 -> 0.540 (control 0.560). This is the first dense wall that works on the multi-task benchmark (Finding 30 stopped at the sparse L35-L5 wall: +0.25 -> +0.08).
+- **Switching works only partly.** Set to 99%: says "Humorous" 0.94. Set to 1%: 0.35 (0.19 on seen templates), which misses the Step 9 threshold of 0.3, while the gap closes (+0.04) in both. **The random control is not inert at large targets here** (set 1%: 34% of answers changed, valid 0.922; set 99%: says H 0.70, 44% changed, valid 0.858), as in Finding 29 (control MCC 0.69-0.76).
+  So a switching claim rests on the real-minus-control difference (says H 0.35 vs 0.80 at 1%; 0.94 vs 0.70 at 99%), not on an untouched control. Compare accuracy falls to 0.38-0.49 and validity to 0.86-0.97 at the 1% / 99% settings (a relative judgment is damaged when both texts are set to the same level).
+- **Template 5 is resistant, on a small sample.** On the 41 detect items of template 5 even the teacher's 1% setting leaves says-"Humorous" at 0.98 (seen templates: 0.19) while the 99% setting reaches 0.88; erase behaves as on seen templates (gap +0.07). n = 41 / 32: a pointer, not a result. It matters for Step 9: the student's held-out comparison must be against the teacher **on the same template-5 items**, not against the seen-template average.
+- Against Findings 30-31 on the same data: the per-template bank switched completely at a single layer (L15: says-"Humorous" 0.17 / 1.00), the dense per-template wall switches less cleanly at 1% (0.35); the shared bank does not switch at all (0.75-0.91). The teacher is a real, but imperfect, target.
+
+**Step 9 teacher gate (criterion 1 of `CONTEXTUAL_ERASER.md`): passed on zeroing, partly on switching.** Zeroing meets the gap criterion (<= +0.10, control within 0.05 of raw). Switching misses the 1% threshold (0.35 > 0.3) and the control is not inert. Going on to the student is Itai's call; the student is judged against these numbers.
+
+Not established: Luna-judged quality; explain, locate, transform and produce under the dense teacher; per-layer dose curves; held-out tasks; any claim that humor information is removed (MLP probe audit not run).
+
+Artifacts: `contextual_teacher.py`, `run_contextual_teacher.sh`, `multitask_erase.py` (stage_fit and stage_calibrate parametrised by layers and paths), `results/contextual_runs/teacher_*.json`, `results/contextual_teacher.log`.
