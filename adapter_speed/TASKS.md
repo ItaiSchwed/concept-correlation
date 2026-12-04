@@ -170,7 +170,7 @@ Itai's design: no adversary; the dense erasers are the teacher; one network maps
 |---|---|---|---|
 | 9.1 | Design written before any run | `CONTEXTUAL_ERASER.md` | done |
 | 9.2 | Dense per-(task, template) teacher on the benchmark: fit 36 layers, calibrate, zeroing and switching vs control | Finding 32 | done: gate passed on zeroing (gap +0.25 -> +0.05), partly on switching (1%: 0.35 vs 0.3) |
-| 9.3 | Student module (dictionary, model, loss) | `contextual_student.py` | written, never run |
-| 9.4 | Training loop phase A (raw states) and phase B (on-policy) | `contextual_student.py` | not written |
-| 9.5 | Student wall hook, evaluation of R2 (static), R3 (state), R4 (state + position), seen vs held-out template 5 | `results/contextual_runs/` | not written |
-| 9.6 | Finding 33+, ledger | docs | to do |
+| 9.3 | Student module (dictionary, model, loss) | `contextual_student.py --stage smoke` | smoke passed: forward/loss/backward for all variants |
+| 9.4 | Phase A raw-state training, excluding template 5 | `contextual_student_stages.py`, `run_contextual_student.sh` | state training running; resumable checkpoints every 10 batches; 1-batch check passed |
+| 9.5 | Student wall hook, identity, evaluation of state; then static/state_pos | `contextual_student.py --stage run` | implemented; pending trained checkpoint |
+| 9.6 | Finding 33+, ledger | docs | update after evaluation |

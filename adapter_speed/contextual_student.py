@@ -87,7 +87,15 @@ class Student(nn.Module):
         self.query = nn.Sequential(nn.Linear(n_in, 512), nn.GELU(), nn.Linear(512, DQ))
 
     def forward(self, x, layer, from_end=None):
-        emb = self.layer_emb.weight[layer].expand(len(x), -1)
+        if torch.is_tensor(layer):
+            layer_ids = layer.long()
+            emb = self.layer_emb(layer_ids)
+            dirs, cens, t01, t99, keys = (self.dirs[layer_ids], self.cens[layer_ids],
+                                            self.t01[layer_ids], self.t99[layer_ids], self.keys[layer_ids])
+        else:
+            layer_ids = None
+            emb = self.layer_emb.weight[layer].expand(len(x), -1)
+            dirs, cens, t01, t99, keys = self.dirs[layer], self.cens[layer], self.t01[layer], self.t99[layer], self.keys[layer]
         if self.variant == "static":
             feats = emb
         else:
@@ -97,8 +105,19 @@ class Student(nn.Module):
                 fe = from_end.float()
                 parts.append(torch.stack([torch.log1p(fe) / 5, fe.clamp(max=63) / 63], -1))
             feats = torch.cat(parts, -1)
-        attn = torch.softmax(self.query(feats) @ self.keys[layer].T / math.sqrt(DQ), -1)
-        return F.normalize(attn @ self.dirs[layer], dim=-1), attn @ self.cens[layer], attn @ self.t01[layer], attn @ self.t99[layer]
+        queries = self.query(feats)
+        if layer_ids is None:
+            logits = queries @ keys.T
+        else:
+            logits = torch.einsum("nd,nkd->nk", queries, keys)
+        attn = torch.softmax(logits / math.sqrt(DQ), -1)
+        if layer_ids is None:
+            out = (attn @ dirs, attn @ cens, attn @ t01, attn @ t99)
+        else:
+            out = (torch.einsum("nk,nkd->nd", attn, dirs),
+                   torch.einsum("nk,nkd->nd", attn, cens),
+                   (attn * t01).sum(-1), (attn * t99).sum(-1))
+        return F.normalize(out[0], dim=-1), out[1], out[2], out[3]
 
 
 def edit_energy_loss(x, d_s, c_s, zstar_s, d_t, c_t, zstar_t):
@@ -118,4 +137,19 @@ def distill_loss(student, x, layer, teacher_t, from_end=None):
     cos = 1 - (d_s * d_t).sum(-1).mean()
     scale = ((x - c_t) * d_t).sum(-1).std().clamp_min(1e-3)
     scalars = F.huber_loss(t01_s / scale, t01_t / scale) + F.huber_loss(t99_s / scale, t99_t / scale)
-    return erase + switch + 0.2 * cos + 0.1 * scalars, {"erase": float(erase), "switch": float(switch), "cos": float(cos)}
+    return erase + switch + 0.2 * cos + 0.1 * scalars, {"erase": float(erase.detach()), "switch": float(switch.detach()), "cos": float(cos.detach())}
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--stage", choices=("smoke", "train", "run"), required=True)
+    parser.add_argument("--variant", choices=("static", "state", "state_pos"), default="state")
+    parser.add_argument("--steps", type=int, default=None, help="optional batch limit for a resumable short run")
+    args = parser.parse_args()
+    import contextual_student_stages as stages
+    if args.stage == "smoke":
+        stages.smoke()
+    elif args.stage == "train":
+        stages.train(args.variant, args.steps)
+    else:
+        stages.run(args.variant)

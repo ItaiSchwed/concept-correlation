@@ -66,27 +66,27 @@ the claim is behavioural control plus the linear coordinate removed, with an MLP
 
 See the status table at the end of this file (updated as stages finish).
 
-## 9. Status and handoff (updated 2026-12-04 08:30; read this first in a new session)
+## 9. Status and handoff (updated 2026-12-04 08:43; read this first in a new session)
 
 | stage | script | status |
 |---|---|---|
 | T1 dense per-template teacher: fit all 36 layers, calibrate | `contextual_teacher.py --stage fit/calibrate` | **done** (`artifacts/contextual_teacher_maps.pt` 3.2 GB, `..._calib.pt`; git-ignored) |
 | T2 teacher zeroing and switching, real vs control | `contextual_teacher.py --stage run` | **done**, Finding 32: gate passed on zeroing (gap +0.25 -> +0.05, control +0.24), partly on switching (1%: says H 0.35 vs threshold 0.3; 99%: 0.94; control not inert at large targets) |
-| S0 student module: teacher loading, k-means dictionary, `Student` (static / state / state_pos), loss | `contextual_student.py` (121 lines, syntax checked, **never run**) | written, untested |
-| S1 phase A training loop (raw states, streamed) | `contextual_student.py --stage train` | **not written** |
-| S2 phase B on-policy training (states seen under the student's own wall) | same | **not written** |
-| S3 student wall hook + evaluation of R2/R3/R4, seen and held-out templates | `contextual_student.py --stage run` | **not written** |
-| D  Finding 33+ and ledger/TASKS update | `FINDINGS_STRICT_ERASURE.md`, `RESULTS_LEDGER.md` | to do |
+| S0 student module: teacher loading, k-means dictionary, `Student` (static / state / state_pos), loss | `contextual_student.py --stage smoke` | **smoke passed** for all variants: forward + loss + backward on random states |
+| S1 phase A training loop (raw states, streamed; template 5 excluded) | `contextual_student_stages.py`, `run_contextual_student.sh` | **running** `state` variant; checkpoint/resume every 10 batches; one-batch training check passed |
+| S2 phase B on-policy training (states seen under the student's own wall) | same | not started; decide after phase A evaluation |
+| S3 student wall hook + evaluation of R2/R3/R4, seen and held-out templates | `contextual_student.py --stage run` | implemented; not run yet; identity check is mandatory |
+| D Finding 33+ and ledger/TASKS update | `FINDINGS_STRICT_ERASURE.md`, `RESULTS_LEDGER.md` | pending student runs |
 
 Other results finished during this session, already documented: the shared-bank switching group (Finding 31, complete: the shared bank cannot switch the answer). Not done: Luna humor levels (the Luna calls failed repeatedly).
 
 ### What exists in `contextual_student.py`
 `load_teacher()` (per layer: centre, direction, usable mask = strength > 0 and calibration a > 1e-3, targets `t01`, `t99` = (logit p - b) / a); `init_dictionary()` (spherical k-means, K = 64 per layer, over the teacher's usable slot directions, with cluster-mean centres and target scalars);
 `Student(variant, dictionary)` (per-layer parameters `dirs`, `cens`, `t01`, `t99`, `keys`; layer embedding 32-d; query MLP 512 hidden to DQ = 128; `forward(x, layer, from_end)` returns `d` (unit), `c`, `t01`, `t99` as the softmax-weighted dictionary mixtures);
-`edit_energy_loss`, `distill_loss` (erase edit + 0.5 x (1% edit + 99% edit) energy-normalised errors, + 0.2 x (1 - cos) + 0.1 x Huber on the target scalars, scalars scaled by the teacher's per-batch z std).
+`edit_energy_loss`, `distill_loss` (erase edit + 0.5 x (1% edit + 99% edit) energy-normalised errors, + 0.2 x (1 - cos) + 0.1 x Huber on the target scalars, scalars scaled by the teacher's per-batch z std). Smoke passed forward/loss/backward on random inputs for all three variants. Phase A streams the frozen model over 22,500 fit prompts (templates 0–4), sampling up to 256 eligible tokens per layer per batch and checkpointing every 10 batches.
 
-### What remains to write (design decisions already made)
-1. **Training data stream.** Teacher fit prompts `data/multitask_v1_fit/fit_prompts.jsonl` (27,000), minus rows with `template_id == "5"` (held out for the student; the teacher still has template 5). Spans from `anatomy(tok, rows)`; batches from `mt.batches(rows, spans, tok, 12)` (shuffle the batch order);
+### Remaining stages (design decisions already made)
+1. **Training data stream.** Implemented in `contextual_student_stages.py`: teacher fit prompts `data/multitask_v1_fit/fit_prompts.jsonl` (27,000), minus rows with `template_id == "5"` (held out for the student; the teacher still has template 5). Spans from `anatomy(tok, rows)`; length-sorted batches of 6;
    slots from `mt.RegionSlotter(layout, strict=False)` (as in `mt.fit_maps`); hooks on `model.model.layers[l]` capture the block outputs of all 36 layers; train on tokens with `slot != layout.null` and `teacher[l]["usable"][slot]`. Per captured batch: a random subset of layers (about 6) and about 3 inner steps on at most 3,000 tokens per layer. AdamW, lr about 2e-3 for dictionary and keys, 1e-3 for the query MLP and layer embedding. Budget about 1 hour per variant (one forward of 12 prompts about 1.5 s on MPS).
 2. **Phase B (on-policy).** Install a student wall hook (below) that also records the pre-edit slotted states at sampled layers, and continue training on those states with the same teacher targets; the teacher maps were fitted on raw states, the student sees edited states at inference.
 3. **Student wall hook** (prompt only, prefill only, same coverage as the teacher: tokens with a non-null slot from `RegionSlotter`): for each layer, `x' = x - (z_S - z*) d_S` with `z_S = (x - c_S) . d_S`, `z*` = 0 (erase), `t01_S`, or `t99_S`. For `state_pos` pass `from_end` (offset from the end of the unpadded prompt, as the slotter computes it).
