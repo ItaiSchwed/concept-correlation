@@ -424,3 +424,45 @@ By template (the Step 9 held-out candidate is template 5, one per task; n detect
 Not established: Luna-judged quality; explain, locate, transform and produce under the dense teacher; per-layer dose curves; held-out tasks; any claim that humor information is removed (MLP probe audit not run).
 
 Artifacts: `contextual_teacher.py`, `run_contextual_teacher.sh`, `multitask_erase.py` (stage_fit and stage_calibrate parametrised by layers and paths), `results/contextual_runs/teacher_*.json`, `results/contextual_teacher.log`.
+
+
+---
+
+## Finding 33: the first contextual student does not reproduce the dense teacher; the failure is primarily map prediction, with unstable switching targets
+
+Recorded 2026-12-04 (`contextual_student.py`, `contextual_student_stages.py`; phase-A state checkpoint and `results/contextual_runs/student_state_*.json`). The student trained for 3,750 batches over 22,500 teacher-fit prompts from templates 0–4; template 5 was excluded. Training loss fell from ~8.3 early to ~1.5 at the end. The student wall passed the exact identity check on 8/8 prompts. These are implementation/training checks, not evidence of teacher matching.
+
+| detect condition | seen templates: P(H|funny) / P(H|plain), gap | T5: P(H|funny) / P(H|plain), gap | accuracy seen / T5 |
+|---|---:|---:|---:|
+| teacher erase | 0.898 / 0.859, +0.039 | 0.864 / 0.789, +0.074 | 0.560 / 0.561 |
+| teacher random erase control | 0.920 / 0.662, +0.258 | 0.864 / 0.684, +0.179 | 0.660 / 0.610 |
+| student state erase | 0.909 / 0.761, +0.149 | 0.909 / 0.789, +0.120 | 0.597 / 0.561 |
+| student state random erase control (corrected) | 0.943 / 0.662, +0.281 | 0.864 / 0.737, +0.127 | 0.673 / 0.585 |
+
+The student increases the seen-template gap relative to raw direction's random control (0.149 vs 0.281), rather than closing it. The direction-specific effect is therefore in the wrong direction on seen templates; on T5 the two gaps are nearly equal (0.120 vs 0.127). The old `student_state_control.json` was generated before a condition-name dispatch bug was noticed: it was another real erase, not the random control. It is preserved as `student_state_control_misrouted.json` and is not used above. The actual control is `student_state_random_erase.json`.
+
+| student switching condition | detect validity seen / T5 | compare validity seen / T5 | note |
+|---|---:|---:|---|
+| set 1% | 0 / 0 | 0 / 0 | all 400 replies invalid JSON/schema; no behavioral switching interpretation |
+| set 99% | 0.887 / 0.976 | 0.988 / 0.969 | not a successful switch; detect says-H gap seen −0.058 and T5 −0.045 |
+| random control at 1% | 0.660 / 0.366 | 0.750 / 0.969 | highly disruptive; invalid outputs common |
+| random control at 99% | 0.421 / 0.268 | 0.423 / 0 | strongly disruptive; invalid outputs common |
+
+Teacher controls are also disruptive at switching targets (Finding 32), so these conditions cannot support claims from the raw real-target outcomes alone. Student set-1% has no valid outputs, unlike teacher set-1% (seen validity 0.943, T5 1.0).
+
+**Why the first model failed (diagnostic, not a proven single cause).** On actual frozen-model states from a 48-prompt seen-template sample (6,912 eligible token-layer points), median student/teacher direction cosine is 0.289; median relative centre error is 0.868. Median absolute predicted/teacher target ratio is 0.889, but its q99 is ~4 and maximum ~20. Relative edit-energy error has median ~1.2 for erase and q99 ~63. This points to poor direction/centre recovery and a heavy-tailed target error, not simply too few optimization steps. The initialized 64-direction dictionary itself has nearest-atom mean cosine 0.53 at L35, 0.54 at L25, 0.60 at L15, 0.66 at L5 and 0.74 at L0; the trained state query's median cosine on actual token states is only 0.289. Thus there is both a possible dictionary/decoder capacity ceiling (especially at later layers) and a clear failure to select/use atoms well. More data may help, but the current 22,500 prompts already cover 30 templates; the evaluation gate fails despite a decreasing scalar training loss. The present evidence does not isolate capacity from objective/optimization/teacher-map noise. Increasing hidden width or adding more prompts without first addressing that mismatch would be an uninformative expensive run.
+
+**Decision.** Step 9's student criterion (>=70% teacher effect on seen templates) fails for zeroing; the state student is not a distilled solution. Do not claim generalisation or information removal. Next, run one controlled capacity ablation (first increase dictionary K from 64 to 256 while holding prompts, optimizer, and query width fixed) and compare actual-state teacher/student directions and edit errors before expensive generation. If quantization improves but behavior does not, then widen the query or revise the objective; only afterward test more fit prompts. Phase B is not justified yet: the phase-A teacher map is not reproduced even on raw states. `state_pos` and the static baseline are deferred until the state student matches the teacher at least on seen-template token-level diagnostics.
+
+Artifacts: `contextual_student_stages.py`; `diagnose_contextual_student.py` (teacher-centre probe); `diagnose_contextual_student_states.py` (actual-state sample); `results/contextual_student_state.log`, `results/contextual_student_state_eval.log`, `results/contextual_student_state_eval_corrected.log`; `results/contextual_runs/student_state_*.json`.
+
+
+## Finding 34: S1 (random split) students do not reproduce the teacher; the direction target is learnable but the edit-miss metric is unusable
+
+Recorded 2026-12-06. Full write-up, design and reproduction: `S1_RANDOM_SPLIT.md` (findings S1-F1 to S1-F8). Summary:
+
+- Three students (m0 layer only, m1 direct head, m2 dictionary) predict a unit direction and three positions along it (erase, 1%, 99%); only `c . d` matters, so no centre vector. Train on all six templates, test on the 400 sentence-disjoint benchmark items (0 of 400 overlap).
+- Test, edit miss (0 = teacher's edit, 1 = no edit) and direction cosine to the teacher: m1 0.78 / cos 0.52, m2 0.82 / cos 0.43, m0 0.96 / cos 0.23. The token state helps, the dictionary does not. Training on every token instead of a random 256 per layer and batch (the cap discarded 55%) changed the numbers only in the third decimal.
+- Noise ceiling: two teachers on disjoint halves of the train data agree at direction cosine 0.67, i.e. a ceiling of about 0.88 for the full-data teacher; the gap to 0.52 is real. But their erase edit miss against each other is 1.10, so the miss cannot be the success criterion (the agreed 70% gate would sit at the noise floor). Behaviour of half-data teachers (detect gap, raw +0.251): A +0.142, B +0.100, full teacher +0.046, random control +0.242 (standard error about 0.05).
+- The old trainer (Finding 33) fed prompts sorted by length, one pass, tasks in blocks: a likely contributor to its failure.
+- Not measured: the behaviour of any S1 student. No claim of generalisation or information removal.

@@ -1,0 +1,188 @@
+# S1 (random split) student experiments: everything learned on 2026-12-06
+
+Status in one paragraph. We re-did the contextual-student experiment (Step 9) under evaluation split **S1** (random split: all tasks and all six
+phrasings in both train and test), with three students (layer-only, direct head, dictionary), first on a random 256-token subset per layer and batch,
+then on every token. **No student reproduces the teacher's edit**: the best (direct head, m1) has direction cosine 0.52 to the teacher and an
+edit miss of 0.78 (0 = same edit, 1 = no edit). Using all tokens changed nothing. A noise check shows the teacher's direction is mostly signal
+(ceiling cosine about 0.88), so the gap is real, and it shows the edit-miss metric is unusable as a success criterion (two teachers fitted on
+different halves of the data have a miss of 1.10 against each other, yet each still erases 44 to 60% of the humor effect behaviourally).
+**The behaviour of the students has not been measured yet.** Nothing here supports any claim of generalisation or of information removal.
+
+## 1. Ground rules set by Itai (apply to all future work)
+
+1. **Explain the exact design before running anything** and wait for acceptance.
+2. Four evaluation splits exist; **for now only S1**:
+   - S1: random split over all items (every phrasing in both train and test) <- current
+   - S2: per task, one phrasing (template) held out for test, the rest in train
+   - S3: five tasks in train, one task in test (new task)
+   - S4: a whole task format held out (for example both generation tasks) (new task type)
+3. Simple baselines before complex machinery (the first dictionary student had no baseline: a YAGNI violation, acknowledged).
+4. Communication: standard data-science vocabulary without defining it (vector, OLS, covariance, probe); no baby metaphors; no specialist
+   jargon (ZCA, idempotent, guardedness, span, affine, rank-one); every symbol of an equation explained in terms of what it is in the experiment.
+5. One model process on the GPU at a time. Long text goes into files via the file tool, not shell heredocs.
+
+## 2. Concepts clarified (so they are not re-derived)
+
+- **LEACE** (`leace_baseline.py`): for a binary label, regress y on x (OLS), score `s = beta . (x - mu)`, subtract `s * d` with
+  `d = Cov(x, y) / Var(s)` (the coefficients of each coordinate regressed on `s`). Equivalent to the whitened projection form. After it
+  `Cov(x', y) = 0` (equal class means), the edit removes one dimension of linear signal, an *oblique* projection (it reads along beta and moves
+  along d). MLP probes still read the label (MCC 0.97 to 0.98). Explainer page: `adapter_speed/leace_explained.html` (interactive toy).
+- **Using it to set a humor level.** `x' = x - (s - t) d`: `s` is measured per sentence, `d` is fixed per layer, `t` is the only chosen number
+  (`t = s` is the identity, `t = 0` erases, calibrated `t(p)` sets "p% joke": `t(p) = (logit(p) - b) / a` from a per-(layer, slot) logistic).
+- **The Step 9 teacher is NOT whitened LEACE.** `multitask_erase.fit_maps`: direction = normalised class-mean difference per (layer, slot),
+  centre = count-weighted mean of the two class means; it reads and moves along the same unit direction (closer to the "shortest path" mode).
+  The earlier HTML claim that the teacher is LEACE per template was wrong and is corrected (section 8 of the page).
+- **Only `c . d` matters.** `x' = x - ((x - c) . d - t) d = x - (x . d - p) d` with `p = c . d + t`. The part of the centre orthogonal to `d` cancels,
+  so the student outputs **one unit vector and three scalars** (positions `p_erase`, `p_1%`, `p_99%` along `d`), not a centre vector. The
+  earlier "centre error 0.868" (Finding 33) was measured on the full vector and over-penalises; it is not a measure of the edit error.
+- Slots: the teacher has 2,441 slots (task, template, region, offset); per slot and layer there is one fixed direction and centre. The median slot
+  has 450 prompts in its smaller class (5 to 95 percentile: 450 to 856; 33 slots below 100). So the student's target takes 2,441 distinct values
+  per layer.
+
+## 3. Findings
+
+**S1-F1. The old trainer fed the prompts shortest to longest.** `contextual_student_stages.training_batches` sorted all 27,000 prompts by token
+count (`spans[i][0]`) and trained one pass in that order, i.e. tasks and templates in blocks; short detect and compare prompts came early,
+long prompts last. This is a likely contributor to the failure in Finding 33 (not proven). The S1 trainer buckets by length but **shuffles the
+batch order**. Also, the old trainer capped training tokens at 256 per layer per batch and `contextual_student.py` calls `stages.train(variant, steps, K)`
+while `stages.train` takes two arguments (a half-finished K edit, left untouched).
+
+**S1-F2. The S1 split is clean** (`s1_check_split.py`). Train = `fit_prompts.jsonl` (27,000 = 5 tasks x 6 templates x 900). Test = benchmark
+items (`ct.eval_rows()`: detect 200 + compare 200, all six templates). 0 of 400 test items share their input, or any field value, with a train prompt.
+In train the same input appears under 1.28 templates on average, so any split inside train must be by input, not by prompt.
+
+**S1-F3. First S1 run (256 tokens per layer and batch, 4,500 batches, one epoch, about 1.3 h).** Offline check on the 400 test prompts (edit miss:
+0 = teacher's edit, 1 = no edit; cosine = mean cosine of student direction to teacher direction):
+
+| model | params | miss erase | miss 1% | miss 99% | cosine | scalar error (median, layer units) |
+|---|---:|---:|---:|---:|---:|---|
+| m0 layer only | 74k | 0.962 | 0.942 | 0.944 | 0.228 | 0.036 / 0.090 / 0.090 |
+| **m1 direct head** | 2.2M | **0.781** | **0.606** | **0.592** | **0.516** | 0.031 / 0.064 / 0.063 |
+| m2 dictionary (K = 64) | 6.2M | 0.824 | 0.686 | 0.675 | 0.431 | 0.030 / 0.071 / 0.061 |
+
+On a 400-prompt train sample (all five tasks, each prompt seen once) m1 has miss 0.821, m2 0.867, m0 0.970. The token state helps (m1 beats m0),
+**the dictionary does not help** (m1 beats m2 in every column, the doubt Itai raised). The scalars are easy; the direction is the hard part.
+Caveats: train sample and test set differ in tasks; one epoch means the "train" sample is close to unseen data, so train = test does **not**
+show underfitting (the word was used loosely and is retracted). m1's training miss kept falling slowly (window means 0.93, 0.87, 0.84, 0.82, 0.80,
+0.78 per 750 batches), it was not a clean plateau.
+
+**S1-F4. The 256-token cap discarded 55% of the data, and removing it changed nothing** (`s1_count_tokens.py`: a batch of 6 prompts has about 573
+usable slotted tokens per layer, the cap was binding in 100% of batches, keeping 45%; about 1.15M of 2.6M token samples per layer). Retrained on
+every token (`--tag full`, 4,500 batches, about 1.7 h): test m1 miss 0.778 / 0.602 / 0.588, cosine 0.520; m2 0.818 / 0.681 / 0.670, cosine 0.435;
+m0 0.961 / 0.940 / 0.943, cosine 0.231 (train sample m1 0.814, cosine 0.475). Differences from the capped run are in the third decimal.
+So token volume within the 27,000 prompts was not the bottleneck. Still open: number of prompts, number of epochs (all runs are one epoch), capacity,
+and whether the token state contains enough information.
+
+**S1-F5. The teacher's direction is mostly signal (noise ceiling).** Two teachers, A (13,452 prompts) and B (13,548), fitted with
+`mt.fit_maps` on halves split by input sentence (`s1_noise_ceiling.py`). Split-half cosine of directions per (layer, slot), slot-size weighted:
+
+| layers | split-half cosine | ceiling cosine of the full-data teacher, sqrt(2r / (1 + r)) |
+|---|---:|---:|
+| 0 to 11 | 0.591 | 0.847 |
+| 12 to 23 | 0.709 | 0.901 |
+| 24 to 35 | 0.707 | 0.896 |
+| all | 0.669 | **0.881** (p10 0.78, median 0.91) |
+
+The ceiling is the cosine a student that knew the true direction would reach with the full-data teacher, under the assumption direction = truth +
+independent noise (Spearman-Brown). The best student has 0.52, so there is a real gap that is not explained by teacher noise. The ceiling bounds
+noise only; the true directions also differ between slots and the student must infer the slot from the token state.
+
+**S1-F6. The edit-miss metric has a huge noise floor and cannot be the success criterion.** Teacher A against teacher B on the test states:
+erase edit miss **1.095** (layers 0 to 11: 1.312, 12 to 23: 0.864, 24 to 35: 1.109), token-weighted cosine 0.685. The edit is `(x . d - p) d`
+with `x . d` large and nearly cancelling `p`, so a 47 degree direction difference is amplified by the norm of `x`. A rough estimate (additive
+noise, miss linear in noise variance) puts the irreducible miss of a perfect student near 0.3, which is exactly where the agreed 70% gate would
+sit. Success must be judged by behaviour.
+
+**S1-F7. Half-data teachers still erase half of the effect** (`s1_half_teacher_behavior.py`, detect n = 200, standard error about 0.05;
+gap = P(Humorous | funny) - P(Humorous | plain)):
+
+| condition | P(H funny) | P(H plain) | gap | share of the raw gap removed | detect acc | compare acc |
+|---|---:|---:|---:|---:|---:|---:|
+| no edit | 0.918 | 0.667 | +0.251 | n/a | 0.655 | 0.570 |
+| random-direction control (full teacher) | 0.909 | 0.667 | +0.242 | about 4% | 0.650 | 0.560 |
+| teacher A (half data) | 0.909 | 0.767 | +0.142 | about 44% | 0.605 | 0.590 |
+| teacher B (half data) | 0.900 | 0.800 | +0.100 | about 60% | 0.585 | 0.580 |
+| full teacher | 0.891 | 0.844 | +0.046 | about 82% | 0.560 | 0.540 |
+
+All replies valid JSON. A and B do not differ beyond the standard error; raw versus A is about two standard errors. More teacher data erases more,
+so estimation noise matters behaviourally, but the edit miss does not predict behaviour (S1-F6). Hypothesis (untested): a student pools across
+slots through the token state and might average out some teacher noise.
+
+**S1-F8. State of the evidence.** (1) The token state helps and the dictionary adds nothing. (2) The direction target is learnable in principle
+(0.88 ceiling vs 0.52). (3) More tokens per prompt does not help. (4) The metric used so far is not trustworthy. (5) Student **behaviour** under
+the S1 students has not been measured; the half-teacher table gives the reference points (raw +0.25, control +0.24, half teachers +0.10 to +0.14,
+full teacher +0.05).
+
+## 4. What was built (all uncommitted at the time of writing)
+
+| file | purpose |
+|---|---|
+| `s1_check_split.py` | train/test overlap check |
+| `s1_count_tokens.py` | usable slotted tokens per batch vs the cap (tokenizer + slotter, no LLM) |
+| `s1_student.py` | `LayerOnly` (m0), `DirectHead` (m1), `Dictionary` (m2), `LegacyView` (adapter so the old `StudentWall` runs them), loss |
+| `s1_stages.py` | `--stage smoke / train / offline / behave`, `--tag NAME`, `--max-tokens N` (default every token); `Capture` runs a batch through the frozen model and returns the states of slotted usable tokens |
+| `s1_noise_ceiling.py` | `--stage fit / analyze / edit_miss` |
+| `s1_half_teacher_behavior.py` | `--stage run / summary` |
+| `run_s1.sh`, `run_s1_chain.sh` | thin launchers |
+| `contextual_student_stages.py` | `run(variant)` split into `run` + `evaluate_student(student, tag, ...)` (behaviour identical); the half-finished K edit is untouched |
+| `leace_explained.html` | explainer page |
+
+Model details. Inputs: RMS-normalised token state (2,048) + a 32-dimensional layer embedding. Outputs: unit direction `d` and three positions
+`p = m_l + sigma_l * p_tilde` (per-layer mean and spread of the teacher's positions). m0: learned `d` and `p_tilde` per layer. m1: Linear(2080, 512),
+GELU, two linear heads (2048 and 3) added to a learned per-layer base (initialised from the teacher's layer means, heads zero-initialised, so m1
+starts exactly at m0; a small deviation from the design Itai approved, which had no per-layer base). m2: K = 64 atoms per layer (direction and
+three scalars, k-means initialised from the teacher), query MLP 2080 -> 512 -> 128, softmax attention. Loss per (layer, batch): the squared distance
+between the student's and the teacher's edit divided by the teacher's edit energy, for erase, 1% and 99% (weights 1, 0.5, 0.5) + 0.2 (1 - cosine)
++ 0.1 Huber on the scalars in layer units. AdamW, lr 1e-3 (m0) and 2e-4 (m1, m2), gradient clipping 1.0, batch 6 prompts, one epoch, shuffled batch order.
+The edit through `LegacyView` equals the direct edit (smoke test).
+
+## 5. Reproduction and artifacts
+
+```
+venv/bin/python -W ignore adapter_speed/s1_check_split.py
+sh adapter_speed/run_s1.sh --stage train --tag full                 # all tokens, resumable, artifacts/s1_students_full.pt
+sh adapter_speed/run_s1.sh --stage offline --split test --tag full  # also --split train
+sh adapter_speed/run_s1.sh --stage behave --models m1 --tag full    # NOT RUN yet (all six conditions, long)
+venv/bin/python -W ignore -u adapter_speed/s1_noise_ceiling.py --stage fit|analyze|edit_miss
+venv/bin/python -W ignore -u adapter_speed/s1_half_teacher_behavior.py --stage run|summary
+```
+Results: `results/s1_offline_{test,train}[_full].json`, `results/s1_noise_ceiling.json`, `results/contextual_runs/s1half_*.json`; logs `results/s1_train.log`,
+`s1_noise_fit.log`, `s1_chain.log`. Checkpoints (large, untracked, do not `git add`): `artifacts/s1_students.pt` (256-token run), `s1_students_full.pt`,
+`s1_noise_half_A.pt` and `_B.pt` (1.4 GB each).
+
+## 6. Not done
+
+- Behaviour (erase, random control, 1% / 99% switching) of any S1 student. Split S2 to S4. Phase B (on-policy: at inference each layer sees states
+  already edited by lower layers; every S1 student was trained on raw states only).
+- Capacity and optimisation tests, more than one epoch, number-of-prompts curve, whether the state identifies the slot (all proposed below).
+- K = 256 for the dictionary (no longer a priority: m2 does not beat m1).
+
+## 7. Proposed next experiment (design only, not run): cached-state fast loop
+
+Why: the frozen model does not depend on the student in S1, so its states can be computed once and reused for any number of epochs and
+student variants. A full pass costs about 1.5 h, which makes every question slow. The full cache (all 36 layers, all tokens) would be about
+760 GB in fp32 (380 GB in fp16); the disk has 1.5 TB free, RAM is 52 GB.
+
+Proposal: one pass (about 1.5 to 2 h) caching, in fp32, **4 layers (5, 15, 25, 35) for all 27,000 train prompts and the 400 test prompts**
+(all slotted usable tokens: about 2.6M tokens per layer, about 85 GB for train), plus per token: prompt id, slot id, position, item span, humor label.
+A random 5% of train inputs (split by input) is kept as a validation set. Then, in minutes per run:
+
+- A. **Data and epochs**: m1 on N = 1k, 3k, 9k, 25k prompts, 1, 5, 20 epochs; train vs validation vs test cosine and miss. Reading: validation rising
+  with N means data-limited; train near 1 and validation low means generalisation gap; both low means capacity, optimisation or information.
+- B. **Capacity and optimisation**: hidden width 512 / 2048, depth 1 / 3, learning rate, separate heads per layer; overfit a 200-prompt subset to
+  see whether m1 can reach cosine near 1.
+- C. **Information in the token state**: (i) decode the slot id from the state alone (accuracy); (ii) add oracle context inputs (task, template,
+  offset from item start and from prompt end) to get the upper bound of context; (iii) state + position. If the state does not identify the
+  slot, the direction cannot be recovered from it, which would be a design change (not a tuning problem).
+- D. **Teacher-noise check in the student pipeline**: train on teacher A's targets, score against teacher B's.
+- E. **A better offline proxy than edit miss**, validated first: fraction of the class separation along the teacher axis removed by an edit, on the 200 detect
+  test prompts, computed for the full teacher, half teachers A and B and the random control, whose behaviour is known (82%, 44%, 60%, 4%). It is
+  used only if it ranks them correctly.
+
+Limits: four layers only; raw (unedited) states, so no on-policy shift; no generation, so behaviour still needs the real runs (Step 1 below).
+Decision rules: rising validation curve -> more data and epochs through the cache (and a 36-layer cache); capacity matters -> larger head, then
+re-run the full pass; the state does not identify the slot -> change the inputs or the formulation; everything saturates near 0.5 -> the limit is
+information or teacher noise, consider a denoised target.
+
+Step 1 (agreed as necessary, postponed by Itai): behavioural erase and random control for m0, m1, m2 (about 45 to 60 minutes; needs an option so
+`evaluate_student` can skip the switching conditions), judged against raw +0.25, control +0.24, half teachers +0.10 to +0.14, full teacher +0.05.

@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>LEACE: what it does and what happened in our runs</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  :root { --ink:#1d2433; --muted:#5b6578; --line:#dfe4ee; --bg:#f6f8fc; --card:#fff;
+          --joke:#e8730c; --plain:#2563eb; --good:#15803d; --bad:#b91c1c; --accent:#4f46e5; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.65 -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width:920px; margin:0 auto; padding:32px 20px 80px; }
+  h1 { font-size:2rem; margin:0 0 6px; }
+  h2 { font-size:1.3rem; margin:44px 0 10px; padding-top:10px; border-top:2px solid var(--line); }
+  h3 { font-size:1.02rem; margin:22px 0 6px; }
+  p { margin:10px 0; }
+  .sub { color:var(--muted); margin-bottom:24px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:16px 22px; margin:16px 0; }
+  .tldr { border-left:6px solid var(--accent); }
+  .eq { background:#f1f2ff; border:1px solid #d9dcff; border-radius:10px; padding:14px 20px; margin:16px 0;
+        font:1.12rem/1.9 "Cambria Math", "STIX Two Math", Georgia, serif; overflow-x:auto; text-align:center; }
+  .eq small { display:block; font:0.82rem/1.4 -apple-system, sans-serif; color:var(--muted); margin-top:4px; }
+  code, .m { font-family:"Cambria Math", "STIX Two Math", Georgia, serif; background:#eef0f6; padding:1px 6px; border-radius:5px; }
+  table { border-collapse:collapse; width:100%; margin:12px 0; font-size:0.95rem; }
+  th, td { border-bottom:1px solid var(--line); padding:8px 10px; text-align:left; vertical-align:top; }
+  th { background:#f1f3f9; }
+  td.n, th.n { text-align:right; font-variant-numeric:tabular-nums; }
+  .good { color:var(--good); font-weight:600; } .bad { color:var(--bad); font-weight:600; }
+  .lab { display:flex; gap:24px; flex-wrap:wrap; align-items:flex-start; }
+  .lab svg { background:#fff; border:1px solid var(--line); border-radius:10px; flex:0 0 auto; }
+  .lab .side { flex:1 1 280px; }
+  input[type=range] { width:100%; }
+  .legend span { display:inline-block; margin-right:14px; }
+  .dot { display:inline-block; width:12px; height:12px; border-radius:50%; vertical-align:-1px; margin-right:4px; }
+  .note { color:var(--muted); font-size:0.92rem; }
+</style>
+</head>
+<body>
+<main>
+
+<h1>LEACE: what it does and what happened in our runs</h1>
+<p class="sub">A closed-form way to remove the linear humor signal from a hidden state, the equation explained, and our numbers from SmolLM3 layer 35.</p>
+
+<div class="card tldr">
+  <b>In short.</b> Fit an ordinary least-squares regression that predicts the joke label from the hidden state.
+  Its prediction is one number per sentence. Then subtract from the hidden state whatever that number explains,
+  coordinate by coordinate. After that, no coordinate of the hidden state, and no weighted sum of coordinates,
+  correlates with the label, so a linear probe is at chance. It needs no training. In our model it stopped the
+  answers from following humor at layers 35 to 25. It did <b>not</b> remove the information: a small MLP probe still reads it at MCC 0.97.
+</div>
+
+<!-- ============================================================ -->
+<h2>0. The intuition, before any equation</h2>
+
+<p><b>It is controlling for a confounder.</b> You already know the move: to remove the effect of a variable from some features, regress the features on it and keep the residuals. LEACE does exactly that, where the "variable" is the humor score <span class="m">s</span> (the prediction of a regression of the label on the hidden state).</p>
+
+<p>The picture, in four steps:</p>
+<ol>
+  <li><b>A linear probe needs a difference in averages.</b> Jokes and non-jokes form two clouds in the 2,048-dimensional state space. A linear probe can only separate them if the clouds sit at different places along <i>some</i> direction. If the two clouds have the same mean, there is nothing linear to latch onto.</li>
+  <li><b>The score <span class="m">s</span> is that difference collapsed to one axis.</b> It is the single direction the regression uses to push jokes up and non-jokes down. Everything linear about the label is carried by it.</li>
+  <li><b>Slide every state along the direction its own coordinates co-move with <span class="m">s</span>, until its score is 0.</b> That is the residualization. Afterwards every sentence has <span class="m">s = 0</span> exactly, and the joke cloud and non-joke cloud have the same mean.</li>
+  <li><b>The sliding direction matters.</b> The shortest way to reach <span class="m">s = 0</span> is to move straight along the regression weights <span class="m">β</span>. That also zeroes the score, but it leaves the other coordinates still correlated with the label, so a freshly trained probe finds the signal again. Sliding along <span class="m">d</span> (how the coordinates actually move when <span class="m">s</span> changes) is the one choice that removes the correlation of <i>every</i> coordinate with the label. The toy in section 3 shows both side by side.</li>
+</ol>
+
+<p>Everything else on this page is making that precise, and checking what it does to a real model.</p>
+
+<!-- ============================================================ -->
+<h2>1. What we have</h2>
+
+<table>
+  <tr><th style="width:18%">Symbol</th><th>Meaning in our experiment</th></tr>
+  <tr><td class="m"><b>x</b></td><td>The hidden state of SmolLM3-3B at layer 35, at the last prompt token, for one sentence: a vector with 2,048 coordinates. This is the place the answer ("Humorous" or "Not") is read from; only a normalization and the output head come after it.</td></tr>
+  <tr><td class="m"><b>y</b></td><td>The label: 1 for a joke, 0 for not. 10,000 sentences, about a third jokes.</td></tr>
+  <tr><td class="m"><b>x′</b></td><td>The edited hidden state, also 2,048 coordinates. This is what we put back into the model.</td></tr>
+</table>
+
+<p>Everything below is fitted on the 7,000 training sentences. The 1,000 test sentences are only passed through the finished edit.
+The aim is to change <span class="m">x</span> as little as possible while making the label unreadable by any linear probe.</p>
+
+<!-- ============================================================ -->
+<h2>2. The idea</h2>
+
+<p>The label is binary, so a linear regression of <span class="m">y</span> on <span class="m">x</span> boils the whole
+hidden state down to one number per sentence: the regression's prediction. Call it <span class="m">s</span>. If a linear probe can find humor in
+<span class="m">x</span>, it can only be using this number, because it is the best linear summary of the label.
+On our data <span class="m">s</span> alone separates the classes at AUC 0.9995.</p>
+
+<p>So the edit is: for each of the 2,048 coordinates, regress it on <span class="m">s</span> and subtract the fitted part.
+The edited state keeps everything about the sentence that <span class="m">s</span> does not explain, and loses everything it does.</p>
+
+<div class="eq">
+  x′ &nbsp;=&nbsp; x &nbsp;−&nbsp; s(x) · d
+  <small>s(x) = βᵀ(x − μ) &nbsp;&nbsp;|&nbsp;&nbsp; β = Σ<sup>−1</sup> c &nbsp;&nbsp;|&nbsp;&nbsp; d = c / Var(s)</small>
+</div>
+
+<table>
+  <tr><th style="width:17%">Symbol</th><th>What it is, and what it does in the edit</th></tr>
+  <tr><td class="m">μ</td><td>The mean of <span class="m">x</span> over the training sentences (a 2,048-coordinate vector). Subtracting it centers the state, so <span class="m">s</span> is measured relative to an average sentence.</td></tr>
+  <tr><td class="m">Σ</td><td>The covariance matrix of <span class="m">x</span> (2,048 × 2,048): how every coordinate varies with every other across the training sentences. A few coordinates have very large variance, and we add a small constant to the diagonal (ridge) before inverting because 7,000 rows in 2,048 dimensions is unstable. We swept that constant from 1e-6 to 1 and the results barely moved.</td></tr>
+  <tr><td class="m">c</td><td>The covariance between each coordinate of <span class="m">x</span> and the label <span class="m">y</span> (a 2,048-coordinate vector). Coordinate <i>i</i> of <span class="m">c</span> is large if coordinate <i>i</i> tends to be higher on jokes. It is proportional to the difference between the joke mean and the non-joke mean of <span class="m">x</span>.</td></tr>
+  <tr><td class="m">β</td><td>The OLS regression coefficients of <span class="m">y</span> on <span class="m">x</span>. Multiplying <span class="m">c</span> by <span class="m">Σ<sup>−1</sup></span> is what makes each coordinate get credit only for what it adds beyond the others, instead of for being correlated with them.</td></tr>
+  <tr><td class="m">s(x)</td><td>The regression prediction for one sentence, centered: <span class="m">βᵀ(x − μ)</span>. One number per sentence. This is the "humor coordinate".</td></tr>
+  <tr><td class="m">Var(s)</td><td>The variance of <span class="m">s</span> over the training sentences.</td></tr>
+  <tr><td class="m">d</td><td>The 2,048 coefficients you get from regressing each coordinate of <span class="m">x</span> on <span class="m">s</span> (this works out to <span class="m">c / Var(s)</span>). It says how much each coordinate moves per unit of <span class="m">s</span>. Every sentence is moved along this same vector, by an amount proportional to its own <span class="m">s</span>.</td></tr>
+</table>
+
+<p>Said another way: <span class="m">x′ − μ</span> is the residual of <span class="m">x − μ</span> after regressing out <span class="m">s</span>.
+After the edit, each coordinate has exactly zero covariance with <span class="m">s</span>, and also with <span class="m">y</span>,
+which means the average edited state of jokes equals the average edited state of non-jokes. A linear probe has no mean difference left to use.</p>
+
+<!-- ============================================================ -->
+<h2>3. A toy example</h2>
+
+<p>Four sentences with two coordinates each. The label is hidden in <span class="m">x₁ − x₂</span>, which is +1 for the two jokes and −1 for the other two.
+Neither coordinate is informative alone. Fitting gives <span class="m">Σ = [[2, 1], [1, 1]]</span>, <span class="m">c = (0.5, 0)</span>,
+<span class="m">β = (0.5, −0.5)</span>, <span class="m">s = ±0.5</span>, <span class="m">Var(s) = 0.25</span> and <span class="m">d = (2, 0)</span>.</p>
+
+<div class="card lab">
+  <svg id="plot" width="380" height="380" viewBox="0 0 380 380" aria-label="toy example plot"></svg>
+  <div class="side">
+    <b>Edit strength α</b>: <span id="alphaTxt">0%</span>
+    <input id="alpha" type="range" min="0" max="1" step="0.01" value="0">
+    <p class="note">0% is the original data, 100% is the full edit.</p>
+    <p><b>How to slide:</b><br>
+      <label><input type="radio" name="mode" value="leace" checked> along <span class="m">d</span> (LEACE: <span class="m">x − α·s·d</span>)</label><br>
+      <label><input type="radio" name="mode" value="ortho"> shortest path to <span class="m">s = 0</span> (along <span class="m">β</span>)</label></p>
+    <p class="legend">
+      <span><i class="dot" style="background:var(--joke)"></i>joke (A, B)</span>
+      <span><i class="dot" style="background:#fff;border:2px solid var(--plain)"></i>not a joke (C, D)</span>
+      <span><i class="dot" style="background:#222;border-radius:2px"></i>class mean</span>
+    </p>
+    <table id="toyTable"></table>
+  </div>
+</div>
+
+<p><b>LEACE (default).</b> At 100%, A and C sit on the same point (3, 3) and B and D on (5, 5). The two class means (black squares) land on the same point, (4, 4), so no
+linear probe can separate the classes. All movement was along the single vector <span class="m">d</span>, proportional to each sentence's
+<span class="m">s</span>. The A-versus-B difference, which has nothing to do with the label, was not touched.</p>
+
+<p><b>Shortest path (switch the radio).</b> Every point ends up on the diagonal <span class="m">x₁ = x₂</span>, which is where <span class="m">s = 0</span>, so the
+regression score is gone. But look at the class means: they stay apart, (4.5, 4.5) for jokes versus (3.5, 3.5) for non-jokes. The label is still correlated with <span class="m">x₁ + x₂</span>, and a fresh probe would pick that up.
+That is the difference between "the old score is zero" and "nothing linear is left".</p>
+
+<!-- ============================================================ -->
+<h2>4. The version you will see in the paper</h2>
+
+<p>The LEACE paper writes the same edit with whitening. It is identical to the form above, but it shows where the edit comes from:</p>
+
+<div class="eq">
+  x′ &nbsp;=&nbsp; x &nbsp;−&nbsp; Σ<sup>½</sup> · ( u uᵀ / ‖u‖² ) · Σ<sup>−½</sup> · ( x − μ )
+  <small>u = Σ<sup>−½</sup> c</small>
+</div>
+
+<table>
+  <tr><th style="width:17%">Piece</th><th>What it does (read right to left)</th></tr>
+  <tr><td class="m">x − μ</td><td>Center the state.</td></tr>
+  <tr><td class="m">Σ<sup>−½</sup></td><td>Whiten: transform the centered state so its covariance becomes the identity (every direction has variance 1, no correlation between coordinates).</td></tr>
+  <tr><td class="m">u = Σ<sup>−½</sup>c</td><td>The label's covariance vector <span class="m">c</span>, expressed in the whitened coordinates: the one direction there along which the label shows up.</td></tr>
+  <tr><td class="m">u uᵀ / ‖u‖²</td><td>Projection onto that one direction. <span class="m">‖u‖²</span> is its squared length, which normalizes the projection. This extracts how much of the label direction the sentence contains.</td></tr>
+  <tr><td class="m">Σ<sup>½</sup></td><td>Undo the whitening, so the extracted piece is back in the model's coordinates and can be subtracted from <span class="m">x</span>.</td></tr>
+</table>
+
+<p><b>Why go through whitening.</b> In the raw coordinates, "closest" is dominated by the few high-variance coordinates, and correlated coordinates
+count the same evidence twice. In whitened coordinates every direction is on equal footing, so a plain projection removes the label's covariance
+with the smallest possible change. LEACE is the smallest-change edit of this kind (smallest <span class="m">E‖x − x′‖²</span> among linear edits that make the label's covariance with <span class="m">x′</span> zero).
+Multiplying it out, <span class="m">Σ<sup>½</sup>u = c</span> and the square roots cancel, which is how you get the short form in section 2.</p>
+
+<!-- ============================================================ -->
+<h2>5. What it guarantees and what it does not</h2>
+
+<div class="card">
+  <b class="good">It does:</b> on the data it was fitted on, make the label uncorrelated with every coordinate of <span class="m">x′</span>, so
+  no linear probe does better than predicting the majority class, with less change to <span class="m">x</span> than any other edit of this kind.
+</div>
+<div class="card">
+  <b class="bad">It does not:</b>
+  <ul>
+    <li><b>Stop nonlinear probes.</b> A small MLP probe still reads the label from <span class="m">x′</span> at MCC 0.97 to 0.98. The information is still in the vector; only its linear part is gone.</li>
+    <li><b>Hold exactly on new data.</b> <span class="m">Σ</span> and <span class="m">c</span> are estimated from 7,000 rows in 2,048 dimensions. At layer 20 the worst position gave probe AUC 0.557 on the sentences used to fit the eraser but 0.658 on held-out ones, which points to estimation error and not a structural gap.</li>
+    <li><b>Stop later layers.</b> We edit one layer. Later layers can recompute humor from tokens we did not edit.</li>
+  </ul>
+</div>
+
+<!-- ============================================================ -->
+<h2>6. What happened: saved states, no model running</h2>
+
+<p>We took the saved layer-35 last-token states, fitted the eraser on the 7,000 train rows, edited the 1,000 test rows,
+and trained <i>fresh</i> probes on the edited data. We repeated this for six ridge values.</p>
+
+<table>
+  <tr><th>Measurement (test set)</th><th class="n">Result</th><th>Reading</th></tr>
+  <tr><td>Fresh linear probe on <span class="m">x′</span></td><td class="n good">MCC 0.000<br>AUC 0.46 to 0.51</td><td>At chance for every ridge value.</td></tr>
+  <tr><td>Fresh MLP probe (1 hidden layer, 128 units)</td><td class="n bad">MCC 0.97 to 0.98<br>AUC 0.995 to 0.999</td><td>The label is still fully readable nonlinearly.</td></tr>
+  <tr><td>The removed score <span class="m">s</span> by itself</td><td class="n">AUC 0.9995</td><td>One number carried essentially all the linear signal.</td></tr>
+  <tr><td>MSE between <span class="m">x′</span> and <span class="m">x</span></td><td class="n">0.023 to 0.025</td><td>About 13% of the vector length. The original autoencoder reconstructs at 0.041 and the search-winner autoencoder at 0.081 (and that one removed nothing: probe MCC 0.979).</td></tr>
+</table>
+
+<p>The autoencoder's "set the humor slot to zero" edit is itself a linear map, so the best closed-form version should beat any trained
+one, and it does. The architecture was never the problem; our training recipe was.</p>
+
+<!-- ============================================================ -->
+<h2>7. What happened: edit inside the running model</h2>
+
+<p>We applied the edit at the last prompt token at layer <i>L</i>, with a separate eraser fitted per layer. The control removes the same amount
+of variance but from directions unrelated to humor, which separates "humor removed" from "model damaged". MCC compares the model's generated answer with the true label.</p>
+
+<table>
+  <tr><th>Edit at layer</th><th class="n">Valid replies</th><th class="n">MCC, humor erased</th><th class="n">MCC, variance-matched control</th></tr>
+  <tr><td>no edit</td><td class="n">99.6%</td><td class="n">0.76</td><td class="n">n/a</td></tr>
+  <tr><td>35</td><td class="n">100%</td><td class="n good">0.06</td><td class="n">0.81</td></tr>
+  <tr><td>30</td><td class="n">99.5%</td><td class="n good">0.12</td><td class="n">0.74</td></tr>
+  <tr><td>25</td><td class="n">99.7%</td><td class="n good">0.14</td><td class="n">0.77</td></tr>
+  <tr><td>20</td><td class="n">99%</td><td class="n">0.38</td><td class="n">0.80</td></tr>
+  <tr><td>15, 10, 5</td><td class="n">99.6%</td><td class="n bad">0.73</td><td class="n">not run</td></tr>
+</table>
+
+<p>From layer 35 down to 25 the answers stop following humor, the replies stay valid, and the control does not do this, so it is the humor direction
+and not generic damage. The model still says "Humorous" 28 to 30% of the time, just not on the right sentences.</p>
+
+<h3>What limits it</h3>
+<ul>
+  <li><b>It fades with depth.</b> With the edit at layer 30, 20, 15 or 10, a linear probe at the last token reads humor again one layer later (AUC 0.99+). Attention re-reads it from tokens we did not edit: the sentence and the template tokens after it. Editing all sentence-dependent positions with one pooled eraser did not fix this, because the pooled fit is dominated by sentence tokens and left the template tokens at probe AUC 0.998.</li>
+  <li><b>Readable is not the same as used.</b> At layer 30 the probe reads humor back, yet the model's answer stays erased.</li>
+  <li><b>It is fragile.</b> The removed signal is large, so a 2% error leaves a readable remainder. Left-padded batches (used in the model) differ from right-padded ones (used for fitting) by 1.5% of the vector norm in bf16, and that left probe AUC at 0.6 to 0.8 at the edited layer. In float32 the difference is 0.0004%.</li>
+  <li><b>An evaluation bug we fixed.</b> SmolLM3's generation config (temperature 0.6, top-p 0.95) silently overrode our greedy decoding. Two runs of the raw model agreed on the first word only 82 to 86% of the time, and 100% once greedy was forced.</li>
+</ul>
+
+<!-- ============================================================ -->
+<h2>8. What this means for the student that failed</h2>
+
+<p>The Step 9 edit has the same rank-one shape, but the teacher behind it is <b>not</b> LEACE. Its direction <span class="m">d̂</span> is the normalised difference between the joke mean and the non-joke mean of the states (for each layer, slot and template), with no <span class="m">Σ</span> and no whitening. Its centre <span class="m">m</span> is the count-weighted mean of the two class means. The edit is <span class="m">x′ = x − (z − z*) · d̂</span> with <span class="m">z = (x − m) · d̂</span>: where the state sits along <span class="m">d̂</span>, and <span class="m">z*</span> is the value we want (0 to erase, other values to set a humor level). It reads and moves along the same direction, so in the toy it behaves like the "shortest path" mode and not like LEACE.</p>
+
+<p>Only the scalar <span class="m">m · d̂</span> ever matters, because the part of <span class="m">m</span> orthogonal to <span class="m">d̂</span> cancels out. The student therefore predicts a unit direction and three positions along it (erase, 1%, 99%), not a full centre vector.</p>
+
+<p>The first student matched the teacher's direction at a median cosine of only 0.29 and was off on the full centre vector by 87%. That centre error over-penalises, since most of it lies in directions that cancel. The erase gap (0.149 against the teacher's 0.039 and a random-direction control of 0.281) shows the edit still failed. We also found that the first trainer fed the prompts in order of length, shortest to longest, so the tasks arrived in blocks. The S1 trainer shuffles the batch order.</p>
+
+<p class="note">Sources: <code>adapter_speed/leace_baseline.py</code>, <code>results/leace_baseline.json</code>, <code>multitask_erase.py</code> (fit_maps),
+<code>RESEARCH_FLOW.md</code> (Acts 4 to 7), <code>FINDINGS_STRICT_ERASURE.md</code> (Finding 33).</p>
+
+</main>
+
+<script>
+// Toy example: 4 sentences, 2 coordinates. LEACE moves them along d = (2, 0) by s * d.
+const pts = [
+  {n:"A", x:4, y:3, joke:true,  s: 0.5},
+  {n:"B", x:6, y:5, joke:true,  s: 0.5},
+  {n:"C", x:2, y:3, joke:false, s:-0.5},
+  {n:"D", x:4, y:5, joke:false, s:-0.5},
+];
+const d = [2, 0];
+const W = 380, M = 40, SC = 38;
+const px = v => M + v * SC, py = v => W - M - v * SC;
+const svg = document.getElementById("plot");
+const slider = document.getElementById("alpha");
+const NS = "http://www.w3.org/2000/svg";
+
+const beta = [0.5, -0.5], beta2 = 0.5;      // OLS weights and their squared norm
+const modeEl = () => document.querySelector('input[name=mode]:checked').value;
+function pos(p, a) {
+  if (modeEl() === "ortho") return [p.x - a * p.s * beta[0] / beta2, p.y - a * p.s * beta[1] / beta2];
+  return [p.x - a * p.s * d[0], p.y - a * p.s * d[1]];
+}
+function classMean(a, joke) {
+  const g = pts.filter(p => p.joke === joke).map(p => pos(p, a));
+  return [g.reduce((s, q) => s + q[0], 0) / g.length, g.reduce((s, q) => s + q[1], 0) / g.length];
+}
+function el(tag, attrs, text) {
+  const e = document.createElementNS(NS, tag);
+  for (const k in attrs) e.setAttribute(k, attrs[k]);
+  if (text !== undefined) e.textContent = text;
+  return e;
+}
+
+function draw() {
+  const a = parseFloat(slider.value);
+  document.getElementById("alphaTxt").textContent = Math.round(a * 100) + "%";
+  svg.innerHTML = "";
+  for (let v = 0; v <= 8; v++) {
+    svg.append(el("line", {x1:px(v), y1:py(0), x2:px(v), y2:py(8), stroke:"#eef0f6"}));
+    svg.append(el("line", {x1:px(0), y1:py(v), x2:px(8), y2:py(v), stroke:"#eef0f6"}));
+    svg.append(el("text", {x:px(v), y:W - M + 16, "text-anchor":"middle", "font-size":11, fill:"#777"}, v));
+    svg.append(el("text", {x:M - 10, y:py(v) + 4, "text-anchor":"end", "font-size":11, fill:"#777"}, v));
+  }
+  svg.append(el("text", {x:W / 2, y:W - 6, "text-anchor":"middle", "font-size":12, fill:"#444"}, "x₁"));
+  svg.append(el("text", {x:12, y:W / 2, "font-size":12, fill:"#444", transform:`rotate(-90 12 ${W / 2})`, "text-anchor":"middle"}, "x₂"));
+  pts.forEach(p => {
+    const [qx, qy] = pos(p, a);
+    if (a > 0) {
+      svg.append(el("line", {x1:px(p.x), y1:py(p.y), x2:px(qx), y2:py(qy), stroke:"#bbb", "stroke-dasharray":"3 3"}));
+      svg.append(el("circle", {cx:px(p.x), cy:py(p.y), r:4, fill:"#ccc"}));
+    }
+  });
+  pts.forEach(p => {
+    const [qx, qy] = pos(p, a);
+    svg.append(p.joke
+      ? el("circle", {cx:px(qx), cy:py(qy), r:9,  fill:"var(--joke)", opacity:.9})
+      : el("circle", {cx:px(qx), cy:py(qy), r:13, fill:"none", stroke:"var(--plain)", "stroke-width":3}));
+    svg.append(el("text", {x:px(qx) + (p.joke ? 14 : 18), y:py(qy) - 10, "font-size":13, "font-weight":700, fill:"#222"}, p.n));
+  });
+  [[true, "var(--joke)"], [false, "var(--plain)"]].forEach(([joke, col]) => {
+    const [mx, my] = classMean(a, joke);
+    svg.append(el("rect", {x:px(mx) - 6, y:py(my) - 6, width:12, height:12, fill:"#222", opacity:.85}));
+  });
+  const rows = pts.map(p => { const [qx, qy] = pos(p, a);
+    return `<tr><td>${p.n}</td><td>${p.joke ? "joke" : "not"}</td><td>${p.s > 0 ? "+" : ""}${p.s}</td><td>(${qx.toFixed(1)}, ${qy.toFixed(1)})</td></tr>`; });
+  document.getElementById("toyTable").innerHTML =
+    "<tr><th>Sent.</th><th>y</th><th>s</th><th>x′ now</th></tr>" + rows.join("") +
+    ["joke", "not"].map((l, i) => { const [mx, my] = classMean(a, i === 0);
+      return `<tr><td colspan="3"><b>mean of ${l}</b></td><td><b>(${mx.toFixed(1)}, ${my.toFixed(1)})</b></td></tr>`; }).join("");
+}
+slider.addEventListener("input", draw);
+document.querySelectorAll('input[name=mode]').forEach(r => r.addEventListener('change', draw));
+draw();
+</script>
+</body>
+</html>

@@ -178,12 +178,17 @@ def run(variant):
     saved = torch.load(str(CHECKPOINT).format(variant=variant), map_location=model.device, weights_only=False)
     student = cs.Student(variant, cs.init_dictionary(teacher)).to(model.device)
     student.load_state_dict(saved["student"])
+    evaluate_student(student, variant, model, tok, layout, teacher)
+
+
+def evaluate_student(student, tag, model, tok, layout, teacher):
+    """Behavioural evaluation of any student with forward(x, layer_ids, from_end) -> (d, centre, t01, t99). `teacher[l]['usable']` gives the edited slots."""
     student.eval()
     rows = [r for r in ct.eval_rows() if r["task"] in ct.EVAL_TASKS]
     spans = anatomy(tok, rows)
-    names = [f"student_{variant}_{name}" for name in ("erase", "control", "p01", "p99", "swctl_p01", "swctl_p99")]
+    names = [f"student_{tag}_{name}" for name in ("erase", "random_erase", "p01", "p99", "swctl_p01", "swctl_p99")]
     def make(name):
-        mode = "control" if "ctl" in name else "real"
+        mode = "control" if ("ctl" in name or "random_erase" in name) else "real"
         target = "p01" if "p01" in name else "p99" if "p99" in name else "erase"
         return StudentWall(student, model, layout, {l: teacher[l]["usable"] for l in LAYERS}, mode, target).install(model)
     def generated(name):

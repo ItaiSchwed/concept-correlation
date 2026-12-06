@@ -145,11 +145,15 @@ if __name__ == "__main__":
     parser.add_argument("--stage", choices=("smoke", "train", "run"), required=True)
     parser.add_argument("--variant", choices=("static", "state", "state_pos"), default="state")
     parser.add_argument("--steps", type=int, default=None, help="optional batch limit for a resumable short run")
+    parser.add_argument("--k", type=int, default=K, help="dictionary size; checkpoints are separated by K")
     args = parser.parse_args()
+    if args.k < 1:
+        parser.error("--k must be positive")
+    K = args.k
     import contextual_student_stages as stages
     if args.stage == "smoke":
         stages.smoke()
     elif args.stage == "train":
-        stages.train(args.variant, args.steps)
+        stages.train(args.variant, args.steps, K)
     else:
-        stages.run(args.variant)
+        stages.run(args.variant, K)

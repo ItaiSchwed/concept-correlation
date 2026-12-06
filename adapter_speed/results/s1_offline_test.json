@@ -1,0 +1,61 @@
+{
+  "split": "test",
+  "rows": 400,
+  "trained_batches": 4500,
+  "models": {
+    "m0": {
+      "edit_miss_ratio_erase_1pct_99pct": [
+        0.962,
+        0.942,
+        0.944
+      ],
+      "edit_miss_ratio_erase_by_band": {
+        "L0-11": 0.986,
+        "L12-23": 0.919,
+        "L24-35": 0.98
+      },
+      "mean_cosine_to_teacher": 0.228,
+      "median_abs_scalar_error_in_sigma_erase_1pct_99pct": [
+        0.036,
+        0.09,
+        0.09
+      ]
+    },
+    "m1": {
+      "edit_miss_ratio_erase_1pct_99pct": [
+        0.781,
+        0.606,
+        0.592
+      ],
+      "edit_miss_ratio_erase_by_band": {
+        "L0-11": 0.858,
+        "L12-23": 0.694,
+        "L24-35": 0.792
+      },
+      "mean_cosine_to_teacher": 0.516,
+      "median_abs_scalar_error_in_sigma_erase_1pct_99pct": [
+        0.031,
+        0.064,
+        0.063
+      ]
+    },
+    "m2": {
+      "edit_miss_ratio_erase_1pct_99pct": [
+        0.824,
+        0.686,
+        0.675
+      ],
+      "edit_miss_ratio_erase_by_band": {
+        "L0-11": 0.876,
+        "L12-23": 0.745,
+        "L24-35": 0.851
+      },
+      "mean_cosine_to_teacher": 0.431,
+      "median_abs_scalar_error_in_sigma_erase_1pct_99pct": [
+        0.03,
+        0.071,
+        0.061
+      ]
+    }
+  }
+}

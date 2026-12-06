@@ -171,6 +171,12 @@ Itai's design: no adversary; the dense erasers are the teacher; one network maps
 | 9.1 | Design written before any run | `CONTEXTUAL_ERASER.md` | done |
 | 9.2 | Dense per-(task, template) teacher on the benchmark: fit 36 layers, calibrate, zeroing and switching vs control | Finding 32 | done: gate passed on zeroing (gap +0.25 -> +0.05), partly on switching (1%: 0.35 vs 0.3) |
 | 9.3 | Student module (dictionary, model, loss) | `contextual_student.py --stage smoke` | smoke passed: forward/loss/backward for all variants |
-| 9.4 | Phase A raw-state training, excluding template 5 | `contextual_student_stages.py`, `run_contextual_student.sh` | state training running; resumable checkpoints every 10 batches; 1-batch check passed |
-| 9.5 | Student wall hook, identity, evaluation of state; then static/state_pos | `contextual_student.py --stage run` | implemented; pending trained checkpoint |
-| 9.6 | Finding 33+, ledger | docs | update after evaluation |
+| 9.4 | Phase A raw-state training, excluding template 5 | `contextual_student_stages.py`, `run_contextual_student.sh` | state completed 3,750 batches; loss ~8.3 -> 1.5; behavioral distillation gate failed (Finding 33) |
+| 9.5 | Student wall hook, identity, evaluation of state | `contextual_student.py --stage run` | done; identity 8/8; erase/control and switching evaluated; corrected control dispatch; state does not match teacher |
+| 9.6 | Finding 33, ledger; diagnose state failure before other variants | docs + diagnostics | Finding 33 recorded; actual-state direction cosine 0.289 and centre error 0.868 (n=6,912). K64->K256 nearest-atom mean cosine improves 0.526->0.672 at L35, but actual-state trained query is still much worse: test K256 as one controlled ablation before more data/query width. Defer static/state_pos/phase B. |
+| 9.7 | S1 (random split) students m0 / m1 / m2, trained on all templates, shuffled batch order, offline check | `s1_student.py`, `s1_stages.py`, `s1_check_split.py` | done (Finding 34): none reproduces the teacher (m1 miss 0.78, cosine 0.52); dictionary no better than direct head |
+| 9.8 | Retrain on every token (the 256 cap discarded 55%) | `s1_stages.py --tag full` | done: no change |
+| 9.9 | Noise ceiling of the teacher direction; behaviour of half-data teachers | `s1_noise_ceiling.py`, `s1_half_teacher_behavior.py` | done: ceiling cosine 0.88; edit miss unusable as criterion; half teachers erase 44 to 60% |
+| 9.10 | Behaviour (erase + random control) of m0 / m1 / m2 under S1 | `s1_stages.py --stage behave` (needs an option to skip switching) | NOT RUN, postponed by Itai |
+| 9.11 | Cached-state fast loop (4 layers, all prompts): data and epoch curves, capacity, does the state identify the slot, teacher-noise check, validated offline proxy | design in `S1_RANDOM_SPLIT.md` section 7 | proposed, awaiting acceptance |
+| 9.12 | Splits S2 to S4 and on-policy phase B | n/a | not started (Itai: only S1 for now) |

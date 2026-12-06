@@ -66,17 +66,17 @@ the claim is behavioural control plus the linear coordinate removed, with an MLP
 
 See the status table at the end of this file (updated as stages finish).
 
-## 9. Status and handoff (updated 2026-12-04 08:43; read this first in a new session)
+## 9. Status and handoff (updated 2026-12-04 12:05; read this first in a new session)
 
 | stage | script | status |
 |---|---|---|
 | T1 dense per-template teacher: fit all 36 layers, calibrate | `contextual_teacher.py --stage fit/calibrate` | **done** (`artifacts/contextual_teacher_maps.pt` 3.2 GB, `..._calib.pt`; git-ignored) |
 | T2 teacher zeroing and switching, real vs control | `contextual_teacher.py --stage run` | **done**, Finding 32: gate passed on zeroing (gap +0.25 -> +0.05, control +0.24), partly on switching (1%: says H 0.35 vs threshold 0.3; 99%: 0.94; control not inert at large targets) |
 | S0 student module: teacher loading, k-means dictionary, `Student` (static / state / state_pos), loss | `contextual_student.py --stage smoke` | **smoke passed** for all variants: forward + loss + backward on random states |
-| S1 phase A training loop (raw states, streamed; template 5 excluded) | `contextual_student_stages.py`, `run_contextual_student.sh` | **running** `state` variant; checkpoint/resume every 10 batches; one-batch training check passed |
-| S2 phase B on-policy training (states seen under the student's own wall) | same | not started; decide after phase A evaluation |
-| S3 student wall hook + evaluation of R2/R3/R4, seen and held-out templates | `contextual_student.py --stage run` | implemented; not run yet; identity check is mandatory |
-| D Finding 33+ and ledger/TASKS update | `FINDINGS_STRICT_ERASURE.md`, `RESULTS_LEDGER.md` | pending student runs |
+| S1 phase A raw-state training, template 5 excluded | `contextual_student_stages.py`, `run_contextual_student.sh` | **state complete**, 3,750 batches / 22,500 prompts, loss ~8.3 -> ~1.5; behavioral distillation criterion failed |
+| S2 phase B on-policy training | same | deferred; teacher not matched on raw states, so on-policy training is not yet motivated |
+| S3 state student wall + evaluation | `contextual_student.py --stage run` | complete; identity exact on 8/8; corrected random erase control; 1% invalid on 400/400; no teacher match |
+| D Finding 33, ledger/TASKS update | `FINDINGS_STRICT_ERASURE.md`, `RESULTS_LEDGER.md` | Finding 33 recorded; see diagnosis and control-name correction |
 
 Other results finished during this session, already documented: the shared-bank switching group (Finding 31, complete: the shared bank cannot switch the answer). Not done: Luna humor levels (the Luna calls failed repeatedly).
 
@@ -85,21 +85,27 @@ Other results finished during this session, already documented: the shared-bank 
 `Student(variant, dictionary)` (per-layer parameters `dirs`, `cens`, `t01`, `t99`, `keys`; layer embedding 32-d; query MLP 512 hidden to DQ = 128; `forward(x, layer, from_end)` returns `d` (unit), `c`, `t01`, `t99` as the softmax-weighted dictionary mixtures);
 `edit_energy_loss`, `distill_loss` (erase edit + 0.5 x (1% edit + 99% edit) energy-normalised errors, + 0.2 x (1 - cos) + 0.1 x Huber on the target scalars, scalars scaled by the teacher's per-batch z std). Smoke passed forward/loss/backward on random inputs for all three variants. Phase A streams the frozen model over 22,500 fit prompts (templates 0–4), sampling up to 256 eligible tokens per layer per batch and checkpointing every 10 batches.
 
-### Remaining stages (design decisions already made)
-1. **Training data stream.** Implemented in `contextual_student_stages.py`: teacher fit prompts `data/multitask_v1_fit/fit_prompts.jsonl` (27,000), minus rows with `template_id == "5"` (held out for the student; the teacher still has template 5). Spans from `anatomy(tok, rows)`; length-sorted batches of 6;
+### Diagnosis and remaining work
+1. **Phase A training stream.** Implemented in `contextual_student_stages.py`: teacher fit prompts `data/multitask_v1_fit/fit_prompts.jsonl` (27,000), minus rows with `template_id == "5"` (held out for the student; the teacher still has template 5). Spans from `anatomy(tok, rows)`; length-sorted batches of 6;
    slots from `mt.RegionSlotter(layout, strict=False)` (as in `mt.fit_maps`); hooks on `model.model.layers[l]` capture the block outputs of all 36 layers; train on tokens with `slot != layout.null` and `teacher[l]["usable"][slot]`. Per captured batch: a random subset of layers (about 6) and about 3 inner steps on at most 3,000 tokens per layer. AdamW, lr about 2e-3 for dictionary and keys, 1e-3 for the query MLP and layer embedding. Budget about 1 hour per variant (one forward of 12 prompts about 1.5 s on MPS).
-2. **Phase B (on-policy).** Install a student wall hook (below) that also records the pre-edit slotted states at sampled layers, and continue training on those states with the same teacher targets; the teacher maps were fitted on raw states, the student sees edited states at inference.
+2. **Phase B (on-policy).** Deferred until phase A reproduces teacher edits on raw states. Current diagnostics show weak direction/centre matching before edits, so on-policy data would not address the observed bottleneck yet.
 3. **Student wall hook** (prompt only, prefill only, same coverage as the teacher: tokens with a non-null slot from `RegionSlotter`): for each layer, `x' = x - (z_S - z*) d_S` with `z_S = (x - c_S) . d_S`, `z*` = 0 (erase), `t01_S`, or `t99_S`. For `state_pos` pass `from_end` (offset from the end of the unpadded prompt, as the slotter computes it).
    **Control**: the same hook with a fixed random unit direction per layer (seeded), same `c_S` and same numeric `z*`.
 4. **Evaluation** with `ct.run_conditions` (writes `results/contextual_runs/<prefix><name>.json`; detect 200 + compare 200 from `mt.eval_rows()`): per variant (static, state, state_pos) erase, control, set 1%, set 99% (+ control at 1%/99% if time allows). Report seen templates vs template 5 using the same table code as Finding 32 (the script that built it is in this session's history; it is `tid(r) != '5'` on `row["template_id"]`), against raw, the teacher and the shared bank.
 5. **Sanity checks to add before trusting a run**: (a) with `z* = z_S` the hook must reproduce raw generation exactly (identity); (b) the student's cosine to the teacher direction on seen slots after training (report it); (c) distillation loss per layer on seen vs template-5 tokens.
-6. **Decision criteria** are in section 6 above; add the Finding 32 caveats: the teacher's 1% setting misses the 0.3 threshold (0.35) and the control is not inert at large targets, and template 5 is resistant even for the teacher (n = 41), so the held-out judgment compares student to teacher on the same template-5 items.
+6. **Current diagnosis (Finding 33).** On actual states (n = 6,912 token-layer samples), median student/teacher direction cosine = 0.289, median relative centre error = 0.868; target magnitudes median ratio = 0.889, q99 ~4. The state student fails the seen-template behavioral criterion and its 1% output is invalid. The exact cause (capacity vs objective/optimization vs teacher-map noise) is not isolated. First inspect per-layer distillation/calibration and teacher target quality; then run one controlled change. Do not automatically scale data or model width; defer static/state_pos until token-level match improves.
 
 ### Commands
 ```
-venv/bin/python -u adapter_speed/contextual_student.py --stage train --variant state      # to write
-venv/bin/python -u adapter_speed/contextual_student.py --stage run --variant state        # to write
+venv/bin/python -W ignore adapter_speed/diagnose_contextual_student.py
+venv/bin/python -W ignore adapter_speed/diagnose_contextual_student_states.py
+# State phase A and run complete; diagnose loss/calibration before retraining.
 sh adapter_speed/run_contextual_teacher.sh                                               # teacher chain (restartable)
 ```
 Notes for the next session: the shell tool rejected one long command containing the word for removing information (false positive); put long text in files with the file tool. Keep tool calls short; two long planning turns in this session ended without output.
 
+
+
+### Update 2026-12-06 (supersedes the "next" items above)
+
+The first student failed (Finding 33), and the S1 re-run (`S1_RANDOM_SPLIT.md`, Finding 34) shows it was not a dictionary-capacity problem: a direct head beats the dictionary (test edit miss 0.78 vs 0.82, cosine 0.52 vs 0.43), so the K = 256 test is no longer a priority. The student now outputs a unit direction and three positions along it (erase, 1%, 99%), not a centre vector (only `c . d` matters). The old trainer fed the prompts sorted by length (tasks in blocks) and capped tokens at 256 per layer and batch; the S1 trainer shuffles the batch order and uses every token. The edit miss is not a usable success criterion (two teachers fitted on different halves of the data have a miss of 1.10 against each other); judge by behaviour (detect gap: raw +0.25, random control +0.24, half-data teachers +0.10 to +0.14, full teacher +0.05). Next steps are in `S1_RANDOM_SPLIT.md` sections 6 and 7. Evaluation splits S2 to S4 are not started by Itai's decision.
