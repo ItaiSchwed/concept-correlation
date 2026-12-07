@@ -371,3 +371,6 @@ Caveats: (1) the unlabeled mean is prevalence-weighted: a batch that is 80% joke
 evidence) falls back to the prediction for small n; (3) the edit of a prompt depends on the other prompts of the batch (test-time adaptation); (4) the direction stays the bottleneck: with a perfect position the erase residual would be
 about `1 - cos^2` = 0.72 for cos 0.53 (rule of thumb) against 0.85 now, i.e. about 28% of the teacher's reading removed instead of 15%, while the half teachers (cos 0.91) remove about 67%.
 Cheap offline test (about 5 minutes, no generation): slot means from subsets of n = 6 / 30 / all test prompts, erase residual with the student's direction and `mu_hat . d_hat`, against 0.85; and with the teacher's direction as a check.
+
+**REJECTED by Itai (2026-12-07):** the batch-statistics idea above is out. Any method must work on a single prompt, with no dependence on other prompts or on a batch. (It would also have needed a
+batch of one to behave sensibly, which it does not.) Do not propose batch-level or test-time statistics again.
