@@ -10,3 +10,9 @@ numpy
 charset-normalizer
 tqdm
 optuna
+torchvision
+dill
+seaborn
+datasets
+bitsandbytes
+accelerate

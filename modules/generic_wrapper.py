@@ -1,10 +1,10 @@
 import torch
 from torch import nn
-from typing import Dict, Any
+from typing import Union, Dict, Any
 
 from modules.transformations import BaseTransformation, AETransformation, RandomNoiseTransformation
 from modules.linear_classifier import LinearClassifier
-from modules.structs import ScalerMetadata
+from modules.structs import TransformationMetadata, LatentDimBounds
 
 
 class GenericLayerWrapper(nn.Module):
@@ -74,8 +74,10 @@ class GenericLayerWrapper(nn.Module):
 def create_ae_wrapper(decoder_layer: nn.Module,
                       encoder: LinearClassifier,
                       decoder: LinearClassifier,
-                      scaler_metadata: ScalerMetadata = None,
-                      dtype: torch.dtype = torch.bfloat16) -> GenericLayerWrapper:
+                      transformation_metadata: TransformationMetadata = None,
+                      latent_dim_bounds: 'LatentDimBounds' = None,
+                      dtype: torch.dtype = torch.bfloat16,  # Use bfloat16 for all tensor operations
+                      intervention_mode: str = None) -> GenericLayerWrapper:
     """
     Create a generic wrapper with AE transformation.
     
@@ -83,14 +85,15 @@ def create_ae_wrapper(decoder_layer: nn.Module,
         decoder_layer: The decoder layer to wrap
         encoder: Encoder for AE transformation
         decoder: Decoder for AE transformation
-        scaler_metadata: Optional scaling metadata
+        transformation_metadata: Optional transformation metadata (type + data)
+        latent_dim_bounds: Optional latent dimension bounds (1% and 99% percentiles from training)
         dtype: Data type for computations
+        intervention_mode: Optional intervention mode ('negative', 'neutral', 'positive', or None)
         
     Returns:
         GenericLayerWrapper with AE transformation
     """
-    # Validation happens in transform method based on actual hidden_states dimensions
-    ae_transformation = AETransformation(encoder, decoder, scaler_metadata, dtype)
+    ae_transformation = AETransformation(encoder, decoder, transformation_metadata, latent_dim_bounds, dtype, intervention_mode)
     return GenericLayerWrapper(decoder_layer, ae_transformation)
 
 

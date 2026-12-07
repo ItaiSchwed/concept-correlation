@@ -12,6 +12,7 @@ from sklearn.model_selection import train_test_split
 from transformers import AutoTokenizer, AutoModelForCausalLM
 
 from modules.structs import Datasets, ConceptData
+from config.paths import PathConfig
 
 
 class TextFeatureExtractor:
@@ -26,6 +27,7 @@ class TextFeatureExtractor:
                        When n>1: extracts N different random positions (no duplicates within sentence)
                        Token positions vary across different sentences
     """
+
     def __init__(self, model_name: str = 'Qwen/Qwen3-1.7B', raw_data_path: str = 'data/raw/', seed: int = 42):
         self.model_name = model_name
         self.raw_data_path = raw_data_path
@@ -36,66 +38,103 @@ class TextFeatureExtractor:
         # Configuration for random_tokens extraction: how many random tokens to extract per sentence
         self.n_tokens = 1  # Default: 1 token per sentence
         print(f"Using device: {self.device}")
+        print(f"Note: Using hooks on each layer to capture pre-normalization hidden states (28 layers for Qwen3-1.7B)")
 
     def _load_model_and_tokenizer(self):
         if self.tokenizer is None or self.model is None:
             print("Loading tokenizer and model (as cache not found)...")
             self.tokenizer = AutoTokenizer.from_pretrained(self.model_name)
-            self.model = AutoModelForCausalLM.from_pretrained(
-                self.model_name,
-                device_map="auto",
-                dtype="auto"
-            )
+            self.model = AutoModelForCausalLM.from_pretrained(self.model_name, device_map="auto", dtype=torch.bfloat16)
             self.model.eval()
 
     def _get_hidden_states_for_sentences(self, sentences: list[str], pooling_method: str,
                                          batch_size: int = 8, seed: int = 42):
+        """
+        Extract hidden states from ALL layers using hooks on each transformer layer.
+        
+        This captures the actual layer outputs BEFORE final normalization is applied.
+        Returns tensor of shape (num_layers, num_samples, hidden_dim) where num_layers
+        is the number of transformer layers (28 for Qwen3-1.7B).
+        """
         if self.model is None or self.tokenizer is None:
             raise RuntimeError("Model and tokenizer must be loaded before extracting hidden states.")
 
-        hidden_states_per_layer_list = []
-        num_layers = self.model.config.num_hidden_layers
-        batch_outputs_by_layer = [[] for _ in range(num_layers)]
-
+        # Storage for captured layer outputs
+        captured_layers = {}
+        
+        # Create hook function for each layer
+        def create_layer_hook(layer_idx):
+            def hook_fn(module, input, output):
+                # output is a tuple: (hidden_states, optional_attentions, optional_cache)
+                # Extract hidden_states (first element) and detach
+                if isinstance(output, tuple):
+                    captured_layers[layer_idx] = output[0].detach()
+                else:
+                    captured_layers[layer_idx] = output.detach()
+            return hook_fn
+        
+        # Register hooks on all transformer layers
+        hook_handles = []
+        for layer_idx, layer in enumerate(self.model.model.layers):
+            handle = layer.register_forward_hook(create_layer_hook(layer_idx))
+            hook_handles.append(handle)
+        
+        # List to store outputs for each layer across all batches
+        # Structure: layer_outputs[layer_idx] = list of batch outputs for that layer
+        num_layers = len(self.model.model.layers)
+        layer_outputs = [[] for _ in range(num_layers)]
         dataloader = DataLoader(sentences, batch_size=batch_size, shuffle=False)
         generator = torch.Generator().manual_seed(seed)
 
-        for batch in tqdm(dataloader, desc="Extracting hidden states"):
-            inputs = self.tokenizer(batch, return_tensors="pt", padding=True, truncation=True, max_length=512).to(
-                self.device)
-            with torch.no_grad():
-                outputs = self.model(**inputs, output_hidden_states=True)
+        try:
+            for batch in tqdm(dataloader, desc="Extracting hidden states from all layers (pre-norm)"):
+                inputs = self.tokenizer(batch, return_tensors="pt", padding=True, truncation=True, max_length=512).to(
+                    self.device)
 
-            active_token_lengths = inputs['attention_mask'].sum(dim=1)
+                with torch.no_grad():
+                    # Run model - hooks will capture layer outputs
+                    _ = self.model(**inputs)
 
-            for layer_idx, layer_output in enumerate(outputs.hidden_states[1:]):
-                if pooling_method == 'random_tokens':
-                    # Extract n_tokens random tokens for each sample in the batch
-                    # Returns shape: (batch_size * n_tokens, hidden_dim)
-                    pooled_output = self._extract_random_tokens(layer_output, active_token_lengths, generator)
-                else:
-                    pooled_output = {
-                        'max': lambda: layer_output.max(dim=1).values,
-                        'mean': lambda: layer_output.mean(dim=1),
-                        'cls': lambda: layer_output[:, 0, :],
-                        'last_token': lambda: layer_output[:, -1, :],
-                    }[pooling_method]().cpu()
-                batch_outputs_by_layer[layer_idx].append(pooled_output)
+                active_token_lengths = inputs['attention_mask'].sum(dim=1)
 
-        for layer_idx in range(num_layers):
-            if batch_outputs_by_layer[layer_idx]:
-                hidden_states_per_layer_list.append(torch.cat(batch_outputs_by_layer[layer_idx], dim=0))
-            else:
-                print(f"Warning: No hidden states collected for layer {layer_idx}. This might indicate an issue.")
+                # Process each layer's captured hidden states
+                for layer_idx in range(num_layers):
+                    layer_hidden_states = captured_layers[layer_idx]
+                    
+                    # Apply pooling method to this layer's hidden states
+                    if pooling_method == 'random_tokens':
+                        pooled_output = self._extract_random_tokens(layer_hidden_states, active_token_lengths, generator)
+                    elif pooling_method == 'last_token':
+                        batch_size_curr = layer_hidden_states.shape[0]
+                        last_tokens = []
+                        for i in range(batch_size_curr):
+                            actual_last_pos = active_token_lengths[i] - 1
+                            last_tokens.append(layer_hidden_states[i, actual_last_pos, :])
+                        pooled_output = torch.stack(last_tokens).cpu()
+                    else:
+                        pooled_output = {
+                            'max': lambda hs=layer_hidden_states: hs.max(dim=1).values,
+                            'mean': lambda hs=layer_hidden_states: hs.mean(dim=1),
+                            'cls': lambda hs=layer_hidden_states: hs[:, 0, :],
+                        }[pooling_method]().cpu()
 
-        if hidden_states_per_layer_list:
-            stacked_hidden_states = torch.stack(hidden_states_per_layer_list, dim=0)
+                    layer_outputs[layer_idx].append(pooled_output)
+        
+        finally:
+            # Always remove hooks
+            for handle in hook_handles:
+                handle.remove()
+
+        # Concatenate batches for each layer, then stack layers
+        if layer_outputs:
+            # For each layer: concatenate all batches -> shape (num_samples, hidden_dim)
+            # Then stack all layers -> shape (num_layers, num_samples, hidden_dim)
+            layer_tensors = [torch.cat(layer_batches, dim=0) for layer_batches in layer_outputs]
+            return torch.stack(layer_tensors, dim=0)  # Stack along layer dimension
         else:
-            stacked_hidden_states = torch.empty(0, 0, 0)
+            return torch.empty(0, 0, 0, dtype=torch.bfloat16)
 
-        return stacked_hidden_states
-    
-    def _extract_random_tokens(self, layer_output: torch.Tensor, active_token_lengths: torch.Tensor, 
+    def _extract_random_tokens(self, layer_output: torch.Tensor, active_token_lengths: torch.Tensor,
                                generator: torch.Generator) -> torch.Tensor:
         """
         Extract n_tokens random tokens from each sample in the batch.
@@ -116,20 +155,20 @@ class TextFeatureExtractor:
         """
         batch_size, seq_len, hidden_dim = layer_output.shape
         all_tokens = []
-        
+
         for i in range(batch_size):
             actual_len = active_token_lengths[i].item()
             # Number of tokens to extract (min of n_tokens and actual sequence length)
             num_to_extract = min(self.n_tokens, actual_len)
-            
+
             # Generate random indices without replacement from [0, actual_len)
             # This ensures each token position is unique within this sentence
             random_indices = torch.randperm(actual_len, generator=generator)[:num_to_extract]
-            
+
             # Extract tokens at the random positions
             tokens = layer_output[i, random_indices, :]
             all_tokens.append(tokens)
-        
+
         # Concatenate all tokens from all samples: shape (total_tokens, hidden_dim)
         return torch.cat(all_tokens, dim=0).cpu()
 
@@ -161,6 +200,9 @@ class TextFeatureExtractor:
         
         Returns:
             Datasets object containing train, eval, and test data
+            Note: Hidden states are extracted using hooks on each transformer layer to capture
+                  pre-normalization outputs. Shape: (num_layers, num_samples, hidden_dim).
+                  For Qwen3-1.7B: (28, num_samples, 2048).
         """
         if pooling_method not in ['max', 'mean', 'cls', 'last_token', 'random_tokens']:
             raise ValueError(
@@ -168,14 +210,10 @@ class TextFeatureExtractor:
 
         # Update n_tokens if provided (for random_tokens method)
         self.n_tokens = n_tokens
-        
-        # Include n_tokens in cache path for random_tokens method when n > 1
-        if pooling_method == 'random_tokens' and n_tokens > 1:
-            cache_file_path: str = f'data/preprocessed/extracted_data_{pooling_method}_{n_tokens}.dill'
-        else:
-            cache_file_path: str = f'data/preprocessed/extracted_data_{pooling_method}.dill'
 
-        os.makedirs(os.path.dirname(cache_file_path), exist_ok=True)
+        # Get cache path from centralized path configuration
+        cache_file_path = PathConfig.get_preprocessed_data_path(pooling_method, n_tokens)
+        PathConfig.ensure_preprocessed_dir()
 
         if os.path.exists(cache_file_path):
             print(f"Loading all data from cache: {cache_file_path}")
@@ -197,15 +235,16 @@ class TextFeatureExtractor:
 
         for data_type, df in dfs.items():
             sentences = self.prepare_sentences(df['sentence'].tolist())
-            labels = torch.tensor(df['gold'].tolist())
-            
+            # Labels are discrete categorical values, stored as long for efficiency
+            labels = torch.tensor(df['gold'].tolist(), dtype=torch.long)
+
             print(f'{data_type.capitalize()} original samples: {len(sentences)} '
                   f'(Positive rate: {np.count_nonzero(labels) / labels.shape[0]:.4f})')
 
             print(f"Extracting {data_type} hidden states...")
             hidden_states = self._get_hidden_states_for_sentences(
                 sentences, pooling_method=pooling_method, seed=seed)
-            
+
             # For random_tokens method with n_tokens > 1, duplicate sentences and labels for each token
             if pooling_method == 'random_tokens' and n_tokens > 1:
                 expanded_sentences, expanded_labels = self._expand_metadata_for_random_tokens(
@@ -217,7 +256,7 @@ class TextFeatureExtractor:
             else:
                 data_to_cache[data_type]['sentences'] = sentences
                 data_to_cache[data_type]['labels'] = labels
-            
+
             data_to_cache[data_type]['hidden_states'] = hidden_states
 
         datasets = Datasets(
@@ -228,8 +267,9 @@ class TextFeatureExtractor:
             dill.dump(datasets, file)
 
         return datasets
-    
-    def _expand_metadata_for_random_tokens(self, sentences: list[str], labels: torch.Tensor) -> tuple[list[str], torch.Tensor]:
+
+    def _expand_metadata_for_random_tokens(self, sentences: list[str], labels: torch.Tensor) -> tuple[
+        list[str], torch.Tensor]:
         """
         Expand sentences and labels to match the number of extracted random tokens.
         
@@ -245,20 +285,21 @@ class TextFeatureExtractor:
         """
         expanded_sentences = []
         expanded_labels = []
-        
+
         for i, sentence in enumerate(sentences):
             # Tokenize to get actual sequence length
             tokens = self.tokenizer(sentence, return_tensors='pt')
             actual_len = tokens['input_ids'].shape[1]
-            
+
             # Number of tokens we'll extract for this sentence
             num_tokens = min(self.n_tokens, actual_len)
-            
+
             # Duplicate sentence and label num_tokens times
             expanded_sentences.extend([sentence] * num_tokens)
             expanded_labels.extend([labels[i].item()] * num_tokens)
-        
-        return expanded_sentences, torch.tensor(expanded_labels)
+
+        # Labels are discrete categorical values, stored as long for efficiency
+        return expanded_sentences, torch.tensor(expanded_labels, dtype=torch.long)
 
     def _load_raw_data(self):
         with open(os.path.join(self.raw_data_path, 'humorous_oneliners.pickle'), 'rb') as file:
@@ -278,16 +319,16 @@ class TextFeatureExtractor:
 
 if __name__ == '__main__':
     import argparse
-    
+
     parser = argparse.ArgumentParser(description='Extract features from text data')
     parser.add_argument('--method', type=str, default='last_token',
                         choices=['max', 'mean', 'cls', 'last_token', 'random_tokens'],
                         help='Pooling method to use')
     parser.add_argument('--n-tokens', type=int, default=1,
                         help='Number of random tokens to extract per sentence (only for random_tokens method)')
-    
+
     args = parser.parse_args()
-    
+
     extractor = TextFeatureExtractor()
     all_data = extractor.get(args.method, n_tokens=args.n_tokens)
 

@@ -12,7 +12,8 @@ from .structs import (
     Models,
     LatentDimBounds,
     TrainingResults,
-    ScalerMetadata
+    ScalerMetadata,
+    TransformationMetadata
 )
 
 __all__ = [
@@ -31,5 +32,6 @@ __all__ = [
     'Models',
     'LatentDimBounds',
     'TrainingResults',
-    'ScalerMetadata'
+    'ScalerMetadata',
+    'TransformationMetadata'
 ]

@@ -36,7 +36,7 @@ To prove that semantic concepts can be:
 **Purpose**: Develop and validate the concept isolation technique on extracted hidden states.
 
 **Steps**:
-1. **Data Extraction**: Extract hidden states from layer 14 of a language model (Qwen3-1.7B) for humor classification task
+1. **Data Extraction**: Extract hidden states from layer 27 of a language model (Qwen3-1.7B) for humor classification task
    - Input: 2048-dimensional hidden state vectors
    - Labels: Binary (humorous vs. non-humorous text)
 

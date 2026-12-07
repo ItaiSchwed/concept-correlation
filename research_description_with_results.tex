@@ -1,0 +1,298 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{graphicx}
+\usepackage{hyperref}
+\usepackage{booktabs}
+\usepackage{float}
+\usepackage[margin=2.5cm,top=2cm,bottom=2cm]{geometry}
+\usepackage{tikz}
+\usetikzlibrary{shapes,arrows,positioning,fit,calc,backgrounds}
+
+\title{Concept Isolation and Manipulation in Language Models\\via Adversarial Autoencoders}
+\author{}
+\date{}
+
+\begin{document}
+
+\maketitle
+
+\begin{center}
+\small\textit{Extended draft: same body as \texttt{research\_description.tex}, with model-level metrics and protocol updated to the tokenization-aligned pipeline. Reproducibility snapshot: \texttt{training\_artifacts/models/layer\_27\_last\_token\_pooling\_gold} (copy of \texttt{layer\_27\_last\_token\_pooling}).}
+\end{center}
+\vspace{0.5em}
+
+\section{Introduction}
+
+Isolating specific semantic concepts within transformer hidden representations is a fundamental challenge in mechanistic interpretability. The ability to identify and manipulate concepts such as humor, logical reasoning, or toxicity in a precise, controlled manner would enable better understanding of model behavior, controllable generation, and bias mitigation. This work aims to develop a method for isolating concepts into dedicated, manipulable dimensions without requiring the large sparse representations typical of current approaches.
+
+\section{Related Work}
+
+Sparse Autoencoders (SAEs) are the standard method for mechanistic interpretability in transformer-based language models \cite{bricken2023,gao2024}. SAEs create overcomplete representations where most activations are zero, producing sparse feature spaces. SAEs require sparse space sizes (expansion factors) that are typically 43x to 1300x larger than the original layer dimension, with some implementations using even larger expansion factors \cite{gao2024}, making them computationally expensive. Additionally, the discovered sparse features may not correspond to specific concepts of interest, with no guarantee that dimensions representing the target concept will exist in the learned sparse latent space.
+
+We address both issues: our method directly targets specific concepts through adversarial training, using a latent space of the same dimension as the input layer instead of large sparse spaces, and ensures the concept is isolated in a known dimension rather than relying on its potential emergence in sparse representations.
+
+\section{Methodology}
+
+\subsection{Data}
+
+We use a dataset consisting of humorous one-liners (positive class) and non-humorous sentences from proverbs, Reuters headlines, and Wikipedia (negative class). The sentences are presented in prompts that ask the model to classify each sentence verbally in a binary manner ("Humorous" vs "Not"). We tested multiple transformer layers and pooling methods (including mean, max, and last-token pooling) on the Qwen3-1.7B language model. Hidden states are extracted using forward hooks that capture pre-normalization activations. We selected layer 27 with last-token pooling, extracting the hidden state vector corresponding to the final token of each input sequence, resulting in 2048-dimensional representations, one for each sentence in the dataset.
+
+The dataset is divided into a training set (7,000 samples), an evaluation set (2,000 samples), and a test set (1,000 samples). The positive class rate is approximately 32\% in the data.
+
+\begin{figure}[H]
+\centering
+\resizebox{\textwidth}{!}{%
+\begin{tikzpicture}[
+    cell/.style={rectangle, draw, minimum width=0.3cm, minimum height=0.2cm, inner sep=0pt, align=center},
+    array/.style={rectangle, draw, inner sep=1pt},
+    layer/.style={rectangle, draw, fill=blue!10, minimum width=0.8cm, minimum height=1.2cm, align=center, font=\scriptsize},
+    encoder/.style={rectangle, draw, fill=orange!20, minimum width=1.2cm, minimum height=1.8cm, align=center, font=\small},
+    decoder/.style={rectangle, draw, fill=orange!20, minimum width=1.2cm, minimum height=1.8cm, align=center, font=\small},
+    classifier/.style={trapezium, draw, fill=red!20, trapezium left angle=75, trapezium right angle=75, trapezium stretches body=true, minimum width=0.4cm, minimum height=1.0cm, align=center, font=\tiny, rotate=-90},
+    output/.style={rectangle, draw, fill=gray!20, minimum width=0.3cm, minimum height=0.3cm},
+    loss/.style={rectangle, draw, fill=yellow!20, minimum width=0.7cm, minimum height=0.35cm, align=center, font=\tiny},
+    arrow/.style={->, >=stealth, thick},
+    node distance=0.5cm and 0.6cm
+]
+
+% Define center y-coordinate for alignment
+\coordinate (centerY) at (0,0);
+
+% Layer - aligned to center
+\node[layer, anchor=center] (Layer) at ($(centerY) + (-4cm, 0)$) {Layer};
+
+% Input array X - vertical, centered at centerY
+\coordinate (XStart) at ($(Layer.east) + (0.5cm, 0.9cm)$);
+\coordinate (XEnd) at ($(XStart) + (0.3cm, -2.0cm)$);
+\begin{scope}[on background layer]
+    \node[array, fit={(XStart) (XEnd)}, fill=blue!15, inner sep=4pt] (XArray) {};
+\end{scope}
+\foreach \i in {0,...,7} {
+    \node[cell, fill=blue!30] at ($(XStart) + (0.15cm, -0.1cm-\i*0.26cm)$) {};
+}
+\node[above=0.15cm of XArray, font=\tiny] (XLabel) {$\mathbf{x}$};
+
+% Encoder - aligned to center, separated from X array
+\node[encoder, anchor=center] (E) at ($(XArray.east) + (1.2cm, 0cm)$) {Encoder\\$E$};
+
+% z_main array - positioned to the right of encoder
+\coordinate (ZMainStart) at ($(E.east) + (0.6cm, 1.5cm)$);
+\coordinate (ZMainEnd) at ($(ZMainStart) + (0.3cm, -1.75cm)$);
+\begin{scope}[on background layer]
+    \node[array, fit={(ZMainStart) (ZMainEnd)}, fill=red!15, inner sep=4pt] (ZMainArray) {};
+\end{scope}
+\foreach \i in {0,...,6} {
+    \node[cell, fill=red!40] at ($(ZMainStart) + (0.15cm, -0.1cm-\i*0.26cm)$) {};
+}
+\node[above=0.15cm of ZMainArray, font=\tiny, xshift=-0.2cm] (ZMainLabel) {$\mathbf{z}_{\text{main}}$};
+
+% Classifier A - positioned higher, above the main flow (horizontal funnel)
+\node[classifier, anchor=center] (AC) at ($(ZMainArray.north east) + (0.6cm, 0.8cm)$);
+\node[above=0.2cm of AC, font=\tiny, align=center, xshift=-0.5cm] (ACLabel) {adversarial \\ classifier};
+
+% Classifier output (single cell array) - positioned to the right of AC
+\coordinate (ACOutStart) at ($(AC.north) + (0.6cm, 0cm)$);
+\coordinate (ACOutEnd) at ($(ACOutStart) + (0.3cm, -0.2cm)$);
+\begin{scope}[on background layer]
+    \node[array, fit={(ACOutStart) (ACOutEnd)}, fill=red!15, inner sep=4pt] (ACOutArray) {};
+\end{scope}
+\node[cell, fill=red!50] at ($(ACOutStart) + (0.15cm, -0.1cm)$) {};
+
+% L_adversarial label below the output array
+\node[font=\tiny, anchor=north] at ($(ACOutArray.south) + (0cm, -0.1cm)$) (LAdv) {$\mathcal{L}_{\text{adversarial}}$};
+
+% z_annotation (single cell) - positioned below z_main with separation
+\coordinate (ZAnnStart) at ($(E.east) + (0.6cm, -0.7cm)$);
+\coordinate (ZAnnEnd) at ($(ZAnnStart) + (0.3cm, -0.2cm)$);
+\begin{scope}[on background layer]
+    \node[array, fit={(ZAnnStart) (ZAnnEnd)}, fill=green!15, inner sep=4pt] (ZAnnArray) {};
+\end{scope}
+\node[cell, fill=green!50] at ($(ZAnnStart) + (0.15cm, -0.1cm)$) {};
+\node[font=\tiny, anchor=south] at ($(ZAnnArray.south) + (0cm, -0.37cm)$) (ZAnnText) {$z_{\text{annotation}}$};
+\node[font=\tiny, anchor=north] at ($(ZAnnArray.south) + (0cm, -0.18cm)$) (LPuller) {$\mathcal{L}_{\text{puller}}$};
+
+% Decoder - aligned to center, positioned appropriately
+\path let \p1 = ($(ZMainArray.east) + (1.5cm, 0cm)$) in coordinate (DX) at (\x1, 0);
+\node[decoder, anchor=center] (D) at (DX) {Decoder\\$D$};
+
+% Reconstructed array X_hat - vertical, centered
+\coordinate (XHatStart) at ($(D.east) + (0.5cm, 0.9cm)$);
+\coordinate (XHatEnd) at ($(XHatStart) + (0.3cm, -2.0cm)$);
+\begin{scope}[on background layer]
+    \node[array, fit={(XHatStart) (XHatEnd)}, fill=blue!15, inner sep=4pt] (XHatArray) {};
+\end{scope}
+\foreach \i in {0,...,7} {
+    \node[cell, fill=blue!30] at ($(XHatStart) + (0.15cm, -0.1cm-\i*0.26cm)$) {};
+}
+\node[above=0.15cm of XHatArray, font=\tiny] (XHatLabel) {$\hat{\mathbf{x}}$};
+
+\node[font=\tiny, anchor=north] at ($(XHatArray.south) + (0cm, -0.12cm)$)  (LRecon) {$\mathcal{L}_{\text{reconstruction}}$};
+
+% Arrows
+\draw[arrow] (Layer) -- (XArray);
+\draw[arrow] (XArray) -- (E);
+\draw[arrow] (E) -- (ZMainArray);
+\draw[arrow] (E.east) -- (ZAnnArray.west);
+% Snake-shaped arrow from east of z_main to west of A
+\coordinate (Snake1) at ($(ZMainArray.east) + (0.3cm, 0.4cm)$);
+\draw[arrow] (ZMainArray.east) to[out=0, in=-90] (Snake1.east) to[out=90, in=180] (AC.south);
+\draw[arrow] (AC.north) -- (ACOutArray.west);
+% z_main feeds to decoder
+\draw[arrow] (ZMainArray) -- (D.west);
+\draw[arrow] (ZAnnArray.east) -- (D.west);
+\draw[arrow] (D) -- (XHatArray);
+
+\end{tikzpicture}%
+}
+\caption{Architecture of the adversarial autoencoder framework. The encoder maps hidden states $\mathbf{X}$ to latent representation $\mathbf{Z}$, which is partitioned into $\mathbf{z}_{\text{main}}$ (concept-free) and $z_{\text{annotation}}$ (concept information). The decoder reconstructs $\hat{\mathbf{X}}$ from the concatenated latent components. The adversarial classifier operates on $\mathbf{z}_{\text{main}}$ to remove concept information, while the puller loss encourages $z_{\text{annotation}}$ to predict the concept label.}
+\label{fig:architecture}
+\end{figure}
+
+\subsection{Architecture}
+
+The goal of our framework is to train an autoencoder under constraints to isolate the concept information in a single dimension of the latent representation. Our framework consists of four key components:
+
+\begin{itemize}
+    \item \textbf{Encoder} $E: \mathbb{R}^d \rightarrow \mathbb{R}^d$: Maps input hidden states $\mathbf{X}$ to latent representations $\mathbf{Z}$.
+    \item \textbf{Decoder} $D: \mathbb{R}^d \rightarrow \mathbb{R}^d$: Reconstructs inputs from latent codes.
+    \item \textbf{Adversarial Classifier} $A: \mathbb{R}^{d-1} \rightarrow [0,1]$: Attempts to predict the concept label from the main latent dimensions.
+    \item \textbf{Puller Loss}: A classification loss that encourages one dimension of the latent representation to predict the concept label.
+\end{itemize}
+
+The encoder produces a $d$-dimensional latent vector $\mathbf{Z} = E(\mathbf{X})$. This latent representation is explicitly partitioned into two components: $\mathbf{Z} = [\mathbf{z}_{\text{main}}, z_{\text{annotation}}]$, where $\mathbf{z}_{\text{main}} \in \mathbb{R}^{d-1}$ comprises the first $d-1$ dimensions and $z_{\text{annotation}} \in \mathbb{R}$ is the final dimension. This separation is a structural constraint: the last dimension is reserved for concept information, while the remaining dimensions should be concept-free.
+
+The decoder receives the full latent vector $\mathbf{Z}$ and reconstructs the input: $\hat{\mathbf{X}} = D(\mathbf{Z}) = D([\mathbf{z}_{\text{main}}, z_{\text{annotation}}])$. Both encoder and decoder use linear transformations with bias terms.
+
+The adversarial classifier operates exclusively on $\mathbf{z}_{\text{main}}$, attempting to predict the concept label from the main dimensions. The puller loss operates on $z_{\text{annotation}}$, encouraging this dimension to predict the concept label.
+
+\subsection{Training Objective}
+
+The training objective combines three competing goals:
+
+\begin{equation}
+\mathcal{L}_{\text{total}} = \mathcal{L}_{\text{reconstruction}} - \lambda_1 \mathcal{L}_{\text{adversarial}} + \lambda_2 \mathcal{L}_{\text{puller}}
+\end{equation}
+
+where:
+\begin{align}
+\mathcal{L}_{\text{reconstruction}} &= \text{MSE}(D(E(\mathbf{X})), \mathbf{X}) \\
+\mathcal{L}_{\text{adversarial}} &= \text{CrossEntropy}(A(\mathbf{z}_{\text{main}}), \mathbf{y}) \\
+\mathcal{L}_{\text{puller}} &= \text{CrossEntropy}(z_{\text{annotation}}, \mathbf{y})
+\end{align}
+
+The loss function encourages: (1) faithful reconstruction of hidden states, (2) suppression of concept information in main dimensions through adversarial training, and (3) concentration of concept information in the annotation dimension. Hyperparameters $\lambda_1$ and $\lambda_2$ control the trade-off between these objectives and are tuned via Optuna hyperparameter search, along with other training hyperparameters such as learning rate, weight decay, and gradient accumulation ratios.
+
+During adversarial training, the encoder is trained to minimize $\mathcal{L}_{\text{adversarial}}$ (by removing concept information from $\mathbf{z}_{\text{main}}$), while the adversarial classifier is trained separately to maximize its predictive performance. This creates a competitive dynamic that pushes concept information out of the main dimensions.
+
+The puller loss $\mathcal{L}_{\text{puller}} = \text{CrossEntropy}(z_{\text{annotation}}, \mathbf{y})$ pulls concept information into the annotation dimension by directly encouraging it to predict the concept label. The combined effect of pushing information out of $\mathbf{z}_{\text{main}}$ and pulling it into $z_{\text{annotation}}$ concentrates the concept information in the single annotation dimension.
+
+Training uses gradient accumulation to balance the competing objectives: gradients for the encoder and decoder are accumulated over multiple steps before updating, while the adversarial classifier is trained separately with its own accumulation schedule to maximize its ability to predict from $\mathbf{z}_{\text{main}}$.
+
+\subsection{Validation Strategy}
+
+We employ a two-level validation approach to demonstrate concept isolation. The layer-level analysis focuses on manipulating a single layer output to assess whether concept information has been successfully isolated in the annotation dimension. The model-level analysis evaluates how well we can control the final generation outcome by applying interventions during live inference.
+
+\subsubsection{Layer-Level Analysis}
+
+To validate concept isolation at the layer level, we train a linear classifier independently on the original hidden states to predict the humor concept. We then evaluate this classifier on different versions of the hidden states: (1) original, (2) reconstructed (after encode-decode), (3) neutral reconstructed (with $z_{\text{annotation}}$ set to zero), (4) positive reconstructed (with $z_{\text{annotation}}$ set to a positive class value), and (5) negative reconstructed (with $z_{\text{annotation}}$ set to a negative class value). The positive and negative class values are the maximum and minimum values of $z_{\text{annotation}}$ across all training samples, representing the extreme activation levels observed in the annotation dimension. The goal of this evaluation is to determine whether manipulating $z_{\text{annotation}}$ can completely control the classifier results, demonstrating that all concept information is indeed concentrated within this specific dimension.
+
+Table~\ref{tab:layer_level_results} shows the classifier performance metrics. The original hidden states achieve high performance (MCC=0.87, F1=0.91), confirming the concept is distinguishable. Reconstructed hidden states maintain strong performance (MCC=0.78, F1=0.85), indicating faithful reconstruction. However, when $z_{\text{annotation}}$ is zeroed (neutral), performance drops to near-random levels (MCC=-0.01, F1=0.39), demonstrating that the concept has been successfully removed. Forcing $z_{\text{annotation}}$ to positive or negative values also fails to recover the concept (MCC $\approx$ 0.00), confirming that the main dimensions are concept-agnostic and the concept is truly isolated in the annotation dimension.
+
+Plots of the results of the layer-level analysis are shown in Figure~\ref{fig:layer_level_results}.
+
+\begin{table}[H]
+\centering
+\begin{tabular}{lcc}
+\toprule
+\textbf{Reconstruction Type} & \textbf{MCC} & \textbf{F1} \\
+\midrule
+Original & 0.87 & 0.91 \\
+Reconstructed & 0.78 & 0.85 \\
+Neutral (zeroed $z_{\text{annotation}}$) & -0.01 & 0.39 \\
+Positive (forced positive) & 0.00 & 0.46 \\
+Negative (forced negative) & 0.00 & 0.00 \\
+\bottomrule
+\end{tabular}
+\caption{Classifier performance on different reconstruction types. The dramatic drop when manipulating $z_{\text{annotation}}$ confirms concept isolation.}
+\label{tab:layer_level_results}
+\end{table}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=1\textwidth]{all_classifier_visualizations.png}
+\caption{Layer-level validation results. Top row (left to right): original hidden states and reconstructed hidden states, both showing clear class separation. Bottom row (left to right): neutral reconstructed with $z_{\text{annotation}}$ zeroed, positive reconstructed with $z_{\text{annotation}}$ forced positive, and negative reconstructed with $z_{\text{annotation}}$ forced negative, all showing dramatic loss of class separability. All plots show classifier 1D output with jittered x-axis for visualization (decision boundary at y=0), where green points represent positive class and red points represent negative class. The dramatic performance drop when manipulating $z_{\text{annotation}}$ demonstrates successful concept isolation.}
+\label{fig:layer_level_results}
+\end{figure}
+
+\subsubsection{Model-Level Analysis}
+
+To validate concept isolation at the model level, we employ a differential impact test. The key hypothesis is: if a concept is genuinely isolated in a single dimension, then zeroing that dimension (concept removal) should cause dramatically worse downstream task performance compared to applying random noise with equivalent reconstruction error.
+
+As mentioned earlier, the downstream task is humor classification via text generation: the model is prompted to classify each sentence as either "Humorous" or "Not" by generating a single-word response. This task serves as an ideal test case because it directly requires the humor concept to be present in the model's internal representations---if the concept is successfully isolated and then removed, the model should fail to correctly classify humorous content.
+
+The trained autoencoder is deployed as an intervention mechanism during live model inference. Forward hooks intercept layer outputs before final normalization, apply the autoencoder transformation, and replace the original hidden states. We evaluate downstream task performance under three conditions:
+\begin{enumerate}
+    \item \textbf{Raw model}: Baseline performance without any intervention.
+    \item \textbf{Concept removal}: Zeroing the annotation dimension $z_{\text{annotation}}$ in the autoencoder's latent space before decoding, i.e., using $\mathbf{Z}_{\text{zeroed}} = [\mathbf{z}_{\text{main}}, 0]$ as input to the decoder.
+    \item \textbf{Random noise control}: Applying random noise with mean squared error matching the autoencoder's reconstruction error.
+\end{enumerate}
+
+We measure performance using three metrics: (1) \textbf{MCC}, Matthews Correlation Coefficient; (2) \textbf{F1 score}; and (3) \textbf{valid portion}, the percentage of generated responses that contain either "humorous" or "not" and can therefore be classified. A low valid portion indicates that the model is generating incoherent or irrelevant responses that cannot be parsed, indicating that the intervention inserts too much noise into the model.
+
+If concept isolation is successful, condition (2) should show significantly worse performance than condition (3), despite both having equivalent reconstruction error. This differential impact provides evidence that the concept is concentrated in the annotation dimension rather than distributed across the representation.
+
+\subsection{Current State and Limitations}
+
+\subsubsection{What Works}
+
+Layer-level analysis demonstrates successful concept isolation: the autoencoder achieves strong performance with both normalized and unnormalized data. An independently trained classifier shows clear class separation on original and reconstructed hidden states, while manipulation of $z_{\text{annotation}}$ (zeroing, forcing positive, or forcing negative) causes dramatic performance degradation, confirming that the concept is successfully isolated in the annotation dimension.
+
+\subsubsection{Model-Level Challenges}
+
+Model-level metrics depend on matching the inference tokenizer to the pipeline used to build the hidden-state dataset. We found that applying the chat template a second time to strings that were already formatted during extraction desynchronized tokenization from cached activations, producing out-of-distribution inputs at the hooked layer and artificially inflated hook MSE. After tokenizing cached prompts with the same procedure as \texttt{TextFeatureExtractor}, offline test AE MSE and live hook MSE are on the same order of magnitude.
+
+Training still targets last-token representations on the \emph{prompt}; activations on later generation steps can lie off that distribution. We therefore report results with the AE hook using neutral intervention ($z_{\text{annotation}} \leftarrow 0$) and \texttt{apply\_only\_to\_input}: the transformation runs on the prompt forward pass at the hooked layer, while generation steps use native layer outputs (aside from whatever signal propagates through attention and KV cache). Extending the intervention to every generated token without retraining remains an open design problem.
+
+\subsubsection{Model-level results (reproducible snapshot)}
+
+Table~\ref{tab:model_level_results} summarizes generation-based humor classification on Qwen3-1.7B with a stratified subsample of 60 prompts from the 1{,}000-example test split (greedy decode, up to 10 new tokens; responses parsed for ``humorous'' / ``not''). The random-noise hook is calibrated to the autoencoder's eval reconstruction MSE. Hook MSE is the per-element mean squared error accumulated by the transformation module during the evaluated forwards (raw model has no hook, hence no MSE).
+
+\begin{table}[H]
+\centering
+\begin{tabular}{lcccc}
+\toprule
+\textbf{Condition} & \textbf{MCC} & \textbf{F1} & \textbf{Valid (\%)} & \textbf{Hook MSE} \\
+\midrule
+Raw model & 0.575 & 0.764 & 100.0 & --- \\
+AE (neutral, input forward only) & 0.476 & 0.704 & 100.0 & 13.875 \\
+Random noise (MSE-matched control) & 0.538 & 0.750 & 100.0 & 18.625 \\
+\bottomrule
+\end{tabular}
+\caption{Model-level evaluation (tokenization-aligned with extraction). Compared to the raw model, concept removal via the AE reduces MCC/F1 more than the MSE-matched noise control, consistent with targeted disruption rather than generic perturbation. Run archived in \texttt{layer\_27\_last\_token\_pooling\_gold}; values before rounding---raw MCC/F1 $0.574705/0.763636$, AE $0.476290/0.703704$, noise $0.538138/0.750000$; hook MSE AE $13.875$, noise $18.625$.}
+\label{tab:model_level_results}
+\end{table}
+
+\subsubsection{Future Directions}
+
+We identify two main directions for extending beyond prompt-only hooks and last-token training targets:
+
+\textbf{Direction 1:} Continue using last-token pooling but modify the training data to better match the distribution of generated tokens. This approach would involve augmenting the training set with sentences containing partially generated tokens, thereby exposing the autoencoder to token representations that more closely resemble those encountered during generation. Training on a mix of final tokens from input sentences and generated tokens should improve the autoencoder's generalization to the distribution of newly generated tokens.
+
+\textbf{Direction 2:} Use alternative pooling methods such as max or mean pooling. This would enable applying interventions to all generated tokens during inference, or to all sentence tokens in an earlier layer. If all tokens in an upper layer have no concept information, no information can leak through the attention mechanism to subsequent layers and therefore to newly generated tokens. However, training the autoencoder on all tokens without any pooling method is not viable: our attempts to do so resulted in the independently trained classifier (used for evaluation) failing to converge to good classification performance when using a random sample of tokens from all sentences. This indicates that some form of pooling is necessary to concentrate the concept information, as the concept is not uniformly distributed across all token positions.
+
+
+
+\begin{thebibliography}{9}
+
+\bibitem{bricken2023}
+Bricken, T., Templeton, A., Batson, J., et al. Towards Monosemanticity: Decomposing Language Models With Dictionary Learning. Transformer Circuits Thread, 2023. \href{https://transformer-circuits.pub/2023/monosemantic-features/index.html}{https://transformer-circuits.pub/2023/monosemantic-features/index.html}
+
+\bibitem{gao2024}
+Gao, L., Dupré La Tour, T., Tillman, H., Goh, G., Troll, R., Radford, A., Sutskever, I., Leike, J., \& Wu, J. Scaling and Evaluating Sparse Autoencoders. OpenAI, 2024. \href{https://cdn.openai.com/papers/sparse-autoencoders.pdf}{https://cdn.openai.com/papers/sparse-autoencoders.pdf}
+
+\end{thebibliography}
+
+\end{document}
