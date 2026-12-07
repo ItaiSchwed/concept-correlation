@@ -456,10 +456,12 @@ large-step slots and differ between the test and train samples (0.65 vs 0.94); t
 
 ## 18. Where things live, what is only on this machine, push status (2026-12-07)
 
-- **Git:** branch `main`, remote `origin` = `git@github.com:ItaiSchwed/concept-correlation.git`. Before the documentation commits of 2026-12-07 the branch was **64 commits ahead of `origin/main`**: nothing from the
-  Step 9 / S1 work had been pushed. **The push could not be done from this machine**: SSH (port 22) to github.com times out, HTTPS to github.com works but no github.com credential is stored (the `gh` CLI is logged in
-  to `the company GitHub Enterprise host` only). To push: from a network where SSH works, `git push origin main`; or after `gh auth login --hostname github.com` (run locally) use
-  `git -c url."https://github.com/".insteadOf="git@github.com:" push origin main` (no config change). Never `git add -A`: untracked files include multi-gigabyte artifacts.
+- **Git (pushed 2026-12-07):** branch `main`, remote `origin` = `git@github.com:ItaiSchwed/concept-correlation.git` (public). 66 commits were ahead of `origin/main` (`b6bf2ec`); they were pushed as a
+  fast-forward to `659debe`. SSH (port 22) to github.com is blocked on this network, so the push used HTTPS with the GitHub CLI's stored login (done once with `gh auth login --hostname github.com --web`,
+  token in the macOS keychain): `git -c url."https://github.com/".insteadOf="git@github.com:" -c credential.helper= -c credential.helper='!gh auth git-credential' push origin main`.
+  Because the repository had just been made public, the 66 unpushed commits were first rewritten locally (`git filter-branch --tree-filter`) to replace the employee-ID absolute paths in 6 files
+  (`cd /Users/...` -> `cd "$(dirname "$0")/.."` in the five launchers, `Path.home()` in `data_gen.py`) and an internal host name in the docs; verified: 0 occurrences in any pushed commit, 7 lines changed.
+  The pre-scrub history exists only in the local branch `backup-before-scrub-2026-12-07` (**do not push it**). Never `git add -A`: untracked files include multi-gigabyte artifacts.
 - **Only on this machine (too large for git, or gitignored):** `adapter_speed/artifacts/contextual_teacher_maps.pt` 3.2 GB (the dense per-template teacher), `contextual_teacher_calib.pt` 1 MB,
   `s1_noise_half_A.pt` / `_B.pt` 1.4 GB each, `s1_students.pt` and `s1_students_full.pt` 101 MB each, `s1_readout.pt` 68 MB, and the rest of `artifacts/` (36 GB in total, including layer-sweep erasers of up to 4.6 GB per file),
   plus `mnist/`, `training_artifacts/` (3 GB), `selective_tokens_artifacts/` (2.8 GB) and `results/wall_probe_features.npz` (182 MB). GitHub rejects files over 100 MB and Git LFS allows 2 GB per file,
