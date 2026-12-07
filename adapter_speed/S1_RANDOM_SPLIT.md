@@ -374,3 +374,27 @@ Cheap offline test (about 5 minutes, no generation): slot means from subsets of 
 
 **REJECTED by Itai (2026-12-07):** the batch-statistics idea above is out. Any method must work on a single prompt, with no dependence on other prompts or on a batch. (It would also have needed a
 batch of one to behave sensibly, which it does not.) Do not propose batch-level or test-time statistics again.
+
+## 16. Behaviour of the old m1 (unit direction + 3 scalars, trained on every token), S1 (2026-12-07; `results/contextual_runs/student_s1_full_m1_*.json`, `s1_behave_summary.py`)
+
+Detect task, 200 items (6 templates, sentence-disjoint from training). gap = P(says Humorous | joke) - P(says Humorous | not a joke); says_H over valid answers; invalid = share of unparseable replies.
+Each gap has about +-0.1 (95%) of sampling uncertainty at this size.
+
+| condition | teacher gap / says_H / invalid | old m1 gap / says_H / invalid |
+|---|---|---|
+| raw model | 0.25 / 0.81 / 0.00 | same |
+| erase | 0.05 / 0.87 / 0.00 | **0.15** / 0.86 / 0.00 |
+| erase control (random direction) | 0.24 / 0.80 / 0.00 | 0.28 / 0.80 / 0.00 |
+| set 1% | 0.03 / **0.37** / 0.05 | **none valid** / 1.00 invalid |
+| set 1% control | 0.01 / 0.92 / 0.14 | 0.02 / 0.91 / 0.15 |
+| set 99% | 0.00 / 1.00 / 0.06 | 0.02 / 0.97 / 0.16 |
+| set 99% control | 0.06 / 0.84 / 0.17 | 0.07 / 0.76 / 0.21 |
+
+Earlier `state` student (dictionary): erase gap 0.13, control 0.25, 1% all invalid, 99% 0.97: the same picture.
+Accuracy, paired over the same items (drop versus the raw model, 95% interval): detect: teacher +0.095 +- 0.051, old m1 +0.045 +- 0.051, m1 control -0.015 +- 0.022; compare: teacher +0.030 +- 0.062,
+old m1 +0.120 +- 0.061 (accuracy 0.45, below chance; possible side effect, only suggestive at n = 200).
+
+Reading: the erase closes about 40% of the raw gap (the teacher about 80%, the random control nothing); the 99% switch works about as well as the teacher's (but the raw model already says Humorous 81% of the time, little headroom);
+the 1% switch fails completely: every one of the 400 replies is broken text with invalid JSON. The student's 1% control (random direction with the same offsets) is only 15% invalid, like the teacher's, so the breakage is specific to the
+student's own direction combined with its own 1% offset, not to the offset size alone. Cause not yet diagnosed.
+This is the easiest setting (random split, seen phrasings); S2 to S4 can only be worse.
