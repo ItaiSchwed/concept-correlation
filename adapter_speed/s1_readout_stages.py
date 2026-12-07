@@ -4,7 +4,7 @@ Same S1 split as s1_stages.py (train = fit_prompts, test = benchmark items, sent
 checkpoints (s1_students*.pt, s1_offline_*.json) are never touched: this writes s1_readout*.pt and s1_readout_offline_*.json.
 
   venv/bin/python -W ignore -u adapter_speed/s1_readout_stages.py --stage smoke
-  venv/bin/python -W ignore -u adapter_speed/s1_readout_stages.py --stage train [--steps N] [--hidden 512 --beta-hidden 128]   (resumable)
+  venv/bin/python -W ignore -u adapter_speed/s1_readout_stages.py --stage train [--steps N] [--hidden 1024 --depth 2 --beta-hidden 128]   (resumable)
   venv/bin/python -W ignore -u adapter_speed/s1_readout_stages.py --stage offline --split test|train
   venv/bin/python -W ignore -u adapter_speed/s1_readout_stages.py --stage behave
 (add --tag NAME for separate checkpoint / result files; --max-tokens N caps training tokens per layer per batch, default every token)
@@ -196,12 +196,13 @@ if __name__ == "__main__":
     parser.add_argument("--split", choices=("test", "train"), default="test")
     parser.add_argument("--tag", default="", help="suffix for checkpoint / result files")
     parser.add_argument("--hidden", type=int, default=rd.HID, help="trunk width")
+    parser.add_argument("--depth", type=int, default=rd.DEPTH, help="number of trunk hidden layers")
     parser.add_argument("--beta-hidden", type=int, default=rd.BETA_HID, help="hidden width of the beta0 head")
     parser.add_argument("--max-tokens", type=int, default=0, help="per layer per batch cap on tokens; 0 = every slotted usable token")
     args = parser.parse_args()
     SUFFIX = f"_{args.tag}" if args.tag else ""
     CHECKPOINT = mt.ART / f"s1_readout{SUFFIX}.pt"
-    config = {"hidden": args.hidden, "beta_hidden": args.beta_hidden}
+    config = {"hidden": args.hidden, "beta_hidden": args.beta_hidden, "depth": args.depth}
     cap = args.max_tokens or None
     {"smoke": lambda: smoke(config), "train": lambda: train(config, args.steps, cap), "offline": lambda: offline(args.split, cap),
      "behave": behave}[args.stage]()

@@ -326,3 +326,8 @@ Commands: see the docstring of `s1_readout_stages.py` (smoke, train, offline, be
   not the head rank; the rank ceiling starts to bind only if training gets near 0.7 to 0.8.
 - **Trunk.** One hidden layer has to identify which of about 88k (layer, slot) contexts a state belongs to; depth is the cheaper way to get that than width.
 - Cost of a bigger net is small: the frozen 3B model forward dominates the time per batch.
+
+**Update after section 13 (Itai approved): the trunk is two hidden layers of 1,024 units** (`--hidden 1024 --depth 2`, defaults), the `w` head reads the 1,024 features, and its init std is
+`0.045 / sqrt(hidden)`. Parameters: trunk 3,180,544, `w` head 2,099,200, `beta0` head 393,473, layer embedding 1,152 (5.67M in total; the numbers of section 12 were for the 512 / one-layer version).
+Smoke stage on real data passed (shapes, finite loss at layers 0 / 17 / 35, hook == logit form). Training started 2026-12-07 12:47 (local): `results/s1_readout_train.log`, checkpoint
+`artifacts/s1_readout.pt` (every 50 batches, resumable), about 1 batch per second (about 75 minutes for the 4,500 batches). Not yet evaluated.

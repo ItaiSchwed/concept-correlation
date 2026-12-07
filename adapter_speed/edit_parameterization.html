@@ -202,7 +202,7 @@
 <div class="flow">
   <div class="box"><b>Input</b><br>x̃ = x / rms(x), the normalised token state, and a layer embedding e<sub>ℓ</sub> (32 numbers)</div>
   <div class="arrow">→</div>
-  <div class="box"><b>Trunk</b><br>h = GELU( W₁ [x̃ ; e<sub>ℓ</sub>] ), 512 features</div>
+  <div class="box"><b>Trunk</b><br>h = last of two hidden layers of 1,024 units (GELU), computed from [x̃ ; e<sub>ℓ</sub>]</div>
   <div class="arrow">→</div>
   <div class="box"><b>w head</b><br>w = s<sub>ℓ</sub> · W<sub>w</sub> h<br>2,048 numbers</div>
   <div class="arrow">→</div>
@@ -211,7 +211,7 @@
 <table>
   <tr><th style="width:20%">Symbol</th><th>Meaning</th></tr>
   <tr><td class="m">x̃, e<sub>ℓ</sub></td><td>The input: the token state divided by its RMS, and a learned embedding of the layer index.</td></tr>
-  <tr><td class="m">h</td><td>The 512 trunk features, shared by both heads.</td></tr>
+  <tr><td class="m">h</td><td>The 1,024 trunk features (output of the last hidden layer), shared by both heads.</td></tr>
   <tr><td class="m">s<sub>ℓ</sub></td><td>A fixed constant per layer, 1 / (median h of that layer's teacher slots). It only keeps the raw output near 1. It is not learned and does not depend on the phrasing.</td></tr>
   <tr><td class="m">W₁, W<sub>w</sub>, g</td><td>The learned parts: the trunk, the w head, and the small β₀ head.</td></tr>
 </table>

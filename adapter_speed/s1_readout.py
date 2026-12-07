@@ -19,8 +19,8 @@ sys.path.insert(0, str(HERE))
 import contextual_student as cs  # noqa: E402  (teacher loading)
 
 N_LAYERS, DIM = cs.N_LAYERS, cs.DIM
-DL, HID, BETA_HID = 32, 512, 128            # layer embedding, trunk width, hidden width of the beta0 head
-INIT_W = 0.002                              # std of the w head at init, so that |w_raw| starts near 1
+DL, HID, DEPTH, BETA_HID = 32, 1024, 2, 128  # layer embedding, trunk width, trunk hidden layers, hidden width of the beta0 head
+INIT_W = 0.045                              # w head init std = INIT_W / sqrt(hidden), so that |w_raw| starts near 1 (0.002 at width 512)
 LEVELS, LEVEL_WEIGHTS = (0.0, -1.0, 1.0), (1.0, 0.5, 0.5)       # l* = erase, 1%, 99%
 W_READ, W_COS, W_SCALE = 0.5, 0.2, 0.1      # reading loss, direction, scale
 
@@ -52,14 +52,17 @@ def teacher_readout(targets, layer, slots, device):
 # ------------------------------------------------------------------ model
 class Readout(nn.Module):
     """forward(x [N,D] raw state, layer int) -> (w [N,D], beta0 [N]).  Nothing else is produced."""
-    def __init__(self, scale, hidden=HID, beta_hidden=BETA_HID):
+    def __init__(self, scale, hidden=HID, beta_hidden=BETA_HID, depth=DEPTH):
         super().__init__()
         self.register_buffer("scale", scale.clone())
         self.layer_emb = nn.Embedding(N_LAYERS, DL)
-        self.trunk = nn.Sequential(nn.Linear(DIM + DL, hidden), nn.GELU())
+        blocks = [nn.Linear(DIM + DL, hidden), nn.GELU()]
+        for _ in range(depth - 1):
+            blocks += [nn.Linear(hidden, hidden), nn.GELU()]
+        self.trunk = nn.Sequential(*blocks)
         self.head_w = nn.Linear(hidden, DIM)
         self.head_b = nn.Sequential(nn.Linear(hidden + DIM, beta_hidden), nn.GELU(), nn.Linear(beta_hidden, 1))
-        nn.init.normal_(self.head_w.weight, std=INIT_W)
+        nn.init.normal_(self.head_w.weight, std=INIT_W / hidden ** 0.5)
         nn.init.zeros_(self.head_w.bias)
         nn.init.normal_(self.head_b[2].weight, std=0.01)
         nn.init.zeros_(self.head_b[2].bias)
