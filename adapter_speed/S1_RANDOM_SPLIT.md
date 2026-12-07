@@ -240,3 +240,29 @@ So 92% of the slots are template-wording tokens at a fixed offset after the sent
   state. The natural student is then a *context identifier* with per-context stored readouts, instead of a regressor of 2,048 numbers. Cheap tests: (a) behavioural erase with a bank
   pooled over templates per (task, offset), built from the saved maps (erase needs only the pooled direction and the mean of the centres), (b) how well the task and the offset can be
   decoded from the token state (the hook already knows the offset from the item span).
+
+## 10. Parametrisations of the edit, the minimum to predict, and Itai's no-memorisation constraint (2026-12-07)
+
+**Constraint (Itai):** nothing in the model may integrate fixed or frozen data per phrasing of the train set (no per-slot, per-template, per-(task, offset) tables or
+prototypes); the model must generalise, not memorise. **This retracts the "context identifier with stored per-context readouts" proposal of section 9**, and it also
+disqualifies the dictionary student m2 in spirit (its atoms are initialised from, and then stay close to, per-slot teacher directions). Per-layer constants are not per-phrasing and
+are allowed (m0, the per-layer base of m1). Caveat: a network can also memorise implicitly through its weights; only held-out phrasings (S2) or tasks (S3, S4) can show that.
+
+Equivalent forms of one edit (`x` = token state, `y` = joke label, `p` = the level the user chooses, P(funny) after the edit):
+
+| form | equation | predicted | chosen / computed |
+|---|---|---|---|
+| 1 original | `x' = x - (s - t) d`, `s = (x - mu) . d`, `t = (logit p - b) / a` | `d`, `mu` (2 vectors), calibration `a`, `b` | `s` computed from `x`; `p` chosen |
+| 2 | only `mu . d` matters: `x' = x - (x . d - P) d` | `d`, `p0 = mu . d`, `a`, `b` (the three positions are `p0`, `p0 -+ h`-type combinations) | |
+| 3 | `b ~ 0` (balanced classes, P at the centre = 0.501) | `d`, `p0`, `a` | erase = `p = 0.5` |
+| 4 logit form | `l(x) = w . x + beta0 = logit P(funny)`, `w = a d`, `beta0 = -a p0`; `x' = x - (l(x) - logit p) w / |w|^2` | **`w` (2,048, length = slope) and `beta0` (1)** | `l(x)` computed; `logit p` chosen (erase: 0, 1%: -4.595, 99%: +4.595) |
+| 4' | same with the current logit `l_hat` in place of `beta0` (`beta0 = l_hat - w . x`) | `w`, `l_hat` | same count, better scaled (O(1), directly in logit units) but harder to compute |
+
+Minimum for this edit family: **2,048 + 1 numbers** (`w`, `beta0`). Not predicted: `s` / `l(x)` (computed from `x`), the target levels (chosen), the offset `b` (about 0).
+Fixed phrasing (teacher): `d = (m1 - m0) / |m1 - m0|` (`m_k` = class mean of `x` at the slot), `mu` = count-weighted mean, `(a, b)` from a logistic fit of `y` on `z = (x - mu) . d`,
+`w = a d`, `beta0 = b - a mu . d`: this regenerates the training targets (`w`, `beta0`) for any labelled phrasing.
+
+What the structure of section 9 implies for the constraint: the direction is nearly unrelated across tasks at the same offset (post slots: cosine 0.20 / 0.12 / 0.08) and only 0.66 / 0.54 / 0.44
+across templates of one task, so a predictor of `w` from the state alone should not be expected to transfer to a new task (S3, S4) and at best to a new template of a seen task (S2) up to
+those cosines. This is an inference from the teacher's own numbers, not a test. A readout *computed* from the frozen model instead of predicted (for example the gradient of the model's
+humor-answer logit with respect to the token state) would need no per-phrasing data at all; untested, and it would first have to be compared with the class-mean direction.
