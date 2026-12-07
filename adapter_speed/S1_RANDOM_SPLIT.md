@@ -270,3 +270,19 @@ humor-answer logit with respect to the token state) would need no per-phrasing d
 Explainer page for sections 8 to 10 (original equation, each reparametrisation step, what `w` and `beta0` mean, interactive toy whose numbers are computed on the page and
 checked against the original form): `adapter_speed/edit_parameterization.html`. Final convention used there and from now on: `l(x) = w . x + beta0`, `l* in [-1, +1]`
 with -1 / 0 / +1 = the 1% / 50% / 99% points (`kappa = ln 99 = 4.595` is a convention; erase does not depend on it; the class-mean convention is an untested alternative).
+
+## 11. Scale of the targets (w, beta0) (teacher-only, 2026-12-07; `s1_target_scales.py`)
+
+Percentiles 10 / 50 / 90 / 99 pooled over the layers of a band (`|beta0|`, `|w| = 1/h`):
+
+| layers | `|beta0|` | `|w| = 1/h` |
+|---|---|---|
+| 0 to 11 | 0.05 / 0.43 / 1.85 / 4.4 | 0.38 / 1.8 / 4.5 / 8.7 |
+| 12 to 23 | 0.05 / 0.35 / 1.46 / 3.3 | 0.20 / 1.0 / 2.6 / 4.4 |
+| 24 to 35 | 0.05 / 0.50 / 2.2 / 4.6 | 0.07 / 0.39 / 1.35 / 2.8 |
+
+`beta0` is O(1), not a large number cancelling `w . x`: the humor axis is nearly orthogonal to the bulk of the state (`|mu_slot|` 3 to 38, `p0 = mu . d` small), so `w . x`, `beta0` and
+`l` are all O(1). The worry that led to a "unit direction + log h + p0" output was unfounded; **outputs are `w` and `beta0` directly** (Itai's decision), with at most fixed per-layer scale
+constants. Centring on the layer-wide mean state barely changes `beta0` (median 0.37 vs 0.43), so it is not needed. Itai also dropped m0: only the plain MLP (m1-style) is retrained,
+without the dictionary (no-memorisation constraint). The remaining difficulty of `beta0` is not numerical: it is `-w . mu_slot`, a property of the token type's population mean, which a single
+state cannot reveal (the ambiguity is O(1) in `l` units).
