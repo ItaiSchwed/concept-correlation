@@ -186,3 +186,29 @@ information or teacher noise, consider a denoised target.
 
 Step 1 (agreed as necessary, postponed by Itai): behavioural erase and random control for m0, m1, m2 (about 45 to 60 minutes; needs an option so
 `evaluate_student` can skip the switching conditions), judged against raw +0.25, control +0.24, half teachers +0.10 to +0.14, full teacher +0.05.
+
+## 8. Structure of the three scalars (teacher-only analysis, 2026-12-06; `s1_scalar_structure.py`, `s1_position_scale.py`)
+
+Per (layer, slot) the teacher calibrates `logit P(funny) = a z + b` with `z = (x - c) . d`. The three positions are a re-encoding of three numbers:
+`p_erase = c . d` (call it `p0`), `p_1% = p0 + (-4.595 - b) / a`, `p_99% = p0 + (4.595 - b) / a`.
+
+- **`z = 0` is the mean, not the median**: `c` is the count-weighted mean of the two class means of the slot. It coincides with the 50% point here: the
+  smaller class has 0.467 / 0.5 / 0.5 of the slot (5 / 50 / 95 percentile), so the classes are balanced, and P at `z = 0` is 0.486 / 0.497 / **0.501** /
+  0.507 / 0.521 (5 / 25 / 50 / 75 / 95 percentile over 87,838 (layer, slot) pairs).
+- **The offset `b` is about 0**: |b| percentiles 5 / 25 / 50 / 75 / 95 = 0.002 / 0.009 / **0.020** / 0.040 / 0.096 logits (the 1% / 99% points are at 4.595).
+  So 1% and 99% sit symmetrically: `p_1% = p0 - h`, `p_99% = p0 + h`, `h = 4.595 / a`. **There are two free scalars, not three** (`p0` and `a`); the
+  third is redundant.
+- **The slope `a` cannot be made constant**: median 4.14, 5 to 95 percentile 0.32 to 18.5; std of log a across slots within a layer about 1.0 (a factor
+  2.7), median a falls from 11.9 (layer 0) to 0.59 (layer 35). It can be folded into the length of the direction: `w = a d`, `l(x) = w . x + beta0 = logit P`,
+  `beta0 = -a p0`; the targets become the constants -4.595 (1%), 0 (erase), +4.595 (99%), and the edit `x' = x - (l - l*) w / |w|^2` is the same edit
+  (algebraically exact). This is "predict the logistic readout itself (weights and bias)": 1 vector + 1 scalar, the norm of `w` carrying the slope.
+- **The position `p0` (bias) cannot be removed**: the std of `p0` across slots is as large as the half-width `h` in every layer (layer 0: 0.43 vs 0.39;
+  layer 14: 0.57 vs 0.98; layer 28: 1.98 vs 1.95; layer 35: 8.44 vs 7.86). A per-layer-constant `p0` is off by 0.05 / 0.15 / **0.41** / 0.97 / 1.77 `h`
+  (10 / 25 / 50 / 75 / 90 percentile, slot-weighted); 76% of slots within 1 `h`, 37% within 0.25 `h`. An erase error of one `h` leaves the state at the 1% or 99%
+  point (logit +-4.6); 0.25 `h` leaves it at logit +-1.15 (24% / 76%). The natural unit for scalar errors is therefore `h`.
+- **Caveat on S1-F3**: "the scalars are easy" was measured in layer-spread units (median 0.03 to 0.09), which are not `h` units and are token-weighted, whereas the
+  constant-guess figures above are slot-weighted (token-weighted errors are much smaller because most tokens sit in slots near the layer's typical centre).
+  The student position error in units of `h` has not been measured; it should be added to the offline check.
+- A Gaussian two-class reading gives `a = Delta / sigma^2` (`Delta` = class-mean distance along `d`, `sigma` = within-class std along `d`), hence
+  `h = 4.595 sigma^2 / Delta`: still two numbers (`p0` and `a`), so predicting a mean and a spread is a re-parametrisation, not a reduction. `Delta` and
+  `sigma` are not stored; they can be accumulated in a caching pass if a "predict mean and std" target is to be tried.
