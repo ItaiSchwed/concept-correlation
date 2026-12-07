@@ -286,3 +286,8 @@ Percentiles 10 / 50 / 90 / 99 pooled over the layers of a band (`|beta0|`, `|w| 
 constants. Centring on the layer-wide mean state barely changes `beta0` (median 0.37 vs 0.43), so it is not needed. Itai also dropped m0: only the plain MLP (m1-style) is retrained,
 without the dictionary (no-memorisation constraint). The remaining difficulty of `beta0` is not numerical: it is `-w . mu_slot`, a property of the token type's population mean, which a single
 state cannot reveal (the ambiguity is O(1) in `l` units).
+
+**Accepted design for the retraining (Itai, 2026-12-07).** One plain MLP (no m0, no dictionary): input = RMS-normalised state + layer embedding; trunk 512; `w` head (2,048, times a fixed per-layer
+constant `1 / median h`); `beta0` head = small MLP on `[trunk features, w]` (one scalar). The scalar `q = w . x` is not fed to it. The earlier idea of an internal centre vector `mu_hat` plus an
+offset `c` was withdrawn: it brings back a 2,048-vector, against the point of the reparametrisation. Loss: edit loss at `l* = 0, -1, +1` (weights 1, .5, .5), reading loss (Huber on
+`l_S(x) - l_T(x)`, .5), `0.2 (1 - cos(w_S, w_T))`, `0.1` Huber on `log(|w_S| / |w_T|)`. Page: `edit_parameterization.html` section 6.

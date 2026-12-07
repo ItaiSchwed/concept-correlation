@@ -34,6 +34,9 @@
   .dot { display:inline-block; width:12px; height:12px; border-radius:50%; vertical-align:-1px; margin-right:4px; }
   .note { color:var(--muted); font-size:0.92rem; }
   .ok { color:var(--good); font-weight:600; }
+  .flow { display:flex; gap:10px; align-items:stretch; flex-wrap:wrap; margin:14px 0; }
+  .flow .box { background:#fff; border:1px solid var(--line); border-radius:10px; padding:10px 14px; flex:1 1 190px; font-size:0.92rem; }
+  .flow .arrow { align-self:center; color:var(--muted); font-size:1.4rem; }
 </style>
 </head>
 <body>
@@ -47,7 +50,7 @@
   They define a humor coordinate <span class="m">ℓ(x) = w·x + β₀</span>, calibrated so that <b>−1, 0, +1 are the 1%, 50% and 99% points</b> of the readout.
   The edit sets that coordinate to a chosen level <span class="m">ℓ*</span> and leaves the other 2,047 directions untouched:
   <div class="eq">x′ = x − ( ℓ(x) − ℓ* ) · w / ‖w‖²</div>
-  Erase is <span class="m">ℓ* = 0</span>. Nothing else has to be predicted: <span class="m">ℓ(x)</span> is computed from <span class="m">x</span>, and <span class="m">ℓ*</span> is chosen by the user.
+  Erase is <span class="m">ℓ* = 0</span>. Nothing else has to be predicted: <span class="m">ℓ(x)</span> is computed from <span class="m">x</span>, and <span class="m">ℓ*</span> is chosen by the user. In the student, the <span class="m">β₀</span> head also receives <span class="m">w</span> as an input (section 6).
 </div>
 
 <!-- ============================================================ -->
@@ -165,7 +168,7 @@
   <h3>Who provides what</h3>
   <table>
     <tr><th style="width:22%">Quantity</th><th>Where it comes from</th></tr>
-    <tr><td class="m">w, β₀</td><td><b>Predicted</b> by the student from the token state and the layer. For a fixed, labelled phrasing they are simply <b>calculated</b> (this is the teacher): <span class="m">d = (m₁ − m₀)/‖m₁ − m₀‖</span>, <span class="m">μ</span> = weighted mean, <span class="m">a</span> from the logistic fit, then <span class="m">w = (a/κ)·d</span> and <span class="m">β₀ = −w·μ</span>. That regenerates the training targets for any labelled phrasing.</td></tr>
+    <tr><td class="m">w, β₀</td><td><b>Predicted</b> by the student from the token state and the layer. For a fixed, labelled phrasing they are simply <b>calculated</b> (this is the teacher): <span class="m">d = (m₁ − m₀)/‖m₁ − m₀‖</span>, <span class="m">μ</span> = weighted mean, <span class="m">a</span> from the logistic fit, then <span class="m">w = (a/κ)·d</span> and <span class="m">β₀ = −w·μ</span>. That regenerates the training targets for any labelled phrasing. In the student, the <span class="m">β₀</span> head also receives <span class="m">w</span> as an input (section 6).</td></tr>
     <tr><td class="m">ℓ(x)</td><td><b>Computed</b> from <span class="m">x</span>, <span class="m">w</span> and <span class="m">β₀</span>. It is the model's current humor reading of the token.</td></tr>
     <tr><td class="m">ℓ*</td><td><b>Chosen</b> by the user: 0 to erase, −1 and +1 for the 1% and 99% levels, anything in between for a slider.</td></tr>
   </table>
@@ -193,7 +196,39 @@
 </div>
 <p>At ℓ* = 0 every state is put on the neutral line, whatever its class, and keeps only its position <i>along</i> that line (the 2,047-dimensional analogue is untouched: here, the one orthogonal coordinate). At ℓ* = +1 every state looks like a 99% joke to the readout, at −1 like a 1% joke.</p>
 
-<p class="note">Sources: <code>adapter_speed/S1_RANDOM_SPLIT.md</code> (sections 8 to 10), <code>multitask_erase.py</code> (teacher fit), <code>contextual_teacher.py</code> (calibration). Measured numbers: b, balance, slope and position statistics from the teacher's per-slot calibration.</p>
+<!-- ============================================================ -->
+<h2>6. How the student network produces w and β₀</h2>
+<p>The student outputs exactly <b>w</b> (2,048 numbers) and <b>β₀</b> (1 number). Nothing else is predicted: no centre vector, no separate slope, no separate offset.</p>
+<div class="flow">
+  <div class="box"><b>Input</b><br>x̃ = x / rms(x), the normalised token state, and a layer embedding e<sub>ℓ</sub> (32 numbers)</div>
+  <div class="arrow">→</div>
+  <div class="box"><b>Trunk</b><br>h = GELU( W₁ [x̃ ; e<sub>ℓ</sub>] ), 512 features</div>
+  <div class="arrow">→</div>
+  <div class="box"><b>w head</b><br>w = s<sub>ℓ</sub> · W<sub>w</sub> h<br>2,048 numbers</div>
+  <div class="arrow">→</div>
+  <div class="box"><b>β₀ head</b><br>β₀ = g( [ h ; w ] )<br>a small MLP that receives the trunk features <i>and</i> the predicted w; 1 number</div>
+</div>
+<table>
+  <tr><th style="width:20%">Symbol</th><th>Meaning</th></tr>
+  <tr><td class="m">x̃, e<sub>ℓ</sub></td><td>The input: the token state divided by its RMS, and a learned embedding of the layer index.</td></tr>
+  <tr><td class="m">h</td><td>The 512 trunk features, shared by both heads.</td></tr>
+  <tr><td class="m">s<sub>ℓ</sub></td><td>A fixed constant per layer, 1 / (median h of that layer's teacher slots). It only keeps the raw output near 1. It is not learned and does not depend on the phrasing.</td></tr>
+  <tr><td class="m">W₁, W<sub>w</sub>, g</td><td>The learned parts: the trunk, the w head, and the small β₀ head.</td></tr>
+</table>
+<p><b>Why the β₀ head sees w.</b> The right β₀ depends on w (for the teacher, <span class="m">β₀ = −w·μ</span>). If the predicted w is slightly off, β₀ should shift with it. With w as an input, and with the reading loss below, β₀ learns to be consistent with the w produced at the same time.</p>
+<p><b>What the β₀ head does not see.</b> The scalar <span class="m">q = w·x</span> is deliberately not given to it: it contains the sentence's own humor signal, so the head could drift towards predicting the humor reading ℓ instead of locating the neutral point.</p>
+<p class="note"><b>Known limits.</b> g is a plain MLP, while β₀ = −w·μ is a product of w with a centre vector, which a plain MLP represents only roughly. If β₀ turns out to be the weak part, a bilinear version is the thing to try; it would need an internal centre vector, so it is not used now. Also, where neutral sits is a population property of the token type: w does not contain it, it has to come from x through h, and a single state leaves an ambiguity of order 1 in ℓ units. Expect β₀ to be the least accurate output, especially on new phrasings.</p>
+<h3>What the network is trained on</h3>
+<p>Targets <span class="m">(w<sub>T</sub>, β₀<sub>T</sub>)</span> come from the teacher formulas of section 4. All terms below are computed from the two outputs, so no extra outputs are needed. Only per-layer constants are stored; nothing per phrasing.</p>
+<table>
+  <tr><th style="width:24%">Term</th><th>What it compares</th><th class="n">Weight</th></tr>
+  <tr><td>Edit loss</td><td>The student's edited state against the teacher's edited state (relative error), at the levels ℓ* = 0, −1, +1.</td><td class="n">1, 0.5, 0.5</td></tr>
+  <tr><td>Reading loss</td><td>Huber on <span class="m">ℓ<sub>S</sub>(x) − ℓ<sub>T</sub>(x)</span> for each token, with <span class="m">ℓ<sub>S</sub> = w<sub>S</sub>·x + β₀<sub>S</sub></span> and <span class="m">ℓ<sub>T</sub> = w<sub>T</sub>·x + β₀<sub>T</sub></span>. Its unit (0 to 1 = neutral to the 99% point) is the same in every slot and layer.</td><td class="n">0.5</td></tr>
+  <tr><td>Direction</td><td><span class="m">1 − cos(w<sub>S</sub>, w<sub>T</sub>)</span></td><td class="n">0.2</td></tr>
+  <tr><td>Scale</td><td>Huber on <span class="m">log(‖w<sub>S</sub>‖ / ‖w<sub>T</sub>‖)</span></td><td class="n">0.1</td></tr>
+</table>
+
+<p class="note">Sources: <code>adapter_speed/S1_RANDOM_SPLIT.md</code> (sections 8 to 11), <code>multitask_erase.py</code> (teacher fit), <code>contextual_teacher.py</code> (calibration). Measured numbers: b, balance, slope and position statistics from the teacher's per-slot calibration.</p>
 
 </main>
 
