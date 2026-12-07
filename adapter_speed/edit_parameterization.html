@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The edit and its parameters: from (d, μ, a, b) to (w, β₀)</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  :root { --ink:#1d2433; --muted:#5b6578; --line:#dfe4ee; --bg:#f6f8fc; --card:#fff;
+          --joke:#e8730c; --plain:#2563eb; --good:#15803d; --accent:#4f46e5; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.65 -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width:940px; margin:0 auto; padding:32px 20px 90px; }
+  h1 { font-size:1.9rem; margin:0 0 6px; }
+  h2 { font-size:1.3rem; margin:46px 0 10px; padding-top:10px; border-top:2px solid var(--line); }
+  h3 { font-size:1.05rem; margin:22px 0 6px; }
+  p { margin:10px 0; }
+  .sub { color:var(--muted); margin-bottom:22px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:16px 22px; margin:16px 0; }
+  .final { border-left:6px solid var(--accent); }
+  .step { border-left:6px solid var(--good); }
+  .eq { background:#f1f2ff; border:1px solid #d9dcff; border-radius:10px; padding:12px 18px; margin:14px 0;
+        font:1.1rem/1.9 "Cambria Math", "STIX Two Math", Georgia, serif; overflow-x:auto; text-align:center; }
+  .eq small { display:block; font:0.82rem/1.4 -apple-system, sans-serif; color:var(--muted); margin-top:2px; }
+  code, .m { font-family:"Cambria Math", "STIX Two Math", Georgia, serif; background:#eef0f6; padding:1px 6px; border-radius:5px; }
+  table { border-collapse:collapse; width:100%; margin:12px 0; font-size:0.95rem; }
+  th, td { border-bottom:1px solid var(--line); padding:8px 10px; text-align:left; vertical-align:top; }
+  th { background:#f1f3f9; }
+  td.n, th.n { text-align:right; font-variant-numeric:tabular-nums; }
+  .lab { display:flex; gap:24px; flex-wrap:wrap; align-items:flex-start; }
+  .lab svg { background:#fff; border:1px solid var(--line); border-radius:10px; flex:0 0 auto; }
+  .lab .side { flex:1 1 300px; }
+  input[type=range] { width:100%; }
+  .legend span { display:inline-block; margin-right:14px; font-size:0.9rem; }
+  .dot { display:inline-block; width:12px; height:12px; border-radius:50%; vertical-align:-1px; margin-right:4px; }
+  .note { color:var(--muted); font-size:0.92rem; }
+  .ok { color:var(--good); font-weight:600; }
+</style>
+</head>
+<body>
+<main>
+
+<h1>The edit and its parameters</h1>
+<p class="sub">From the original equation <span class="m">x′ = x − (s − t)·d</span> to one vector <span class="m">w</span> and one scalar <span class="m">β₀</span>, one step at a time.</p>
+
+<div class="card final">
+  <b>Where we end up.</b> For a token state <span class="m">x</span> (2,048 numbers) the model predicts a vector <span class="m">w</span> (2,048 numbers) and a scalar <span class="m">β₀</span>.
+  They define a humor coordinate <span class="m">ℓ(x) = w·x + β₀</span>, calibrated so that <b>−1, 0, +1 are the 1%, 50% and 99% points</b> of the readout.
+  The edit sets that coordinate to a chosen level <span class="m">ℓ*</span> and leaves the other 2,047 directions untouched:
+  <div class="eq">x′ = x − ( ℓ(x) − ℓ* ) · w / ‖w‖²</div>
+  Erase is <span class="m">ℓ* = 0</span>. Nothing else has to be predicted: <span class="m">ℓ(x)</span> is computed from <span class="m">x</span>, and <span class="m">ℓ*</span> is chosen by the user.
+</div>
+
+<!-- ============================================================ -->
+<h2>1. The setting</h2>
+<table>
+  <tr><th style="width:20%">Symbol</th><th>What it is in the experiment</th></tr>
+  <tr><td class="m">x</td><td>The hidden state of SmolLM3-3B at one layer and one prompt token: a vector with 2,048 coordinates.</td></tr>
+  <tr><td class="m">y</td><td>The joke label of the sentence in the prompt: 1 for a joke, 0 otherwise.</td></tr>
+  <tr><td class="m">slot</td><td>A token position that gets its own edit: the position (counted from the item end, or after it for template tokens), the task and the template, at one layer. The teacher has 2,440 slots per layer. Everything below is per slot and per layer.</td></tr>
+  <tr><td class="m">m₁, m₀</td><td>The mean state of jokes and the mean state of non-jokes at the slot, over the labelled training prompts of that phrasing.</td></tr>
+</table>
+
+<!-- ============================================================ -->
+<h2>2. The original equation</h2>
+<div class="eq">
+  x′ = x − ( s − t ) · d
+  <small>s = (x − μ) · d</small>
+</div>
+<table>
+  <tr><th style="width:20%">Symbol</th><th>What it is, and what it does in the edit</th></tr>
+  <tr><td class="m">x′</td><td>The edited state, same 2,048 coordinates. It is what we put back into the model.</td></tr>
+  <tr><td class="m">d</td><td>A <b>unit vector, the humor axis</b> of the slot: the normalised difference of the class means, <span class="m">d = (m₁ − m₀)/‖m₁ − m₀‖</span>. The edit moves the state only along it.</td></tr>
+  <tr><td class="m">μ</td><td>The <b>centre</b> of the slot: the count-weighted mean of the two class means, i.e. the average state at this slot. With balanced classes it is the midpoint of <span class="m">m₀</span> and <span class="m">m₁</span>. It is the point the score is measured from.</td></tr>
+  <tr><td class="m">s</td><td>The <b>score</b> of this state: how far <span class="m">x</span> sits from <span class="m">μ</span> along <span class="m">d</span>, a single number in the units of the state coordinates. It is computed from <span class="m">x</span>, never predicted.</td></tr>
+  <tr><td class="m">t</td><td>The score we <b>want</b> after the edit (the target). <span class="m">t = 0</span> erases (the state is put on the centre). Other values set a humor level, see below.</td></tr>
+  <tr><td class="m">s − t</td><td>How far we have to move along <span class="m">d</span>. The state moves by exactly this amount, so its new score is <span class="m">t</span>.</td></tr>
+</table>
+
+<h3>How a humor level becomes a target t</h3>
+<p>For each slot we fit a logistic regression of the label on the score, <span class="m">P(funny | s) = sigmoid(a·s + b)</span>, and use it to translate a requested probability <span class="m">p</span> into a target:</p>
+<div class="eq">
+  t(p) = ( logit(p) − b ) / a
+  <small>logit(p) = ln( p / (1 − p) )</small>
+</div>
+<table>
+  <tr><th style="width:20%">Symbol</th><th>Meaning</th></tr>
+  <tr><td class="m">a</td><td>The <b>slope</b> of that regression: how many logits the readout changes per unit of score. It differs between slots (median 4.1; layer 0 about 12, layer 35 about 0.6).</td></tr>
+  <tr><td class="m">b</td><td>The <b>offset</b>: the readout's logit at the centre <span class="m">μ</span>.</td></tr>
+  <tr><td class="m">p</td><td>The probability the user asks for ("make it look like a 1% joke"). 1% and 99% are the two extreme levels we use.</td></tr>
+</table>
+<p>So, as written, a model would have to predict <span class="m">d</span> (2,048), <span class="m">μ</span> (2,048), <span class="m">a</span> and <span class="m">b</span>: <b>4,098 numbers</b>. Four steps reduce this to 2,049 and give them a direct meaning.</p>
+
+<!-- ============================================================ -->
+<h2>3. Reparameterizing, step by step</h2>
+
+<div class="card step">
+  <h3>Step 1: only the position of the centre along d matters (μ → p₀)</h3>
+  <p>Expand the score, <span class="m">s = x·d − μ·d</span>, and give the number <span class="m">μ·d</span> a name:</p>
+  <div class="eq">p₀ = μ · d <small>the position of the centre along the humor axis (one number)</small></div>
+  <div class="eq">x′ = x − ( x·d − p₀ − t ) · d</div>
+  <p>The edit moves the state only along the unit vector <span class="m">d</span>, so the other 2,047 coordinates of <span class="m">μ</span> cancel and never enter. We predict one scalar <span class="m">p₀</span> instead of a 2,048-vector <span class="m">μ</span>. Exactly the same edit.</p>
+  <p class="note">Predicted now: <span class="m">d, p₀, a, b</span>. This is the "1 vector and 3 scalars" version (the three scalars being the erase, 1% and 99% positions).</p>
+</div>
+
+<div class="card step">
+  <h3>Step 2: the offset is zero (b = 0)</h3>
+  <p>The classes are balanced in the data (the smaller class is 0.467 to 0.5 of every slot, 5th to 95th percentile), so the centre <span class="m">μ</span> is the midpoint between the two class means. At the midpoint the readout is undecided:</p>
+  <ul>
+    <li>the calibrated P(funny) at the centre is <b>0.501</b> (5th to 95th percentile 0.486 to 0.521);</li>
+    <li><span class="m">|b|</span> has a median of 0.02 logits and a 95th percentile of 0.10, against the 4.6 logits of the 1% and 99% levels.</li>
+  </ul>
+  <p>We therefore set <span class="m">b = 0</span>:</p>
+  <div class="eq">t(p) = logit(p) / a</div>
+  <p>1% and 99% sit symmetrically around the centre, and <b>erase (<span class="m">t = 0</span>) is the same as asking for p = 50%</b>. One number fewer, and nothing special about erase any more.</p>
+  <p class="note">Predicted now: <span class="m">d, p₀, a</span>.</p>
+</div>
+
+<div class="card step">
+  <h3>Step 3: fold the slope into the vector (d → u)</h3>
+  <p>Instead of a unit direction and a separate slope, use one vector that already carries the slope. New intermediate symbols:</p>
+  <div class="eq">
+    u = a · d &nbsp;&nbsp;&nbsp; c₀ = − a · p₀
+    <small>u: the readout vector in logit units (its length is the slope a) &nbsp;|&nbsp; c₀: its bias</small>
+  </div>
+  <div class="eq">ℓ<sub>logit</sub>(x) = u·x + c₀ = a ( x·d − p₀ ) = a · s</div>
+  <p>With <span class="m">b = 0</span>, this is exactly the calibrated <b>logit of P(funny)</b> for the state <span class="m">x</span>: it is the logistic-regression readout written as weights <span class="m">u</span> and bias <span class="m">c₀</span>. Since <span class="m">s − t = (ℓ<sub>logit</sub> − logit p)/a</span> and <span class="m">d/a = u/‖u‖²</span> (because <span class="m">‖u‖ = a</span>):</p>
+  <div class="eq">x′ = x − ( ℓ<sub>logit</sub>(x) − logit(p) ) · u / ‖u‖²</div>
+  <p>The requested level is now a <b>constant</b> in the readout's own units: logit(1%) = −4.595, logit(50%) = 0, logit(99%) = +4.595. There is no per-slot target to predict any more.</p>
+  <p class="note">Predicted now: <span class="m">u</span> (2,048 numbers) and <span class="m">c₀</span> (1). The count stays at 2,049: step 3 changes the meaning and the conditioning, not the number of free numbers.</p>
+</div>
+
+<div class="card step">
+  <h3>Step 4: rescale so the extremes are −1 and +1 (u → w, c₀ → β₀)</h3>
+  <p>Divide by the constant that is the logit of the extreme level:</p>
+  <div class="eq">
+    κ = logit(0.99) = ln 99 = 4.595 &nbsp;&nbsp;&nbsp; w = u / κ &nbsp;&nbsp;&nbsp; β₀ = c₀ / κ
+  </div>
+  <div class="eq">ℓ(x) = w·x + β₀ = ℓ<sub>logit</sub>(x) / κ</div>
+  <p>Then <span class="m">ℓ = −1, 0, +1</span> are the 1%, 50% and 99% points, and the probability is <span class="m">P = sigmoid(κ·ℓ)</span>. Check: <span class="m">ℓ − ℓ* = (ℓ<sub>logit</sub> − logit p)/κ</span> and <span class="m">w/‖w‖² = κ·u/‖u‖²</span>, so the product is unchanged and we get the final edit:</p>
+  <div class="eq">x′ = x − ( ℓ(x) − ℓ* ) · w / ‖w‖² &nbsp;&nbsp;&nbsp; ℓ* = logit(p)/κ ∈ [−1, +1]</div>
+  <p class="note">κ is a convention, not something the data produces: it is just the name "extreme = 1% / 99%". Erase (<span class="m">ℓ* = 0</span>) does not depend on it at all. Levels beyond ±1 (below 1% or above 99%) are allowed. An alternative convention with no κ and no logistic fit: let ±1 be the two class means (then <span class="m">w = 2(m₁ − m₀)/‖m₁ − m₀‖²</span>). That would change the amplitude of the 1% / 99% edits, so it is not equivalent and has not been tested.</p>
+</div>
+
+<h3>All the forms in one table</h3>
+<table>
+  <tr><th>Form</th><th>Equation</th><th>Predicted</th><th class="n">Numbers</th></tr>
+  <tr><td>Original</td><td><span class="m">x − (s − t)·d</span>, <span class="m">t = (logit p − b)/a</span></td><td><span class="m">d, μ, a, b</span></td><td class="n">4,098</td></tr>
+  <tr><td>Step 1</td><td><span class="m">x − (x·d − p₀ − t)·d</span></td><td><span class="m">d, p₀, a, b</span></td><td class="n">2,051</td></tr>
+  <tr><td>Step 2 (b = 0)</td><td><span class="m">t = logit(p)/a</span></td><td><span class="m">d, p₀, a</span></td><td class="n">2,050</td></tr>
+  <tr><td>Step 3</td><td><span class="m">x − (ℓ<sub>logit</sub> − logit p)·u/‖u‖²</span></td><td><span class="m">u, c₀</span></td><td class="n">2,049</td></tr>
+  <tr><td><b>Step 4 (final)</b></td><td><span class="m">x − (ℓ − ℓ*)·w/‖w‖²</span></td><td><b><span class="m">w, β₀</span></b></td><td class="n"><b>2,049</b></td></tr>
+</table>
+<p class="note">A unit vector has 2,047 free numbers, so the original count is 4,096 + 2, and steps 3 and 4 have 2,048 + 1 = 2,049 free numbers.</p>
+
+<!-- ============================================================ -->
+<h2>4. What w and β₀ represent</h2>
+<div class="card final">
+  <p><b>Together they define a humor coordinate for every token:</b> <span class="m">ℓ(x) = w·x + β₀</span>. It is a logistic-regression probe of "is the sentence a joke", read from this token's state at this layer, expressed so that −1, 0, +1 mean 1%, 50%, 99%. The edit sets this coordinate to a chosen level and changes nothing else.</p>
+  <table>
+    <tr><th style="width:22%">Part</th><th>Meaning</th><th>In terms of the original quantities</th></tr>
+    <tr><td class="m">w / ‖w‖</td><td><b>The humor axis</b> at this token and layer: the direction in the 2,048-dimensional state along which jokes and non-jokes differ. The edit moves the state along it.</td><td><span class="m">d</span></td></tr>
+    <tr><td class="m">‖w‖</td><td><b>How steep the readout is.</b> Moving the state by <span class="m">1/‖w‖</span> along the axis changes ℓ by one unit, so <span class="m">h = 1/‖w‖</span> is the distance from neutral to the 99% point (and to the 1% point). Median <span class="m">h</span>: about 0.4 in layer 0, about 8 in layer 35.</td><td><span class="m">‖w‖ = a/κ = 1/h</span>, with <span class="m">h = κ/a</span></td></tr>
+    <tr><td class="m">β₀</td><td><b>Where neutral sits.</b> The readout is zero (50%, the centre of the two classes) on the hyperplane <span class="m">w·x + β₀ = 0</span>, whose position along the axis is <span class="m">−β₀/‖w‖</span>. It answers "where is this slot relative to the rest of the distribution". It varies between slots about as much as <span class="m">h</span> does, so it cannot be dropped: an erase position that is off by one <span class="m">h</span> leaves the state at the 1% or 99% point.</td><td><span class="m">β₀ = −w·μ = −p₀/h</span></td></tr>
+  </table>
+  <h3>Who provides what</h3>
+  <table>
+    <tr><th style="width:22%">Quantity</th><th>Where it comes from</th></tr>
+    <tr><td class="m">w, β₀</td><td><b>Predicted</b> by the student from the token state and the layer. For a fixed, labelled phrasing they are simply <b>calculated</b> (this is the teacher): <span class="m">d = (m₁ − m₀)/‖m₁ − m₀‖</span>, <span class="m">μ</span> = weighted mean, <span class="m">a</span> from the logistic fit, then <span class="m">w = (a/κ)·d</span> and <span class="m">β₀ = −w·μ</span>. That regenerates the training targets for any labelled phrasing.</td></tr>
+    <tr><td class="m">ℓ(x)</td><td><b>Computed</b> from <span class="m">x</span>, <span class="m">w</span> and <span class="m">β₀</span>. It is the model's current humor reading of the token.</td></tr>
+    <tr><td class="m">ℓ*</td><td><b>Chosen</b> by the user: 0 to erase, −1 and +1 for the 1% and 99% levels, anything in between for a slider.</td></tr>
+  </table>
+</div>
+
+<!-- ============================================================ -->
+<h2>5. A toy you can play with</h2>
+<p>Sixteen states in two dimensions (8 jokes, 8 non-jokes). Everything below is computed on this page from the points: the class means, <span class="m">d</span>, <span class="m">μ</span>, the slope, then <span class="m">w</span> and <span class="m">β₀</span>. In the experiment <span class="m">a</span> comes from a logistic fit; the toy uses the closed form <span class="m">a = Δ/σ²</span> that a logistic fit gives for two equal-variance Gaussian classes (<span class="m">Δ = ‖m₁ − m₀‖</span>, <span class="m">σ</span> = pooled within-class standard deviation along <span class="m">d</span>).</p>
+
+<div class="card lab">
+  <svg id="plot" width="460" height="460" viewBox="0 0 460 460" aria-label="toy plot"></svg>
+  <div class="side">
+    <b>Target level ℓ*</b>: <span id="lvlTxt">0.00</span> &nbsp;(P = <span id="pTxt">50%</span>)
+    <input id="lvl" type="range" min="-1.5" max="1.5" step="0.05" value="0">
+    <p><label><input id="apply" type="checkbox" checked> apply the edit</label></p>
+    <p class="legend">
+      <span><i class="dot" style="background:var(--joke)"></i>joke</span>
+      <span><i class="dot" style="background:#fff;border:2px solid var(--plain)"></i>not a joke</span>
+      <span><i class="dot" style="background:#222;border-radius:2px"></i>class mean</span>
+    </p>
+    <p class="note">Dashed lines: ℓ = −1 (1%), 0 (50%) and +1 (99%). Grey dots are the original positions.</p>
+    <table id="params"></table>
+    <p id="check"></p>
+  </div>
+</div>
+<p>At ℓ* = 0 every state is put on the neutral line, whatever its class, and keeps only its position <i>along</i> that line (the 2,047-dimensional analogue is untouched: here, the one orthogonal coordinate). At ℓ* = +1 every state looks like a 99% joke to the readout, at −1 like a 1% joke.</p>
+
+<p class="note">Sources: <code>adapter_speed/S1_RANDOM_SPLIT.md</code> (sections 8 to 10), <code>multitask_erase.py</code> (teacher fit), <code>contextual_teacher.py</code> (calibration). Measured numbers: b, balance, slope and position statistics from the teacher's per-slot calibration.</p>
+
+</main>
+
+<script>
+// ---- numeric core (also tested in node) ------------------------------------------------------
+const C = [5, 4], DT = [0.8, 0.6], ET = [-0.6, 0.8];
+const ZJ = [-0.2, 1.7, 0.6, 1.4, 0.9, 1.9, 0.3, 1.0], EJ = [-1.2, 0.8, 1.6, -0.4, 0.3, -1.8, 1.1, 0.2];
+const ZP = [-1.7, -0.3, -1.2, -0.6, -1.9, -0.8, -1.4, 0.2], EP = [0.9, -1.1, 0.4, 1.7, -0.6, -1.5, 0.1, 1.3];
+const point = (z, e) => [C[0] + z * DT[0] + e * ET[0], C[1] + z * DT[1] + e * ET[1]];
+const pts = [...ZJ.map((z, i) => ({ joke: true, x: point(z, EJ[i]) })), ...ZP.map((z, i) => ({ joke: false, x: point(z, EP[i]) }))];
+const dot = (a, b) => a[0] * b[0] + a[1] * b[1];
+const sub = (a, b) => [a[0] - b[0], a[1] - b[1]];
+const mean = g => [g.reduce((s, p) => s + p.x[0], 0) / g.length, g.reduce((s, p) => s + p.x[1], 0) / g.length];
+
+function fit() {
+  const J = pts.filter(p => p.joke), P = pts.filter(p => !p.joke);
+  const m1 = mean(J), m0 = mean(P);
+  const diff = sub(m1, m0), Delta = Math.hypot(diff[0], diff[1]), d = [diff[0] / Delta, diff[1] / Delta];
+  const mu = [(J.length * m1[0] + P.length * m0[0]) / pts.length, (J.length * m1[1] + P.length * m0[1]) / pts.length];
+  const variance = g => { const z = g.map(p => dot(p.x, d)), m = z.reduce((a, b) => a + b, 0) / z.length;
+                          return z.reduce((s, v) => s + (v - m) ** 2, 0) / z.length; };
+  const sigma = Math.sqrt((J.length * variance(J) + P.length * variance(P)) / pts.length);
+  const a = Delta / sigma ** 2, kappa = Math.log(99), h = kappa / a;
+  const w = [d[0] / h, d[1] / h], p0 = dot(mu, d), beta0 = -dot(w, mu);
+  return { m1, m0, d, mu, Delta, sigma, a, kappa, h, w, p0, beta0 };
+}
+const F = fit();
+const ell = x => dot(F.w, x) + F.beta0;
+const editFinal = (x, lstar) => { const k = (ell(x) - lstar) / dot(F.w, F.w); return [x[0] - k * F.w[0], x[1] - k * F.w[1]]; };
+const editOriginal = (x, lstar) => { const s = dot(sub(x, F.mu), F.d), t = lstar * F.h;     // t(p) = logit(p) / a  =  l* h
+                                      return [x[0] - (s - t) * F.d[0], x[1] - (s - t) * F.d[1]]; };
+const sigmoid = v => 1 / (1 + Math.exp(-v));
+
+// ---- DOM ---------------------------------------------------------------------------------------
+const NS = "http://www.w3.org/2000/svg", W = 460, M = 30, X0 = 1.5, Y0 = 0.5, SC = (W - 2 * M) / 8;
+const px = v => M + (v - X0) * SC, py = v => W - M - (v - Y0) * SC;
+const svg = document.getElementById("plot"), lvl = document.getElementById("lvl"), apply = document.getElementById("apply");
+function el(tag, attrs, text) { const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); if (text !== undefined) e.textContent = text; return e; }
+const along = (c, v, L) => [[c[0] - L * v[0], c[1] - L * v[1]], [c[0] + L * v[0], c[1] + L * v[1]]];
+const perp = [-F.d[1], F.d[0]];
+
+function draw() {
+  const lstar = parseFloat(lvl.value), on = apply.checked;
+  document.getElementById("lvlTxt").textContent = lstar.toFixed(2);
+  document.getElementById("pTxt").textContent = (100 * sigmoid(F.kappa * lstar)).toFixed(lstar === 0 ? 0 : 1) + "%";
+  svg.innerHTML = "";
+  const axis = along(F.mu, F.d, 3.2);                                            // the humor axis through the centre
+  svg.append(el("line", { x1: px(axis[0][0]), y1: py(axis[0][1]), x2: px(axis[1][0]), y2: py(axis[1][1]), stroke: "#cfd4e4" }));
+  [[-1, "ℓ = −1 (1%)"], [0, "ℓ = 0 (50%)"], [1, "ℓ = +1 (99%)"]].forEach(([l, name]) => {
+    const c = [F.mu[0] + l * F.h * F.d[0], F.mu[1] + l * F.h * F.d[1]], seg = along(c, perp, 3.4);
+    svg.append(el("line", { x1: px(seg[0][0]), y1: py(seg[0][1]), x2: px(seg[1][0]), y2: py(seg[1][1]), stroke: l === 0 ? "#4f46e5" : "#9aa3c7", "stroke-dasharray": "5 4" }));
+    svg.append(el("text", { x: px(seg[1][0]) - 4, y: py(seg[1][1]) - 6, "font-size": 11, fill: "#4f46e5", "text-anchor": "end" }, name));
+  });
+  const newPos = pts.map(p => on ? editFinal(p.x, lstar) : p.x);
+  if (on) pts.forEach((p, i) => {
+    svg.append(el("line", { x1: px(p.x[0]), y1: py(p.x[1]), x2: px(newPos[i][0]), y2: py(newPos[i][1]), stroke: "#d0d0d0" }));
+    svg.append(el("circle", { cx: px(p.x[0]), cy: py(p.x[1]), r: 3.5, fill: "#bdbdbd" }));
+  });
+  pts.forEach((p, i) => svg.append(p.joke
+    ? el("circle", { cx: px(newPos[i][0]), cy: py(newPos[i][1]), r: 7, fill: "var(--joke)", opacity: .9 })
+    : el("circle", { cx: px(newPos[i][0]), cy: py(newPos[i][1]), r: 9, fill: "none", stroke: "var(--plain)", "stroke-width": 2.5 })));
+  [F.m1, F.m0].forEach(m => svg.append(el("rect", { x: px(m[0]) - 5, y: py(m[1]) - 5, width: 10, height: 10, fill: "#222" })));
+  svg.append(el("text", { x: px(F.mu[0]) + 6, y: py(F.mu[1]) + 14, "font-size": 11, fill: "#222" }, "μ"));
+
+  const f = v => v.toFixed(3);
+  document.getElementById("params").innerHTML =
+    `<tr><th colspan="2">Computed from the 16 points</th></tr>
+     <tr><td>Δ = ‖m₁ − m₀‖</td><td class="n">${f(F.Delta)}</td></tr><tr><td>σ (within class, along d)</td><td class="n">${f(F.sigma)}</td></tr>
+     <tr><td>slope a = Δ/σ²</td><td class="n">${f(F.a)}</td></tr><tr><td>h = κ/a</td><td class="n">${f(F.h)}</td></tr>
+     <tr><td>w = d/h</td><td class="n">(${f(F.w[0])}, ${f(F.w[1])})</td></tr><tr><td>‖w‖ (equals 1/h = ${f(1 / F.h)})</td><td class="n">${f(Math.hypot(F.w[0], F.w[1]))}</td></tr>
+     <tr><td>p₀ = μ·d</td><td class="n">${f(F.p0)}</td></tr><tr><td>β₀ = −w·μ</td><td class="n">${f(F.beta0)}</td></tr>`;
+  const worst = Math.max(...pts.map(p => { const a = editOriginal(p.x, lstar), b = editFinal(p.x, lstar); return Math.hypot(a[0] - b[0], a[1] - b[1]); }));
+  const spread = Math.max(...pts.map((p, i) => Math.abs(ell(newPos[i]) - lstar)));
+  document.getElementById("check").innerHTML = `Original form and final form agree: max difference <span class="ok">${worst.toExponential(1)}</span>.` +
+    (on ? ` After the edit every state has ℓ = ${lstar.toFixed(2)} (max deviation ${spread.toExponential(1)}).` : "");
+}
+lvl.addEventListener("input", draw); apply.addEventListener("change", draw);
+draw();
+</script>
+</body>
+</html>

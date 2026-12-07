@@ -266,3 +266,7 @@ What the structure of section 9 implies for the constraint: the direction is nea
 across templates of one task, so a predictor of `w` from the state alone should not be expected to transfer to a new task (S3, S4) and at best to a new template of a seen task (S2) up to
 those cosines. This is an inference from the teacher's own numbers, not a test. A readout *computed* from the frozen model instead of predicted (for example the gradient of the model's
 humor-answer logit with respect to the token state) would need no per-phrasing data at all; untested, and it would first have to be compared with the class-mean direction.
+
+Explainer page for sections 8 to 10 (original equation, each reparametrisation step, what `w` and `beta0` mean, interactive toy whose numbers are computed on the page and
+checked against the original form): `adapter_speed/edit_parameterization.html`. Final convention used there and from now on: `l(x) = w . x + beta0`, `l* in [-1, +1]`
+with -1 / 0 / +1 = the 1% / 50% / 99% points (`kappa = ln 99 = 4.595` is a convention; erase does not depend on it; the class-mean convention is an untested alternative).
