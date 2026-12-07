@@ -63,7 +63,7 @@ class Meter:
         self.err["reading"][layer].append((l_s - l_t).abs().cpu())
         self.err["beta0"][layer].append((b_s - b_t).abs().cpu())
         self.err["log_norm"][layer].append((0.5 * (n_s.log() - n_t.log())).abs().cpu())
-        a, b = l_s.double(), l_t.double()
+        a, b = l_s.cpu().double(), l_t.cpu().double()                   # float64 only on the CPU (the MPS backend has none)
         self.corr[layer] += [len(a), float(a.sum()), float(b.sum()), float((a * a).sum()), float((b * b).sum()), float((a * b).sum())]
 
     def reading_correlation(self):

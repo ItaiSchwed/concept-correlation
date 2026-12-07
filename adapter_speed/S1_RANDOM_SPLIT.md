@@ -331,3 +331,26 @@ Commands: see the docstring of `s1_readout_stages.py` (smoke, train, offline, be
 `0.045 / sqrt(hidden)`. Parameters: trunk 3,180,544, `w` head 2,099,200, `beta0` head 393,473, layer embedding 1,152 (5.67M in total; the numbers of section 12 were for the 512 / one-layer version).
 Smoke stage on real data passed (shapes, finite loss at layers 0 / 17 / 35, hook == logit form). Training started 2026-12-07 12:47 (local): `results/s1_readout_train.log`, checkpoint
 `artifacts/s1_readout.pt` (every 50 batches, resumable), about 1 batch per second (about 75 minutes for the 4,500 batches). Not yet evaluated.
+
+## 14. Result: readout student (w, beta0), 2 x 1024 trunk, one pass (2026-12-07; `results/s1_readout_offline_{test,train}.json`)
+
+Training: 4,500 batches in 90 minutes. Start (batches 10 to 50) to end (last 10 logs): cosine gap 0.900 to 0.489, reading loss 0.035 to 0.017, erase miss 1.019 to 0.792, total loss 2.445 to 1.634.
+Offline, judged by the teacher's readout `l_T` (typical `|l_T|` of a token before any edit: median 0.123 test / 0.109 train, i.e. tokens sit close to neutral):
+
+| row | cosine to teacher, test / train | erase residual, median ratio, test / train |
+|---|---|---|
+| **student** | **0.527** / 0.479 | **0.852** / 0.852 |
+| half-data teacher A | 0.913 / 0.908 | 0.325 / 0.356 |
+| half-data teacher B | 0.918 / 0.912 | 0.334 / 0.337 |
+| random direction (student's centre) | 0.000 / 0.000 | 1.000 / 1.000 |
+
+The residual ranks the references as the behaviour does (control worst, half teachers best), so it is usable as a coarse proxy (it does not separate A from B, whose behaviour differs: 44% vs 60%).
+The student removes about 15% of the teacher's humor reading, the half teachers about 67%. Train equals test (no overfitting; one pass).
+Student, test: edit miss at erase / 1% / 99% 0.816 / 0.651 / 0.636 (old m1: 0.778 / 0.602 / 0.588; old m1 cosine 0.520). Reading error median 0.112 (about the size of the signal itself, 0.123), reading
+correlation 0.557, `|beta0|` error median 0.252 (twice the typical `|l_T|`), `|log |w||` error median 0.349 (about 40% in the norm of `w`).
+The 1% / 99% edit-miss ratios differ between the test and the train sample (0.65 vs 0.94): they are energy-weighted and dominated by few large-step slots; use cosine and the residual instead.
+
+**Conclusion: no improvement over the old m1** (cosine 0.527 vs 0.520, edit miss slightly worse) despite the new form, the reading loss and a trunk twice as wide and deep. Since the `|beta0|` error (0.25)
+is about twice the signal (0.12), the teacher's direction combined with this student's `beta0` would leave about twice the original reading (worse than no edit): the neutral position is the most
+demanding output (it must be accurate to a small fraction of the step `h`) and a single state does not reveal it. Not tested: whether more epochs help (the loss was still falling), and behaviour
+(`--stage behave`, not run).
