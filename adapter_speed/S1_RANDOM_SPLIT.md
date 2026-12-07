@@ -315,3 +315,14 @@ cosine to the teacher; `|l_T(x')| / |l_T(x)|` after the erase edit (median and m
 reading correlation, `|beta0|` error, `|log |w||` error and the edit miss at the three levels. Reference rows computed on the same tokens: half-data teachers A and B (behaviour known: about
 44% and 60% of the gap closed) and a random direction with the student's centre (behaviour control, about 4%). The residual metric is only to be trusted if it ranks these rows correctly.
 Commands: see the docstring of `s1_readout_stages.py` (smoke, train, offline, behave).
+
+## 13. Is the small MLP enough? (2026-12-07; `s1_head_capacity.py`, `results/s1_train.log`)
+
+- **Rank ceiling of the w head.** The head is one linear map shared by all 36 layers (the layer enters only through the trunk), so its outputs lie in one k-dimensional subspace.
+  Oracle bound (best rank-k reconstruction of all unit directions of all layers pooled, slot-count weighted, mean cosine): k = 64: 0.535, 128: 0.613, 256: 0.703, **512: 0.801**,
+  **1024: 0.905**, 2048: 1.000. The noise ceiling of the teacher direction is about 0.88, so a 512-wide head cannot reach it even with perfect coefficients; 1024 can.
+- **Not yet the binding constraint.** Old m1 (512 wide, one hidden layer): test cosine 0.52, train sample 0.49 (no overfitting, but each prompt was seen once). Training loss was still
+  falling at the end of the single pass: 1.58 (batch 2,500), 1.48 (3,000 and 3,500), 1.44 (4,000), 1.33 (4,500); cos gap 0.45 to 0.41. So at 0.52 the limits are training length and the trunk,
+  not the head rank; the rank ceiling starts to bind only if training gets near 0.7 to 0.8.
+- **Trunk.** One hidden layer has to identify which of about 88k (layer, slot) contexts a state belongs to; depth is the cheaper way to get that than width.
+- Cost of a bigger net is small: the frozen 3B model forward dominates the time per batch.
