@@ -212,3 +212,31 @@ Per (layer, slot) the teacher calibrates `logit P(funny) = a z + b` with `z = (x
 - A Gaussian two-class reading gives `a = Delta / sigma^2` (`Delta` = class-mean distance along `d`, `sigma` = within-class std along `d`), hence
   `h = 4.595 sigma^2 / Delta`: still two numbers (`p0` and `a`), so predicting a mean and a spread is a re-parametrisation, not a reduction. `Delta` and
   `sigma` are not stored; they can be accumulated in a caching pass if a "predict mean and std" target is to be tried.
+
+## 9. Structure of the teacher's direction (teacher-only analysis, 2026-12-07; `s1_direction_structure.py`, `s1_pairwise_similarity.py`)
+
+Slot layout (`multitask_erase.Layout`): 2,440 slots = 203 **item** slots (one block per task, offsets counted from the item end, shared by all templates of the task:
+detect 35, transform 35, explain 37, locate 34, compare 62) + 2,237 **post** slots (one block per (task, template), offsets after the item end, 60 to 122 per block).
+So 92% of the slots are template-wording tokens at a fixed offset after the sentence. Tokens before the item are not edited.
+
+- **Q1, the directions are high-dimensional.** Replacing every slot direction by its rank-k approximation (oracle coefficients, slot-size weighted) leaves a mean cosine of
+  k = 1: 0.29 / 0.21 / 0.19; k = 4: 0.45 / 0.42 / 0.37; k = 16: 0.60 / 0.57 / 0.50; k = 64: 0.76 / 0.73 / 0.67; k = 128: 0.84 / 0.81 / 0.76 (layers 0 to 11 / 12 to 23 / 24 to 35).
+  A low-rank code of a few coefficients cannot represent the direction (m1's test cosine 0.52 happens to equal the rank-16 oracle; this is an observation, not an explanation).
+- **Q2, what determines a post slot's direction** (mean pairwise cosine between two post-slot directions; layers 0 to 11 / 12 to 23 / 24 to 35):
+
+| pair | cosine |
+|---|---|
+| same task, same offset after the item end, different template | 0.66 / 0.54 / 0.44 |
+| same task and template, adjacent offsets | 0.32 / 0.32 / 0.24 |
+| same task and template, offsets 10 or more apart | 0.18 / 0.11 / 0.08 |
+| different task, same offset | 0.20 / 0.12 / 0.08 |
+| one slot, teacher A vs teacher B (half data each) | 0.62 / 0.72 / 0.75 |
+
+  If the template did not matter and only estimation noise differed, two full-data estimates of the same direction would agree at 2r / (1 + r) with r the split-half value:
+  0.77 / 0.84 / 0.86. The observed 0.66 / 0.54 / 0.44 means the direction is mostly set by **(task, offset after the item end)**, with a template-specific part that grows with depth
+  (about 86%, 64%, 51% of the explainable similarity is shared across templates). The direction changes quickly with the offset (adjacent 0.3, far 0.1) and is almost unrelated
+  across tasks (same level as far offsets), which matches Finding 31 (a bank shared across tasks is weak). Item slots: cosine to the mean of the same task's item slots 0.57 to 0.67.
+- Implication (hypothesis, not yet tested): the direction behaves like a **lookup keyed by (task, offset)** plus a depth-growing template correction, not like a smooth function of the
+  state. The natural student is then a *context identifier* with per-context stored readouts, instead of a regressor of 2,048 numbers. Cheap tests: (a) behavioural erase with a bank
+  pooled over templates per (task, offset), built from the saved maps (erase needs only the pooled direction and the mean of the centres), (b) how well the task and the offset can be
+  decoded from the token state (the hook already knows the offset from the item span).
