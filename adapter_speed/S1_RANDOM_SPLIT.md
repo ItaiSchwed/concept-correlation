@@ -354,3 +354,20 @@ The 1% / 99% edit-miss ratios differ between the test and the train sample (0.65
 is about twice the signal (0.12), the teacher's direction combined with this student's `beta0` would leave about twice the original reading (worse than no edit): the neutral position is the most
 demanding output (it must be accurate to a small fraction of the step `h`) and a single state does not reveal it. Not tested: whether more epochs help (the loss was still falling), and behaviour
 (`--stage behave`, not run).
+
+## 15. Decision and an open idea (2026-12-07)
+
+**Decision (Itai):** the (w, beta0) retraining did not beat the old design, so we go back to the old one: a unit direction `d` and three scalars (`p_erase`, `p_1%`, `p_99%`) = old m1. The readout files
+(`s1_readout*.py`, `s1_train_status.py`, `s1_head_capacity.py`, section 14) stay in the repo as the record of a negative result. Behaviour test started on the old m1 trained on every token:
+`s1_stages.py --stage behave --models m1 --tag full` (log `results/s1_behave_m1_full.log`, results `results/contextual_runs/student_s1_full_m1_*.json`).
+
+**Idea, not tested: estimate the neutral position from unlabeled statistics instead of predicting it.**
+`p_erase = mu . d` where `mu` is the teacher's centre = the count-weighted mean of the two class means = the plain average of the states at that slot over the prompts (balanced classes): it needs no label.
+A single state cannot reveal it (`x . d - p0 = l h` mixes it with the humor reading `l`), and the student's `beta0` error was 0.25, twice the typical `|l_T|` (0.12).
+At inference, group the unlabeled states of the batch by slot (same template wording after the item, same offset from the item end; the key comes from the prompt's own token ids, no stored table) and set
+`p_erase = mu_hat . d_hat` with `mu_hat` the batch mean at that slot and `d_hat` the student's direction. Estimated precision: the std of `l_T` over tokens is about 0.2 (from median 0.123 / mean 0.163 of `|l_T|`, assuming a bell shape),
+so the error of a mean over n prompts is about `0.2 / sqrt(n)`: 0.08 for n = 6, 0.04 for n = 30, against 0.25 now.
+Caveats: (1) the unlabeled mean is prevalence-weighted: a batch that is 80% jokes shifts `mu_hat` by `0.3 Delta` along `d`; (2) n = 1 gives no edit (`mu_hat = x`); a shrinkage estimator (student prediction as prior, batch mean as
+evidence) falls back to the prediction for small n; (3) the edit of a prompt depends on the other prompts of the batch (test-time adaptation); (4) the direction stays the bottleneck: with a perfect position the erase residual would be
+about `1 - cos^2` = 0.72 for cos 0.53 (rule of thumb) against 0.85 now, i.e. about 28% of the teacher's reading removed instead of 15%, while the half teachers (cos 0.91) remove about 67%.
+Cheap offline test (about 5 minutes, no generation): slot means from subsets of n = 6 / 30 / all test prompts, erase residual with the student's direction and `mu_hat . d_hat`, against 0.85; and with the teacher's direction as a check.
