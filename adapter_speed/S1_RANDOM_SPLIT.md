@@ -291,3 +291,27 @@ state cannot reveal (the ambiguity is O(1) in `l` units).
 constant `1 / median h`); `beta0` head = small MLP on `[trunk features, w]` (one scalar). The scalar `q = w . x` is not fed to it. The earlier idea of an internal centre vector `mu_hat` plus an
 offset `c` was withdrawn: it brings back a 2,048-vector, against the point of the reparametrisation. Loss: edit loss at `l* = 0, -1, +1` (weights 1, .5, .5), reading loss (Huber on
 `l_S(x) - l_T(x)`, .5), `0.2 (1 - cos(w_S, w_T))`, `0.1` Huber on `log(|w_S| / |w_T|)`. Page: `edit_parameterization.html` section 6.
+
+## 12. Implementation of the readout student (written 2026-12-07, NOT yet run on real data)
+
+Files (old `s1_student.py`, `s1_stages.py` and their results / checkpoints are untouched; the old `m1` stays the "before" row):
+
+| file | content |
+|---|---|
+| `s1_readout.py` | targets `w_T = d / h`, `beta0_T = -(mu . d) / h` (`h = (t99 - t01) / 2`), the model, the loss, `LegacyView` (runs the model in the existing `StudentWall` hook) |
+| `s1_readout_metrics.py` | offline metrics and reference rows |
+| `s1_readout_stages.py` | `smoke`, `train`, `offline`, `behave` |
+| `s1_readout_test.py` | 9 unit tests on synthetic data (all pass; no model, no teacher files) |
+
+Model: input = RMS-normalised state + layer embedding (32); trunk `Linear(2080, 512) + GELU`; `w = scale_l * Linear(512, 2048)(h)`; `beta0 = MLP([h, w_raw])` (hidden 128, one scalar).
+Parameters: trunk 1,065,472, `w` head 1,050,624, `beta0` head 327,937, layer embedding 1,152. The only stored constant is `scale_l = 1 / median h` of layer `l` (a buffer).
+`forward` returns exactly `(w [N, 2048], beta0 [N])`; a test asserts that, and that no other head, buffer or per-layer base vector exists. Widths are CLI flags (`--hidden`, `--beta-hidden`).
+Decisions: no clipping of `h` (robust losses instead); the `beta0` head receives the unscaled `w`; `w` head initialised with std 0.002 so `|w_raw|` starts near 1; AdamW lr 3e-4 with a
+100-step linear warm-up (from scratch, no zero-initialised warm start), one pass over the 27,000 training prompts (4,500 batches), every token.
+Loss: edit loss at `l* = 0, -1, +1` (weights 1, .5, .5, computed without building [N, 2048] edits), reading loss 0.5 (Huber on `l_S - l_T`), `0.2 (1 - cos)`, `0.1` Huber on `log |w|`.
+
+Offline table (`--stage offline`, 400 test prompts and a 400-prompt train sample), all judged by the TEACHER's readout `l_T`, no labels:
+cosine to the teacher; `|l_T(x')| / |l_T(x)|` after the erase edit (median and mean: 0 = nothing left for the teacher's readout, 1 = untouched); for the student also reading error,
+reading correlation, `|beta0|` error, `|log |w||` error and the edit miss at the three levels. Reference rows computed on the same tokens: half-data teachers A and B (behaviour known: about
+44% and 60% of the gap closed) and a random direction with the student's centre (behaviour control, about 4%). The residual metric is only to be trusted if it ranks these rows correctly.
+Commands: see the docstring of `s1_readout_stages.py` (smoke, train, offline, behave).
