@@ -109,3 +109,13 @@ Notes for the next session: the shell tool rejected one long command containing 
 ### Update 2026-12-06 (supersedes the "next" items above)
 
 The first student failed (Finding 33), and the S1 re-run (`S1_RANDOM_SPLIT.md`, Finding 34) shows it was not a dictionary-capacity problem: a direct head beats the dictionary (test edit miss 0.78 vs 0.82, cosine 0.52 vs 0.43), so the K = 256 test is no longer a priority. The student now outputs a unit direction and three positions along it (erase, 1%, 99%), not a centre vector (only `c . d` matters). The old trainer fed the prompts sorted by length (tasks in blocks) and capped tokens at 256 per layer and batch; the S1 trainer shuffles the batch order and uses every token. The edit miss is not a usable success criterion (two teachers fitted on different halves of the data have a miss of 1.10 against each other); judge by behaviour (detect gap: raw +0.25, random control +0.24, half-data teachers +0.10 to +0.14, full teacher +0.05). Next steps are in `S1_RANDOM_SPLIT.md` sections 6 and 7. Evaluation splits S2 to S4 are not started by Itai's decision.
+
+
+### Update 2026-12-07 (supersedes the 2026-12-06 update where they differ)
+
+Behaviour of the best S1 student (old m1, unit direction + three scalars, every token) is measured (Finding 35, `S1_RANDOM_SPLIT.md` section 16): on seen templates the erase closes about 40% of the humor-detection gap
+(0.25 -> 0.15; teacher 0.05; random control 0.28), the 99% switch works about as well as the teacher's, and the 1% switch breaks the model (all replies invalid; cause undiagnosed). A re-parametrisation of the edit as
+one vector `w` and one scalar `beta0` (plain MLP, 2 x 1024 trunk) was implemented and trained and did **not** improve on it, so the old design stays. Teacher-only analysis: the direction is high-dimensional (a 512-wide
+shared head is capped at cosine 0.80) and keyed by (task, offset after the item); across tasks it is nearly unrelated at the same offset, so a state-only predictor should not be expected to transfer to new tasks (S3, S4).
+Itai's rules since then: no per-phrasing frozen data in the model; everything must work on a single prompt (no batch statistics). Next, in order of cheapness: offline diagnosis of the 1% failure; the cached-state loop
+(`S1_RANDOM_SPLIT.md` section 7) to separate "undertrained" from "not learnable from one state". Where the files live, what is local-only and the push status: `S1_RANDOM_SPLIT.md` section 18.

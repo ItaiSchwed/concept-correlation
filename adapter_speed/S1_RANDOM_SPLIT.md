@@ -1,4 +1,4 @@
-# S1 (random split) student experiments: everything learned on 2026-12-06
+# S1 (random split) student experiments: everything learned on 2026-12-06 and 2026-12-07
 
 Status in one paragraph. We re-did the contextual-student experiment (Step 9) under evaluation split **S1** (random split: all tasks and all six
 phrasings in both train and test), with three students (layer-only, direct head, dictionary), first on a random 256-token subset per layer and batch,
@@ -6,7 +6,15 @@ then on every token. **No student reproduces the teacher's edit**: the best (dir
 edit miss of 0.78 (0 = same edit, 1 = no edit). Using all tokens changed nothing. A noise check shows the teacher's direction is mostly signal
 (ceiling cosine about 0.88), so the gap is real, and it shows the edit-miss metric is unusable as a success criterion (two teachers fitted on
 different halves of the data have a miss of 1.10 against each other, yet each still erases 44 to 60% of the humor effect behaviourally).
-**The behaviour of the students has not been measured yet.** Nothing here supports any claim of generalisation or of information removal.
+**(Superseded by the update below: the behaviour of m1 has since been measured.)** Nothing here supports any claim of generalisation or of information removal
+beyond the seen-phrasing S1 setting.
+
+**Status update, 2026-12-07.** (1) The behaviour of the best student (m1, every token) is now measured (section 16): the erase closes about 40% of the humor-detection gap
+(0.25 to 0.15; teacher 0.05, random control 0.28), the 99% switch works about as well as the teacher's, and the 1% switch destroys the model (all 400 replies are invalid).
+(2) Teacher-only analyses (sections 8, 9, 11, 13) show that the direction is high-dimensional and set mostly by (task, offset after the item), that the three scalars reduce to two free ones
+(`b` is about 0), and that a 512-wide head shared by all layers cannot exceed a direction cosine of 0.80. (3) A re-parametrisation of the edit as one vector `w` and one scalar `beta0`
+(sections 10 and 12) was implemented and trained (section 14); it did not beat the old unit-direction-plus-three-scalars design, so the old design is kept (section 15).
+Section 17 is the chronological log of what was tried, discussed, retracted and decided; section 18 says where everything lives, what exists only on this machine, and the push status.
 
 ## 1. Ground rules set by Itai (apply to all future work)
 
@@ -20,6 +28,13 @@ different halves of the data have a miss of 1.10 against each other, yet each st
 4. Communication: standard data-science vocabulary without defining it (vector, OLS, covariance, probe); no baby metaphors; no specialist
    jargon (ZCA, idempotent, guardedness, span, affine, rank-one); every symbol of an equation explained in terms of what it is in the experiment.
 5. One model process on the GPU at a time. Long text goes into files via the file tool, not shell heredocs.
+6. **The model must not integrate fixed or frozen data per phrasing of the train set** (no per-slot, per-template or per-(task, offset) lookup tables or prototype dictionaries): it has to
+   generalise, not memorise. Per-layer constants are allowed. (This retired the dictionary student and the "context identifier with stored readouts" proposal.)
+7. **Everything must work on a single prompt**: no dependence on other prompts of a batch and no test-time statistics (Itai rejected the batch-statistics idea, section 15). Do not propose it again.
+8. **Predict the minimum, with meaning**: every re-parametrisation is first shown as an exact equivalent of the edit (what is predicted, what is computed from the state, what the user chooses), and
+   the output of the network must be exactly what was agreed (one vector and one scalar for the readout design; a unit direction and three scalars for the old design). No extra heads, bases or centre vectors without asking.
+9. **Status reports while a run is going**: start values next to current values (cosine gap, reading loss, erase miss, total loss), where "now" is the mean of the last 10 logged lines and "latest" the last
+   line only, plus progress and time left (`s1_train_status.py`). Plain language.
 
 ## 2. Concepts clarified (so they are not re-derived)
 
@@ -113,7 +128,7 @@ slots through the token state and might average out some teacher noise.
 the S1 students has not been measured; the half-teacher table gives the reference points (raw +0.25, control +0.24, half teachers +0.10 to +0.14,
 full teacher +0.05).
 
-## 4. What was built (all uncommitted at the time of writing)
+## 4. What was built (committed 2026-12-07; the readout student of sections 12 to 14 is described there)
 
 | file | purpose |
 |---|---|
@@ -142,7 +157,8 @@ The edit through `LegacyView` equals the direct edit (smoke test).
 venv/bin/python -W ignore adapter_speed/s1_check_split.py
 sh adapter_speed/run_s1.sh --stage train --tag full                 # all tokens, resumable, artifacts/s1_students_full.pt
 sh adapter_speed/run_s1.sh --stage offline --split test --tag full  # also --split train
-sh adapter_speed/run_s1.sh --stage behave --models m1 --tag full    # NOT RUN yet (all six conditions, long)
+venv/bin/python -W ignore -u adapter_speed/s1_stages.py --stage behave --models m1 --tag full   # run 2026-12-07, about one hour (section 16)
+python3 adapter_speed/s1_behave_summary.py                                               # gap / says-Humorous / invalid table
 venv/bin/python -W ignore -u adapter_speed/s1_noise_ceiling.py --stage fit|analyze|edit_miss
 venv/bin/python -W ignore -u adapter_speed/s1_half_teacher_behavior.py --stage run|summary
 ```
@@ -152,12 +168,14 @@ Results: `results/s1_offline_{test,train}[_full].json`, `results/s1_noise_ceilin
 
 ## 6. Not done
 
-- Behaviour (erase, random control, 1% / 99% switching) of any S1 student. Split S2 to S4. Phase B (on-policy: at inference each layer sees states
+- Behaviour of m0 and m2 under S1 (only m1 was run, section 16). Split S2 to S4. Phase B (on-policy: at inference each layer sees states
   already edited by lower layers; every S1 student was trained on raw states only).
 - Capacity and optimisation tests, more than one epoch, number-of-prompts curve, whether the state identifies the slot (all proposed below).
 - K = 256 for the dictionary (no longer a priority: m2 does not beat m1).
 
 ## 7. Proposed next experiment (design only, not run): cached-state fast loop
+
+*Status 2026-12-07: still not built. After sections 14 and 16 it is the proposed next step, together with the offline diagnosis of the 1% failure (section 17, item 13).*
 
 Why: the frozen model does not depend on the student in S1, so its states can be computed once and reused for any number of epochs and
 student variants. A full pass costs about 1.5 h, which makes every question slow. The full cache (all 36 layers, all tokens) would be about
@@ -355,7 +373,7 @@ is about twice the signal (0.12), the teacher's direction combined with this stu
 demanding output (it must be accurate to a small fraction of the step `h`) and a single state does not reveal it. Not tested: whether more epochs help (the loss was still falling), and behaviour
 (`--stage behave`, not run).
 
-## 15. Decision and an open idea (2026-12-07)
+## 15. Decision, and an idea that was rejected (2026-12-07)
 
 **Decision (Itai):** the (w, beta0) retraining did not beat the old design, so we go back to the old one: a unit direction `d` and three scalars (`p_erase`, `p_1%`, `p_99%`) = old m1. The readout files
 (`s1_readout*.py`, `s1_train_status.py`, `s1_head_capacity.py`, section 14) stay in the repo as the record of a negative result. Behaviour test started on the old m1 trained on every token:
@@ -398,3 +416,56 @@ Reading: the erase closes about 40% of the raw gap (the teacher about 80%, the r
 the 1% switch fails completely: every one of the 400 replies is broken text with invalid JSON. The student's 1% control (random direction with the same offsets) is only 15% invalid, like the teacher's, so the breakage is specific to the
 student's own direction combined with its own 1% offset, not to the offset size alone. Cause not yet diagnosed.
 This is the easiest setting (random split, seen phrasings); S2 to S4 can only be worse.
+
+## 17. Chronological log of 2026-12-07: what was tried, discussed, retracted and decided
+
+1. **Question (Itai):** what is the smallest set of parameters the student has to predict, chosen so that the model has a good chance of predicting them. First step: the slot layout
+   (`multitask_erase.Layout`): 2,440 slots per layer = 203 item slots (offsets counted from the item end, shared by all templates of a task: detect 35, transform 35, explain 37, locate 34,
+   compare 62) + 2,237 post slots (30 (task, template) blocks of 60 to 122 offsets after the item). Tokens before the item are not edited. So 92% of the slots are template-wording tokens at a fixed offset.
+2. **Structure of the direction (section 9):** high-dimensional (rank-16 oracle cosine 0.50 to 0.60, rank-64 0.67 to 0.76 per layer band; pooled over layers for a shared head: 64 -> 0.535, 128 -> 0.613,
+   256 -> 0.703, 512 -> 0.801, 1024 -> 0.905); set mostly by (task, offset after the item), with a template part that grows with depth; nearly unrelated across tasks at the same offset (0.20 / 0.12 / 0.08).
+   The first "cosine to the group mean" numbers were inflated by groups of one (item slots) and by group size 6; replaced by pairwise cosines.
+3. **Structure of the scalars (section 8):** `b` is about 0, so the 1% and 99% positions are symmetric around the erase position and there are two free scalars, not three; the slope cannot be made constant
+   (std of log a about 1.0 within a layer); the position `p0` cannot be dropped (its spread is as large as `h`). The old finding "the scalars are easy" (S1-F3) was measured in layer-spread units and is withdrawn.
+4. **The equation and its re-parametrisations (section 10, explainer page `edit_parameterization.html`):** original `x' = x - (s - t) d` with `d` and `mu` (2 vectors) and calibration; only `mu . d` matters;
+   `b = 0`; fold the slope into the vector (`u = a d`); rescale by `kappa = ln 99 = 4.595` so that -1 / 0 / +1 are the 1% / 50% / 99% points: `w = u / kappa`, `beta0 = -w . mu`,
+   `x' = x - (l - l*) w / |w|^2`. Minimum: 2,048 + 1 numbers. `kappa` is a convention (the name "extreme = 1% / 99%"), not something the data produces; erase does not depend on it. An alternative that needs no
+   `kappa` and no logistic fit (let +-1 be the two class means, `w = 2 (m1 - m0) / |m1 - m0|^2`) is not equivalent (different amplitude of the 1% / 99% edits) and was not tested.
+   The explainer page computes everything on the page and checks that the original and final edits agree (2e-15).
+5. **Retraction 1 (Itai's no-memorisation constraint, ground rule 6):** my proposal of a "context identifier with stored per-context readouts" is withdrawn, and the dictionary student is disqualified in spirit.
+6. **Retraction 2 (output design):** I first proposed a network that outputs a unit direction, `log h` and `p0` (to avoid a conditioning problem I had not measured). Itai: the agreed output is one vector and one scalar.
+   The measurement (section 11) showed `beta0` and `|w|` are O(1), so no such split was needed. **Retraction 3:** I then proposed a `beta0` head built from an internal centre vector `mu_hat` and an offset `c`
+   (bringing back a 2,048-vector); withdrawn. Final design: plain MLP, `w` head, and a small `beta0` head that receives the trunk features and the predicted `w`; the scalar `q = w . x` is deliberately not fed
+   (it contains the sentence's own humor signal); no `m0`, no dictionary, no per-layer base vectors.
+7. **Capacity (section 13):** the old m1 was still improving when its single pass ended; a 512-wide shared head has a hard ceiling of 0.80 below the teacher's noise ceiling 0.88; trunk and head were widened to
+   two hidden layers of 1,024 (5.67M parameters).
+8. **Implementation and checks (section 12):** `s1_readout.py`, `s1_readout_metrics.py`, `s1_readout_stages.py`, `s1_readout_test.py` (9 synthetic unit tests, all pass), smoke stage on real data. Two bugs were found by running:
+   a float64 conversion that the Mac GPU backend does not support (metrics), and per-band pooling over empty bands (metrics test). Trained 4,500 batches in 90 minutes.
+9. **Result (section 14):** no improvement over the old m1 (cosine 0.527 vs 0.520, erase miss 0.816 vs 0.778). A new offline proxy, the erase residual `|l_T(x')| / |l_T(x)|` judged by the teacher's readout, ranks the
+   reference rows as the behaviour does (random control 1.00, half teachers 0.33, student 0.85). The student's `beta0` error (0.25) is twice the typical `|l_T|` (0.12).
+10. **Decision (Itai):** go back to the old design (unit direction + three scalars = old m1). The readout files stay as the record of a negative result.
+11. **Idea and rejection (section 15):** estimate the neutral position from unlabeled statistics of the current batch. Rejected by Itai: it has to work on a single prompt.
+12. **Behaviour test on the old m1 (section 16):** erase gap 0.25 -> 0.15 (teacher 0.05, random control 0.28); 99% about as good as the teacher; 1% breaks the model (all replies invalid), specific to the student's own
+    direction and offset (its random-direction control is only 15% invalid). Detect accuracy drop versus raw: teacher +0.095 +- 0.051, m1 +0.045 +- 0.051, control -0.015 +- 0.022; compare accuracy under m1's erase 0.45.
+13. **Proposed, not done:** (a) offline diagnosis of the 1% failure (student vs teacher 1% offsets per layer and token; my guess is a scale error, unverified); (b) the cached-state loop of section 7 to separate
+    "undertrained" from "not learnable from a single state"; (c) behaviour of m0 and m2; (d) S2 to S4 and on-policy phase B; (e) storing `Delta` and the within-class std per slot; (f) longer training (the loss was
+    still falling); (g) pushing the repository and backing up the large artifacts (section 18).
+
+Caveats to keep in mind: every behaviour number is S1 (seen phrasings, easiest split), n = 200 per task, a single gap has about +-0.1 of sampling uncertainty; the 1% / 99% offline edit-miss ratios are dominated by a few
+large-step slots and differ between the test and train samples (0.65 vs 0.94); the compare-task drop is only suggestive.
+
+## 18. Where things live, what is only on this machine, push status (2026-12-07)
+
+- **Git:** branch `main`, remote `origin` = `git@github.com:ItaiSchwed/concept-correlation.git`. Before the documentation commits of 2026-12-07 the branch was **64 commits ahead of `origin/main`**: nothing from the
+  Step 9 / S1 work had been pushed. **The push could not be done from this machine**: SSH (port 22) to github.com times out, HTTPS to github.com works but no github.com credential is stored (the `gh` CLI is logged in
+  to `the company GitHub Enterprise host` only). To push: from a network where SSH works, `git push origin main`; or after `gh auth login --hostname github.com` (run locally) use
+  `git -c url."https://github.com/".insteadOf="git@github.com:" push origin main` (no config change). Never `git add -A`: untracked files include multi-gigabyte artifacts.
+- **Only on this machine (too large for git, or gitignored):** `adapter_speed/artifacts/contextual_teacher_maps.pt` 3.2 GB (the dense per-template teacher), `contextual_teacher_calib.pt` 1 MB,
+  `s1_noise_half_A.pt` / `_B.pt` 1.4 GB each, `s1_students.pt` and `s1_students_full.pt` 101 MB each, `s1_readout.pt` 68 MB, and the rest of `artifacts/` (36 GB in total, including layer-sweep erasers of up to 4.6 GB per file),
+  plus `mnist/`, `training_artifacts/` (3 GB), `selective_tokens_artifacts/` (2.8 GB) and `results/wall_probe_features.npz` (182 MB). GitHub rejects files over 100 MB and Git LFS allows 2 GB per file,
+  so the teacher maps and erasers need external storage (a decision for Itai). They can be regenerated: teacher maps (Finding 32, `CONTEXTUAL_ERASER.md` section 9), half teachers (`s1_noise_ceiling.py --stage fit`),
+  students (`s1_stages.py --stage train --tag full`, `s1_readout_stages.py --stage train`).
+- **Committed on 2026-12-07 so that nothing else is local-only:** the S1 training prompts `adapter_speed/data/multitask_v1_fit/fit_prompts.jsonl` (18 MB, public humor-dataset text), all S1 result JSONs
+  (offline tables, the six behaviour files of the old m1), and the earlier uncommitted work of the repository (a separate commit, see `git log`).
+- **Secrets:** a Hugging Face token is hardcoded in the untracked notebook `model_comparison_benchmark.ipynb`. It is not in the git history and the notebook was deliberately **not** committed. It should be rotated and
+  replaced by an environment variable before that notebook is ever added.

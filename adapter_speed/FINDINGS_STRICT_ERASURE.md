@@ -466,3 +466,24 @@ Recorded 2026-12-06. Full write-up, design and reproduction: `S1_RANDOM_SPLIT.md
 - Noise ceiling: two teachers on disjoint halves of the train data agree at direction cosine 0.67, i.e. a ceiling of about 0.88 for the full-data teacher; the gap to 0.52 is real. But their erase edit miss against each other is 1.10, so the miss cannot be the success criterion (the agreed 70% gate would sit at the noise floor). Behaviour of half-data teachers (detect gap, raw +0.251): A +0.142, B +0.100, full teacher +0.046, random control +0.242 (standard error about 0.05).
 - The old trainer (Finding 33) fed prompts sorted by length, one pass, tasks in blocks: a likely contributor to its failure.
 - Not measured: the behaviour of any S1 student. No claim of generalisation or information removal.
+
+
+## Finding 35: the teacher's direction is high-dimensional and keyed by (task, offset); a (w, beta0) readout student does not beat the direct student; the old m1 erases about half as well as the teacher on seen templates and cannot set 1%
+
+Recorded 2026-12-07. Full write-up, chronology and reproduction: `S1_RANDOM_SPLIT.md` sections 8 to 18; explainer page `edit_parameterization.html`. Summary:
+
+- **Teacher structure (teacher-only arithmetic).** The direction is not low-dimensional: mean cosine of the best rank-k reconstruction, pooled over the 36 layers (one shared head), is 0.535 / 0.613 / 0.703 / 0.801 / 0.905 at
+  k = 64 / 128 / 256 / 512 / 1024. Post slots (92% of slots) are set mostly by (task, offset after the item): pairwise cosine 0.66 / 0.54 / 0.44 (layers 0 to 11 / 12 to 23 / 24 to 35) across templates of one task at the same
+  offset, 0.32 / 0.32 / 0.24 for adjacent offsets, 0.18 / 0.11 / 0.08 for far offsets, 0.20 / 0.12 / 0.08 across tasks. The calibration offset `b` is about 0 (median |b| 0.020 logits), so the 1% / 99% positions are
+  symmetric around the erase position (two free scalars); the position `p0` varies across slots as much as the step `h = 4.595 / a`. In logit units `w = a d / 4.595` and `beta0` are O(1).
+- **Re-parametrisation.** The edit is exactly `x' = x - (l(x) - l*) w / |w|^2` with `l(x) = w . x + beta0`, `l*` = -1 / 0 / +1 for 1% / 50% / 99%: one vector and one scalar (2,048 + 1 numbers); `4.595 = ln 99` is a convention.
+- **A plain MLP that outputs exactly `(w, beta0)`** (two hidden layers of 1,024, `beta0` head sees the predicted `w`, 5.67M parameters, no dictionary, no per-layer base), one pass over all tokens (90 minutes), does **not**
+  improve on the old direct head (m1): test direction cosine 0.527 vs 0.520, erase edit miss 0.816 vs 0.778. Judged by the teacher's readout, the student's erase leaves 0.85 of the teacher's reading
+  (half-data teachers 0.33, random direction 1.00); its `beta0` error (median 0.25) is twice the typical token reading `|l_T|` (0.12). Decision: return to unit direction + three scalars.
+- **Behaviour of the old m1 (every token), S1, detect n = 200 per condition.** Humor-detection gap (P(says Humorous | joke) - P(says Humorous | not a joke)): raw 0.25, teacher erase 0.05, **m1 erase 0.15**, random-direction
+  control 0.28 (about 40% of the gap closed against 80% for the teacher). Set 99%: says Humorous 0.97 (teacher 1.00; the raw model already says it 81% of the time). **Set 1%: every one of the 400 replies is invalid**
+  (the teacher's works: 0.81 -> 0.37); the student's random-direction control at the same offsets is only 15% invalid, so the breakage is specific to its own direction and 1% offset (cause not diagnosed). Paired accuracy
+  drop versus raw: detect teacher +0.095 +- 0.051, m1 +0.045 +- 0.051, control -0.015 +- 0.022; compare accuracy under m1's erase is 0.45 (teacher 0.54): possible side effects, only suggestive.
+- **Not claimed / not measured:** this is the easiest split (S1, seen phrasings); a single gap has about +-0.1 sampling uncertainty; m0 and m2 behaviour not run; the cause of the 1% failure and the effect of more epochs
+  (the loss was still falling) are untested; no claim of generalisation or information removal. Direction rather than position is the main limit: with a perfect position the erase residual would still be about
+  1 - cos^2 = 0.72 for cosine 0.53 (rule of thumb), against 0.85 observed.

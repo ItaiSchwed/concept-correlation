@@ -1,0 +1,52 @@
+{
+  "split": "train",
+  "rows": {
+    "student": {
+      "mean_cosine_to_teacher": 0.479,
+      "erase_residual_median_ratio": 0.852,
+      "erase_residual_mean_ratio": 0.861
+    },
+    "random_direction": {
+      "mean_cosine_to_teacher": -0.0,
+      "erase_residual_median_ratio": 1.0,
+      "erase_residual_mean_ratio": 1.0
+    },
+    "half_A": {
+      "mean_cosine_to_teacher": 0.908,
+      "erase_residual_median_ratio": 0.356,
+      "erase_residual_mean_ratio": 0.409
+    },
+    "half_B": {
+      "mean_cosine_to_teacher": 0.912,
+      "erase_residual_median_ratio": 0.337,
+      "erase_residual_mean_ratio": 0.395
+    }
+  },
+  "trained_batches": 4500,
+  "config": {
+    "hidden": 1024,
+    "beta_hidden": 128,
+    "depth": 2
+  },
+  "tokens": 1376286,
+  "teacher_reading_abs_before_edit": {
+    "median": 0.109,
+    "mean": 0.145
+  },
+  "student": {
+    "edit_miss_ratio_erase_1pct_99pct": [
+      0.839,
+      0.937,
+      0.933
+    ],
+    "erase_residual_median_ratio_by_band": {
+      "L0-11": 0.876,
+      "L12-23": 0.82,
+      "L24-35": 0.861
+    },
+    "median_abs_reading_error": 0.098,
+    "reading_correlation_mean_over_layers": 0.547,
+    "median_abs_beta0_error": 0.304,
+    "median_abs_log_norm_error": 0.389
+  }
+}
