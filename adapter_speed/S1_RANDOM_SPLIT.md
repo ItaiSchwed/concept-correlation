@@ -471,3 +471,30 @@ large-step slots and differ between the test and train samples (0.65 vs 0.94); t
   (offline tables, the six behaviour files of the old m1), and the earlier uncommitted work of the repository (a separate commit, see `git log`).
 - **Secrets:** a Hugging Face token is hardcoded in the untracked notebook `model_comparison_benchmark.ipynb`. It is not in the git history and the notebook was deliberately **not** committed. It should be rotated and
   replaced by an environment variable before that notebook is ever added.
+
+## 19. Starting on a new machine (written 2026-12-07)
+
+Read first, in this order: this file sections 1 (ground rules), 17 (chronological log, item 13 = what is proposed next) and 18 (what lives where); `FINDINGS_STRICT_ERASURE.md` Findings 34 and 35;
+`TASKS.md` rows 9.7 to 9.19. Every number of sections 14 and 16 can be read from the pushed result files without running anything (`results/s1_readout_offline_*.json`, `results/contextual_runs/student_s1_full_m1_*.json`,
+`python3 adapter_speed/s1_behave_summary.py`).
+
+1. **Code and data:** `git clone https://github.com/ItaiSchwed/concept-correlation.git`. A fresh clone was tested on 2026-12-07: the 9 unit tests (`adapter_speed/s1_readout_test.py`) pass and both stage scripts import.
+   The benchmark (`adapter_speed/data/multitask_v1/`) and the S1 training prompts (`adapter_speed/data/multitask_v1_fit/fit_prompts.jsonl`) are in git.
+2. **Environment:** Python 3.9.6, torch 2.8.0, transformers 4.57.1, run on a Mac GPU (MPS: no float64 there). `requirements.txt` has no version pins; the exact package list of this machine is
+   `adapter_speed/requirements_frozen_2026-12-07.txt` (161 packages).
+3. **Base model:** SmolLM3-3B from Hugging Face, `adapter_speed/download_models.py` (not in git; needs network access and, if the hub asks, a login).
+4. **Artifacts are NOT in git** (section 18). Anything new (a student, a diagnosis) needs the teacher. Either **copy** these from the old machine (about 6.2 GB: external drive, AirDrop or rsync), which also keeps the numbers
+   comparable with the documents (a regenerated teacher or half teacher may differ slightly, GPU arithmetic is not bit-exact), into `adapter_speed/artifacts/`:
+   `contextual_teacher_maps.pt` (3.2 GB), `contextual_teacher_calib.pt` (1 MB), `s1_noise_half_A.pt` and `s1_noise_half_B.pt` (1.4 GB each), `s1_students_full.pt` (101 MB, the old m1), `s1_readout.pt` (68 MB, optional).
+   Or **regenerate** (times measured on this machine, 52 GB RAM):
+
+   | what | command | time |
+   |---|---|---|
+   | dense per-template teacher + calibration | `sh adapter_speed/run_contextual_teacher.sh` (restartable) | about 3 h |
+   | half-data teachers A / B (noise ceiling, reference rows) | `venv/bin/python -W ignore -u adapter_speed/s1_noise_ceiling.py --stage fit` | about 1 h |
+   | old students m0 / m1 / m2, every token | `venv/bin/python -W ignore -u adapter_speed/s1_stages.py --stage train --tag full` (resumable) | about 1.4 h |
+   | behaviour of m1 (six conditions) | `venv/bin/python -W ignore -u adapter_speed/s1_stages.py --stage behave --models m1 --tag full` | about 1 h |
+   | readout student (the negative result) | `venv/bin/python -W ignore -u adapter_speed/s1_readout_stages.py --stage train`, then `--stage offline --split test` | about 1.4 h + 2 min |
+5. **Not in git and not recoverable from it:** the chat history and the assistant's local memory notes (the technical state is in these documents; Itai's working rules are ground rules 1 to 9), the 86 gitignored
+   log files in `results/` (the training curves are summarised in sections 13, 14 and 16), the large artifacts, and the notebook `model_comparison_benchmark.ipynb` with a hardcoded token (rotate it).
+6. **Where we stopped:** section 17, item 13: diagnose the 1% failure offline, then the cached-state loop (section 7); waiting for Itai's choice between them.
